@@ -5,17 +5,17 @@ export const generateLocalBusinessSchema = () => {
   return {
     '@context': 'https://schema.org',
     '@type': ['LocalBusiness', 'PlumbingContractor'],
-    '@id': 'https://atlantaplumbing.com/#business',
+    '@id': 'https://atlantaplumbings.com/#business',
     'name': BUSINESS_INFO.name,
     'legalName': BUSINESS_INFO.legalName,
     'alternateName': 'Atlanta Plumbing GA',
     'description': 'Atlanta Plumbing is Atlanta\'s premier 24/7 emergency local plumbing company providing water heater repair, drain cleaning, sewer line replacement, leak detection, and commercial plumbing across Metro Atlanta.',
-    'url': 'https://atlantaplumbing.com',
+    'url': 'https://atlantaplumbings.com',
     'telephone': BUSINESS_INFO.phone,
     'email': BUSINESS_INFO.email,
     'priceRange': '$$',
     'image': 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    'logo': 'https://atlantaplumbing.com/logo.png',
+    'logo': 'https://atlantaplumbings.com/logo.png',
     'address': {
       '@type': 'PostalAddress',
       'streetAddress': BUSINESS_INFO.address.streetAddress,
@@ -83,7 +83,7 @@ export const generateServiceSchema = (service: ServiceItem) => {
       '@type': 'PlumbingContractor',
       'name': BUSINESS_INFO.name,
       'telephone': BUSINESS_INFO.phone,
-      'url': 'https://atlantaplumbing.com'
+      'url': 'https://atlantaplumbings.com'
     },
     'areaServed': {
       '@type': 'City',
@@ -144,7 +144,7 @@ export const generateArticleSchema = (post: BlogPost) => {
       'name': BUSINESS_INFO.name,
       'logo': {
         '@type': 'ImageObject',
-        'url': 'https://atlantaplumbing.com/logo.png'
+        'url': 'https://atlantaplumbings.com/logo.png'
       }
     }
   };

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemap Location
-Sitemap: https://atlantaplumbing.com/sitemap.xml
+Sitemap: https://atlantaplumbings.com/sitemap.xml
