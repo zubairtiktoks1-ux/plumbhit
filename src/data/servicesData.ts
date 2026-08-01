@@ -1,0 +1,1128 @@
+import { ServiceItem } from '../types';
+
+export const SERVICES_DATA: ServiceItem[] = [
+  {
+    id: 'emergency-plumbing',
+    slug: 'emergency-plumbing',
+    title: 'Emergency Plumbing Service Atlanta GA',
+    metaTitle: '24/7 Emergency Plumber Atlanta GA | Immediate Response Plumbing',
+    metaDescription: 'Burst pipes, sewer backups, or major water leaks? Call Atlanta Plumbing at (770) 505-8573 for 24/7 emergency plumbers in Atlanta GA. 30-min average arrival.',
+    shortDescription: 'Rapid 24/7 emergency plumbing dispatch across Metro Atlanta. On-site in 30-45 minutes for burst pipes, sewage backups, and major leaks.',
+    category: 'emergency',
+    iconName: 'AlertTriangle',
+    estimatedPriceRange: '$150 - $650+',
+    avgResponseTime: '30-45 mins',
+    overview: `When a plumbing disaster strikes in your Atlanta home or business, every minute counts. Water from a burst pipe or sewage backing up into your bathroom can cause thousands of dollars in structural damage and health hazards in less than an hour. Atlanta Plumbing provides 24-hour emergency plumbing service across Fulton, DeKalb, and surrounding Metro Atlanta counties.
+
+Our fleet of mobile service vans is stationed throughout Atlanta—from Buckhead and Midtown to Decatur and Sandy Springs. Each vehicle is equipped as a warehouse on wheels with heavy-duty drain augers, hydro-jetting machinery, digital pipe cameras, and high-grade copper and PEX pipe inventory. When you call (770) 505-8573, a master licensed plumber is immediately dispatched to protect your property.`,
+    commonProblems: [
+      'Burst or frozen water pipes leaking under floors or inside walls',
+      'Severe main sewer line backups causing toilet and drain overflows',
+      'Gas pipe leaks or strong natural gas odors near appliances',
+      'Water heater tank rupture pouring hot water into basements',
+      'Uncontrollable commercial building water leaks shutting down operations'
+    ],
+    symptoms: [
+      'Sudden loss of water pressure accompanied by gushing water sounds',
+      'Water pooling quickly on hardwood floors, ceilings, or crawlspaces',
+      'Sewage bubbling up into bathtubs or shower drains when toilets flush',
+      'Continuous running water sound when all faucets and appliances are turned off',
+      'Strong sulfur or rotten egg odor near gas water heaters or gas lines'
+    ],
+    causes: [
+      'Rapid temperature drops in Metro Atlanta causing uninsulated pipes to freeze and burst',
+      'Tree root intrusion from Atlanta\'s dense oak and pine canopy penetrating aging sewer pipes',
+      'Corrosion and mineral scale buildup in legacy galvanized steel or cast iron plumbing',
+      'Excessive municipal water pressure spikes over 80 PSI bursting weak fittings',
+      'Catastrophic tank corrosion in water heaters over 10-12 years old'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Immediate Phone Triage & Main Water Shutoff', description: 'Our emergency dispatcher guides you step-by-step to shut off your main water valve or gas line while our mobile plumber speeds to your location.' },
+      { step: 2, title: 'On-Site Diagnostic & Safety Isolation', description: 'Upon arrival within 30-45 minutes, we perform immediate pressure checks, containment, and camera inspection to identify the exact origin of the disaster.' },
+      { step: 3, title: 'Upfront Flat-Rate Estimate', description: 'We present a clear, flat-rate written quote before starting any emergency work. No hidden night, weekend, or holiday surcharges.' },
+      { step: 4, title: 'Precision Emergency Repair', description: 'Our licensed technicians perform complete repair, pipe replacement, or line clearing using commercial grade equipment.' },
+      { step: 5, title: 'Cleanup, Testing & Prevention Guidance', description: 'We pressure-test the entire system, ensure zero leaks, sanitize affected areas, and provide insurance claims documentation.' }
+    ],
+    pricingFactors: [
+      'Severity and physical accessibility of the burst pipe or backup',
+      'Need for heavy specialized equipment (e.g. hydro-jetter or trenchless sewer pull)',
+      'Volume of replacement pipe, valves, or fixtures required',
+      'Water damage mitigation or electrical isolation safety protocols'
+    ],
+    whyChooseUs: [
+      'True 24/7/365 live dispatcher line answered by local Atlanta staff',
+      'Average arrival time under 30-45 minutes throughout Metro Atlanta',
+      'Georgia Master Plumber License #MP209418 with $2 Million insurance',
+      'Fully transparent flat-rate quotes before work begins'
+    ],
+    faqs: [
+      {
+        question: 'How fast can an emergency plumber arrive at my Atlanta home?',
+        answer: 'Our average emergency dispatch arrival time is 30 to 45 minutes across Atlanta including Midtown, Buckhead, Decatur, Sandy Springs, and Roswell.'
+      },
+      {
+        question: 'What should I do first if my pipe bursts in Atlanta?',
+        answer: 'Locate your main water shutoff valve immediately—usually located near your water meter at the front curb or where the main line enters your home/basement—and turn it clockwise to stop incoming water. Then call us immediately at (770) 505-8573.'
+      },
+      {
+        question: 'Do you charge extra for late-night or weekend emergency calls?',
+        answer: 'At Atlanta Plumbing, we maintain transparent upfront flat-rate pricing. We provide a full quote before touching a tool so you know the exact cost with no surprise surcharges.'
+      }
+    ],
+    relatedServiceSlugs: ['leak-detection', 'pipe-repair', 'sewer-repair', 'water-heater-repair'],
+    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'plumbing-repair',
+    slug: 'plumbing-repair',
+    title: 'General Plumbing Repair Atlanta GA',
+    metaTitle: 'Master Plumbing Repair Atlanta GA | Top Local Plumbing Company',
+    metaDescription: 'Need fast, reliable plumbing repairs in Atlanta? From fixture installs to pipe repairs, call Atlanta Plumbing at (770) 505-8573 for licensed master plumbers.',
+    shortDescription: 'Comprehensive residential and commercial plumbing repairs in Atlanta. Experienced master plumbers for fixture leaks, pipe noise, pressure issues, and upgrades.',
+    category: 'residential',
+    iconName: 'Wrench',
+    estimatedPriceRange: '$120 - $450',
+    avgResponseTime: 'Same Day Service',
+    overview: `Atlanta Plumbing is your trusted local source for high-quality residential and commercial plumbing repairs. Whether you are dealing with low water pressure in Buckhead, a noisy pipe in Virginia-Highland, or leaking valves in a Downtown commercial space, our Georgia licensed master plumbers deliver permanent solutions.
+
+We don't do temporary patches. We diagnose root causes using advanced acoustic leak detectors, digital video camera scopes, and water quality analyzers. Every repair is executed according to current Georgia State Plumbing Code standards, ensuring your home remains safe, efficient, and up to code.`,
+    commonProblems: [
+      'Leaking supply lines under kitchen sinks and bathroom vanities',
+      'Low municipal or home water pressure causing weak shower flow',
+      'Banging or clanging pipes (water hammer) during appliance cycles',
+      'Faulty pressure reducing valves (PRV) causing fixture strain',
+      'Corroded shutoff valves frozen in the open position'
+    ],
+    symptoms: [
+      'Unexplained increases in your monthly City of Atlanta water bill',
+      'Damp spots, discolored drywall, or peeling paint near plumbing runs',
+      'Whistling, humming, or knocking sounds inside walls when taps turn on',
+      'Discolored, rust-tinted, or foul-smelling tap water',
+      'Fixtures continuously dripping despite handles being tightly shut'
+    ],
+    causes: [
+      'Wear and tear on rubber washers, O-rings, and ceramic cartridges inside valves',
+      'High water pressure exceeding 80 PSI degrading pipe joints and seals',
+      'Hard mineral water deposits forming scale inside galvanized or copper lines',
+      'Subterranean soil shift around aging supply pipes'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Comprehensive Inspection', description: 'We inspect the affected plumbing fixture, test line pressure, and trace leaks back to their exact point of origin.' },
+      { step: 2, title: 'Diagnosis & Option Review', description: 'We explain the issue and present repair vs. replacement options with clear, upfront flat-rate pricing.' },
+      { step: 3, title: 'Precision Workmanship', description: 'Our certified plumbers perform repairs using premium commercial materials including lead-free brass and high-density PEX.' },
+      { step: 4, title: 'System Validation & Clean Up', description: 'We test for leaks under full operational pressure, inspect surrounding fixtures, and leave your home spotless.' }
+    ],
+    pricingFactors: [
+      'Accessibility of the plumbing run (open wall vs concealed slab/crawlspace)',
+      'Type and diameter of pipe material (copper, PEX, galvanized steel, CPVC)',
+      'Need for pressure regulator or expansion tank installation',
+      'Labor duration and specialized replacement parts required'
+    ],
+    whyChooseUs: [
+      'Over 15 years serving Metro Atlanta homeowners and businesses',
+      '100% satisfaction guarantee on all labor and parts',
+      'Licensed, background-checked, and drug-tested technicians',
+      'Same-day service availability across all 20 Atlanta service zones'
+    ],
+    faqs: [
+      {
+        question: 'Why is my Atlanta water bill suddenly so high?',
+        answer: 'A sudden jump in your City of Atlanta watershed bill is usually caused by a hidden toilet flapper leak, a running pressure relief valve, or a slab leak in your main underground water supply line.'
+      },
+      {
+        question: 'How do I know if my water pressure is too high?',
+        answer: 'Standard residential water pressure in Atlanta should sit between 45 and 65 PSI. If your pressure gauge reads above 80 PSI, your Pressure Reducing Valve (PRV) may have failed, putting your appliances and pipes at risk of bursting.'
+      }
+    ],
+    relatedServiceSlugs: ['emergency-plumbing', 'leak-detection', 'pipe-repair', 'faucet-repair'],
+    imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'drain-cleaning',
+    slug: 'drain-cleaning',
+    title: 'Professional Drain Cleaning Atlanta GA',
+    metaTitle: 'Drain Cleaning Atlanta GA | Hydro-Jetting & Rooter Services',
+    metaDescription: 'Slow or clogged drains in Atlanta GA? Atlanta Plumbing offers hydro-jetting, video pipe inspection, and rooter services. Call (770) 505-8573 for fast unclogging.',
+    shortDescription: 'High-pressure hydro-jetting and motorized auger drain clearing in Atlanta. We clear stubborn grease, hair, scale, and root blockages fast.',
+    category: 'residential',
+    iconName: 'Droplet',
+    estimatedPriceRange: '$99 - $350',
+    avgResponseTime: 'Same Day Service',
+    overview: `Slow drains, recurring backups, and gurgling sinks are more than just an inconvenience—they indicate grease buildup, mineral scale, or root intrusion deep within your drainage system. Chemical store-bought drain cleaners often contain harsh acids that etch and weaken pipes without removing the actual clog core.
+
+Atlanta Plumbing utilizes heavy-duty professional drain cleaning equipment, including high-definition HD camera inspections, motorized drain snakes, and industrial hydro-jetting machines capable of blasting 3,500 PSI water streams through lines. We scrub your pipes completely clean, restoring maximum flow capacity to your kitchen, bathroom, and laundry lines.`,
+    commonProblems: [
+      'Kitchen sinks backed up with grease, coffee grounds, and food debris',
+      'Shower drains clogged with hair, soap scum, and mineral scale',
+      'Main sewer line backups causing multiple fixtures to drain slowly at once',
+      'Foul sewage odors rising from bathroom or basement floor drains',
+      'Recurring clogs that return every few weeks despite plunging'
+    ],
+    symptoms: [
+      'Water pooling around your feet during a shower',
+      'Gurgling or bubbling noises coming from toilets when washing machine drains',
+      'Slow water drainage in kitchen or vanity sinks',
+      'Flies or damp foul smells near drain openings',
+      'Water backing up into the bathtub when you run the bathroom sink'
+    ],
+    causes: [
+      'Accumulation of fats, oils, and grease (FOG) flushed down kitchen sinks',
+      'Hair entanglement mixed with soap fats in shower waste lines',
+      'Flushing "flushable" wipes, paper towels, or hygiene products',
+      'Tree roots entering aging clay or cast iron sewer pipe joints in Atlanta yards'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Video Pipe Camera Inspection', description: 'We insert a high-definition fiber optic camera into your cleanout to locate the exact nature and depth of the clog.' },
+      { step: 2, title: 'Method Selection', description: 'Depending on whether the blockage is soft sludge or tough tree roots, we select motorized snaking or 3,500 PSI hydro-jetting.' },
+      { step: 3, title: 'Pristine Pipe Scouring', description: 'Our high-pressure hydro-jetter scours pipe walls 360 degrees, blasting away grease, scale, and root systems.' },
+      { step: 4, title: 'Verification Camera Pass', description: 'We perform a second video camera inspection to confirm the pipe is restored to 100% clear diameter.' }
+    ],
+    pricingFactors: [
+      'Location of the clog (branch line vs main sewer stack)',
+      'Severity and material of blockage (hair/grease vs solid tree root mass)',
+      'Need for hydro-jetting vs standard motorized drain auger',
+      'Accessibility of drain cleanout access port'
+    ],
+    whyChooseUs: [
+      'Special $99 Drain Clearing Special for accessible cleanouts',
+      'Camera video proof before and after cleaning',
+      'Safe, eco-friendly method with zero chemical pipe damage',
+      'Written 1-year clear drain warranty on select services'
+    ],
+    faqs: [
+      {
+        question: 'Are chemical drain cleaners safe for my Atlanta plumbing?',
+        answer: 'No. Caustic chemical drain cleaners release intense heat that can warp PVC pipes, corrode metal joints, and worsen root clogs. Professional mechanical snaking or hydro-jetting is far safer and much more effective.'
+      },
+      {
+        question: 'What is hydro-jetting and when is it needed?',
+        answer: 'Hydro-jetting uses high-pressure water (up to 3,500 PSI) to scrub the inner walls of your drain pipes clean of all grease, mineral buildup, and tree roots. It is ideal for severe or recurring drain backups.'
+      }
+    ],
+    relatedServiceSlugs: ['sewer-repair', 'kitchen-plumbing', 'bathroom-plumbing', 'emergency-plumbing'],
+    imageUrl: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'water-heater-repair',
+    slug: 'water-heater-repair',
+    title: 'Water Heater Repair Atlanta GA',
+    metaTitle: 'Water Heater Repair Atlanta GA | Tank & Tankless Specialists',
+    metaDescription: 'No hot water in Atlanta GA? Atlanta Plumbing repairs gas, electric, and tankless water heaters fast. Call (770) 505-8573 for same-day hot water restoration.',
+    shortDescription: 'Expert repair for gas, electric, and tankless water heaters in Atlanta. Fast diagnostic and repair for heating elements, thermocouples, thermostats, and leaks.',
+    category: 'residential',
+    iconName: 'Flame',
+    estimatedPriceRange: '$150 - $480',
+    avgResponseTime: 'Same Day Service',
+    overview: `Waking up to an ice-cold shower is a frustrating experience. Whether your gas water heater pilot light won't ignite, your electric heating element burned out, or your tankless unit displays an error code, Atlanta Plumbing provides fast, same-day water heater repair across Metro Atlanta.
+
+Our technicians service all major brands including Rheem, Rinnai, Bradford White, AO Smith, Navien, and State. We carry genuine factory replacement thermostats, heating elements, pressure relief valves, gas control valves, and igniters in our service trucks, allowing us to complete most repairs in a single visit.`,
+    commonProblems: [
+      'Water heater producing only lukewarm water or running out of hot water rapidly',
+      'Complete lack of hot water throughout the home',
+      'Popping, rumbling, or banging noises coming from inside the water heater tank',
+      'Water leaking from the temperature and pressure (T&P) relief valve or tank bottom',
+      'Rusty or discolored hot water coming from taps'
+    ],
+    symptoms: [
+      'Pilot light repeatedly going out on gas units',
+      'Circuit breaker tripping whenever the electric water heater turns on',
+      'Water pooling in the drain pan beneath your water heater',
+      'Foul metallic or rotten egg smell coming exclusively from hot water lines',
+      'Fluctuating water temperatures during showers'
+    ],
+    causes: [
+      'Sediment and mineral buildup covering lower heating elements or tank bottom',
+      'Failed heating elements or burnt-out thermostats in electric water heaters',
+      'Faulty thermocouples or clogged pilot burners in gas water heaters',
+      'Thermal expansion damage blowing out the T&P relief valve',
+      'Internal sacrificial anode rod depletion causing tank corrosion'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Diagnostic Inspection', description: 'We test electrical resistance on elements, inspect gas pressures, check thermocouples, and test safety valves.' },
+      { step: 2, title: 'Sediment Flush & Inspection', description: 'If scale buildup is present, we flush heavy sediment accumulation from the bottom of the tank.' },
+      { step: 3, title: 'Component Replacement', description: 'We replace faulty thermostats, elements, gas valves, or igniters using heavy-duty OEM replacement parts.' },
+      { step: 4, title: 'Operational Testing', description: 'We fill, purge air, test heating cycle timing, and verify water temperature output meets safe 120°F standards.' }
+    ],
+    pricingFactors: [
+      'Fuel source type (gas vs electric vs tankless unit)',
+      'Specific component needing replacement (thermocouple vs digital control board)',
+      'Age and overall condition of the water heater',
+      'Accessibility in attic, tight closet, or basement space'
+    ],
+    whyChooseUs: [
+      'Factory trained on Rheem, Rinnai, Navien, and AO Smith models',
+      'Same-day emergency hot water repair available 7 days a week',
+      'Honest assessment: We repair if possible and never push unnecessary replacements',
+      'Fully stocking service vehicles for instant turn-around'
+    ],
+    faqs: [
+      {
+        question: 'Why is my water heater making a loud popping sound?',
+        answer: 'Loud popping or rumbling sounds indicate heavy mineral sediment at the bottom of the tank. Water trapped underneath the sediment boils and bursts through, creating a popping noise. A professional flush and tune-up usually resolves this.'
+      },
+      {
+        question: 'Should I repair or replace my water heater in Atlanta?',
+        answer: 'If your unit is under 8-10 years old and the repair cost is less than half the price of a new unit, repair is recommended. However, if the tank itself is leaking from corrosion, replacement is mandatory.'
+      }
+    ],
+    relatedServiceSlugs: ['water-heater-installation', 'emergency-plumbing', 'leak-detection'],
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'water-heater-installation',
+    slug: 'water-heater-installation',
+    title: 'Water Heater Installation Atlanta GA',
+    metaTitle: 'Water Heater Installation Atlanta GA | Tankless & Tank Units',
+    metaDescription: 'Upgrade to an energy-efficient tankless or tank water heater in Atlanta GA. Upfront pricing, licensed installation, code compliance. Call (770) 505-8573.',
+    shortDescription: 'Professional replacement & installation of high-efficiency gas, electric, and tankless water heaters in Atlanta. Fully permitted with code compliance guaranteed.',
+    category: 'residential',
+    iconName: 'Zap',
+    estimatedPriceRange: '$1,200 - $3,800+',
+    avgResponseTime: 'Next Day / Emergency Same-Day',
+    overview: `Is your water heater past its 10-year lifespan, leaking from the tank, or failing to meet your family's hot water demands? Upgrading to a modern high-efficiency tank water heater or an endless-supply tankless water heater significantly lowers monthly energy bills and eliminates cold shower worries.
+
+Atlanta Plumbing provides complete water heater replacement and installation services across Atlanta. We handle everything from pulling municipal building permits in City of Atlanta, Fulton County, or DeKalb County to installing expansion tanks, code-compliant pan drains, pressure reducing valves, and electrical/gas safety disconnects.`,
+    commonProblems: [
+      'Aging water heater past 10 years displaying rust and frequent breakdowns',
+      'Structural leak from rusty inner tank bottom',
+      'Outgrown tank capacity unable to support modern multi-shower households',
+      'High monthly electric or gas utility bills due to inefficient heating standby losses'
+    ],
+    symptoms: [
+      'Water pooling around tank base',
+      'Rusty hot water at all faucets',
+      'Hot water runs out in under 5 minutes',
+      'Repeated expensive repair bills on an old unit'
+    ],
+    causes: [
+      'Incurable corrosion of inner steel lining after anode rod depletion',
+      'Extreme sediment accumulation causing localized tank overheating and metal fatigue',
+      'Lack of thermal expansion tank causing pressure spike cracks'
+    ],
+    repairProcess: [
+      { step: 1, title: 'In-Home Sizing & Tech Selection', description: 'We calculate your household peak hot water flow (GPM) and recommend the optimal tank or tankless unit.' },
+      { step: 2, title: 'Safe Removal & Recycling', description: 'We drain, disconnect, extract, and eco-friendly recycle your old water heater unit.' },
+      { step: 3, title: 'Precision Installation', description: 'We install the new unit along with an expansion tank, drip pan, copper flex lines, gas shutoff valve, and safety T&P discharge pipe.' },
+      { step: 4, title: 'Permits, Inspection & Demonstration', description: 'We handle municipal code compliance and demonstrate how to set temperatures and controls for max energy savings.' }
+    ],
+    pricingFactors: [
+      'Unit type: Traditional tank vs high-efficiency Tankless system',
+      'Fuel conversion (converting electric to gas or adding dedicated gas line)',
+      'Venting requirements (direct vent PVC vs metal chimney flue)',
+      'Installation location accessibility (attic, crawlspace, basement)'
+    ],
+    whyChooseUs: [
+      'Authorized dealer for Rheem, Rinnai, Navien, and AO Smith',
+      'Up to 12-year manufacturer warranty + 2-year labor guarantee',
+      'Includes expansion tank, drain pan, and permit fee in upfront quote',
+      'Clean installation with zero mess left behind'
+    ],
+    faqs: [
+      {
+        question: 'Are tankless water heaters worth it in Atlanta homes?',
+        answer: 'Yes! Tankless water heaters provide unlimited continuous hot water, take up 80% less space, last 20+ years (vs 10 for tanks), and reduce hot water heating energy bills by up to 34%.'
+      },
+      {
+        question: 'Do I need an expansion tank with my new water heater in Atlanta?',
+        answer: 'Yes. Georgia Plumbing Code requires a thermal expansion tank on closed water systems to absorb pressure surges created when water heats up, protecting your pipes and new heater from bursting.'
+      }
+    ],
+    relatedServiceSlugs: ['water-heater-repair', 'gas-line-repair', 'plumbing-repair'],
+    imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'sewer-repair',
+    slug: 'sewer-repair',
+    title: 'Sewer Repair Atlanta GA',
+    metaTitle: 'Sewer Repair Atlanta GA | Trenchless & Main Line Specialists',
+    metaDescription: 'Sewer line backup in Atlanta GA? Atlanta Plumbing offers non-invasive camera inspections, trenchless sewer pipe repairs & replacements. Call (770) 505-8573.',
+    shortDescription: 'Advanced sewer main line diagnosis, trenchless pipe lining, and spot repair in Atlanta. Fix tree root damage, sagging pipes, and cracked clay lines.',
+    category: 'residential',
+    iconName: 'Activity',
+    estimatedPriceRange: '$450 - $2,500+',
+    avgResponseTime: 'Same Day Emergency Dispatch',
+    overview: `Your main sewer line carries all wastewater away from your toilets, sinks, and showers to the City of Atlanta municipal sewer main. When this line cracks, collapses, or fills with invasive tree roots, sewage backs up into your home's lowest drains, creating serious health hazards and property damage.
+
+Atlanta Plumbing specializes in modern sewer repair throughout Fulton and DeKalb counties. Using high-definition HD camera diagnostics and trenchless pipe restoration technology, we can often repair damaged sewer pipes underneath yards, driveways, and landscaping without digging wide, destructive trenches.`,
+    commonProblems: [
+      'Tree root invasion breaking into clay or cast iron sewer pipe joints',
+      'Bellied or sagging sewer pipes holding water and standing waste',
+      'Cracked or collapsed sewer line sections due to soil settling',
+      'Corroded iron sewer main pipes with missing bottom channels'
+    ],
+    symptoms: [
+      'Multiple drains in your house clogging or backing up simultaneously',
+      'Sewage smell in your yard or lush, unusually green patches of grass',
+      'Indents, soggy spots, or sinkholes appearing in your lawn or driveway',
+      'Toilet water level rising or falling dramatically when appliances drain'
+    ],
+    causes: [
+      'Mature Atlanta trees (oaks, maples, pines) seeking moisture inside pipe joints',
+      'Aging terra cotta clay or cast iron pipes installed before 1980',
+      'Ground shifting during heavy Georgia rainfall events'
+    ],
+    repairProcess: [
+      { step: 1, title: 'HD Camera Sewer Video Inspection', description: 'We feed a self-leveling HD optic camera through your cleanout to locate exact depth, distance, and cause of sewer damage.' },
+      { step: 2, title: 'Trenchless vs Open Trench Assessment', description: 'We evaluate whether epoxy CIPP pipe lining or targeted spot repair is best for your property.' },
+      { step: 3, title: 'Precision Line Repair', description: 'We clear roots via hydro-jetting and install an epoxy saturated liner or replace pipe sections with solid seamless SDR-35 PVC.' },
+      { step: 4, title: 'Flow Test & Camera Sign-Off', description: 'We re-inspect with the camera on video to verify flawless flow and provide a recorded copy for your records.' }
+    ],
+    pricingFactors: [
+      'Depth and length of the sewer pipe run requiring repair',
+      'Method of repair (trenchless CIPP lining vs excavating)',
+      'Surface obstacles (paved driveway, concrete porch, mature landscaping)',
+      'City permit and inspection requirements'
+    ],
+    whyChooseUs: [
+      'Non-invasive trenchless technology saves landscaping and concrete',
+      'HD video recording included with every sewer diagnostic',
+      '20-year warranty on trenchless sewer pipe lining',
+      'Fully equipped heavy machinery crew for complex excavations'
+    ],
+    faqs: [
+      {
+        question: 'What is trenchless sewer repair and how does it work?',
+        answer: 'Trenchless sewer repair allows us to fix or reline your damaged underground sewer pipe through small access points without digging up your lawn, driveway, or trees. An epoxy-infused liner is inserted into the existing pipe and cured in place to form a smooth, brand-new pipe inside the old one.'
+      },
+      {
+        question: 'Who is responsible for sewer line repair in Atlanta?',
+        answer: 'In Metro Atlanta, the homeowner is responsible for the entire sewer lateral line running from the home all the way to the connection point at the City main sewer line.'
+      }
+    ],
+    relatedServiceSlugs: ['sewer-line-replacement', 'drain-cleaning', 'leak-detection'],
+    imageUrl: 'https://images.unsplash.com/photo-1541888946425-d0fbb186a5b2?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'sewer-line-replacement',
+    slug: 'sewer-line-replacement',
+    title: 'Sewer Line Replacement Atlanta GA',
+    metaTitle: 'Sewer Line Replacement Atlanta GA | Pipe Bursting & Trenchless',
+    metaDescription: 'Full sewer line replacement in Atlanta GA. Pipe bursting & trenchless pipe replacement with minimal yard damage. Call Atlanta Plumbing at (770) 505-8573.',
+    shortDescription: 'Complete sewer main line replacement across Metro Atlanta. Trenchless pipe bursting and open-trench excavation with lifetime durability SDR PVC.',
+    category: 'residential',
+    iconName: 'Disc',
+    estimatedPriceRange: '$3,200 - $8,500+',
+    avgResponseTime: 'Same Day Inspection / Scheduled',
+    overview: `When an old sewer line is severely collapsed, crushed, or riddled with tree roots from end to end, simple spot repairs are no longer cost-effective. Replacing the entire main sewer lateral ensures seamless, worry-free drainage for the next 50 to 100 years.
+
+Atlanta Plumbing provides state-of-the-art sewer line replacement services in Atlanta. We utilize trenchless Pipe Bursting methods—pulling a heavy-duty HDPE seamless pipe right through the old line while fracturing the broken pipe—as well as modern hydraulic excavation for deep, challenging terrain.`,
+    commonProblems: [
+      'Completely collapsed orangeburg or cracked clay sewer mains',
+      'Irreparable root damage across 50+ feet of lateral pipe',
+      'Extremely offset joints preventing snaking or jetting equipment',
+      'Repeated monthly sewer line backups costing thousands in emergency calls'
+    ],
+    symptoms: [
+      'Continuous raw sewage flooding in basement drains',
+      'Persistent sewage odor around home exterior',
+      'Depression or hole forming over sewer line path',
+      'Raw sewage leaking into yard during heavy rain'
+    ],
+    causes: [
+      'Orangeburg pipe material disintegrating under soil pressure',
+      'Decades of root infiltration expanding joint fractures',
+      'Subterranean erosion causing severe pipe offset'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Comprehensive Diagnostic & Utility Locate', description: 'We map out underground gas, power, and water lines using 811 Call Before You Dig protocols and HD camera inspection.' },
+      { step: 2, title: 'Method Selection', description: 'We present pipe bursting (trenchless) vs trench excavation options depending on ground soil conditions.' },
+      { step: 3, title: 'Installation of New HDPE / PVC Line', description: 'We install seamless heavy-duty HDPE pipe or heavy-wall Schedule 40 PVC with dual cleanouts.' },
+      { step: 4, title: 'Backfill, Grade & Municipal Inspection', description: 'We complete official municipal inspections, backfill trenching cleanly, and restore site grade.' }
+    ],
+    pricingFactors: [
+      'Total distance from house foundation to city main connection',
+      'Depth of sewer line (shallow 3-foot line vs deep 12-foot line)',
+      'Soil composition and presence of rock formations common in Georgia red clay',
+      'Pavement / concrete cutting and restoration requirements'
+    ],
+    whyChooseUs: [
+      'Trenchless options minimize damage to Atlanta landscaping',
+      '50-year warranty on new HDPE seamless sewer pipe installations',
+      'Turnkey service: handles permitting, locates, excavation, and backfill',
+      'Financing plans available for major replacements'
+    ],
+    faqs: [
+      {
+        question: 'How long does a sewer line replacement take in Atlanta?',
+        answer: 'Most trenchless sewer replacements take only 1 to 2 days to complete, allowing you to resume normal water usage quickly.'
+      },
+      {
+        question: 'How do I know if I need a full replacement instead of a repair?',
+        answer: 'If your sewer line has multiple fractures, widespread root infestation, or structural collapses along more than 30% of its length, full replacement is more economical long-term than endless spot repairs.'
+      }
+    ],
+    relatedServiceSlugs: ['sewer-repair', 'drain-cleaning', 'repiping'],
+    imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'leak-detection',
+    slug: 'leak-detection',
+    title: 'Water Leak Detection Atlanta GA',
+    metaTitle: 'Leak Detection Atlanta GA | Non-Invasive Slab Leak Location',
+    metaDescription: 'Hidden water leak in walls, under slab, or underground in Atlanta GA? Atlanta Plumbing uses acoustic & thermal imaging for pinpoint accuracy. Call (770) 505-8573.',
+    shortDescription: 'Non-invasive acoustic and thermal imaging water leak detection in Atlanta. Pinpoint hidden wall, subterranean, and concrete slab leaks without destruction.',
+    category: 'residential',
+    iconName: 'Search',
+    estimatedPriceRange: '$220 - $550',
+    avgResponseTime: 'Same Day Service',
+    overview: `Water leaks aren't always obvious. A pinhole leak inside drywall, underneath a concrete slab foundation, or underground between your water meter and house can silently waste thousands of gallons of water while causing massive structural wood rot, mold growth, and foundation damage.
+
+Atlanta Plumbing uses non-invasive electronic leak detection technology across Metro Atlanta. Our technicians utilize ultrasonic acoustic listening devices, thermal imaging infrared cameras, electromagnetic pipe locators, and helium tracer gas testing to pinpoint hidden leaks within inches—saving you from unnecessary demolition of walls or concrete floors.`,
+    commonProblems: [
+      'Hidden slab leaks under home concrete foundation',
+      'Pinhole copper pipe corrosion leaks inside interior walls',
+      'Underground main water supply line leaks in front lawn',
+      'Silent toilet tank leaks dripping hundreds of gallons per day'
+    ],
+    symptoms: [
+      'Unexplained spike in your municipal Atlanta water bill',
+      'Sound of running water when all taps and appliances are shut off',
+      'Warm or hot spots on your hardwood or tile flooring (indicates hot water line slab leak)',
+      'Musty smells, damp drywall, or warped baseboards',
+      'Water meter triangle dial spinning continuously when water is off'
+    ],
+    causes: [
+      'Formocoral corrosion inside thin-wall copper pipes',
+      'Concrete slab rubbing against uninsulated copper pipes during thermal expansion',
+      'High municipal water pressure exceeding 80 PSI bursting pipe joints',
+      'Shifting soil in Georgia red clay straining underground fittings'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Isolation & Pressure Testing', description: 'We attach precision pressure gauges to isolate whether the leak is on the hot line, cold line, or main supply line.' },
+      { step: 2, title: 'Acoustic & Infrared Scan', description: 'We use digital acoustic microphones and FLIR thermal cameras to map temperature anomalies and high-frequency sound waves.' },
+      { step: 3, title: 'Exact Pinpoint Marking', description: 'We mark the exact position on drywall, slab, or lawn where the pipe is leaking.' },
+      { step: 4, title: 'Targeted Repair Quote', description: 'We present a clear repair plan—such as direct spot repair, slab line reroute, or main line pull.' }
+    ],
+    pricingFactors: [
+      'Type and location of leak (interior wall vs underground main supply vs concrete slab)',
+      'Techniques required (acoustic scanning vs tracer gas testing)',
+      'Accessibility of the pipe run'
+    ],
+    whyChooseUs: [
+      'Non-destructive electronic detection protects your home finishes',
+      'Pinpoint accuracy saves thousands in guesswork demolition',
+      'Detailed diagnostic report provided for home insurance claims',
+      'Master Plumbers equipped to repair the leak immediately after detection'
+    ],
+    faqs: [
+      {
+        question: 'What are the signs of a slab leak under my Atlanta home?',
+        answer: 'Common signs include hot spots on tile or carpet floors, high water bills, damp carpet, cracking in foundation walls, and hearing running water beneath the floor when no taps are on.'
+      },
+      {
+        question: 'Can leak detection be submitted to homeowners insurance in Georgia?',
+        answer: 'Yes! Most insurance policies cover the cost of locating and exposing hidden water leaks. We provide itemized reports and thermal photos to submit directly to your adjuster.'
+      }
+    ],
+    relatedServiceSlugs: ['pipe-repair', 'repiping', 'plumbing-repair', 'emergency-plumbing'],
+    imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'pipe-repair',
+    slug: 'pipe-repair',
+    title: 'Pipe Repair Services Atlanta GA',
+    metaTitle: 'Pipe Repair Atlanta GA | Copper, PEX, Galvanized & PVC Experts',
+    metaDescription: 'Leaking, burst, or corroded pipes in Atlanta GA? Atlanta Plumbing repairs copper, PEX, PVC, and iron pipes fast. Call (770) 505-8573 for expert pipe repair.',
+    shortDescription: 'Fast, durable pipe repair for water supply, drain, and gas lines in Atlanta. Skilled soldering, crimping, and replacement of leaking or damaged pipe sections.',
+    category: 'residential',
+    iconName: 'Shield',
+    estimatedPriceRange: '$180 - $600',
+    avgResponseTime: 'Same Day Service',
+    overview: `Pipes in Metro Atlanta homes face harsh conditions—from freezing winter temperature drops that freeze exposed pipes in crawlspaces to aggressive mineral corrosion inside older copper and galvanized steel lines. A pinhole leak or fractured joint left unchecked can lead to catastrophic structural wood rot, electrical short circuits, and dangerous mold infestation.
+
+Atlanta Plumbing provides reliable pipe repair services for all materials, including copper, PEX, CPVC, cast iron, and Schedule 40 PVC. Our plumbers are experts in copper pipe soldering, mechanical press fitting technology (ProPress), and PEX expansion joint repairs, delivering leak-free piping built to last.`,
+    commonProblems: [
+      'Burst pipes due to winter freeze in unconditioned crawlspaces',
+      'Pinhole leaks in copper water supply lines',
+      'Cracked drain pipes under bathroom vanities and kitchen sinks',
+      'Corroded threaded joints on legacy galvanized pipe runs'
+    ],
+    symptoms: [
+      'Water droplets or ceiling water stains appearing under bathrooms',
+      'Hissing sounds inside walls or under floorboards',
+      'Flaking green or white corrosion crust on copper pipe joints',
+      'Low water pressure at individual taps'
+    ],
+    causes: [
+      'Thermal expansion and contraction freezing cycles',
+      'Internal pitting corrosion caused by turbulent water flow or high chlorine',
+      'Mechanical vibration from water hammer shaking loose pipe clamps'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Locate & Expose Leak', description: 'We locate the damaged pipe section and cleanly open access with minimal wall/floor disruption.' },
+      { step: 2, title: 'Section Isolation & Drain', description: 'We shut off local isolation valves and safely drain residual water from the line.' },
+      { step: 3, title: 'Precision Pipe Replacement', description: 'We cut away damaged pipe section and install high-grade copper or flexible PEX using lead-free solder or ProPress fittings.' },
+      { step: 4, title: 'Pressure Test & Insulate', description: 'We pressurize the system, check for leaks, install pipe insulation sleeves, and clean up the work area.' }
+    ],
+    pricingFactors: [
+      'Pipe material being repaired (copper vs PEX vs iron)',
+      'Location accessibility (crawlspace, ceiling, wall cavity)',
+      'Length of pipe requiring replacement'
+    ],
+    whyChooseUs: [
+      'ProPress flame-free pipe repair technology for safe, fast repairs',
+      'Complimentary pipe insulation added to exposed freeze-prone sections',
+      'Master Plumber guaranteed leak-free connections',
+      '100% code compliant with Georgia State Plumbing regulations'
+    ],
+    faqs: [
+      {
+        question: 'Is PEX pipe better than copper for Atlanta plumbing repairs?',
+        answer: 'PEX is highly flexible, expansion-resistant (won\'t burst easily when frozen), less expensive, and immune to corrosion. Copper is rigid and long-lasting. We often use PEX for repairs due to its high reliability and durability in crawlspaces.'
+      },
+      {
+        question: 'How do I prevent my crawlspace pipes from freezing in winter?',
+        answer: 'Insulate exposed water lines with high-density foam pipe insulation sleeves, seal crawlspace vents before cold snaps, and keep home heat set to at least 55°F.'
+      }
+    ],
+    relatedServiceSlugs: ['repiping', 'leak-detection', 'emergency-plumbing'],
+    imageUrl: 'https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'repiping',
+    slug: 'repiping',
+    title: 'Whole House Repiping Atlanta GA',
+    metaTitle: 'Whole House Repiping Atlanta GA | PEX & Copper Pipe Replacement',
+    metaDescription: 'Replace old galvanized or polybutylene pipes in Atlanta GA. Atlanta Plumbing offers whole-house PEX repiping with minimal wall disruption. Call (770) 505-8573.',
+    shortDescription: 'Complete whole-home water line repiping in Atlanta. Replace defective polybutylene or rusty galvanized pipes with premium PEX-a or Type L copper.',
+    category: 'residential',
+    iconName: 'RefreshCw',
+    estimatedPriceRange: '$3,500 - $9,000+',
+    avgResponseTime: 'Scheduled / Free Consultation',
+    overview: `Many homes built in Metro Atlanta between 1970 and 1995 still contain defective Polybutylene ("Quest") piping or heavily corroded galvanized iron pipes. Polybutylene is notorious for sudden flaking and catastrophic burst leaks, while galvanized steel rusts from the inside out, restricting water flow to a trickle and discoloring tap water.
+
+Atlanta Plumbing provides complete whole-house repiping services using modern PEX-a expansion piping or Type L copper. Our specialized repipe crews complete most single-family home repipes in just 2 to 3 days with minimal wall cuts, drywall patching included, and clean daily operations.`,
+    commonProblems: [
+      'Defective polybutylene pipes triggering insurance cancellation or home sale failure',
+      'Galvanized steel pipes choked with internal rust scale causing dismal water pressure',
+      'Frequent pinhole leaks popping up across different sections of home plumbing',
+      'Discolored brown water ruining laundry and water fixtures'
+    ],
+    symptoms: [
+      'Rusty tap water when turning on faucets after hours of disuse',
+      'Unable to run shower and dishwasher at the same time without pressure loss',
+      'Home built with grey plastic polybutylene pipes stamped "PB2110"',
+      'Repeated expensive pipe repairs over past 12 months'
+    ],
+    causes: [
+      'Chlorine disinfectant in municipal water breaking down polybutylene acetal fittings',
+      'Galvanized zinc coating wearing away, exposing iron core to aggressive oxidation'
+    ],
+    repairProcess: [
+      { step: 1, title: 'In-Home Engineering & Planning', description: 'We map line paths through attics, crawlspaces, and interior walls to minimize wall cuts.' },
+      { step: 2, title: 'System Isolation & New Line Pull', description: 'We run new clean water lines while keeping your existing water running for minimal disruption.' },
+      { step: 3, title: 'Fixture Transfer & Valve Upgrade', description: 'We switch connections over to new lines, installing brand-new quarter-turn ball shutoff valves and stainless steel supply lines at every fixture.' },
+      { step: 4, title: 'Pressure Testing, Drywall Patch & Code Inspection', description: 'We test lines at 100+ PSI, patch wall cuts neatly, and pass municipal plumbing inspection.' }
+    ],
+    pricingFactors: [
+      'Home square footage, number of bathrooms, and plumbing fixtures',
+      'Number of stories (single-story crawlspace vs 2-story on concrete slab)',
+      'Choice of pipe material (PEX-a vs Type L rigid copper)',
+      'Inclusion of drywall repair and paint touchup'
+    ],
+    whyChooseUs: [
+      'Over 500 successful whole-house repipes completed in Metro Atlanta',
+      '25-year manufacturer warranty on Uponor PEX-a piping systems',
+      'Includes new shutoff valves, flex lines, and drywall patching',
+      'Flexible low-interest financing options available'
+    ],
+    faqs: [
+      {
+        question: 'Will I have to move out of my house during repiping in Atlanta?',
+        answer: 'No! Our repipe process is designed so you never have to leave your home. We turn your main water back on at the end of every work day so your family has water overnight.'
+      },
+      {
+        question: 'Why do insurance companies mandate replacing polybutylene pipes in Georgia?',
+        answer: 'Polybutylene pipes degrade unexpectedly due to chlorine in municipal water, leading to sudden high-volume flood leaks. Most home insurance carriers require polybutylene replacement before issuing or renewing policies.'
+      }
+    ],
+    relatedServiceSlugs: ['pipe-repair', 'leak-detection', 'plumbing-repair'],
+    imageUrl: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'faucet-repair',
+    slug: 'faucet-repair',
+    title: 'Faucet Repair & Replacement Atlanta GA',
+    metaTitle: 'Faucet Repair & Installation Atlanta GA | Kitchen & Bath Faucets',
+    metaDescription: 'Dripping or leaking faucet in Atlanta GA? Atlanta Plumbing repairs and installs kitchen, bath, and shower faucets. Call (770) 505-8573 for fast fixture service.',
+    shortDescription: 'Expert repair and installation of dripping kitchen, bathroom, shower, and outdoor hose bib faucets in Atlanta. All major brands serviced.',
+    category: 'residential',
+    iconName: 'Tool',
+    estimatedPriceRange: '$95 - $280',
+    avgResponseTime: 'Same Day Service',
+    overview: `A single dripping faucet can waste over 3,000 gallons of water per year, adding unnecessary dollars to your monthly City of Atlanta water bill. Beyond wasting water, leaking faucet bases cause unsightly hard water staining, wood rot underneath vanity cabinets, and mold growth.
+
+Atlanta Plumbing repairs and installs all kitchen, bathroom, tub, and outdoor hose bib faucets across Atlanta. We stock genuine replacement cartridges, O-rings, sprayers, and stem assemblies for Moen, Delta, Kohler, Grohe, Hansgrohe, and Pfister fixtures.`,
+    commonProblems: [
+      'Continuous dripping from faucet spout even when turned off tightly',
+      'Water leaking around the base of kitchen or vanity faucet handles',
+      'Low water pressure coming from faucet aerator',
+      'Outdoor hose bib leaking inside crawlspace or foundation wall'
+    ],
+    symptoms: [
+      'Steady drip-drip sound in sinks or tubs',
+      'Hard water white scale or rust buildup around faucet joints',
+      'Squeaking, hard-to-turn faucet handles',
+      'Pull-out kitchen sprayer leaking water inside lower cabinet'
+    ],
+    causes: [
+      'Worn out rubber O-rings, stem packing, or ceramic disc cartridges',
+      'Clogged mesh aerator screen filled with mineral sediment',
+      'Corrosion inside faucet housing over 10+ years of use'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Disassembly & Valve Inspection', description: 'We isolate supply shutoffs, disassemble handle housing, and extract internal cartridge assembly.' },
+      { step: 2, title: 'Clean & Replace Components', description: 'We clear mineral scale from valve body and install fresh OEM cartridges, seats, and seals.' },
+      { step: 3, title: 'Reassembly & Aerator Flush', description: 'We reassemble, flush aerator screens, and adjust water flow balance.' },
+      { step: 4, title: 'Leak Validation', description: 'We check supply shutoff valves under high pressure to ensure zero leaks under cabinet.' }
+    ],
+    pricingFactors: [
+      'Faucet type (single handle ceramic disc vs double-handle valve vs touchless electronic)',
+      'Repair cartridge replacement vs brand-new fixture installation',
+      'Under-cabinet access and rusted shutoff valve replacement'
+    ],
+    whyChooseUs: [
+      'Stocked with cartridges for Moen, Delta, Kohler, and major brands',
+      'Option to supply your own fixture or choose from our designer catalog',
+      'Includes new stainless flex lines and brass shutoffs with installations',
+      'Fast 1-hour turn-around service'
+    ],
+    faqs: [
+      {
+        question: 'Should I repair or replace my leaking kitchen faucet in Atlanta?',
+        answer: 'If your faucet is high quality (Moen, Kohler, Delta) and under 7 years old, replacing the internal cartridge is quick and affordable. If the metal finish is corroded or the faucet is outdated, installing a modern fixture is recommended.'
+      },
+      {
+        question: 'Why is my outdoor hose spigot leaking inside my wall?',
+        answer: 'Outdoor hose bibs can freeze and split during Atlanta winters if a garden hose is left attached in freezing weather. When turned on in spring, water leaks directly into the wall cavity. Installing a frost-free hose bib prevents this.'
+      }
+    ],
+    relatedServiceSlugs: ['bathroom-plumbing', 'kitchen-plumbing', 'plumbing-repair'],
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'toilet-repair',
+    slug: 'toilet-repair',
+    title: 'Toilet Repair & Replacement Atlanta GA',
+    metaTitle: 'Toilet Repair Atlanta GA | Unclogging, Running Toilets & Installs',
+    metaDescription: 'Running, leaking, or clogged toilet in Atlanta GA? Atlanta Plumbing repairs flush valves, flange leaks, and installs dual-flush toilets. Call (770) 505-8573.',
+    shortDescription: 'Fast repair for running, phantom-flushing, leaking, or backed-up toilets in Atlanta. High-efficiency toilet installations and flange reconstruction.',
+    category: 'residential',
+    iconName: 'CheckCircle',
+    estimatedPriceRange: '$85 - $290',
+    avgResponseTime: 'Same Day Service',
+    overview: `A toilet that runs continuously or leaks around its base can waste over 200 gallons of water a day, while a broken wax ring can rot your bathroom subfloor, causing expensive structural damage.
+
+Atlanta Plumbing handles all toilet repairs and replacements throughout Atlanta. From unseating stubborn clogs deep in toilet traps to replacing corroded brass floor flanges, fill valves, and installing high-performance Kohler, Toto, or American Standard low-flow toilets, we fix it right the first time.`,
+    commonProblems: [
+      'Toilet running continuously or "phantom flushing" every few minutes',
+      'Water leaking onto bathroom tile floor around the toilet base',
+      'Weak flush that fails to clear bowl contents',
+      'Wobbly or loose toilet rocking on bathroom floor'
+    ],
+    symptoms: [
+      'Constant sound of running water in toilet tank',
+      'Subfloor soft or tile popping near toilet base',
+      'Foul sewage odor rising around toilet bottom',
+      'Water level in tank overflowing into overflow tube'
+    ],
+    causes: [
+      'Worn out flapper valve decomposed by toilet tank chemical tablets',
+      'Failed wax ring seal between toilet horn and floor flange',
+      'Rusted or broken floor flange collar',
+      'Defective fill valve failing to shut off incoming water'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Diagnostic Assessment', description: 'We inspect fill valve, flapper, flush tower, flush lever, and check bowl stability.' },
+      { step: 2, title: 'Component Replacement or Pull', description: 'If leaking at base, we pull toilet, replace wax ring, install new stainless flange bolts, and rebuild tank internals.' },
+      { step: 3, title: 'Leveling & Caulk Seal', description: 'We level toilet, secure mounting bolts, and apply anti-microbial silicone caulk around base.' },
+      { step: 4, title: 'Flush Test', description: 'We perform multiple test flushes to verify rapid fill, strong syphon flush, and zero base leaks.' }
+    ],
+    pricingFactors: [
+      'Standard tank rebuild vs pulling toilet to replace wax ring and flange',
+      'Floor subfloor repair requirement if wood is rotted',
+      'Installation of basic high-efficiency toilet vs luxury bidet toilet'
+    ],
+    whyChooseUs: [
+      'Stocked with Fluidmaster and OEM Toto/Kohler replacement parts',
+      'Specialists in high-efficiency 1.28 GPF toilets saving water bills',
+      'Clean white-glove floor protection and boot covers',
+      'Same-day service across all Atlanta neighborhoods'
+    ],
+    faqs: [
+      {
+        question: 'Why does my toilet turn on and run for a few seconds by itself?',
+        answer: 'This is called a "phantom flush." It occurs when water is slowly leaking from the tank into the bowl past a worn-out flapper valve. Once the water level drops enough, the fill valve turns on automatically to refill it.'
+      },
+      {
+        question: 'Is a leaking toilet base dangerous?',
+        answer: 'Yes. Water leaking around the base of a toilet means sewage-tainted water is seeping into your subfloor every time you flush. Over time, this rots floor joists and causes major ceiling damage below.'
+      }
+    ],
+    relatedServiceSlugs: ['bathroom-plumbing', 'drain-cleaning', 'plumbing-repair'],
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'garbage-disposal-repair',
+    slug: 'garbage-disposal-repair',
+    title: 'Garbage Disposal Repair Atlanta GA',
+    metaTitle: 'Garbage Disposal Repair & Installation Atlanta GA',
+    metaDescription: 'Jammed, humming, or leaking garbage disposal in Atlanta GA? Atlanta Plumbing repairs and replaces InSinkErator disposals fast. Call (770) 505-8573.',
+    shortDescription: 'Quick unjamming, repair, and replacement of kitchen garbage disposals in Atlanta. Quiet, powerful InSinkErator units installed with leak-free plumbing.',
+    category: 'residential',
+    iconName: 'Settings',
+    estimatedPriceRange: '$95 - $290',
+    avgResponseTime: 'Same Day Service',
+    overview: `A broken garbage disposal causes kitchen chaos—leading to clogged sinks, foul odors, and standing dirty water. Whether your unit is making a humming sound without spinning, leaking under the sink cabinet, or completely unresponsive, Atlanta Plumbing delivers fast, affordable garbage disposal repair and installation across Atlanta.
+
+We carry 1/2 HP, 3/4 HP, and 1 HP heavy-duty stainless steel InSinkErator and Moen disposal units on our vans. We ensure proper electrical connections, anti-vibration mounts, and secure dishwasher drain hookups.`,
+    commonProblems: [
+      'Garbage disposal humming loudly when turned on but blades won\'t spin',
+      'Water dripping from bottom housing of disposal unit underneath sink',
+      'Garbage disposal completely dead with no sound or power',
+      'Water draining slowly or backing up into adjacent sink bowl'
+    ],
+    symptoms: [
+      'Foul food rot odor coming from kitchen sink',
+      'Puddle of water inside kitchen sink lower cabinet',
+      'Reset button on bottom of unit repeatedly tripping'
+    ],
+    causes: [
+      'Foreign objects (bones, fruit pits, utensil, fibrous celery) jamming flywheel',
+      'Internal motor water seal breakdown causing electrical shorting and bottom leak',
+      'Tripped internal overload circuit breaker'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Power Isolation & Unjamming', description: 'We disconnect power and mechanically clear flywheel jams using specialized disposal wrench tools.' },
+      { step: 2, title: 'Seal & Leak Check', description: 'We test for internal motor seal leaks vs sink flange seal leaks.' },
+      { step: 3, title: 'Replacement Installation (if needed)', description: 'If motor seal is blown, we replace unit with a high-torque quiet InSinkErator Badger or Evolution model.' },
+      { step: 4, title: 'Vibration & Drain Flow Test', description: 'We test electrical ground, check dishwasher drain knock-out, and verify leak-free operation.' }
+    ],
+    pricingFactors: [
+      'Unjamming & electrical reset vs full unit replacement',
+      'Horsepower rating of new unit (1/2 HP vs 1 HP quiet series)',
+      'Electrical outlet installation requirement'
+    ],
+    whyChooseUs: [
+      'Expert unjamming service saving you the cost of a new unit when possible',
+      'Authorized installer for InSinkErator and Moen garbage disposals',
+      'Includes new sink flange and plumber\'s putty seal with new units',
+      'Same-day service for kitchen emergencies'
+    ],
+    faqs: [
+      {
+        question: 'Why is my garbage disposal humming but not spinning?',
+        answer: 'A humming disposal means electrical power is reaching the motor, but the grinding blades are mechanically jammed by a hard object (like a bone, fruit pit, or bottle cap). Turn off power immediately and call us to unjam it safely.'
+      },
+      {
+        question: 'Can you put coffee grounds or rice down a garbage disposal?',
+        answer: 'No! Coffee grounds form a dense, paste-like sediment that clogs trap pipes, while uncooked or expanded rice swells in water and creates stubborn gelatinous clogs.'
+      }
+    ],
+    relatedServiceSlugs: ['kitchen-plumbing', 'drain-cleaning', 'faucet-repair'],
+    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'sump-pump-repair',
+    slug: 'sump-pump-repair',
+    title: 'Sump Pump Repair & Installation Atlanta GA',
+    metaTitle: 'Sump Pump Repair & Installation Atlanta GA | Basement Flooding',
+    metaDescription: 'Protect your Atlanta basement from flooding. Atlanta Plumbing repairs & installs primary & battery backup sump pumps. Call (770) 505-8573 for service.',
+    shortDescription: 'Heavy-duty submersible sump pump and battery backup system installation in Atlanta. Prevent basement flooding and crawlspace moisture damage.',
+    category: 'residential',
+    iconName: 'ShieldAlert',
+    estimatedPriceRange: '$250 - $950+',
+    avgResponseTime: 'Same Day / Emergency Dispatch',
+    overview: `Heavy rainstorms in Metro Atlanta can quickly flood basements and crawlspaces if your sump pump fails or loses power. Standing water in basements ruins foundation structures, destroys belongings, and breeds dangerous toxic black mold in under 24 hours.
+
+Atlanta Plumbing installs, repairs, and tests submersible sump pumps, dual-pump systems, and emergency battery-backup sump pumps across Atlanta. We feature heavy cast-iron Zoeller and Liberty pumps designed to move thousands of gallons per hour during Georgia downpours.`,
+    commonProblems: [
+      'Sump pump failing to turn on during rainstorm, causing basement water pooling',
+      'Sump pump running continuously without shutting off',
+      'Power outage deactivating primary pump during severe storms',
+      'Check valve failure allowing water to flow backward into sump pit'
+    ],
+    symptoms: [
+      'Loud grinding or rattling noises coming from sump basin',
+      'Musty damp odors in basement or crawlspace',
+      'Sump pit overflowing with water'
+    ],
+    causes: [
+      'Stuck vertical float switch jammed against basin wall',
+      'Burnt-out electric motor due to age or continuous running',
+      'Debris or gravel clogging pump intake screen',
+      'Frozen or clogged exterior discharge pipe line'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Basin & Electrical Diagnostic', description: 'We check power supply, test float switch, and inspect check valve functionality.' },
+      { step: 2, title: 'Intake Cleaning & Impeller Test', description: 'We clear sediment debris from basin floor and inspect pump impeller assembly.' },
+      { step: 3, title: 'Battery Backup System Addition', description: 'We test or install secondary battery backup pump to protect against power grid failures.' },
+      { step: 4, title: 'High-Volume Water Testing', description: 'We fill pit with water to test auto-activation, check valve seal, and discharge line velocity.' }
+    ],
+    pricingFactors: [
+      'Primary pump horsepower (1/3 HP vs 1/2 HP vs 3/4 HP cast iron unit)',
+      'Addition of dual-battery backup pump and smart WiFi alert system',
+      'Discharge pipe line excavation requirements'
+    ],
+    whyChooseUs: [
+      'Commercial-grade Zoeller cast iron pumps built to last 10+ years',
+      'Dual-battery backup systems ensuring protection during storm blackouts',
+      'Comprehensive basement flood prevention inspections',
+      'Emergency 24/7 dispatch during major rain events'
+    ],
+    faqs: [
+      {
+        question: 'Why do I need a battery backup sump pump in Atlanta?',
+        answer: 'Severe storms in Atlanta often knock out power grids right when your sump pump is needed most. A battery backup system automatically takes over when power dies, keeping your basement dry for up to 48 hours.'
+      },
+      {
+        question: 'How often should a sump pump be inspected or replaced?',
+        answer: 'We recommend testing your sump pump every spring before storm season. Submersible pumps should generally be replaced every 7 to 10 years.'
+      }
+    ],
+    relatedServiceSlugs: ['emergency-plumbing', 'drain-cleaning', 'leak-detection'],
+    imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'commercial-plumbing',
+    slug: 'commercial-plumbing',
+    title: 'Commercial Plumbing Atlanta GA',
+    metaTitle: 'Commercial Plumber Atlanta GA | Licensed Commercial Services',
+    metaDescription: 'Trusted commercial plumbing in Atlanta GA. Restaurants, office buildings, retail, and industrial facilities. Call Atlanta Plumbing at (770) 505-8573 for 24/7 service.',
+    shortDescription: 'Full-service commercial plumbing for Atlanta restaurants, office parks, retail spaces, and multi-family properties. Grease traps, commercial water heaters, and code maintenance.',
+    category: 'commercial',
+    iconName: 'Building',
+    estimatedPriceRange: '$250 - $5,000+',
+    avgResponseTime: 'Priority 30-Min Dispatch',
+    overview: `A commercial plumbing breakdown can force your business to shut its doors, resulting in lost revenue, health department violations, and damaged customer trust. Atlanta Plumbing provides dedicated 24/7 commercial plumbing services for restaurants, hotels, corporate office towers, medical facilities, and retail centers throughout Metro Atlanta.
+
+Our commercial master plumbers understand complex municipal commercial plumbing codes, heavy-duty grease trap regulations, backflow preventer certification, high-capacity commercial boilers, and multi-story drainage systems. We work discreetly with minimal disruption to your operations.`,
+    commonProblems: [
+      'Commercial kitchen grease trap backups and drain line grease blockages',
+      'Commercial flushometer valve leaks in multi-stall restrooms',
+      'Backflow preventer assembly test failures or annual certification needs',
+      'Commercial gas water heater or boiler shutdowns in hotels and apartments'
+    ],
+    symptoms: [
+      'Multiple commercial restrooms out of service',
+      'Strong grease or sewage odors near kitchen floor sinks',
+      'Low water pressure across upper floors of multi-story buildings',
+      'City of Atlanta Backflow Prevention Notice of Violation'
+    ],
+    causes: [
+      'Heavy commercial grease, oil, and food waste entering drain stack',
+      'Constant high-volume usage wearing out commercial diaphragm valves',
+      'Lack of routine backflow assembly and commercial water heater maintenance'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Priority Dispatch & Site Manager Triage', description: 'Our commercial team arrives promptly, reviews blueprints or mechanical layouts, and isolates the issue.' },
+      { step: 2, title: 'Heavy Commercial Diagnostics', description: 'We use commercial camera scopes, high-volume hydro-jetters, and backflow differential gauges.' },
+      { step: 3, title: 'Code-Compliant Execution', description: 'We complete repairs using commercial-grade heavy brass, cast iron, and high-temp components.' },
+      { step: 4, title: 'Compliance Documentation', description: 'We file official backflow assembly test results and municipal health safety permits directly with City authorities.' }
+    ],
+    pricingFactors: [
+      'Facility size and commercial equipment capacity required',
+      'After-hours work schedule to avoid business downtime',
+      'Annual maintenance contract vs emergency service call'
+    ],
+    whyChooseUs: [
+      'Certified Georgia Backflow Prevention Testers on staff',
+      'Priority emergency response for commercial account clients',
+      'Fully licensed, bonded, and $2M commercial liability insured',
+      'Discreet service during off-peak or night hours'
+    ],
+    faqs: [
+      {
+        question: 'How often must commercial backflow preventers be tested in Atlanta?',
+        answer: 'The City of Atlanta Watershed Management requires all commercial backflow preventer assemblies to be tested and certified annually by a state-licensed tester.'
+      },
+      {
+        question: 'Do you offer preventative commercial plumbing contracts?',
+        answer: 'Yes! We provide custom preventative maintenance plans including scheduled hydro-jetting, grease trap maintenance, water heater flushes, and backflow testing.'
+      }
+    ],
+    relatedServiceSlugs: ['drain-cleaning', 'water-heater-installation', 'gas-line-repair', 'emergency-plumbing'],
+    imageUrl: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'gas-line-repair',
+    slug: 'gas-line-repair',
+    title: 'Gas Line Repair & Installation Atlanta GA',
+    metaTitle: 'Gas Line Repair & Installation Atlanta GA | Gas Leak Detection',
+    metaDescription: 'Gas leak or need a gas line installed for appliances or grills in Atlanta GA? Licensed master plumbers at Atlanta Plumbing. Call (770) 505-8573 immediately.',
+    shortDescription: 'Licensed gas line repair, leak detection, and new line installation for gas stoves, water heaters, outdoor fireplaces, and pool heaters in Atlanta.',
+    category: 'residential',
+    iconName: 'Flame',
+    estimatedPriceRange: '$220 - $1,200+',
+    avgResponseTime: 'Immediate Emergency Dispatch',
+    overview: `Natural gas is an efficient energy source for heating Atlanta homes, powering water heaters, gas ranges, and outdoor fire pits. However, a gas leak is an extreme fire and explosion hazard that demands immediate professional attention from a licensed master plumber certified in fuel gas piping.
+
+Atlanta Plumbing provides 24/7 emergency gas line leak detection, gas line repair, and new gas line extensions across Atlanta. We use electronic combustible gas detectors and digital pressure gauges to locate and repair gas leaks safely in compliance with Georgia Fuel Gas Code.`,
+    commonProblems: [
+      'Gas pipe leak caused by loose fittings or corroded gas line section',
+      'Atlanta Gas Light red-tagging gas service due to pressure drop',
+      'Need dedicated gas line for new outdoor kitchen, grill, or fire pit',
+      'Installing gas supply for new tankless water heater upgrade'
+    ],
+    symptoms: [
+      'Distinct rotten egg or sulfur smell near gas appliances or walls',
+      'Hissing or whistling sound coming from gas lines',
+      'Dead or yellow grass patch over underground gas line path',
+      'Dizziness, nausea, or headache when inside home'
+    ],
+    causes: [
+      'Vibration loosening threaded gas pipe joints',
+      'Corrosion on underground flexible gas appliance connectors',
+      'Accidental puncture during home renovation or excavation'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Safety Evacuation & Pressure Drop Test', description: 'We isolate gas meter shutoff and perform high-sensitivity digital air pressure testing.' },
+      { step: 2, title: 'Electronic Leak Location', description: 'We use sniffer gas detectors and bubble solutions to pinpoint the exact leaking joint.' },
+      { step: 3, title: 'Pipe Replacement & Threading', description: 'We cut black iron or CSST gas pipe, apply gas-rated pipe dope, and torque fittings.' },
+      { step: 4, title: 'City Inspection & Gas Relight', description: 'We coordinate gas utility inspection and safely relight all gas appliance pilots.' }
+    ],
+    pricingFactors: [
+      'Pipe length and material (black iron vs Gastite CSST tubing)',
+      'Underground trenching requirements for outdoor lines',
+      'City inspection and gas utility turn-on coordination'
+    ],
+    whyChooseUs: [
+      'Certified Georgia Fuel Gas Master Plumber License',
+      'Immediate 24/7 emergency gas leak response',
+      'Pressure testing compliance for Atlanta Gas Light service turn-on',
+      'Expert gas line runs for indoor and outdoor appliances'
+    ],
+    faqs: [
+      {
+        question: 'What should I do immediately if I smell gas in my Atlanta home?',
+        answer: 'Evacuate all occupants and pets from the building immediately. Do NOT flip light switches, use phones inside, or light flames. Call 911 and Atlanta Gas Light from outside, then call Atlanta Plumbing at (770) 505-8573.'
+      },
+      {
+        question: 'Can Atlanta Plumbing install a gas line for my outdoor grill?',
+        answer: 'Yes! We run underground yellow PE gas pipe to install convenient natural gas quick-connect outlets for outdoor grills, fire pits, and pool heaters so you never need propane tanks again.'
+      }
+    ],
+    relatedServiceSlugs: ['water-heater-installation', 'emergency-plumbing', 'kitchen-plumbing'],
+    imageUrl: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'bathroom-plumbing',
+    slug: 'bathroom-plumbing',
+    title: 'Bathroom Plumbing Services Atlanta GA',
+    metaTitle: 'Bathroom Plumbing Atlanta GA | Shower, Tub, Toilet & Vanity Repairs',
+    metaDescription: 'Complete bathroom plumbing repairs and remodeling in Atlanta GA. Showers, clawfoot tubs, vanities, and drains. Call Atlanta Plumbing at (770) 505-8573.',
+    shortDescription: 'Comprehensive bathroom plumbing repair, remodel rough-in, tub/shower valve replacement, vanity installation, and tile shower pan leak fixes in Atlanta.',
+    category: 'residential',
+    iconName: 'Home',
+    estimatedPriceRange: '$150 - $1,800+',
+    avgResponseTime: 'Same Day Service',
+    overview: `Your bathroom is the most plumbed room in your house. From morning showers to evening baths, any leak, drain backup, or temperature valve failure disrupts your family's daily routine.
+
+Atlanta Plumbing provides full-service bathroom plumbing repairs and remodeling across Atlanta. Whether you need a anti-scald pressure balance shower valve installed, a clawfoot bathtub plumbed in Buckhead, a leaky vanity fixture replaced in Inman Park, or complete drain rough-ins for a basement bathroom add-on, our master plumbers deliver top-tier craftsmanship.`,
+    commonProblems: [
+      'Shower leaking water through ceiling into lower floor living space',
+      'Shower valve fluctuating between freezing cold and scalding hot water',
+      'Bathroom vanity sink draining slowly or backing up',
+      'Tub drain stopper jammed open or stuck closed'
+    ],
+    symptoms: [
+      'Water stains under shower base',
+      'Hard water scaling around showerhead nozzles',
+      'Low shower water pressure'
+    ],
+    causes: [
+      'Failed shower pan liner allowing water through tile grout',
+      'Worn out pressure-balance cartridge inside shower valve',
+      'Hair and soap scum accumulation in shower trap'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Diagnostic Inspection', description: 'We test valve pressure, trace ceiling leaks, and check shower pan integrity.' },
+      { step: 2, title: 'Valve & Trim Upgrade', description: 'We replace outdated shower valves with modern anti-scald Kohler or Moen thermostatic valves.' },
+      { step: 3, title: 'Fixture & Drain Setup', description: 'We connect vanities, vessels, toilets, and freestanding tubs with code-compliant traps.' },
+      { step: 4, title: 'Watertight Seal & Test', description: 'We pressure-test supply lines and silicone-seal fixture bases.' }
+    ],
+    pricingFactors: [
+      'Minor cartridge repair vs behind-tile shower valve replacement',
+      'Freestanding tub installation requiring floor drain relocation',
+      'Rough-in plumbing for new bathroom addition'
+    ],
+    whyChooseUs: [
+      'Master Plumber craftsmanship for luxury bathroom remodels',
+      'Specialists in historic home bathroom plumbing (Buckhead, Virginia-Highland)',
+      'Anti-scald safety shower valve installations protecting children and seniors',
+      'Clean work areas with floor protection runners'
+    ],
+    faqs: [
+      {
+        question: 'Why does my shower temperature drop whenever someone flushes a toilet?',
+        answer: 'This happens in older plumbing systems lacking pressure-balanced shower valves. Installing a modern thermostatic or pressure-balanced shower cartridge keeps water temperature steady regardless of other household water usage.'
+      },
+      {
+        question: 'How do I know if my shower pan liner is leaking?',
+        answer: 'If water stains appear on the ceiling directly beneath your shower only while someone is taking a shower (and not when running water into a bucket), your under-tile shower pan liner has likely deteriorated.'
+      }
+    ],
+    relatedServiceSlugs: ['toilet-repair', 'faucet-repair', 'drain-cleaning', 'plumbing-repair'],
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80'
+  },
+  {
+    id: 'kitchen-plumbing',
+    slug: 'kitchen-plumbing',
+    title: 'Kitchen Plumbing Services Atlanta GA',
+    metaTitle: 'Kitchen Plumbing Atlanta GA | Sink, Disposal, Gas & Dishwasher',
+    metaDescription: 'Kitchen plumbing repair and remodeling in Atlanta GA. Sinks, ice makers, dishwashers, disposals & gas lines. Call Atlanta Plumbing at (770) 505-8573.',
+    shortDescription: 'Full kitchen plumbing repair and installation in Atlanta. Ice maker water lines, kitchen sink installation, garbage disposals, and gas range hookups.',
+    category: 'residential',
+    iconName: 'Coffee',
+    estimatedPriceRange: '$120 - $850+',
+    avgResponseTime: 'Same Day Service',
+    overview: `The kitchen is the heart of your Atlanta home, relying heavily on seamless plumbing for cooking, cleaning, and drinking water. A leaking kitchen sink shutoff, clogged disposal, or broken dishwasher supply line can cause severe water damage to expensive kitchen cabinets and hardwood flooring.
+
+Atlanta Plumbing offers complete kitchen plumbing services across Atlanta. We install deep stainless steel and granite composite kitchen sinks, hook up high-efficiency dishwashers, run copper ice maker lines to refrigerators, replace faulty garbage disposals, and install gas lines for gourmet ranges.`,
+    commonProblems: [
+      'Kitchen sink strainer basket leaking water into lower cabinets',
+      'Refrigerator ice maker water line leaking or clogged with scale',
+      'Dishwasher failing to drain, leaving standing dirty water inside tub',
+      'Pot filler faucet leaking over stove top'
+    ],
+    symptoms: [
+      'Swollen wood or water warping in lower kitchen cabinets',
+      'Water pooling behind refrigerator',
+      'Kitchen drain emitting rotten food odor'
+    ],
+    causes: [
+      'Plastic saddle valves on ice maker lines cracking over time',
+      'Dishwasher high drain loop missing, causing sink backflow',
+      'Plumber\'s putty seal eroding around sink strainer rim'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Cabinet Inspection', description: 'We inspect sink strainers, P-traps, angle stop valves, and appliance supply lines.' },
+      { step: 2, title: 'Upgrade Supply Lines', description: 'We replace outdated plastic saddle valves with solid brass quarter-turn tee valves and stainless braided hoses.' },
+      { step: 3, title: 'Fixture / Appliance Hookup', description: 'We mount sink, set up high-loop dishwasher drain, and connect gas lines or ice maker feeds.' },
+      { step: 4, title: 'Full Capacity Water Test', description: 'We fill sink to overflow rim, drain rapidly, and check every joint under high flow.' }
+    ],
+    pricingFactors: [
+      'Replacing ice maker line vs full kitchen sink relocation',
+      'Installation of luxury undermount sink in granite countertops',
+      'Gas range conversion requiring dedicated line'
+    ],
+    whyChooseUs: [
+      'Solid copper & stainless braided lines—never cheap plastic tubing',
+      'Specialists in kitchen remodel plumbing rough-ins',
+      'Proper dishwasher air gap / high drain loop code setup',
+      'Same-day service for kitchen leak emergencies'
+    ],
+    faqs: [
+      {
+        question: 'Why is dirty sink water backing up into my dishwasher?',
+        answer: 'This happens when the dishwasher drain hose is installed without a "high drain loop" or air gap. Without this high loop, dirty water from your kitchen sink drain flows backward into your dishwasher tub.'
+      },
+      {
+        question: 'Are saddle valves for refrigerator ice makers safe?',
+        answer: 'No. Needle saddle valves puncture small holes in copper pipe and are prone to sudden leaks. We always replace them with solid brass quarter-turn shutoff valves for reliable leak protection.'
+      }
+    ],
+    relatedServiceSlugs: ['garbage-disposal-repair', 'faucet-repair', 'drain-cleaning', 'gas-line-repair'],
+    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80'
+  }
+];

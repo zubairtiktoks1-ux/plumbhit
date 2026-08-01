@@ -1,0 +1,69 @@
+import React from 'react';
+import { Route, Switch } from 'wouter';
+import { Header } from './components/Header';
+import { Footer } from './components/Footer';
+import { MobileStickyCallBar } from './components/MobileStickyCallBar';
+
+// Pages
+import { HomePage } from './pages/HomePage';
+import { ServicesIndexPage } from './pages/ServicesIndexPage';
+import { ServiceDetailPage } from './pages/ServiceDetailPage';
+import { LocationsIndexPage } from './pages/LocationsIndexPage';
+import { LocationDetailPage } from './pages/LocationDetailPage';
+import { AboutPage } from './pages/AboutPage';
+import { ContactPage } from './pages/ContactPage';
+
+export function App() {
+  return (
+    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 font-sans antialiased selection:bg-emerald-500 selection:text-white">
+      {/* Header with Navigation and Announcement Bar */}
+      <Header />
+
+      {/* Main Content Area */}
+      <div className="flex-1">
+        <Switch>
+          <Route path="/">
+            <HomePage />
+          </Route>
+
+          <Route path="/services">
+            <ServicesIndexPage />
+          </Route>
+
+          <Route path="/service/:slug">
+            <ServiceDetailPage />
+          </Route>
+
+          <Route path="/service-area">
+            <LocationsIndexPage />
+          </Route>
+
+          <Route path="/locations/:slug">
+            <LocationDetailPage />
+          </Route>
+
+          <Route path="/about">
+            <AboutPage />
+          </Route>
+
+          <Route path="/contact">
+            <ContactPage />
+          </Route>
+
+          {/* Fallback Route */}
+          <Route>
+            <HomePage />
+          </Route>
+        </Switch>
+      </div>
+
+      {/* Footer with Business Details */}
+      <Footer />
+
+      {/* Mobile Sticky CTA Call Bar */}
+      <MobileStickyCallBar />
+    </div>
+  );
+}
+
+export default App;

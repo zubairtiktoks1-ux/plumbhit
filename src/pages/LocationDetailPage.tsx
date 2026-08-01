@@ -1,0 +1,163 @@
+import React, { useEffect } from 'react';
+import { useRoute, Link } from 'wouter';
+import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
+import { BUSINESS_INFO } from '../data/businessInfo';
+import { SERVICES_DATA } from '../data/servicesData';
+import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight } from 'lucide-react';
+import { updateSEOMetadata } from '../utils/seoHelper';
+import { generateLocalBusinessSchema, generateFAQSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
+import { FAQAccordion } from '../components/FAQAccordion';
+
+export const LocationDetailPage: React.FC = () => {
+  const [match, params] = useRoute<{ slug: string }>('/locations/:slug');
+  const slug = params ? params.slug : undefined;
+
+  const neighborhood = NEIGHBORHOODS_DATA.find((n) => n.slug === slug) || NEIGHBORHOODS_DATA[0];
+
+  useEffect(() => {
+    if (neighborhood) {
+      updateSEOMetadata({
+        title: neighborhood.metaTitle,
+        description: neighborhood.metaDescription,
+        canonicalUrl: `https://atlantaplumbing.com/locations/${neighborhood.slug}`,
+        schemas: [
+          generateLocalBusinessSchema(),
+          generateFAQSchema(neighborhood.faqs),
+          generateBreadcrumbSchema([
+            { name: 'Home', url: 'https://atlantaplumbing.com' },
+            { name: 'Service Areas', url: 'https://atlantaplumbing.com/service-area' },
+            { name: `Plumber ${neighborhood.name}`, url: `https://atlantaplumbing.com/locations/${neighborhood.slug}` }
+          ])
+        ].filter(Boolean) as object[]
+      });
+    }
+  }, [neighborhood]);
+
+  if (!neighborhood) {
+    return (
+      <div className="py-24 text-center">
+        <h1 className="text-2xl font-bold">Neighborhood Not Found</h1>
+        <Link href="/service-area" className="text-blue-600 underline mt-4 inline-block">Return to Service Area Directory</Link>
+      </div>
+    );
+  }
+
+  const landmarks = neighborhood.keyLandmarks || [neighborhood.landmark];
+  const challengesText = neighborhood.localPlumbingChallenges || neighborhood.intro;
+
+  return (
+    <main className="min-h-screen bg-slate-50">
+      {/* Location Hero */}
+      <section className="bg-slate-900 text-white py-16 sm:py-20 border-b border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl space-y-5">
+            <nav className="text-xs text-slate-400 flex items-center gap-2">
+              <Link href="/" className="hover:text-white">Home</Link>
+              <span>/</span>
+              <Link href="/service-area" className="hover:text-white">Service Areas</Link>
+              <span>/</span>
+              <span className="text-emerald-400 font-semibold">{neighborhood.name}</span>
+            </nav>
+
+            <div className="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/30 rounded-full px-3.5 py-1 text-xs text-emerald-400 font-bold uppercase tracking-wider">
+              <MapPin className="w-3.5 h-3.5" />
+              <span>{neighborhood.county} • Avg Arrival: {neighborhood.averageResponseTime}</span>
+            </div>
+
+            <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
+              {neighborhood.h1Header || `Emergency Plumber in ${neighborhood.name} Atlanta GA`}
+            </h1>
+
+            <p className="text-slate-300 text-base sm:text-lg leading-relaxed font-normal">
+              {neighborhood.intro}
+            </p>
+
+            <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 text-xs text-slate-300 space-y-1">
+              <p><strong>Zip Codes Served:</strong> {neighborhood.zipCodes.join(', ')}</p>
+              <p><strong>Key Local Landmarks:</strong> {landmarks.join(', ')}</p>
+            </div>
+
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
+              <a
+                href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-2xl shadow-xl flex items-center justify-center gap-2 text-lg transition-all active:scale-95"
+              >
+                <Phone className="w-5 h-5 text-white animate-pulse" />
+                <span>Call {neighborhood.name} Dispatch: {BUSINESS_INFO.phone}</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Main Content Details */}
+      <section className="py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <div className="lg:col-span-8 space-y-10">
+              {/* Local Challenges */}
+              <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-5">
+                <h2 className="text-2xl font-black text-slate-900 border-b border-slate-100 pb-3">
+                  Local Plumbing Challenges in {neighborhood.name}
+                </h2>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  {challengesText}
+                </p>
+
+                <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-5 space-y-3">
+                  <h3 className="font-bold text-emerald-900 text-sm flex items-center gap-2">
+                    <CheckCircle2 className="w-5 h-5 text-emerald-600" />
+                    Master Services Popular in {neighborhood.name}:
+                  </h3>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                    {SERVICES_DATA.slice(0, 6).map((srv) => (
+                      <Link
+                        key={srv.slug}
+                        href={`/service/${srv.slug}`}
+                        className="p-2.5 rounded-xl bg-white border border-emerald-100 text-slate-800 font-semibold hover:text-emerald-700 transition-colors flex items-center justify-between"
+                      >
+                        <span>{srv.title.replace(' Atlanta GA', '')}</span>
+                        <ArrowRight className="w-3.5 h-3.5 text-emerald-600" />
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* Neighborhood FAQs */}
+              <FAQAccordion faqs={neighborhood.faqs} title={`Plumbing FAQs for ${neighborhood.name}`} />
+            </div>
+
+            {/* Sidebar Sticky Dispatch Box */}
+            <div className="lg:col-span-4 space-y-6">
+              <div className="sticky top-28 bg-white border border-slate-200 rounded-3xl p-6 shadow-xl space-y-5">
+                <div className="p-3 bg-emerald-50 text-emerald-700 rounded-2xl font-bold text-xs flex items-center gap-2">
+                  <Clock className="w-4 h-4 text-emerald-600 animate-pulse" />
+                  <span>{neighborhood.name} Plumber On Duty</span>
+                </div>
+
+                <h3 className="text-xl font-black text-slate-900">
+                  Fast Dispatch in {neighborhood.name}
+                </h3>
+
+                <p className="text-xs text-slate-600 leading-relaxed">
+                  Our mobile plumbers are stationed near {landmarks[0] || neighborhood.name} for 25-minute emergency response.
+                </p>
+
+                <div className="space-y-3 pt-2">
+                  <a
+                    href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                    className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-4 rounded-xl shadow-lg text-sm flex items-center justify-center gap-2 transition-all active:scale-95"
+                  >
+                    <Phone className="w-4 h-4 text-white" />
+                    <span>Call {BUSINESS_INFO.phone}</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+};
