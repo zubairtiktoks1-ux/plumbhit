@@ -54,7 +54,7 @@ export const Hero: React.FC = () => {
             </div>
 
             {/* Action Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row gap-4 mb-3">
               <a
                 href={`tel:${BUSINESS_INFO.formattedPhone}`}
                 className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-xl shadow-lg shadow-emerald-600/20 text-center transition-all flex items-center justify-center gap-2 text-lg"
@@ -71,6 +71,10 @@ export const Hero: React.FC = () => {
                 <span>View Our Services</span>
               </Link>
             </div>
+
+            <p className="text-[11px] text-slate-400 font-normal leading-normal">
+              * Free consumer referral service connecting property owners with local plumbing contractors. By calling, you consent to call transfer & agree to our <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> & <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
+            </p>
           </div>
 
           {/* Right Dark Call Dispatch Pane */}

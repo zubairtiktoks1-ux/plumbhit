@@ -13,7 +13,7 @@ export const ContactPage: React.FC<Props> = () => {
     updateSEOMetadata({
       title: 'Contact Atlanta Plumbing | 24/7 Plumber Phone (770) 505-8573',
       description: 'Contact Atlanta Plumbing in Atlanta GA. Headquarters at 701 John Wesley Dobbs Ave NE Unit W, Atlanta GA 30312. 24/7 Emergency Line: (770) 505-8573.',
-      canonicalUrl: 'https://atlantaplumbing.com/contact',
+      canonicalUrl: 'https://atlantaplumbings.com/contact',
       schemas: [generateLocalBusinessSchema()]
     });
   }, []);
@@ -188,6 +188,10 @@ export const ContactPage: React.FC<Props> = () => {
                     <Send className="w-5 h-5" />
                     <span>Send Message to Atlanta Plumbing</span>
                   </button>
+
+                  <p className="text-[11px] text-slate-500 leading-normal pt-1">
+                    By submitting this form or calling, you consent to receive calls and text messages from independent local plumbing contractors affiliated with atlantaplumbings.com regarding your service request. You agree to our <a href="/terms" className="underline font-semibold text-slate-700">Terms of Service</a> and <a href="/privacy" className="underline font-semibold text-slate-700">Privacy Policy</a>. Message and data rates may apply.
+                  </p>
                 </form>
               )}
             </div>

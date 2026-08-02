@@ -13,6 +13,7 @@ import { LocationDetailPage } from './pages/LocationDetailPage';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
 import { PrivacyPage } from './pages/PrivacyPage';
+import { TermsPage } from './pages/TermsPage';
 
 export function App() {
   return (
@@ -53,6 +54,10 @@ export function App() {
 
           <Route path="/privacy">
             <PrivacyPage />
+          </Route>
+
+          <Route path="/terms">
+            <TermsPage />
           </Route>
 
           {/* Fallback Route */}

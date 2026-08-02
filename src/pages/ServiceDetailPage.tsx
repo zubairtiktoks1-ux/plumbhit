@@ -18,14 +18,14 @@ export const ServiceDetailPage: React.FC = () => {
       updateSEOMetadata({
         title: service.metaTitle,
         description: service.metaDescription,
-        canonicalUrl: `https://atlantaplumbing.com/service/${service.slug}`,
+        canonicalUrl: `https://atlantaplumbings.com/service/${service.slug}`,
         schemas: [
           generateServiceSchema(service),
           generateFAQSchema(service.faqs),
           generateBreadcrumbSchema([
-            { name: 'Home', url: 'https://atlantaplumbing.com' },
-            { name: 'Services', url: 'https://atlantaplumbing.com/services' },
-            { name: service.title, url: `https://atlantaplumbing.com/service/${service.slug}` }
+            { name: 'Home', url: 'https://atlantaplumbings.com' },
+            { name: 'Services', url: 'https://atlantaplumbings.com/services' },
+            { name: service.title, url: `https://atlantaplumbings.com/service/${service.slug}` }
           ])
         ].filter(Boolean) as object[]
       });

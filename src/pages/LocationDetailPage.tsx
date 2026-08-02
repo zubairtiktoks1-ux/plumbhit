@@ -19,14 +19,14 @@ export const LocationDetailPage: React.FC = () => {
       updateSEOMetadata({
         title: neighborhood.metaTitle,
         description: neighborhood.metaDescription,
-        canonicalUrl: `https://atlantaplumbing.com/locations/${neighborhood.slug}`,
+        canonicalUrl: `https://atlantaplumbings.com/locations/${neighborhood.slug}`,
         schemas: [
           generateLocalBusinessSchema(),
           generateFAQSchema(neighborhood.faqs),
           generateBreadcrumbSchema([
-            { name: 'Home', url: 'https://atlantaplumbing.com' },
-            { name: 'Service Areas', url: 'https://atlantaplumbing.com/service-area' },
-            { name: `Plumber ${neighborhood.name}`, url: `https://atlantaplumbing.com/locations/${neighborhood.slug}` }
+            { name: 'Home', url: 'https://atlantaplumbings.com' },
+            { name: 'Service Areas', url: 'https://atlantaplumbings.com/service-area' },
+            { name: `Plumber ${neighborhood.name}`, url: `https://atlantaplumbings.com/locations/${neighborhood.slug}` }
           ])
         ].filter(Boolean) as object[]
       });

@@ -13,7 +13,7 @@ export const LocationsIndexPage: React.FC = () => {
     updateSEOMetadata({
       title: 'Plumber Service Areas Atlanta GA | 20 Local Neighborhoods',
       description: 'Find local emergency plumbers in your Atlanta neighborhood. 20 local service zones across Buckhead, Midtown, Decatur, Sandy Springs, Alpharetta, Roswell, Marietta & Dunwoody.',
-      canonicalUrl: 'https://atlantaplumbing.com/service-area',
+      canonicalUrl: 'https://atlantaplumbings.com/service-area',
       schemas: [generateLocalBusinessSchema()]
     });
   }, []);
