@@ -12,6 +12,7 @@ import { LocationsIndexPage } from './pages/LocationsIndexPage';
 import { LocationDetailPage } from './pages/LocationDetailPage';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
+import { PrivacyPage } from './pages/PrivacyPage';
 
 export function App() {
   return (
@@ -48,6 +49,10 @@ export function App() {
 
           <Route path="/contact">
             <ContactPage />
+          </Route>
+
+          <Route path="/privacy">
+            <PrivacyPage />
           </Route>
 
           {/* Fallback Route */}

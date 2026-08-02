@@ -124,10 +124,18 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
+        {/* Referral Service Disclaimer */}
+        <div className="pt-8 border-t border-slate-200 text-[11px] text-slate-500 leading-relaxed text-center md:text-left">
+          <p>
+            <strong>Service Disclaimer:</strong> atlantaplumbings.com is a free plumbing lead generation and consumer referral service that connects homeowners and businesses with local independent plumbing contractors. We do not directly perform plumbing services or employ technicians. All contractors are independent, and users should verify state licensing and insurance directly with their service provider.
+          </p>
+        </div>
+
         {/* Bottom Bar Copyright */}
-        <div className="pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-          <p>© {new Date().getFullYear()} Atlanta Plumbing LLC. All rights reserved.</p>
-          <div className="flex items-center gap-6">
+        <div className="pt-4 flex flex-col md:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+          <p>© {new Date().getFullYear()} Atlanta Plumbing. All rights reserved.</p>
+          <div className="flex flex-wrap items-center justify-center gap-6">
+            <Link href="/privacy" className="hover:text-blue-900 transition-colors font-medium">Privacy Policy</Link>
             <Link href="/contact" className="hover:text-blue-900 transition-colors">Contact</Link>
             <Link href="/service-area" className="hover:text-blue-900 transition-colors">Service Areas</Link>
             <Link href="/services" className="hover:text-blue-900 transition-colors">Services</Link>
