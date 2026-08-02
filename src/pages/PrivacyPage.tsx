@@ -28,7 +28,7 @@ export const PrivacyPage: React.FC = () => {
             Privacy Policy & Referral Service Disclosure
           </h1>
           <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto">
-            Last Updated: August 1, 2026
+            Last Updated: August 2, 2026
           </p>
         </div>
 
@@ -60,7 +60,7 @@ export const PrivacyPage: React.FC = () => {
               1. Overview & Scope
             </h3>
             <p>
-              Atlanta Plumbing ("we," "us," "our," or "the Company") respects your privacy and is committed to protecting the personal information you share when visiting <strong>atlantaplumbings.com</strong> or communicating with our dispatch center. This Privacy Policy outlines the types of data we collect, how it is used to match you with independent plumbing professionals, and your legal privacy rights.
+              Atlanta Plumbing / <strong>atlantaplumbings.com</strong> ("we," "us," "our," or "the Company"), managed and operated by <strong>Zubair Khan</strong>, respects your privacy and is committed to protecting the personal information you share when visiting our website or communicating with our dispatch center. This Privacy Policy outlines the types of data we collect, how it is used to match you with independent plumbing professionals, and your legal privacy rights.
             </p>
           </section>
 
@@ -151,9 +151,13 @@ export const PrivacyPage: React.FC = () => {
               8. Contact & Compliance Inquiries
             </h3>
             <p className="text-xs sm:text-sm text-slate-600">
-              If you have questions regarding this Privacy Policy or wish to opt out of lead referral processing, please contact us at:
+              If you have questions regarding this Privacy Policy or wish to opt out of lead referral processing, please contact our Privacy Representative:
             </p>
             <div className="space-y-2 text-xs sm:text-sm font-medium text-slate-800">
+              <div className="flex items-center gap-2">
+                <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
+                <span>Privacy Officer / Owner: <strong>Zubair Khan</strong></span>
+              </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-emerald-600 shrink-0" />
                 <span>Email: {BUSINESS_INFO.email}</span>
