@@ -5,6 +5,7 @@ import { NeighborhoodSelector } from '../components/NeighborhoodSelector';
 import { TrustGuarantees } from '../components/TrustGuarantees';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { SEOContentBlock } from '../components/SEOContentBlock';
+import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateLocalBusinessSchema, generateFAQSchema } from '../utils/schemaGenerator';
 
@@ -38,8 +39,17 @@ export const HomePage: React.FC = () => {
   }, []);
 
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen space-y-12 pb-12">
       <Hero />
+
+      {/* Embedded Free Quote Form Section */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <FreeQuoteWidget
+          title="Get Your Free Local Plumbing Quote"
+          subtitle="Fast, upfront estimates from Atlanta's top master plumbers. No hidden costs or commitment required."
+        />
+      </section>
+
       <TrustGuarantees />
       <ServicesGrid />
       <NeighborhoodSelector />

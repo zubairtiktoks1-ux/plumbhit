@@ -14,6 +14,7 @@ import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
 import { PrivacyPage } from './pages/PrivacyPage';
 import { TermsPage } from './pages/TermsPage';
+import { QuotePage } from './pages/QuotePage';
 
 export function App() {
   return (
@@ -26,6 +27,14 @@ export function App() {
         <Switch>
           <Route path="/">
             <HomePage />
+          </Route>
+
+          <Route path="/quote">
+            <QuotePage />
+          </Route>
+
+          <Route path="/free-quote">
+            <QuotePage />
           </Route>
 
           <Route path="/services">

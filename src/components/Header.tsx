@@ -144,6 +144,15 @@ export const Header: React.FC = () => {
           </Link>
 
           <Link
+            href="/quote"
+            className={`transition-colors py-1 ${
+              location === '/quote' ? 'text-blue-900 border-b-2 border-blue-900 font-bold' : 'hover:text-blue-900'
+            }`}
+          >
+            Free Quote
+          </Link>
+
+          <Link
             href="/contact"
             className={`transition-colors py-1 ${
               location === '/contact' ? 'text-blue-900 border-b-2 border-blue-900 font-bold' : 'hover:text-blue-900'
@@ -154,13 +163,19 @@ export const Header: React.FC = () => {
         </nav>
 
         {/* Right Action Call CTA */}
-        <div className="hidden sm:flex items-center gap-4">
+        <div className="hidden sm:flex items-center gap-3">
+          <Link
+            href="/quote"
+            className="bg-blue-900 hover:bg-blue-800 text-white px-5 py-2.5 rounded-full text-xs font-bold transition-all active:scale-95"
+          >
+            Get Free Quote
+          </Link>
           <a
             href={`tel:${BUSINESS_INFO.formattedPhone}`}
-            className="bg-emerald-600 hover:bg-emerald-500 text-white px-6 py-2.5 rounded-full text-sm font-bold shadow-lg shadow-emerald-600/20 transition-all active:scale-95 flex items-center gap-2"
+            className="bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-2.5 rounded-full text-xs font-bold shadow-lg shadow-emerald-600/20 transition-all active:scale-95 flex items-center gap-1.5"
           >
-            <Phone className="w-4 h-4 text-white animate-pulse" />
-            <span>Call Now: {BUSINESS_INFO.phone}</span>
+            <Phone className="w-3.5 h-3.5 text-white animate-pulse" />
+            <span>Call: {BUSINESS_INFO.phone}</span>
           </a>
         </div>
 

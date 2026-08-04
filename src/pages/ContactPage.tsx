@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { BUSINESS_INFO } from '../data/businessInfo';
-import { MapPin, Phone, Mail, Clock, ShieldCheck, ExternalLink, Send, Zap, CheckCircle } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, ShieldCheck, ExternalLink, Zap, CheckCircle } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
+import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 
 interface Props {}
 
@@ -116,85 +117,12 @@ export const ContactPage: React.FC<Props> = () => {
             </div>
           </div>
 
-          {/* Col 2: Online Message Form */}
+          {/* Col 2: Free LeadSmart Quote Widget Form */}
           <div className="lg:col-span-7">
-            <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
-              <h2 className="text-2xl font-black text-slate-900">
-                Send Us a Message
-              </h2>
-
-              {submitted ? (
-                <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-6 text-center space-y-3">
-                  <CheckCircle className="w-12 h-12 text-emerald-600 mx-auto" />
-                  <h3 className="text-xl font-bold text-emerald-900">Message Received!</h3>
-                  <p className="text-xs text-emerald-700 max-w-md mx-auto">
-                    Thank you. Our Atlanta customer team will review your inquiry and reply within 15-30 minutes.
-                  </p>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit} className="space-y-4">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-xs font-semibold text-slate-700 uppercase mb-1">
-                        Full Name *
-                      </label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="John Smith"
-                        className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-emerald-500"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-semibold text-slate-700 uppercase mb-1">
-                        Phone Number *
-                      </label>
-                      <input
-                        type="tel"
-                        required
-                        placeholder="(877) 549-0728"
-                        className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-emerald-500"
-                      />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label className="block text-xs font-semibold text-slate-700 uppercase mb-1">
-                      Email Address
-                    </label>
-                    <input
-                      type="email"
-                      placeholder="john@example.com"
-                      className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-emerald-500"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="block text-xs font-semibold text-slate-700 uppercase mb-1">
-                      How Can We Help You?
-                    </label>
-                    <textarea
-                      rows={4}
-                      required
-                      placeholder="Describe your plumbing questions or project details..."
-                      className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-emerald-500"
-                    />
-                  </div>
-
-                  <button
-                    type="submit"
-                    className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg text-base flex items-center justify-center gap-2 transition-all active:scale-95"
-                  >
-                    <Send className="w-5 h-5" />
-                    <span>Send Message to Atlanta Plumbing</span>
-                  </button>
-
-                  <p className="text-[11px] text-slate-500 leading-normal pt-1">
-                    By submitting this form or calling, you consent to receive calls and text messages from independent local plumbing contractors affiliated with atlantaplumbings.com regarding your service request. You agree to our <a href="/terms" className="underline font-semibold text-slate-700">Terms of Service</a> and <a href="/privacy" className="underline font-semibold text-slate-700">Privacy Policy</a>. Message and data rates may apply.
-                  </p>
-                </form>
-              )}
-            </div>
+            <FreeQuoteWidget
+              title="Request a Free Plumbing Quote"
+              subtitle="Get connected with licensed Atlanta plumbers for fast response and transparent estimates."
+            />
           </div>
         </div>
       </div>
