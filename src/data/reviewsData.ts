@@ -10,7 +10,7 @@ export const REVIEWS_DATA: CustomerReview[] = [
     rating: 5,
     date: '2026-01-18',
     title: '30-Minute Emergency Response in Buckhead!',
-    comment: 'Our water heater burst in the basement on a Sunday morning. Water was filling up fast. I called Atlanta Plumbing at (770) 505-8573 and Marcus arrived in 28 minutes flat! He shut off the water, drained the basement, and had a new Rheem 50-gallon installed by 2 PM. Outstanding service and transparent flat-rate quote.',
+    comment: 'Our water heater burst in the basement on a Sunday morning. Water was filling up fast. I called Atlanta Plumbing at (877) 549-0728 and Marcus arrived in 28 minutes flat! He shut off the water, drained the basement, and had a new Rheem 50-gallon installed by 2 PM. Outstanding service and transparent flat-rate quote.',
     verified: true,
     source: 'Google'
   },

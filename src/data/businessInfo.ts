@@ -4,8 +4,8 @@ export const BUSINESS_INFO: BusinessInfo = {
   name: 'Atlanta Plumbing',
   legalName: 'Atlanta Plumbing Company LLC',
   tagline: "Atlanta's #1 Rated Local 24/7 Emergency Plumbers",
-  phone: '(770) 505-8573',
-  formattedPhone: '7705058573',
+  phone: '(877) 549-0728',
+  formattedPhone: '8775490728',
   email: 'service@atlantaplumbings.com',
   address: {
     streetAddress: '701 John Wesley Dobbs Ave NE Unit W',

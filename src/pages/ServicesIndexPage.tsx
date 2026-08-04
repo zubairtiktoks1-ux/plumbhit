@@ -10,7 +10,7 @@ export const ServicesIndexPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
       title: 'Plumbing Services Atlanta GA | 18 Plumbing Solutions',
-      description: 'Explore all 18 professional plumbing services offered by Atlanta Plumbing. Emergency plumbing, drain cleaning, water heater repair, trenchless sewer replacement & repiping. Call (770) 505-8573.',
+      description: 'Explore all 18 professional plumbing services offered by Atlanta Plumbing. Emergency plumbing, drain cleaning, water heater repair, trenchless sewer replacement & repiping. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/services',
       schemas: [generateLocalBusinessSchema()]
     });

@@ -8,7 +8,7 @@ export const AboutPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
       title: 'About Atlanta Plumbing | Local Atlanta GA Plumber Referral Network',
-      description: 'Learn about Atlanta Plumbing - Metro Atlanta\'s trusted local plumbing referral network. Independent licensed plumbers, upfront flat rates, 24/7 emergency dispatch. Call (770) 505-8573.',
+      description: 'Learn about Atlanta Plumbing - Metro Atlanta\'s trusted local plumbing referral network. Independent licensed plumbers, upfront flat rates, 24/7 emergency dispatch. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/about',
       schemas: [generateLocalBusinessSchema()]
     });

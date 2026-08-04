@@ -11,8 +11,8 @@ export const ContactPage: React.FC<Props> = () => {
 
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Contact Atlanta Plumbing | 24/7 Plumber Phone (770) 505-8573',
-      description: 'Contact Atlanta Plumbing in Atlanta GA. Headquarters at 701 John Wesley Dobbs Ave NE Unit W, Atlanta GA 30312. 24/7 Emergency Line: (770) 505-8573.',
+      title: 'Contact Atlanta Plumbing | 24/7 Plumber Phone (877) 549-0728',
+      description: 'Contact Atlanta Plumbing in Atlanta GA. Headquarters at 701 John Wesley Dobbs Ave NE Unit W, Atlanta GA 30312. 24/7 Emergency Line: (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/contact',
       schemas: [generateLocalBusinessSchema()]
     });
@@ -152,7 +152,7 @@ export const ContactPage: React.FC<Props> = () => {
                       <input
                         type="tel"
                         required
-                        placeholder="(770) 505-8573"
+                        placeholder="(877) 549-0728"
                         className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-sm focus:ring-2 focus:ring-emerald-500"
                       />
                     </div>

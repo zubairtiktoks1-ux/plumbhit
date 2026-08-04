@@ -109,7 +109,7 @@ Installing heavy Type L copper or premium Uponor PEX-a expansion piping carries 
     slug: 'signs-you-need-emergency-plumbing-repair',
     title: '7 Urgent Signs You Need Emergency Plumbing Repair in Atlanta',
     metaTitle: '7 Urgent Signs You Need Emergency Plumbing Repair in Atlanta GA',
-    metaDescription: 'Don\'t let a plumbing disaster ruin your home! Learn the 7 warning signs you need an emergency 24/7 plumber in Atlanta GA right now. Call (770) 505-8573.',
+    metaDescription: 'Don\'t let a plumbing disaster ruin your home! Learn the 7 warning signs you need an emergency 24/7 plumber in Atlanta GA right now. Call (877) 549-0728.',
     publishDate: '2026-01-20',
     readTime: '6 min read',
     category: 'Emergency Plumbing Tips',
@@ -124,7 +124,7 @@ Installing heavy Type L copper or premium Uponor PEX-a expansion piping carries 
 
 A minor plumbing annoyance like a slow vanity drain can usually wait until Monday morning. But when a true plumbing emergency occurs, every passing minute allows hundreds of gallons of water or toxic raw sewage to destroy your floors, drywall, electrical wiring, and personal belongings.
 
-If you observe any of the following **7 urgent warning signs** in your Metro Atlanta home, shut off your water immediately and call **Atlanta Plumbing at (770) 505-8573 for 24/7 emergency dispatch**.
+If you observe any of the following **7 urgent warning signs** in your Metro Atlanta home, shut off your water immediately and call **Atlanta Plumbing at (877) 549-0728 for 24/7 emergency dispatch**.
 
 ---
 
@@ -314,7 +314,7 @@ Close all foundation crawlspace vents in late autumn and keep garage doors fully
     faqs: [
       {
         question: 'What should I do if my pipes are already frozen in Atlanta?',
-        answer: 'Keep the faucet open, apply gentle heat using a hairdryer or towel soaked in warm water (NEVER an open flame blowtorch), and call us at (770) 505-8573.'
+        answer: 'Keep the faucet open, apply gentle heat using a hairdryer or towel soaked in warm water (NEVER an open flame blowtorch), and call us at (877) 549-0728.'
       }
     ],
     relatedPostSlugs: ['common-plumbing-problems-in-atlanta-homes', 'signs-you-need-emergency-plumbing-repair'],

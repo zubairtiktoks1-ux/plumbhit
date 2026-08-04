@@ -31,7 +31,7 @@ export const HomePage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
       title: 'Atlanta Plumbing | 24/7 Emergency Local Plumber Atlanta GA',
-      description: 'Atlanta Plumbing is Metro Atlanta\'s top-rated 24/7 emergency local plumbing company. Water heater repair, drain cleaning, sewer line replacement & leak detection. Call (770) 505-8573.',
+      description: 'Atlanta Plumbing is Metro Atlanta\'s top-rated 24/7 emergency local plumbing company. Water heater repair, drain cleaning, sewer line replacement & leak detection. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com',
       schemas: [generateLocalBusinessSchema(), generateFAQSchema(homeFaqs)].filter(Boolean) as object[]
     });
