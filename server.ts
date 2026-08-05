@@ -7,6 +7,12 @@ async function startServer() {
   const app = express();
   const PORT = 3000;
 
+  // Express global header middleware to ensure Googlebot and crawlers are allowed
+  app.use((_req, res, next) => {
+    res.setHeader('X-Robots-Tag', 'index, follow, all');
+    next();
+  });
+
   // Serve static files from public directory
   const publicPath = path.join(process.cwd(), 'public');
   app.use(express.static(publicPath));

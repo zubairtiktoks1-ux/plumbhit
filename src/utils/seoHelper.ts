@@ -27,6 +27,23 @@ export const updateSEOMetadata = ({
   }
   metaDescription.setAttribute('content', description);
 
+  // Ensure robots & googlebot allow indexing explicitly
+  let robotsTag = document.querySelector('meta[name="robots"]');
+  if (!robotsTag) {
+    robotsTag = document.createElement('meta');
+    robotsTag.setAttribute('name', 'robots');
+    document.head.appendChild(robotsTag);
+  }
+  robotsTag.setAttribute('content', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
+
+  let googlebotTag = document.querySelector('meta[name="googlebot"]');
+  if (!googlebotTag) {
+    googlebotTag = document.createElement('meta');
+    googlebotTag.setAttribute('name', 'googlebot');
+    document.head.appendChild(googlebotTag);
+  }
+  googlebotTag.setAttribute('content', 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1');
+
   // Update canonical link
   let canonicalLink = document.querySelector('link[rel="canonical"]');
   if (!canonicalLink) {
