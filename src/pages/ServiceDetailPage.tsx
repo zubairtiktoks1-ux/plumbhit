@@ -6,12 +6,13 @@ import { Phone, ShieldCheck, Clock, CheckCircle2, AlertTriangle, ArrowRight, Wre
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateServiceSchema, generateFAQSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
 import { FAQAccordion } from '../components/FAQAccordion';
+import { NotFoundPage } from './NotFoundPage';
 
 export const ServiceDetailPage: React.FC = () => {
   const [match, params] = useRoute<{ slug: string }>('/service/:slug');
   const slug = params ? params.slug : undefined;
 
-  const service = SERVICES_DATA.find((s) => s.slug === slug) || SERVICES_DATA[0];
+  const service = SERVICES_DATA.find((s) => s.slug === slug);
 
   useEffect(() => {
     if (service) {
@@ -33,12 +34,7 @@ export const ServiceDetailPage: React.FC = () => {
   }, [service]);
 
   if (!service) {
-    return (
-      <div className="py-24 text-center">
-        <h1 className="text-2xl font-bold">Service Not Found</h1>
-        <Link href="/services" className="text-blue-600 underline mt-4 inline-block">Return to Services Directory</Link>
-      </div>
-    );
+    return <NotFoundPage />;
   }
 
   const relatedServices = SERVICES_DATA.filter((s) => s.slug !== service.slug).slice(0, 3);

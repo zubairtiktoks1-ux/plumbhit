@@ -7,12 +7,13 @@ import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight } from 'luc
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateLocalBusinessSchema, generateFAQSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
 import { FAQAccordion } from '../components/FAQAccordion';
+import { NotFoundPage } from './NotFoundPage';
 
 export const LocationDetailPage: React.FC = () => {
   const [match, params] = useRoute<{ slug: string }>('/locations/:slug');
   const slug = params ? params.slug : undefined;
 
-  const neighborhood = NEIGHBORHOODS_DATA.find((n) => n.slug === slug) || NEIGHBORHOODS_DATA[0];
+  const neighborhood = NEIGHBORHOODS_DATA.find((n) => n.slug === slug);
 
   useEffect(() => {
     if (neighborhood) {
@@ -34,12 +35,7 @@ export const LocationDetailPage: React.FC = () => {
   }, [neighborhood]);
 
   if (!neighborhood) {
-    return (
-      <div className="py-24 text-center">
-        <h1 className="text-2xl font-bold">Neighborhood Not Found</h1>
-        <Link href="/service-area" className="text-blue-600 underline mt-4 inline-block">Return to Service Area Directory</Link>
-      </div>
-    );
+    return <NotFoundPage />;
   }
 
   const landmarks = neighborhood.keyLandmarks || [neighborhood.landmark];

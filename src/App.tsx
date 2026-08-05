@@ -15,6 +15,7 @@ import { ContactPage } from './pages/ContactPage';
 import { PrivacyPage } from './pages/PrivacyPage';
 import { TermsPage } from './pages/TermsPage';
 import { QuotePage } from './pages/QuotePage';
+import { NotFoundPage } from './pages/NotFoundPage';
 
 export function App() {
   return (
@@ -69,9 +70,9 @@ export function App() {
             <TermsPage />
           </Route>
 
-          {/* Fallback Route */}
+          {/* Fallback 404 Route */}
           <Route>
-            <HomePage />
+            <NotFoundPage />
           </Route>
         </Switch>
       </div>

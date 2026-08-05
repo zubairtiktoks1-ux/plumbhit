@@ -7,6 +7,19 @@ async function startServer() {
   const app = express();
   const PORT = 3000;
 
+  // Trust reverse proxy headers (Cloud Run, Cloudflare, Nginx, AWS, Heroku)
+  app.set('trust proxy', true);
+
+  // Force HTTPS redirect middleware
+  app.use((req, res, next) => {
+    const forwardedProto = req.headers['x-forwarded-proto'];
+    if (forwardedProto && forwardedProto === 'http') {
+      const host = req.headers.host || 'atlantaplumbings.com';
+      return res.redirect(301, `https://${host}${req.originalUrl}`);
+    }
+    next();
+  });
+
   // Express global header middleware to ensure Googlebot and crawlers are allowed
   app.use((_req, res, next) => {
     res.setHeader('X-Robots-Tag', 'index, follow, all');
