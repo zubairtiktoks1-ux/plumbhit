@@ -5,44 +5,44 @@ import { BUSINESS_INFO } from '../data/businessInfo';
 export const WorkGallery: React.FC = () => {
   const galleryItems = [
     {
-      id: 'tankless-water-heater',
-      title: 'Rheem Tankless Water Heater Installation',
+      id: 'water-heater-repair-work',
+      title: 'Water Heater Thermostat & Control Valve Repair',
       location: 'Buckhead, Atlanta GA',
-      category: 'Water Heater Upgrade',
-      imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80',
-      imageAlt: 'Licensed master plumber installing a Rheem tankless water heater with clean copper piping and pressure relief valves in Buckhead Atlanta home',
-      description: 'Replaced an aging 50-gallon tank unit with an ultra-efficient gas tankless system, delivering continuous hot water and lowering energy costs by 30%.',
-      tags: ['Copper Piping', 'Gas Line Hookup', 'Code Compliant']
+      category: 'Water Heater Service',
+      imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
+      imageAlt: 'Licensed technician calibrating water heater gas control thermostat valve with screwdriver in Atlanta GA',
+      description: 'Diagnosed an unstable gas burner and faulty thermostat control valve on a 50-gallon Rheem water heater, replacing the thermocouple and restoring hot water within 45 minutes.',
+      tags: ['Gas Control Valve', 'Thermocouple Repair', 'Same-Day Hot Water']
     },
     {
-      id: 'emergency-pipe-repair',
-      title: 'Emergency Burst Copper Pipe Repair',
+      id: 'kitchen-drain-wrench-repair',
+      title: 'Kitchen Sink P-Trap & Garbage Disposal Repair',
       location: 'Midtown, Atlanta GA',
-      category: '24/7 Emergency Service',
-      imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80',
-      imageAlt: 'Atlanta Plumbing technician repairing a burst copper water line under a kitchen cabinet with soldering torch and brass fittings',
-      description: 'Arrived within 28 minutes of emergency call to isolate a ruptured main line, soldering fresh copper joints and restoring water pressure before flood damage spread.',
-      tags: ['28-Min Arrival', 'Slab Leak Isolation', '24/7 Dispatch']
+      category: 'Kitchen Plumbing Repair',
+      imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+      imageAlt: 'Atlanta master plumber using red pipe wrench on P-trap drain pipes under kitchen sink cabinet',
+      description: 'Repaired a leaking black PVC P-trap assembly and tightened loose compression couplings under a dual-basin kitchen sink, eliminating under-cabinet water pooling.',
+      tags: ['P-Trap Tightening', 'Leak Elimination', 'Clean Up Guarantee']
     },
     {
-      id: 'hydro-jet-drain',
-      title: 'Commercial Kitchen Hydro-Jetting',
+      id: 'main-line-sewer-jetting',
+      title: 'Main Sewer Line Hydro-Jetting & Root Removal',
       location: 'Downtown Atlanta GA',
-      category: 'Drain & Sewer Scouring',
-      imageUrl: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=800&q=80',
-      imageAlt: 'Professional plumbing technician operating 4,000 PSI hydro-jetting equipment to clear grease buildup from restaurant main drain line in Downtown Atlanta',
-      description: 'Restored full 4-inch drain flow for a high-volume restaurant, scouring grease and mineral scale out of 120 feet of sewer line without downtime.',
-      tags: ['4,000 PSI Jetter', 'Video Camera Verification', 'Commercial']
+      category: 'Sewer & Drain Scouring',
+      imageUrl: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80',
+      imageAlt: 'Licensed Atlanta plumber in blue uniform operating high-pressure drain cleaning cable into open sewer manhole',
+      description: 'Cleared heavy tree root intrusion and mineral grease buildup from a main underground sewer cleanout using high-pressure hydro-jetting equipment.',
+      tags: ['Sewer Jetting', 'HD Camera Verification', 'Rooter Service']
     },
     {
-      id: 'bathroom-repiping',
-      title: 'Whole-House PEX Repiping Project',
+      id: 'under-sink-pipe-isolation',
+      title: 'Emergency Under-Sink Supply Line Isolation',
       location: 'Sandy Springs, GA',
-      category: 'Repiping & Fixtures',
-      imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80',
-      imageAlt: 'Master plumber installing commercial-grade PEX water supply lines and thermostatic shower valves during residential bathroom remodel in Sandy Springs',
-      description: 'Upgraded corroded 1970s galvanized pipes with premium color-coded PEX lines, eliminating rusty water and stabilizing water pressure across all bathrooms.',
-      tags: ['PEX-A Tubing', 'Pressure Balance', '25-Yr Guarantee']
+      category: '24/7 Emergency Dispatch',
+      imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80',
+      imageAlt: 'Professional plumber wearing tool pouch repairing under-sink water supply lines with pipe wrench',
+      description: 'Master plumber equipped with commercial tool pouch isolated a ruptured shutoff valve and replaced damaged stainless steel flexible supply hoses under emergency call.',
+      tags: ['Tool Belt Equipped', 'Shutoff Valve Replace', '28-Min Dispatch']
     }
   ];
 
