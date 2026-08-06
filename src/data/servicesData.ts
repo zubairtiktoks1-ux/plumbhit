@@ -71,7 +71,8 @@ Our fleet of mobile service vans is stationed throughout Atlanta—from Buckhead
     ],
     relatedServiceSlugs: ['leak-detection', 'pipe-repair', 'sewer-repair', 'water-heater-repair'],
     imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Emergency 24/7 Atlanta plumber repairing a burst water pipe under a sink with professional tools'
+    imageAlt: 'Emergency 24/7 Atlanta plumber repairing a burst copper water pipe under a kitchen sink with professional tools',
+
   },
   {
     id: 'plumbing-repair',
@@ -137,7 +138,8 @@ We don't do temporary patches. We diagnose root causes using advanced acoustic l
     ],
     relatedServiceSlugs: ['emergency-plumbing', 'leak-detection', 'pipe-repair', 'faucet-repair'],
     imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Licensed master plumber using a wrench to repair residential pipe fittings in Atlanta GA'
+    imageAlt: 'Master plumber with tool belt adjusting residential pipe valves and fittings in Atlanta GA',
+
   },
   {
     id: 'drain-cleaning',
@@ -203,7 +205,8 @@ Atlanta Plumbing utilizes heavy-duty professional drain cleaning equipment, incl
     ],
     relatedServiceSlugs: ['sewer-repair', 'kitchen-plumbing', 'bathroom-plumbing', 'emergency-plumbing'],
     imageUrl: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Professional plumber operating high-pressure hydro-jetting equipment for drain clearing in Atlanta'
+    imageAlt: 'Professional plumber operating high-pressure hydro-jetting equipment and drain cleaning cable into cleanout in Atlanta',
+
   },
   {
     id: 'water-heater-repair',
@@ -269,8 +272,9 @@ Our technicians service all major brands including Rheem, Rinnai, Bradford White
       }
     ],
     relatedServiceSlugs: ['water-heater-installation', 'emergency-plumbing', 'leak-detection'],
-    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Master plumber servicing a residential Rheem water heater heating element in Atlanta home'
+    imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Licensed technician calibrating gas control thermostat valve on a residential Rheem water heater in Atlanta',
+
   },
   {
     id: 'water-heater-installation',
@@ -332,8 +336,9 @@ Atlanta Plumbing provides complete water heater replacement and installation ser
       }
     ],
     relatedServiceSlugs: ['water-heater-repair', 'gas-line-repair', 'plumbing-repair'],
-    imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Installation of energy-efficient wall-mounted tankless water heater with copper pipe valves in Atlanta GA'
+    imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Installation of energy-efficient wall-mounted tankless water heater with copper pipe valves in Atlanta GA',
+
   },
   {
     id: 'sewer-repair',
@@ -396,7 +401,8 @@ Atlanta Plumbing specializes in modern sewer repair throughout Fulton and DeKalb
     ],
     relatedServiceSlugs: ['sewer-line-replacement', 'drain-cleaning', 'leak-detection'],
     imageUrl: 'https://images.unsplash.com/photo-1541888946425-d0fbb186a5b2?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Plumber performing HD video camera pipe inspection to locate underground sewer line clogs'
+    imageAlt: 'Plumbing crew performing underground sewer line camera inspection and pipe repair in Atlanta GA',
+
   },
   {
     id: 'sewer-line-replacement',
@@ -458,8 +464,9 @@ Atlanta Plumbing provides state-of-the-art sewer line replacement services in At
       }
     ],
     relatedServiceSlugs: ['sewer-repair', 'drain-cleaning', 'repiping'],
-    imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Trenchless sewer line replacement installation using high-density polyethylene pipe in Atlanta'
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Trenchless sewer line replacement installation using high-density HDPE pipe in Atlanta Georgia',
+
   },
   {
     id: 'leak-detection',
@@ -522,8 +529,9 @@ Atlanta Plumbing uses non-invasive electronic leak detection technology across M
       }
     ],
     relatedServiceSlugs: ['pipe-repair', 'repiping', 'plumbing-repair', 'emergency-plumbing'],
-    imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Technician using acoustic water leak detection equipment to locate hidden slab leaks in Atlanta home'
+    imageUrl: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Plumbing technician using digital pressure testing equipment and acoustic leak detector to locate hidden slab leaks in Atlanta',
+
   },
   {
     id: 'pipe-repair',
@@ -584,8 +592,9 @@ Atlanta Plumbing provides reliable pipe repair services for all materials, inclu
       }
     ],
     relatedServiceSlugs: ['repiping', 'leak-detection', 'emergency-plumbing'],
-    imageUrl: 'https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Soldering copper pipe joints during emergency residential pipe repair service in Atlanta GA'
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Soldering copper pipe joints and installing brass shutoff valves during residential pipe repair service in Atlanta GA',
+
   },
   {
     id: 'repiping',
@@ -646,8 +655,9 @@ Atlanta Plumbing provides complete whole-house repiping services using modern PE
       }
     ],
     relatedServiceSlugs: ['pipe-repair', 'leak-detection', 'plumbing-repair'],
-    imageUrl: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Whole-home PEX pipe repiping installation in progress behind opened drywall in Atlanta house'
+    imageUrl: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Whole-home PEX water supply pipe repiping installation in progress behind opened drywall in Atlanta house',
+
   },
   {
     id: 'faucet-repair',
@@ -953,7 +963,8 @@ Our commercial master plumbers understand complex municipal commercial plumbing 
     ],
     relatedServiceSlugs: ['drain-cleaning', 'water-heater-installation', 'gas-line-repair', 'emergency-plumbing'],
     imageUrl: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Commercial building plumbing infrastructure inspection and backflow valve testing in Downtown Atlanta'
+    imageAlt: 'Commercial building plumbing infrastructure inspection and backflow valve testing in Downtown Atlanta',
+
   },
   {
     id: 'gas-line-repair',
@@ -1075,7 +1086,8 @@ Atlanta Plumbing provides full-service bathroom plumbing repairs and remodeling 
     ],
     relatedServiceSlugs: ['toilet-repair', 'faucet-repair', 'drain-cleaning', 'plumbing-repair'],
     imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Custom walk-in shower drain plumbing and pressure balanced thermostatic mixing valve installation'
+    imageAlt: 'Custom walk-in shower drain plumbing and pressure balanced thermostatic mixing valve installation',
+
   },
   {
     id: 'kitchen-plumbing',
@@ -1136,6 +1148,7 @@ Atlanta Plumbing offers complete kitchen plumbing services across Atlanta. We in
     ],
     relatedServiceSlugs: ['garbage-disposal-repair', 'faucet-repair', 'drain-cleaning', 'gas-line-repair'],
     imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Under-sink kitchen plumbing setup with double bowl stainless sink, P-trap, and dishwasher hookup'
+    imageAlt: 'Under-sink kitchen plumbing setup with double bowl stainless sink, P-trap, and dishwasher hookup',
+
   }
 ];
