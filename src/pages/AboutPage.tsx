@@ -71,7 +71,7 @@ export const AboutPage: React.FC = () => {
           <div className="aspect-square rounded-2xl overflow-hidden border border-slate-200 shadow-md">
             <img
               src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80"
-              alt="Atlanta Plumbing Truck and Plumber"
+              alt="Licensed Atlanta plumbing technician equipped with mobile service van and commercial pipe repair tools"
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
             />

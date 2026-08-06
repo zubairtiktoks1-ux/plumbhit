@@ -62,6 +62,7 @@ export interface ServiceItem {
   faqs: { question: string; answer: string }[];
   relatedServiceSlugs: string[];
   imageUrl: string;
+  imageAlt?: string;
 }
 
 export interface NeighborhoodItem {
@@ -89,6 +90,7 @@ export interface NeighborhoodItem {
   nearbyNeighborhoods: string[];
   faqs: { question: string; answer: string }[];
   imageUrl: string;
+  imageAlt?: string;
 }
 
 export interface BlogPost {
@@ -110,6 +112,7 @@ export interface BlogPost {
   faqs: { question: string; answer: string }[];
   relatedPostSlugs: string[];
   imageUrl: string;
+  imageAlt?: string;
 }
 
 export interface CustomerReview {

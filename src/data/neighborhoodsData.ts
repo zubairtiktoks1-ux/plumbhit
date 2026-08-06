@@ -36,7 +36,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'We maintain dedicated mobile units stationed in central Atlanta, allowing us to arrive at Downtown locations within 25 to 35 minutes.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1575917649705-5b59aaa12e6b?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1575917649705-5b59aaa12e6b?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'midtown-atlanta',
@@ -73,7 +74,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Low water pressure in high-rises usually stems from a failing pressure reducing valve (PRV) on your unit\'s branch line or booster pump fluctuations.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'buckhead',
@@ -110,7 +112,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Large homes often require a dedicated hot water recirculation pump. If your pump fails, water cools in long pipe runs. We repair and install smart instant hot water loops.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'virginia-highland',
@@ -143,7 +146,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Yes! We specialize in minimal-invasive PEX repiping that fishes flexible pipes through existing wall cavities, preserving original historic plaster and trim.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'inman-park',
@@ -176,7 +180,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Yes! We provide 24/7 commercial plumbing, grease trap jetting, and gas line repairs for Inman Park eateries and businesses.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'old-fourth-ward',
@@ -209,7 +214,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Our main office is right in O4W at 701 John Wesley Dobbs Ave NE! We are literally minutes away from any emergency in Old Fourth Ward.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'decatur',
@@ -242,7 +248,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Yes! We obtain all required DeKalb County or City of Decatur building and plumbing permits for water heater replacements and sewer line repairs.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'sandy-springs',
@@ -275,7 +282,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Many Sandy Springs homes built in the 1970s have copper water lines laid directly beneath concrete slabs. Soil friction and thermal expansion cause pinhole leaks in the copper.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'alpharetta',
@@ -308,7 +316,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Yes! We run certified underground gas lines for outdoor grills, fire pits, and pool heaters in Alpharetta subdivisions.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'roswell',
@@ -341,7 +350,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'We install heavy-duty foam pipe insulation, seal crawlspace foundation vents, and replace exposed lines with flexible freeze-resistant PEX.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'marietta',
@@ -374,7 +384,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Yes! We are Cobb County\'s leading repipe specialists, replacing defective polybutylene with top-tier Uponor PEX-a piping.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'smyrna',
@@ -407,7 +418,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'We maintain service vans in Cobb County, allowing us to reach Smyrna locations within 30 to 40 minutes.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'east-point',
@@ -440,7 +452,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Yes! We serve East Point 24 hours a day, 7 days a week with rapid emergency dispatch.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'college-park',
@@ -473,7 +486,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Yes! We provide 24/7 commercial boiler, backflow, and drain jetting services for College Park hospitality venues.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'johns-creek',
@@ -506,7 +520,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'We recommend flushing and descaling tankless water heaters annually in Johns Creek to remove calcium buildup and keep heating heat exchangers running efficiently.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'peachtree-corners',
@@ -539,7 +554,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Yes! We cover all of Peachtree Corners including Tech Park and homes along the Chattahoochee River.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'dunwoody',
@@ -572,7 +588,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Low pressure in older Dunwoody homes is almost always caused by internal rust narrowing your galvanized iron supply pipes or a failing water pressure reducing valve.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'brookhaven',
@@ -605,7 +622,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Yes! Atlanta Plumbing provides 24/7 live emergency dispatch across Brookhaven including Town Brookhaven and Historic Brookhaven.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'avondale-estates',
@@ -638,7 +656,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'Yes! We use flexible PEX-a piping fished carefully through wall cavities to protect your historic plaster work.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   },
   {
     id: 'candler-park',
@@ -671,6 +690,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
         answer: 'We arrive at Candler Park locations within 25 to 35 minutes for emergency service.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
   }
 ];

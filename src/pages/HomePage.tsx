@@ -3,6 +3,7 @@ import { Hero } from '../components/Hero';
 import { ServicesGrid } from '../components/ServicesGrid';
 import { NeighborhoodSelector } from '../components/NeighborhoodSelector';
 import { TrustGuarantees } from '../components/TrustGuarantees';
+import { WorkGallery } from '../components/WorkGallery';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { SEOContentBlock } from '../components/SEOContentBlock';
 import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
@@ -52,6 +53,7 @@ export const HomePage: React.FC = () => {
 
       <TrustGuarantees />
       <ServicesGrid />
+      <WorkGallery />
       <NeighborhoodSelector />
       <SEOContentBlock />
       <FAQAccordion faqs={homeFaqs} />

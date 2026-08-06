@@ -46,41 +46,62 @@ export const LocationDetailPage: React.FC = () => {
       {/* Location Hero */}
       <section className="bg-slate-900 text-white py-16 sm:py-20 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-4xl space-y-5">
-            <nav className="text-xs text-slate-400 flex items-center gap-2">
-              <Link href="/" className="hover:text-white">Home</Link>
-              <span>/</span>
-              <Link href="/service-area" className="hover:text-white">Service Areas</Link>
-              <span>/</span>
-              <span className="text-emerald-400 font-semibold">{neighborhood.name}</span>
-            </nav>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7 space-y-5">
+              <nav className="text-xs text-slate-400 flex items-center gap-2">
+                <Link href="/" className="hover:text-white">Home</Link>
+                <span>/</span>
+                <Link href="/service-area" className="hover:text-white">Service Areas</Link>
+                <span>/</span>
+                <span className="text-emerald-400 font-semibold">{neighborhood.name}</span>
+              </nav>
 
-            <div className="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/30 rounded-full px-3.5 py-1 text-xs text-emerald-400 font-bold uppercase tracking-wider">
-              <MapPin className="w-3.5 h-3.5" />
-              <span>{neighborhood.county} • Avg Arrival: {neighborhood.averageResponseTime}</span>
+              <div className="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/30 rounded-full px-3.5 py-1 text-xs text-emerald-400 font-bold uppercase tracking-wider">
+                <MapPin className="w-3.5 h-3.5" />
+                <span>{neighborhood.county} • Avg Arrival: {neighborhood.averageResponseTime}</span>
+              </div>
+
+              <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
+                {neighborhood.h1Header || `Emergency Plumber in ${neighborhood.name} Atlanta GA`}
+              </h1>
+
+              <p className="text-slate-300 text-base sm:text-lg leading-relaxed font-normal">
+                {neighborhood.intro}
+              </p>
+
+              <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 text-xs text-slate-300 space-y-1">
+                <p><strong>Zip Codes Served:</strong> {neighborhood.zipCodes.join(', ')}</p>
+                <p><strong>Key Local Landmarks:</strong> {landmarks.join(', ')}</p>
+              </div>
+
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
+                <a
+                  href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                  className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-2xl shadow-xl flex items-center justify-center gap-2 text-lg transition-all active:scale-95"
+                >
+                  <Phone className="w-5 h-5 text-white animate-pulse" />
+                  <span>Call {neighborhood.name} Dispatch: {BUSINESS_INFO.phone}</span>
+                </a>
+              </div>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
-              {neighborhood.h1Header || `Emergency Plumber in ${neighborhood.name} Atlanta GA`}
-            </h1>
-
-            <p className="text-slate-300 text-base sm:text-lg leading-relaxed font-normal">
-              {neighborhood.intro}
-            </p>
-
-            <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 text-xs text-slate-300 space-y-1">
-              <p><strong>Zip Codes Served:</strong> {neighborhood.zipCodes.join(', ')}</p>
-              <p><strong>Key Local Landmarks:</strong> {landmarks.join(', ')}</p>
-            </div>
-
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
-              <a
-                href={`tel:${BUSINESS_INFO.formattedPhone}`}
-                className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-2xl shadow-xl flex items-center justify-center gap-2 text-lg transition-all active:scale-95"
-              >
-                <Phone className="w-5 h-5 text-white animate-pulse" />
-                <span>Call {neighborhood.name} Dispatch: {BUSINESS_INFO.phone}</span>
-              </a>
+            {/* Local Dispatch Mobile Unit Image Card */}
+            <div className="lg:col-span-5">
+              <div className="relative rounded-3xl overflow-hidden border-2 border-slate-700 shadow-2xl aspect-[4/3] bg-slate-800 group">
+                <img
+                  src={neighborhood.imageUrl}
+                  alt={neighborhood.imageAlt || `Atlanta Plumbing dispatch truck servicing homes and businesses in ${neighborhood.name} GA`}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  referrerPolicy="no-referrer"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute bottom-3 left-3 right-3 bg-slate-900/90 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-slate-700/80 text-xs text-white flex items-center justify-between shadow-lg">
+                  <span className="font-extrabold flex items-center gap-1.5 text-emerald-400">
+                    <MapPin className="w-4 h-4 text-emerald-400" /> Active Service Unit
+                  </span>
+                  <span className="text-slate-300 text-[11px] font-medium">{neighborhood.name} Zone</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>

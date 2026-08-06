@@ -102,7 +102,8 @@ Installing heavy Type L copper or premium Uponor PEX-a expansion piping carries 
       }
     ],
     relatedPostSlugs: ['signs-you-need-emergency-plumbing-repair', 'water-heater-repair-vs-replacement'],
-    imageUrl: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing educational guide for residential plumbing care and maintenance'
   },
   {
     id: 'signs-you-need-emergency-plumbing-repair',
@@ -156,7 +157,8 @@ Water pooling beneath your water heater tank means internal corrosion has eaten 
       }
     ],
     relatedPostSlugs: ['how-much-does-a-plumber-cost-in-atlanta', 'common-plumbing-problems-in-atlanta-homes'],
-    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing educational guide for residential plumbing care and maintenance'
   },
   {
     id: 'common-plumbing-problems-in-atlanta-homes',
@@ -212,7 +214,8 @@ Georgia red clay soil and mineral deposits build up inside water heater tanks ov
       }
     ],
     relatedPostSlugs: ['how-to-prevent-frozen-pipes-in-georgia', 'best-ways-to-avoid-drain-clogs'],
-    imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing educational guide for residential plumbing care and maintenance'
   },
   {
     id: 'water-heater-repair-vs-replacement',
@@ -270,7 +273,8 @@ If replacement is necessary, many Metro Atlanta homeowners choose to upgrade fro
       }
     ],
     relatedPostSlugs: ['how-much-does-a-plumber-cost-in-atlanta', 'signs-you-need-emergency-plumbing-repair'],
-    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing educational guide for residential plumbing care and maintenance'
   },
   {
     id: 'how-to-prevent-frozen-pipes-in-georgia',
@@ -318,7 +322,8 @@ Close all foundation crawlspace vents in late autumn and keep garage doors fully
       }
     ],
     relatedPostSlugs: ['common-plumbing-problems-in-atlanta-homes', 'signs-you-need-emergency-plumbing-repair'],
-    imageUrl: 'https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing educational guide for residential plumbing care and maintenance'
   },
   {
     id: 'best-ways-to-avoid-drain-clogs',
@@ -365,6 +370,7 @@ Slow drains and backed-up kitchen sinks are inconvenient and smelly. Fortunately
       }
     ],
     relatedPostSlugs: ['common-plumbing-problems-in-atlanta-homes', 'how-much-does-a-plumber-cost-in-atlanta'],
-    imageUrl: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Atlanta Plumbing educational guide for residential plumbing care and maintenance'
   }
 ];
