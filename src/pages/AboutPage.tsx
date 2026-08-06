@@ -68,13 +68,33 @@ export const AboutPage: React.FC = () => {
             </ul>
           </div>
 
-          <div className="aspect-square rounded-2xl overflow-hidden border border-slate-200 shadow-md">
-            <img
-              src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80"
-              alt="Licensed Atlanta plumbing technician equipped with mobile service van and commercial pipe repair tools"
-              className="w-full h-full object-cover"
-              referrerPolicy="no-referrer"
-            />
+          <div className="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl border border-slate-800">
+            <h3 className="text-xl font-black text-white border-b border-slate-800 pb-3 flex items-center gap-2">
+              <ShieldCheck className="w-5 h-5 text-emerald-400" />
+              <span>Our Atlanta Standards</span>
+            </h3>
+
+            <div className="grid grid-cols-2 gap-4 text-center">
+              <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
+                <span className="text-2xl font-black text-emerald-400 block">25 Min</span>
+                <span className="text-xs text-slate-400 font-medium">Avg Response</span>
+              </div>
+
+              <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
+                <span className="text-2xl font-black text-emerald-400 block">100%</span>
+                <span className="text-xs text-slate-400 font-medium">Flat-Rate Guarantee</span>
+              </div>
+
+              <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
+                <span className="text-2xl font-black text-emerald-400 block">24 / 7</span>
+                <span className="text-xs text-slate-400 font-medium">Emergency Dispatch</span>
+              </div>
+
+              <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
+                <span className="text-2xl font-black text-emerald-400 block">#MP209418</span>
+                <span className="text-xs text-slate-400 font-medium">GA Master License</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>

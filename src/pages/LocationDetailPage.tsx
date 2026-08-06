@@ -85,21 +85,40 @@ export const LocationDetailPage: React.FC = () => {
               </div>
             </div>
 
-            {/* Local Dispatch Mobile Unit Image Card */}
+            {/* Local Dispatch Status Card (No Image) */}
             <div className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden border-2 border-slate-700 shadow-2xl aspect-[4/3] bg-slate-800 group">
-                <img
-                  src={neighborhood.imageUrl}
-                  alt={neighborhood.imageAlt || `Atlanta Plumbing dispatch truck servicing homes and businesses in ${neighborhood.name} GA`}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  referrerPolicy="no-referrer"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
-                <div className="absolute bottom-3 left-3 right-3 bg-slate-900/90 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-slate-700/80 text-xs text-white flex items-center justify-between shadow-lg">
-                  <span className="font-extrabold flex items-center gap-1.5 text-emerald-400">
-                    <MapPin className="w-4 h-4 text-emerald-400" /> Active Service Unit
+              <div className="bg-slate-950 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-6 shadow-2xl">
+                <div className="flex items-center justify-between border-b border-slate-800 pb-4">
+                  <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Local Service Zone</span>
+                  <span className="bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1">
+                    <MapPin className="w-3.5 h-3.5" /> {neighborhood.name} Unit
                   </span>
-                  <span className="text-slate-300 text-[11px] font-medium">{neighborhood.name} Zone</span>
+                </div>
+
+                <div className="space-y-4">
+                  <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 text-xs space-y-1.5 text-slate-300">
+                    <p className="font-bold text-white flex items-center gap-1.5">
+                      <Clock className="w-4 h-4 text-emerald-400" /> Response Commitment
+                    </p>
+                    <p>Average local dispatch time in {neighborhood.name} is <strong>{neighborhood.averageResponseTime}</strong>.</p>
+                  </div>
+
+                  <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 text-xs space-y-1.5 text-slate-300">
+                    <p className="font-bold text-white flex items-center gap-1.5">
+                      <ShieldCheck className="w-4 h-4 text-emerald-400" /> Local Coverage
+                    </p>
+                    <p>Serving all resident homes and commercial facilities across {neighborhood.county}.</p>
+                  </div>
+                </div>
+
+                <div className="pt-2">
+                  <a
+                    href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                    className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-2xl flex items-center justify-center gap-2 text-sm transition-all shadow-lg"
+                  >
+                    <Phone className="w-4 h-4 text-white" />
+                    <span>Dispatch {neighborhood.name} Technician</span>
+                  </a>
                 </div>
               </div>
             </div>

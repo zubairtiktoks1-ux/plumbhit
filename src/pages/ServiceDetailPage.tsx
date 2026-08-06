@@ -88,21 +88,46 @@ export const ServiceDetailPage: React.FC = () => {
               </div>
             </div>
 
-            {/* Real Work Image Showcase Card */}
+            {/* Service Dispatch Metrics Card (No Image) */}
             <div className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden border-2 border-slate-700 shadow-2xl aspect-[4/3] bg-slate-800 group">
-                <img
-                  src={service.imageUrl}
-                  alt={service.imageAlt || `Master plumber performing ${service.title} in Atlanta GA`}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  referrerPolicy="no-referrer"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
-                <div className="absolute bottom-3 left-3 right-3 bg-slate-900/90 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-slate-700/80 text-xs text-white flex items-center justify-between shadow-lg">
-                  <span className="font-extrabold flex items-center gap-1.5 text-emerald-400">
-                    <ShieldCheck className="w-4 h-4 text-emerald-400" /> Real On-Site Work
+              <div className="bg-slate-950 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-6 shadow-2xl">
+                <div className="flex items-center justify-between border-b border-slate-800 pb-4">
+                  <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Service Guarantee</span>
+                  <span className="bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1">
+                    <ShieldCheck className="w-3.5 h-3.5" /> GA License #MP209418
                   </span>
-                  <span className="text-slate-300 text-[11px] font-medium">Atlanta, GA</span>
+                </div>
+
+                <div className="space-y-4">
+                  <div className="flex items-start gap-3">
+                    <div className="p-2.5 rounded-xl bg-slate-900 text-emerald-400 border border-slate-800 shrink-0">
+                      <Clock className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <h4 className="text-sm font-bold text-white">Average Arrival Time</h4>
+                      <p className="text-xs text-slate-400 mt-0.5">{service.avgResponseTime} for emergency dispatch</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <div className="p-2.5 rounded-xl bg-slate-900 text-emerald-400 border border-slate-800 shrink-0">
+                      <ShieldCheck className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <h4 className="text-sm font-bold text-white">Upfront Flat-Rate Pricing</h4>
+                      <p className="text-xs text-slate-400 mt-0.5">Written estimate before any work starts</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="pt-2">
+                  <a
+                    href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                    className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-2xl flex items-center justify-center gap-2 text-sm transition-all shadow-lg"
+                  >
+                    <Phone className="w-4 h-4 text-white" />
+                    <span>Speak to Master Plumber Now</span>
+                  </a>
                 </div>
               </div>
             </div>
