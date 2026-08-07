@@ -77,22 +77,81 @@ export const generateServiceSchema = (service: ServiceItem) => {
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
+    '@id': `https://atlantaplumbings.com/service/${service.slug}#service`,
     'name': service.title,
+    'serviceType': service.category || 'Plumbing Service',
     'description': service.metaDescription,
     'provider': {
-      '@type': 'PlumbingContractor',
+      '@type': ['LocalBusiness', 'PlumbingContractor'],
       'name': BUSINESS_INFO.name,
       'telephone': BUSINESS_INFO.phone,
-      'url': 'https://atlantaplumbings.com'
+      'url': 'https://atlantaplumbings.com',
+      'address': {
+        '@type': 'PostalAddress',
+        'streetAddress': BUSINESS_INFO.address.streetAddress,
+        'addressLocality': BUSINESS_INFO.address.locality,
+        'addressRegion': BUSINESS_INFO.address.region,
+        'postalCode': BUSINESS_INFO.address.postalCode,
+        'addressCountry': BUSINESS_INFO.address.country
+      }
     },
-    'areaServed': {
-      '@type': 'City',
-      'name': 'Atlanta'
+    'areaServed': [
+      { '@type': 'City', 'name': 'Atlanta', 'sameAs': 'https://en.wikipedia.org/wiki/Atlanta' },
+      { '@type': 'AdministrativeArea', 'name': 'Fulton County' },
+      { '@type': 'AdministrativeArea', 'name': 'DeKalb County' },
+      { '@type': 'AdministrativeArea', 'name': 'Cobb County' }
+    ],
+    'hasOfferCatalog': {
+      '@type': 'OfferCatalog',
+      'name': `${service.title} Solutions`,
+      'itemListElement': (service.commonProblems || []).map((prob) => ({
+        '@type': 'Offer',
+        'itemOffered': {
+          '@type': 'Service',
+          'name': prob
+        }
+      }))
     },
     'offers': {
       '@type': 'Offer',
       'availability': 'https://schema.org/InStock',
-      'priceCurrency': 'USD'
+      'priceCurrency': 'USD',
+      'description': 'Upfront flat-rate estimate guaranteed prior to work commencement'
+    }
+  };
+};
+
+export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
+  return {
+    '@context': 'https://schema.org',
+    '@type': ['LocalBusiness', 'PlumbingContractor'],
+    '@id': `https://atlantaplumbings.com/locations/${neighborhood.slug}#local-service`,
+    'name': `${BUSINESS_INFO.name} - ${neighborhood.name}`,
+    'description': neighborhood.metaDescription || `Local emergency plumber servicing ${neighborhood.name}, GA in ${neighborhood.county}. Fast ${neighborhood.averageResponseTime} response.`,
+    'url': `https://atlantaplumbings.com/locations/${neighborhood.slug}`,
+    'telephone': BUSINESS_INFO.phone,
+    'email': BUSINESS_INFO.email,
+    'priceRange': '$$',
+    'address': {
+      '@type': 'PostalAddress',
+      'streetAddress': BUSINESS_INFO.address.streetAddress,
+      'addressLocality': neighborhood.name,
+      'addressRegion': 'GA',
+      'postalCode': neighborhood.zipCodes[0] || '30309',
+      'addressCountry': 'US'
+    },
+    'geo': {
+      '@type': 'GeoCoordinates',
+      'latitude': BUSINESS_INFO.geo.latitude,
+      'longitude': BUSINESS_INFO.geo.longitude
+    },
+    'areaServed': {
+      '@type': 'AdministrativeArea',
+      'name': `${neighborhood.name}, Atlanta, GA`,
+      'containsPlace': (neighborhood.zipCodes || []).map((zip) => ({
+        '@type': 'PostalCode',
+        'postalCode': zip
+      }))
     }
   };
 };

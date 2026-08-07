@@ -5,7 +5,7 @@ import { BUSINESS_INFO } from '../data/businessInfo';
 import { SERVICES_DATA } from '../data/servicesData';
 import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateFAQSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
+import { generateLocalBusinessSchema, generateLocationSchema, generateFAQSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { NotFoundPage } from './NotFoundPage';
 
@@ -23,6 +23,7 @@ export const LocationDetailPage: React.FC = () => {
         canonicalUrl: `https://atlantaplumbings.com/locations/${neighborhood.slug}`,
         schemas: [
           generateLocalBusinessSchema(),
+          generateLocationSchema(neighborhood),
           generateFAQSchema(neighborhood.faqs),
           generateBreadcrumbSchema([
             { name: 'Home', url: 'https://atlantaplumbings.com' },
