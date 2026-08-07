@@ -26,6 +26,25 @@ async function startServer() {
     next();
   });
 
+  // Serve sitemap.xml and robots.txt explicitly with correct XML/Text MIME types
+  app.get('/sitemap.xml', (_req, res) => {
+    const sitemapPath = path.join(process.cwd(), 'public', 'sitemap.xml');
+    if (fs.existsSync(sitemapPath)) {
+      res.header('Content-Type', 'application/xml; charset=utf-8');
+      return res.sendFile(sitemapPath);
+    }
+    return res.status(404).send('Sitemap not found');
+  });
+
+  app.get('/robots.txt', (_req, res) => {
+    const robotsPath = path.join(process.cwd(), 'public', 'robots.txt');
+    if (fs.existsSync(robotsPath)) {
+      res.header('Content-Type', 'text/plain; charset=utf-8');
+      return res.sendFile(robotsPath);
+    }
+    return res.status(404).send('Robots.txt not found');
+  });
+
   // Serve static files from public directory
   const publicPath = path.join(process.cwd(), 'public');
   app.use(express.static(publicPath));
