@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Core Static Pages -->
   <url>
     <loc>https://atlantaplumbings.com</loc>
     <lastmod>2026-08-07</lastmod>
@@ -21,12 +20,6 @@
   </url>
   <url>
     <loc>https://atlantaplumbings.com/quote</loc>
-    <lastmod>2026-08-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://atlantaplumbings.com/free-quote</loc>
     <lastmod>2026-08-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -55,8 +48,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
-
-  <!-- Plumbing Services Pages (' + sMatches.length + ' Services) -->
   <url>
     <loc>https://atlantaplumbings.com/service/emergency-plumbing</loc>
     <lastmod>2026-08-07</lastmod>
@@ -165,8 +156,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-
-  <!-- Metro Atlanta Location Pages (' + nMatches.length + ' Neighborhoods) -->
   <url>
     <loc>https://atlantaplumbings.com/locations/downtown-atlanta</loc>
     <lastmod>2026-08-07</lastmod>
