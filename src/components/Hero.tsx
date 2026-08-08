@@ -73,7 +73,7 @@ export const Hero: React.FC = () => {
             </div>
 
             <p className="text-[11px] text-slate-400 font-normal leading-normal">
-              * Free consumer referral service connecting property owners with local plumbing contractors. By calling, you consent to call transfer & agree to our <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> & <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
+              * We are a network of licensed plumbers nationwide connecting property owners with local plumbing contractors. By calling, you consent to call transfer & agree to our <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> & <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
             </p>
           </div>
 

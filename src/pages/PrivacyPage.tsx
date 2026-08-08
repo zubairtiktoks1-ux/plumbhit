@@ -7,8 +7,8 @@ import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
 export const PrivacyPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Privacy Policy & Lead Referral Disclosure | Atlanta Plumbing',
-      description: 'Privacy Policy and Lead Generation Referral Disclosure for Atlanta Plumbing (atlantaplumbings.com). Learn how we collect, protect, and connect your requests with local plumbing contractors.',
+      title: 'Privacy Policy & Network Disclosure | Atlanta Plumbing',
+      description: 'Privacy Policy and Licensed Plumber Network Disclosure for Atlanta Plumbing (atlantaplumbings.com). We are a network of licensed plumbers nationwide connecting property owners with top local plumbing contractors.',
       canonicalUrl: 'https://atlantaplumbings.com/privacy',
       schemas: [generateLocalBusinessSchema()]
     });
@@ -25,25 +25,25 @@ export const PrivacyPage: React.FC = () => {
             <span>Legal & Privacy Disclosures</span>
           </div>
           <h1 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-            Privacy Policy & Referral Service Disclosure
+            Privacy Policy & Network Disclosure
           </h1>
           <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto">
             Last Updated: August 2, 2026
           </p>
         </div>
 
-        {/* Highlighted Lead Generation Disclaimer Box */}
+        {/* Highlighted Disclaimer Box */}
         <div className="bg-amber-50 border border-amber-200/90 rounded-2xl p-6 sm:p-8 space-y-4 text-amber-950 shadow-sm">
           <div className="flex items-center gap-3">
             <div className="p-2 bg-amber-100 text-amber-800 rounded-xl">
               <AlertTriangle className="w-6 h-6" />
             </div>
             <h2 className="text-lg sm:text-xl font-bold">
-              Important Service & Referral Notice
+              Important Service & Network Notice
             </h2>
           </div>
           <p className="text-xs sm:text-sm leading-relaxed text-amber-900">
-            <strong>atlantaplumbings.com</strong> is a free consumer referral and lead generation service designed to connect property owners with independent local plumbing contractors throughout Metro Atlanta. 
+            <strong>atlantaplumbings.com</strong> is a network of licensed plumbers nationwide designed to connect property owners with independent local plumbing contractors throughout Metro Atlanta and nationwide. 
           </p>
           <p className="text-xs sm:text-sm leading-relaxed text-amber-900">
             This website does not directly perform plumbing services, nor do we employ plumbing service technicians directly. All plumbing contractors, technicians, and partners are independent business operators. Property owners are responsible for verifying state plumbing licensing, insurance coverage, and credentials directly with the dispatched service provider before authorizing any work.
@@ -76,7 +76,7 @@ export const PrivacyPage: React.FC = () => {
             <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600">
               <li><strong>Contact Information:</strong> Name, phone number, email address, and physical service address (including street, city, and zip code).</li>
               <li><strong>Service Details:</strong> Description of the plumbing emergency or requested service (e.g., water heater repair, sewer line backup, leak detection).</li>
-              <li><strong>Call Records:</strong> Inbound call recordings, phone logs, date/time timestamps, and duration for quality assurance and referral routing.</li>
+              <li><strong>Call Records:</strong> Inbound call recordings, phone logs, date/time timestamps, and duration for quality assurance and service dispatch routing.</li>
               <li><strong>Technical Data:</strong> IP address, browser type, operating system, referring URL, and analytics interactions via standard web cookies.</li>
             </ul>
           </section>
@@ -85,10 +85,10 @@ export const PrivacyPage: React.FC = () => {
           <section className="space-y-3 pt-6 border-t border-slate-100">
             <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <PhoneCall className="w-5 h-5 text-emerald-600" />
-              3. Referral Routing & Lead Sharing
+              3. Network Dispatch & Partner Sharing
             </h3>
             <p>
-              Because we operate as a referral platform, the information you provide is shared with independent third-party plumbing companies and local service partners who operate in your specific geographic zone within Metro Atlanta.
+              Because we operate as a network of licensed plumbers nationwide, the information you provide is shared with independent third-party plumbing companies and local licensed service partners who operate in your specific geographic area.
             </p>
             <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-2 text-xs sm:text-sm text-slate-600">
               <p className="font-semibold text-slate-900">Primary Uses of Your Information:</p>
@@ -151,7 +151,7 @@ export const PrivacyPage: React.FC = () => {
               8. Contact & Compliance Inquiries
             </h3>
             <p className="text-xs sm:text-sm text-slate-600">
-              If you have questions regarding this Privacy Policy or wish to opt out of lead referral processing, please contact our Privacy Representative:
+              If you have questions regarding this Privacy Policy or wish to opt out of data processing, please contact our Privacy Representative:
             </p>
             <div className="space-y-2 text-xs sm:text-sm font-medium text-slate-800">
               <div className="flex items-center gap-2">

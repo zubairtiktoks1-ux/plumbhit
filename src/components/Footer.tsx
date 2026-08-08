@@ -124,10 +124,10 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Referral Service Disclaimer */}
+        {/* Network Disclaimer */}
         <div className="pt-8 border-t border-slate-200 text-[11px] text-slate-500 leading-relaxed text-center md:text-left">
           <p>
-            <strong>Service Disclaimer:</strong> atlantaplumbings.com is a free plumbing lead generation and consumer referral service that connects homeowners and businesses with local independent plumbing contractors. We do not directly perform plumbing services or employ technicians. All contractors are independent, and users should verify state licensing and insurance directly with their service provider.
+            <strong>Service Disclaimer:</strong> atlantaplumbings.com is a network of licensed plumbers nationwide that connects homeowners and businesses with local independent plumbing contractors. All contractors are independent licensed professionals, and users should verify state licensing and insurance directly with their service provider.
           </p>
         </div>
 

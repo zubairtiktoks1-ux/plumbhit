@@ -7,8 +7,8 @@ import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
 export const TermsPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Terms of Service & Lead Referral Agreement | Atlanta Plumbing',
-      description: 'Terms of Service and Lead Generation Referral Agreement for Atlanta Plumbing (atlantaplumbings.com). Read our terms on service referral, contractor independence, and TCPA consent.',
+      title: 'Terms of Service & Network Agreement | Atlanta Plumbing',
+      description: 'Terms of Service for Atlanta Plumbing (atlantaplumbings.com). We are a network of licensed plumbers nationwide connecting users with independent licensed local plumbing contractors.',
       canonicalUrl: 'https://atlantaplumbings.com/terms',
       schemas: [generateLocalBusinessSchema()]
     });
@@ -32,21 +32,21 @@ export const TermsPage: React.FC = () => {
           </p>
         </div>
 
-        {/* Lead Generation Disclosure Banner */}
+        {/* Network Disclosure Banner */}
         <div className="bg-amber-50 border border-amber-200/90 rounded-2xl p-6 sm:p-8 space-y-4 text-amber-950 shadow-sm">
           <div className="flex items-center gap-3">
             <div className="p-2 bg-amber-100 text-amber-800 rounded-xl">
               <AlertTriangle className="w-6 h-6" />
             </div>
             <h2 className="text-lg sm:text-xl font-bold">
-              Lead Generation & Referral Service Disclosure
+              Network of Licensed Plumbers Disclosure
             </h2>
           </div>
           <p className="text-xs sm:text-sm leading-relaxed text-amber-900">
-            <strong>atlantaplumbings.com</strong> is a free consumer referral and lead generation marketplace that connects users with independent, licensed local plumbing contractors across Metro Atlanta.
+            <strong>atlantaplumbings.com</strong> is a network of licensed plumbers nationwide that connects users with independent, licensed local plumbing contractors across Metro Atlanta and nationwide.
           </p>
           <p className="text-xs sm:text-sm leading-relaxed text-amber-900">
-            This website does not directly perform plumbing services or employ plumbing technicians. All plumbing, drain cleaning, water heater repair, sewer work, and emergency services requested through this site are performed by independent third-party contractors. Property owners are responsible for confirming licensing, insurance, and estimates with the dispatched contractor before work begins.
+            This website connects customers with independent local plumbing contractors. All plumbing, drain cleaning, water heater repair, sewer work, and emergency services requested through this site are performed by independent third-party contractors. Property owners are responsible for confirming licensing, insurance, and estimates with the dispatched contractor before work begins.
           </p>
         </div>
 
@@ -64,14 +64,14 @@ export const TermsPage: React.FC = () => {
             </p>
           </section>
 
-          {/* Section 2: Referral Service Model */}
+          {/* Section 2: Network Model */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
             <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <ShieldCheck className="w-5 h-5 text-blue-800" />
-              2. Nature of Service & Independent Contractor Disclaimer
+              2. Nature of Service & Independent Contractor Network
             </h3>
             <p>
-              Atlanta Plumbing operates strictly as a lead generation, marketing, and caller referral network.
+              Atlanta Plumbing operates as a network of licensed plumbers nationwide.
             </p>
             <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm text-slate-600">
               <li><strong>No Direct Services Provided:</strong> The Website does not provide physical plumbing labor, emergency repairs, installation, or inspections directly.</li>
@@ -94,7 +94,7 @@ export const TermsPage: React.FC = () => {
               <p className="font-semibold text-slate-900">You expressly authorize and consent to:</p>
               <ul className="list-disc pl-5 space-y-1.5 text-slate-600">
                 <li>Immediate telephone transfer to an available local plumbing contractor in your service area.</li>
-                <li>Call monitoring, recording, and phone logging for quality control, dispute resolution, and referral verification.</li>
+                <li>Call monitoring, recording, and phone logging for quality control, dispute resolution, and service dispatch verification.</li>
                 <li>Receiving calls, SMS text messages, or automated follow-up notifications regarding your service request at the number provided.</li>
               </ul>
               <p className="text-xs text-slate-500 pt-2 border-t border-slate-200">
@@ -155,7 +155,7 @@ export const TermsPage: React.FC = () => {
               8. Contact & Compliance Inquiries
             </h3>
             <p className="text-xs sm:text-sm text-slate-600">
-              If you have questions regarding these Terms or our referral service operations, please contact us:
+              If you have questions regarding these Terms or our network operations, please contact us:
             </p>
             <div className="space-y-2 text-xs sm:text-sm font-medium text-slate-800">
               <div className="flex items-center gap-2">
