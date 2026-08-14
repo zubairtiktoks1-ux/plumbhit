@@ -1,5 +1,5 @@
-import React from 'react';
-import { Route, Switch } from 'wouter';
+import React, { useEffect } from 'react';
+import { Route, Switch, useLocation } from 'wouter';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { MobileStickyCallBar } from './components/MobileStickyCallBar';
@@ -18,6 +18,17 @@ import { QuotePage } from './pages/QuotePage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 export function App() {
+  const [location] = useLocation();
+
+  useEffect(() => {
+    // Send GA4 page view on route transition
+    if (typeof window !== 'undefined' && typeof (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag === 'function') {
+      (window as unknown as { gtag: (...args: unknown[]) => void }).gtag('config', 'G-MFD21G5SDN', {
+        page_path: location,
+      });
+    }
+  }, [location]);
+
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 font-sans antialiased selection:bg-emerald-500 selection:text-white">
       {/* Header with Navigation and Announcement Bar */}
