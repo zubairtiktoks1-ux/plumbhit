@@ -7,7 +7,6 @@ import {
   User, 
   Search, 
   ArrowRight, 
-  Sparkles, 
   Phone, 
   CheckCircle2, 
   ShieldCheck, 
@@ -90,11 +89,6 @@ export const BlogIndexPage: React.FC = () => {
       <section className="bg-gradient-to-b from-blue-950 via-blue-900 to-slate-900 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="max-w-3xl space-y-4">
-            <div className="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>Weekly Drip Feed • 1 New Topic Every Week</span>
-            </div>
-
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-white leading-tight">
               Atlanta Plumbing Authority & Weekly Homeowner Guides
             </h1>
