@@ -41,8 +41,8 @@ export const SEOContentBlock: React.FC = () => {
               Our technicians utilize high-definition fiber-optic sewer camera inspections and trenchless pipe lining to repair damaged lines without tearing up your landscaping or driveway.
             </p>
             <div className="pt-2 border-t border-slate-200">
-              <Link href="/service/trenchless-sewer-replacement" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
-                Learn About Trenchless Sewer Repair →
+              <Link href="/service/sewer-line-replacement" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
+                Learn About Sewer Line Replacement →
               </Link>
             </div>
           </div>

@@ -5,16 +5,50 @@ export interface MetaTagProps {
   ogType?: string;
   ogImage?: string;
   schemas?: object[];
+  noIndex?: boolean;
 }
+
+const BASE_CANONICAL_DOMAIN = 'https://atlantaplumbings.com';
+
+export const normalizeCanonicalUrl = (url?: string): string => {
+  if (!url) {
+    if (typeof window !== 'undefined') {
+      const pathname = window.location.pathname.toLowerCase();
+      const cleanPath = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+      return cleanPath === '/' ? BASE_CANONICAL_DOMAIN : `${BASE_CANONICAL_DOMAIN}${cleanPath}`;
+    }
+    return BASE_CANONICAL_DOMAIN;
+  }
+
+  let clean = url.trim();
+
+  // If passed as relative path
+  if (clean.startsWith('/')) {
+    const cleanPath = clean.length > 1 && clean.endsWith('/') ? clean.slice(0, -1) : clean;
+    return cleanPath === '/' ? BASE_CANONICAL_DOMAIN : `${BASE_CANONICAL_DOMAIN}${cleanPath}`;
+  }
+
+  try {
+    const parsed = new URL(clean);
+    const pathname = parsed.pathname.toLowerCase();
+    const cleanPath = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+    return cleanPath === '/' ? BASE_CANONICAL_DOMAIN : `${BASE_CANONICAL_DOMAIN}${cleanPath}`;
+  } catch {
+    return clean;
+  }
+};
 
 export const updateSEOMetadata = ({
   title,
   description,
-  canonicalUrl = window.location.href,
+  canonicalUrl,
   ogType = 'website',
   ogImage = 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-  schemas = []
+  schemas = [],
+  noIndex = false
 }: MetaTagProps) => {
+  const normalizedCanonical = normalizeCanonicalUrl(canonicalUrl);
+
   // Update document title
   document.title = title;
 
@@ -27,14 +61,18 @@ export const updateSEOMetadata = ({
   }
   metaDescription.setAttribute('content', description);
 
-  // Ensure robots & googlebot allow indexing explicitly
+  // Robots & Googlebot tags
+  const robotsContent = noIndex
+    ? 'noindex, nofollow'
+    : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+
   let robotsTag = document.querySelector('meta[name="robots"]');
   if (!robotsTag) {
     robotsTag = document.createElement('meta');
     robotsTag.setAttribute('name', 'robots');
     document.head.appendChild(robotsTag);
   }
-  robotsTag.setAttribute('content', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
+  robotsTag.setAttribute('content', robotsContent);
 
   let googlebotTag = document.querySelector('meta[name="googlebot"]');
   if (!googlebotTag) {
@@ -42,23 +80,30 @@ export const updateSEOMetadata = ({
     googlebotTag.setAttribute('name', 'googlebot');
     document.head.appendChild(googlebotTag);
   }
-  googlebotTag.setAttribute('content', 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1');
+  googlebotTag.setAttribute('content', robotsContent);
 
-  // Update canonical link
+  // Update canonical link (ensure single canonical element in head)
+  const canonicalLinks = document.querySelectorAll('link[rel="canonical"]');
+  if (canonicalLinks.length > 1) {
+    canonicalLinks.forEach((link, idx) => {
+      if (idx > 0) link.remove();
+    });
+  }
+
   let canonicalLink = document.querySelector('link[rel="canonical"]');
   if (!canonicalLink) {
     canonicalLink = document.createElement('link');
     canonicalLink.setAttribute('rel', 'canonical');
     document.head.appendChild(canonicalLink);
   }
-  canonicalLink.setAttribute('href', canonicalUrl);
+  canonicalLink.setAttribute('href', normalizedCanonical);
 
   // Open Graph Tags
   const ogTags: Record<string, string> = {
     'og:title': title,
     'og:description': description,
     'og:type': ogType,
-    'og:url': canonicalUrl,
+    'og:url': normalizedCanonical,
     'og:image': ogImage,
     'og:site_name': 'Atlanta Plumbing'
   };

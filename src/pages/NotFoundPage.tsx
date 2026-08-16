@@ -11,7 +11,8 @@ export const NotFoundPage: React.FC = () => {
     updateSEOMetadata({
       title: '404 - Page Not Found | Atlanta Plumbing',
       description: 'The requested page could not be found on Atlanta Plumbing. Return to homepage or contact our 24/7 emergency dispatch line.',
-      canonicalUrl: 'https://atlantaplumbings.com/404'
+      canonicalUrl: 'https://atlantaplumbings.com/404',
+      noIndex: true
     });
   }, []);
 

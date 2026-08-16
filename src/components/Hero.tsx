@@ -127,13 +127,20 @@ export const Hero: React.FC = () => {
                     Active Atlanta Dispatch Zones:
                   </p>
                   <div className="flex flex-wrap justify-center gap-1.5">
-                    {['Buckhead', 'Midtown', 'Decatur', 'Sandy Springs', 'Alpharetta', 'Downtown'].map((nh) => (
+                    {[
+                      { name: 'Buckhead', slug: 'buckhead' },
+                      { name: 'Midtown', slug: 'midtown-atlanta' },
+                      { name: 'Decatur', slug: 'decatur' },
+                      { name: 'Sandy Springs', slug: 'sandy-springs' },
+                      { name: 'Alpharetta', slug: 'alpharetta' },
+                      { name: 'Downtown', slug: 'downtown-atlanta' }
+                    ].map((loc) => (
                       <Link
-                        key={nh}
-                        href={`/locations/${nh.toLowerCase().replace(/\s+/g, '-')}`}
+                        key={loc.slug}
+                        href={`/locations/${loc.slug}`}
                         className="text-[11px] bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white px-2.5 py-1 rounded-md transition-colors"
                       >
-                        {nh}
+                        {loc.name}
                       </Link>
                     ))}
                   </div>

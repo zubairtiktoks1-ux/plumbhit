@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { Route, Switch, useLocation } from 'wouter';
+import { Route, Switch, useLocation, Redirect } from 'wouter';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { MobileStickyCallBar } from './components/MobileStickyCallBar';
@@ -46,7 +46,7 @@ export function App() {
           </Route>
 
           <Route path="/free-quote">
-            <QuotePage />
+            <Redirect to="/quote" replace />
           </Route>
 
           <Route path="/services">
