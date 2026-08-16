@@ -135,6 +135,7 @@ export const Footer: React.FC = () => {
         <div className="pt-4 flex flex-col md:flex-row items-center justify-between text-xs text-slate-500 gap-4">
           <p>© {new Date().getFullYear()} Atlanta Plumbing. All rights reserved.</p>
           <div className="flex flex-wrap items-center justify-center gap-6">
+            <Link href="/blog" className="hover:text-blue-900 transition-colors font-semibold text-blue-900">Blog & Weekly Guides</Link>
             <Link href="/privacy" className="hover:text-blue-900 transition-colors font-medium">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-blue-900 transition-colors font-medium">Terms of Service</Link>
             <Link href="/contact" className="hover:text-blue-900 transition-colors">Contact</Link>

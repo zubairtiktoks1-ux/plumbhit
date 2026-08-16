@@ -189,14 +189,27 @@ export const generateArticleSchema = (post: BlogPost) => {
   return {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
+    '@id': `https://atlantaplumbings.com/blog/${post.slug}#article`,
+    'mainEntityOfPage': {
+      '@type': 'WebPage',
+      '@id': `https://atlantaplumbings.com/blog/${post.slug}`
+    },
     'headline': post.title,
     'description': post.metaDescription,
     'image': post.imageUrl,
     'datePublished': post.publishDate,
+    'dateModified': post.publishDate,
+    'articleSection': post.category,
+    'inLanguage': 'en-US',
     'author': {
       '@type': 'Person',
       'name': post.author.name,
-      'jobTitle': post.author.role
+      'jobTitle': post.author.role,
+      'image': post.author.avatarUrl,
+      'worksFor': {
+        '@type': 'Organization',
+        'name': BUSINESS_INFO.name
+      }
     },
     'publisher': {
       '@type': 'Organization',
@@ -208,3 +221,32 @@ export const generateArticleSchema = (post: BlogPost) => {
     }
   };
 };
+
+export const generateBlogCollectionSchema = (posts: BlogPost[]) => {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': 'https://atlantaplumbings.com/blog#collection',
+    'name': 'Atlanta Plumbing Authority Blog & Weekly Guides',
+    'description': 'Expert plumbing guides, 2026 local cost breakdowns, maintenance tips, and emergency troubleshooting for Atlanta GA homeowners.',
+    'url': 'https://atlantaplumbings.com/blog',
+    'publisher': {
+      '@type': 'Organization',
+      'name': BUSINESS_INFO.name,
+      'logo': {
+        '@type': 'ImageObject',
+        'url': 'https://atlantaplumbings.com/logo.png'
+      }
+    },
+    'mainEntity': {
+      '@type': 'ItemList',
+      'itemListElement': posts.map((post, idx) => ({
+        '@type': 'ListItem',
+        'position': idx + 1,
+        'url': `https://atlantaplumbings.com/blog/${post.slug}`,
+        'name': post.title
+      }))
+    }
+  };
+};
+

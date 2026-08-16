@@ -4,6 +4,7 @@ import fs from 'fs';
 import { createServer as createViteServer } from 'vite';
 import { SERVICES_DATA } from './src/data/servicesData';
 import { NEIGHBORHOODS_DATA } from './src/data/neighborhoodsData';
+import { getPublishedBlogPosts, getBlogPostBySlug, getCurrentDateString } from './src/data/blogData';
 
 interface PageSEO {
   title: string;
@@ -57,6 +58,14 @@ function getRouteMetadata(pathname: string): PageSEO {
     };
   }
 
+  if (cleanPath === '/blog') {
+    return {
+      title: 'Atlanta Plumbing Blog & Weekly Guides | 2026 Costs & Tips',
+      description: 'Expert Atlanta plumbing guides, 2026 local cost breakdowns, drain care, water heater troubleshooting, and preventative maintenance tips updated weekly.',
+      canonicalUrl: `${BASE_URL}/blog`
+    };
+  }
+
   if (cleanPath === '/contact') {
     return {
       title: 'Contact Atlanta Plumbing | 24/7 Emergency Dispatch',
@@ -107,6 +116,20 @@ function getRouteMetadata(pathname: string): PageSEO {
     }
   }
 
+  // Dynamic Blog Detail Pages (Strictly checking published drip status)
+  if (cleanPath.startsWith('/blog/')) {
+    const slug = cleanPath.replace('/blog/', '');
+    const currentDate = getCurrentDateString();
+    const post = getBlogPostBySlug(slug, currentDate);
+    if (post) {
+      return {
+        title: post.metaTitle || `${post.title} | Atlanta Plumbing`,
+        description: post.metaDescription,
+        canonicalUrl: `${BASE_URL}/blog/${post.slug}`
+      };
+    }
+  }
+
   // Fallback 404
   return {
     title: '404 - Page Not Found | Atlanta Plumbing',
@@ -114,6 +137,60 @@ function getRouteMetadata(pathname: string): PageSEO {
     canonicalUrl: `${BASE_URL}/404`,
     noIndex: true
   };
+}
+
+function generateDynamicSitemap(): string {
+  const currentDate = getCurrentDateString();
+  const publishedPosts = getPublishedBlogPosts(currentDate);
+
+  const staticUrls = [
+    { loc: `${BASE_URL}`, priority: '1.0', changefreq: 'daily', lastmod: '2026-08-16' },
+    { loc: `${BASE_URL}/services`, priority: '0.9', changefreq: 'weekly', lastmod: '2026-08-16' },
+    { loc: `${BASE_URL}/service-area`, priority: '0.9', changefreq: 'weekly', lastmod: '2026-08-16' },
+    { loc: `${BASE_URL}/blog`, priority: '0.9', changefreq: 'weekly', lastmod: '2026-08-16' },
+    { loc: `${BASE_URL}/quote`, priority: '0.85', changefreq: 'weekly', lastmod: '2026-08-16' },
+    { loc: `${BASE_URL}/about`, priority: '0.8', changefreq: 'monthly', lastmod: '2026-08-16' },
+    { loc: `${BASE_URL}/contact`, priority: '0.8', changefreq: 'monthly', lastmod: '2026-08-16' },
+    { loc: `${BASE_URL}/privacy`, priority: '0.5', changefreq: 'monthly', lastmod: '2026-08-16' },
+    { loc: `${BASE_URL}/terms`, priority: '0.5', changefreq: 'monthly', lastmod: '2026-08-16' },
+  ];
+
+  const serviceUrls = SERVICES_DATA.map((srv) => ({
+    loc: `${BASE_URL}/service/${srv.slug}`,
+    priority: '0.85',
+    changefreq: 'weekly',
+    lastmod: '2026-08-16'
+  }));
+
+  const locationUrls = NEIGHBORHOODS_DATA.map((nh) => ({
+    loc: `${BASE_URL}/locations/${nh.slug}`,
+    priority: '0.8',
+    changefreq: 'weekly',
+    lastmod: '2026-08-16'
+  }));
+
+  const blogUrls = publishedPosts.map((post) => ({
+    loc: `${BASE_URL}/blog/${post.slug}`,
+    priority: '0.8',
+    changefreq: 'weekly',
+    lastmod: post.publishDate
+  }));
+
+  const allUrls = [...staticUrls, ...serviceUrls, ...locationUrls, ...blogUrls];
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${allUrls
+  .map(
+    (u) => `  <url>
+    <loc>${u.loc}</loc>
+    <lastmod>${u.lastmod}</lastmod>
+    <changefreq>${u.changefreq}</changefreq>
+    <priority>${u.priority}</priority>
+  </url>`
+  )
+  .join('\n')}
+</urlset>`;
 }
 
 function escapeHtml(str: string): string {
@@ -251,14 +328,20 @@ async function startServer() {
     next();
   });
 
-  // Serve sitemap.xml and robots.txt explicitly with correct XML/Text MIME types
+  // Serve sitemap.xml dynamically with exact valid published URLs
   app.get('/sitemap.xml', (_req, res) => {
-    const sitemapPath = path.join(process.cwd(), 'public', 'sitemap.xml');
-    if (fs.existsSync(sitemapPath)) {
+    try {
+      const xml = generateDynamicSitemap();
       res.header('Content-Type', 'application/xml; charset=utf-8');
-      return res.sendFile(sitemapPath);
+      return res.status(200).send(xml);
+    } catch {
+      const sitemapPath = path.join(process.cwd(), 'public', 'sitemap.xml');
+      if (fs.existsSync(sitemapPath)) {
+        res.header('Content-Type', 'application/xml; charset=utf-8');
+        return res.sendFile(sitemapPath);
+      }
+      return res.status(500).send('Error generating sitemap');
     }
-    return res.status(404).send('Sitemap not found');
   });
 
   app.get('/robots.txt', (_req, res) => {

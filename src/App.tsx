@@ -11,6 +11,8 @@ import { ServiceDetailPage } from './pages/ServiceDetailPage';
 import { LocationsIndexPage } from './pages/LocationsIndexPage';
 import { LocationDetailPage } from './pages/LocationDetailPage';
 import { AboutPage } from './pages/AboutPage';
+import { BlogIndexPage } from './pages/BlogIndexPage';
+import { BlogDetailPage } from './pages/BlogDetailPage';
 import { ContactPage } from './pages/ContactPage';
 import { PrivacyPage } from './pages/PrivacyPage';
 import { TermsPage } from './pages/TermsPage';
@@ -67,6 +69,22 @@ export function App() {
 
           <Route path="/about">
             <AboutPage />
+          </Route>
+
+          <Route path="/blog">
+            <BlogIndexPage />
+          </Route>
+
+          <Route path="/blog/:slug">
+            <BlogDetailPage />
+          </Route>
+
+          <Route path="/posts">
+            <Redirect to="/blog" replace />
+          </Route>
+
+          <Route path="/articles">
+            <Redirect to="/blog" replace />
           </Route>
 
           <Route path="/contact">

@@ -144,6 +144,15 @@ export const Header: React.FC = () => {
           </Link>
 
           <Link
+            href="/blog"
+            className={`transition-colors py-1 ${
+              location.startsWith('/blog') ? 'text-blue-900 border-b-2 border-blue-900 font-bold' : 'hover:text-blue-900'
+            }`}
+          >
+            Blog & Guides
+          </Link>
+
+          <Link
             href="/quote"
             className={`transition-colors py-1 ${
               location === '/quote' ? 'text-blue-900 border-b-2 border-blue-900 font-bold' : 'hover:text-blue-900'
@@ -229,6 +238,13 @@ export const Header: React.FC = () => {
               className="block px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700 hover:text-blue-900"
             >
               About Atlanta Plumbing
+            </Link>
+            <Link
+              href="/blog"
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="block px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700 hover:text-blue-900"
+            >
+              Blog & Weekly Guides
             </Link>
             <Link
               href="/contact"
