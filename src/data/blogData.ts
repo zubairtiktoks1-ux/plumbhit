@@ -102,8 +102,8 @@ Installing heavy Type L copper or premium Uponor PEX-a expansion piping carries 
       }
     ],
     relatedPostSlugs: ['signs-you-need-emergency-plumbing-repair', 'water-heater-repair-vs-replacement'],
-    imageUrl: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing educational guide for residential plumbing care and maintenance'
+    imageUrl: 'https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Plumbing tools, pipe wrench set, and transparent pricing estimate breakdown for Atlanta plumbing repair'
   },
   {
     id: 'signs-you-need-emergency-plumbing-repair',
@@ -157,8 +157,8 @@ Water pooling beneath your water heater tank means internal corrosion has eaten 
       }
     ],
     relatedPostSlugs: ['how-much-does-a-plumber-cost-in-atlanta', 'common-plumbing-problems-in-atlanta-homes'],
-    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Emergency plumbing repair warning signs in Atlanta home'
+    imageUrl: 'https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Emergency plumbing repair on ruptured water line with pipe wrench in Atlanta home'
   },
   {
     id: 'common-plumbing-problems-in-atlanta-homes',
@@ -215,7 +215,7 @@ Georgia red clay soil and mineral deposits build up inside water heater tanks ov
     ],
     relatedPostSlugs: ['how-to-prevent-frozen-pipes-in-georgia', 'best-ways-to-avoid-drain-clogs'],
     imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Common plumbing problems encountered in Atlanta homes'
+    imageAlt: 'Residential copper plumbing pipe lines, joints, and valves in Atlanta home'
   },
   {
     id: 'how-to-prevent-frozen-pipes-in-georgia',
@@ -263,8 +263,8 @@ Close all foundation crawlspace vents in late autumn and keep garage doors fully
       }
     ],
     relatedPostSlugs: ['common-plumbing-problems-in-atlanta-homes', 'signs-you-need-emergency-plumbing-repair'],
-    imageUrl: 'https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Frozen pipe protection tips for Georgia winter weather'
+    imageUrl: 'https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Frozen outdoor water pipe and winter freeze insulation protection for Georgia homes'
   },
   {
     id: 'water-heater-repair-vs-replacement',
@@ -322,8 +322,8 @@ If replacement is necessary, many Metro Atlanta homeowners choose to upgrade fro
       }
     ],
     relatedPostSlugs: ['how-much-does-a-plumber-cost-in-atlanta', 'signs-you-need-emergency-plumbing-repair'],
-    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Water heater repair vs replacement decision guide'
+    imageUrl: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Master plumber servicing residential water heater heating elements and thermostat in Atlanta'
   },
   {
     id: 'best-ways-to-avoid-drain-clogs',
@@ -370,8 +370,8 @@ Slow drains and backed-up kitchen sinks are inconvenient and smelly. Fortunately
       }
     ],
     relatedPostSlugs: ['common-plumbing-problems-in-atlanta-homes', 'how-much-does-a-plumber-cost-in-atlanta'],
-    imageUrl: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Preventing clogged drains in kitchen and bathroom'
+    imageUrl: 'https://images.unsplash.com/photo-1584622781564-1d987f7333c1?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Stainless steel kitchen sink drain with strainer catching food debris and preventing clogs'
   },
   {
     id: 'tankless-vs-tank-water-heaters-atlanta',
@@ -421,8 +421,8 @@ When replacing an aging water heater in Atlanta, homeowners face the classic dil
       }
     ],
     relatedPostSlugs: ['water-heater-repair-vs-replacement', 'how-much-does-a-plumber-cost-in-atlanta'],
-    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Tankless vs traditional storage tank water heater comparison'
+    imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Wall-mounted tankless water heater installation with copper plumbing valves and gas supply'
   },
   {
     id: 'hydro-jetting-vs-snaking-sewer-lines',
@@ -466,7 +466,7 @@ Hydro-jetting uses a heavy-duty pump to blast water through multi-directional 36
     ],
     relatedPostSlugs: ['best-ways-to-avoid-drain-clogs', 'common-plumbing-problems-in-atlanta-homes'],
     imageUrl: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Hydro-jetting high pressure sewer line cleaning demonstration'
+    imageAlt: 'High-pressure 3500 PSI hydro-jetting hose and industrial rooter clearing main sewer line blockage'
   },
   {
     id: 'signs-of-slab-leak-atlanta-homes',
@@ -505,8 +505,8 @@ A slab leak refers to a ruptured water pipe embedded inside or beneath the concr
       }
     ],
     relatedPostSlugs: ['signs-you-need-emergency-plumbing-repair', 'how-much-does-a-plumber-cost-in-atlanta'],
-    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Slab leak detection equipment used under concrete foundations'
+    imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Acoustic electronic leak detector locating hidden water leak under concrete foundation slab'
   },
   {
     id: 'polybutylene-pipe-replacement-guide-atlanta',
@@ -547,8 +547,8 @@ Our master plumbers replace fragile PB pipes with flexible, expansion-fit Uponor
       }
     ],
     relatedPostSlugs: ['common-plumbing-problems-in-atlanta-homes', 'how-much-does-a-plumber-cost-in-atlanta'],
-    imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Polybutylene pipe replacement with modern PEX tubing'
+    imageUrl: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Whole-house Uponor PEX-a piping repiping installation behind open drywall in Atlanta home'
   },
   {
     id: 'how-to-unclog-garbage-disposal-safely',
@@ -587,7 +587,7 @@ A jammed garbage disposal that hums but won't spin can overheat and burn out its
     ],
     relatedPostSlugs: ['best-ways-to-avoid-drain-clogs', 'how-much-does-a-plumber-cost-in-atlanta'],
     imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Garbage disposal maintenance and repair under kitchen sink'
+    imageAlt: 'Kitchen garbage disposal unit under sink with hex unjamming socket and safety reset button'
   },
   {
     id: 'low-water-pressure-causes-and-fixes',
@@ -628,7 +628,7 @@ Nothing ruins a morning routine faster than a shower with no water pressure. Low
     ],
     relatedPostSlugs: ['common-plumbing-problems-in-atlanta-homes', 'how-much-does-a-plumber-cost-in-atlanta'],
     imageUrl: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Checking water pressure gauge on residential plumbing line'
+    imageAlt: 'Testing water pressure PSI levels with pressure test gauge and regulator valve on water line'
   },
   {
     id: 'sewer-camera-inspection-when-needed',
@@ -665,8 +665,8 @@ Before modern video technology, plumbers had to dig up lawns blindly to locate b
       }
     ],
     relatedPostSlugs: ['hydro-jetting-vs-snaking-sewer-lines', 'common-plumbing-problems-in-atlanta-homes'],
-    imageUrl: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Sewer camera inspection monitor showing pipe interior'
+    imageUrl: 'https://images.unsplash.com/photo-1541888946425-d0fbb186a5b2?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'High-definition sewer video camera inspection monitor showing interior pipe condition'
   },
   {
     id: 'gas-line-leak-safety-and-repair-guide',
@@ -710,8 +710,8 @@ In Georgia, licensed master plumbers are certified to install, test, and repair 
       }
     ],
     relatedPostSlugs: ['signs-you-need-emergency-plumbing-repair', 'how-much-does-a-plumber-cost-in-atlanta'],
-    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Master plumber performing natural gas pressure line testing'
+    imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Natural gas line safety shutoff valve and pressure testing apparatus for residential gas supply'
   },
   {
     id: 'commercial-plumbing-maintenance-checklist',
@@ -749,8 +749,8 @@ For Atlanta restaurants in Buckhead, hotels in Downtown, and office towers in Mi
       }
     ],
     relatedPostSlugs: ['how-much-does-a-plumber-cost-in-atlanta', 'signs-you-need-emergency-plumbing-repair'],
-    imageUrl: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Commercial plumbing maintenance in commercial building'
+    imageUrl: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Commercial building plumbing infrastructure, multi-line piping, and mechanical backflow room'
   },
   {
     id: 'how-to-choose-best-toilet-for-atlanta-home',
@@ -788,7 +788,7 @@ Atlanta Watershed water rates are among the highest in the nation. Replacing 199
     ],
     relatedPostSlugs: ['how-much-does-a-plumber-cost-in-atlanta', 'best-ways-to-avoid-drain-clogs'],
     imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Modern high-efficiency bathroom toilet installation'
+    imageAlt: 'Modern WaterSense high-efficiency dual-flush 1.28 GPF toilet fixture in renovated bathroom'
   },
   {
     id: 'hard-water-effects-in-metro-atlanta',
@@ -824,8 +824,8 @@ Atlanta tap water originates from the Chattahoochee River and Lake Lanier. On th
       }
     ],
     relatedPostSlugs: ['polybutylene-pipe-replacement-guide-atlanta', 'common-plumbing-problems-in-atlanta-homes'],
-    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Testing drinking water quality in home kitchen'
+    imageUrl: 'https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Pouring clean filtered drinking tap water into glass to test mineral quality and hardness'
   },
   {
     id: 'trenchless-pipe-lining-cipp-explained',
@@ -862,8 +862,8 @@ When an underground sewer main cracks or collapses under an Atlanta yard, homeow
       }
     ],
     relatedPostSlugs: ['hydro-jetting-vs-snaking-sewer-lines', 'sewer-camera-inspection-when-needed'],
-    imageUrl: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Trenchless pipe lining epoxy installation equipment'
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Trenchless CIPP cured-in-place epoxy pipe lining installation without digging yard'
   },
   {
     id: 'preventing-tree-root-damage-to-sewer-pipes',
@@ -900,8 +900,8 @@ Atlanta's famous tree canopy of Southern red oaks, sweetgums, and loblolly pines
       }
     ],
     relatedPostSlugs: ['common-plumbing-problems-in-atlanta-homes', 'trenchless-pipe-lining-cipp-explained'],
-    imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Tree root intrusion in sewer lateral pipe diagnostic'
+    imageUrl: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Dense tree roots growing near underground sewer lateral pipe lines in Atlanta yard'
   },
   {
     id: 'sump-pump-maintenance-and-basement-flood-protection',
@@ -938,8 +938,8 @@ Atlanta experiences sudden thunderstorm downpours that can dump 3 inches of rain
       }
     ],
     relatedPostSlugs: ['signs-you-need-emergency-plumbing-repair', 'how-much-does-a-plumber-cost-in-atlanta'],
-    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Sump pump installation and battery backup in basement pit'
+    imageUrl: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Heavy-duty submersible sump pump with battery backup in basement flood protection basin'
   },
   {
     id: 'water-heater-expansion-tank-guide',
@@ -976,8 +976,8 @@ A small expansion tank installed above your water heater contains a flexible rub
       }
     ],
     relatedPostSlugs: ['water-heater-repair-vs-replacement', 'low-water-pressure-causes-and-fixes'],
-    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Thermal expansion tank mounted on top of residential water heater'
+    imageUrl: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Thermal expansion tank installed above water heater on closed residential water supply'
   },
   {
     id: 'how-to-fix-running-toilet-diy-vs-pro',
@@ -1014,7 +1014,7 @@ A running toilet is more than an annoyance—it can add $70 to $150 to your mont
     ],
     relatedPostSlugs: ['how-to-choose-best-toilet-for-atlanta-home', 'how-much-does-a-plumber-cost-in-atlanta'],
     imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Toilet tank fill valve and flapper inspection'
+    imageAlt: 'Inspecting toilet tank flapper rubber seal, fill valve float, and overflow tube components'
   },
   {
     id: 'emergency-water-shutoff-valve-types-and-locations',
@@ -1052,8 +1052,8 @@ During a catastrophic pipe burst, knowing your main water shutoff valve location
       }
     ],
     relatedPostSlugs: ['signs-you-need-emergency-plumbing-repair', 'how-to-prevent-frozen-pipes-in-georgia'],
-    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Quarter-turn main water shutoff ball valve'
+    imageUrl: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Emergency quarter-turn brass ball valve main water shutoff on residential copper line'
   },
   {
     id: 'backflow-preventer-testing-georgia-requirements',
@@ -1091,8 +1091,8 @@ Atlanta Plumbing provides certified backflow testing, repairs, and submits offic
       }
     ],
     relatedPostSlugs: ['commercial-plumbing-maintenance-checklist', 'how-much-does-a-plumber-cost-in-atlanta'],
-    imageUrl: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Certified backflow assembly testing on commercial line'
+    imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Certified master plumber testing commercial backflow preventer assembly with differential gauges'
   },
   {
     id: 'summer-plumbing-tips-heavy-water-usage-atlanta',
@@ -1129,8 +1129,8 @@ Summer in Georgia brings heat, humidity, and peak household water demand.
       }
     ],
     relatedPostSlugs: ['how-to-unclog-garbage-disposal-safely', 'best-ways-to-avoid-drain-clogs'],
-    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Summer outdoor plumbing and hose connection inspection'
+    imageUrl: 'https://images.unsplash.com/photo-1527525443983-6e60c75fff46?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Outdoor garden hose spigot and irrigation watering management for summer in Atlanta GA'
   },
   {
     id: 'pex-vs-copper-pipes-pros-and-cons',
@@ -1174,8 +1174,8 @@ Master plumbers at Atlanta Plumbing recommend **Uponor PEX-a** for 95% of reside
       }
     ],
     relatedPostSlugs: ['polybutylene-pipe-replacement-guide-atlanta', 'how-much-does-a-plumber-cost-in-atlanta'],
-    imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Comparison of modern PEX tubing vs copper pipes'
+    imageUrl: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Comparison of blue and red flexible PEX-a water piping versus rigid copper pipe lines'
   },
   {
     id: 'burst-washing-machine-hose-prevention',
@@ -1211,8 +1211,8 @@ Insurance industry data reveals that burst washing machine hoses are the **#1 le
       }
     ],
     relatedPostSlugs: ['signs-you-need-emergency-plumbing-repair', 'emergency-water-shutoff-valve-types-and-locations'],
-    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Braided stainless steel washing machine hose installation'
+    imageUrl: 'https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Braided stainless steel burst-proof washing machine water supply hoses and laundry valves'
   },
   {
     id: 'outdoor-hose-bib-spigot-leak-repair',
@@ -1246,8 +1246,8 @@ Standard outdoor hose bibs have their valve seat right at the exterior wall face
       }
     ],
     relatedPostSlugs: ['how-to-prevent-frozen-pipes-in-georgia', 'common-plumbing-problems-in-atlanta-homes'],
-    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Outdoor frost-free sillcock hose bib replacement'
+    imageUrl: 'https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Frost-free outdoor hose bib spigot and packing nut repair on residential brick exterior'
   },
   {
     id: 'kitchen-sink-faucet-installation-guide',
@@ -1284,8 +1284,8 @@ The kitchen faucet is the most heavily used plumbing fixture in any home, operat
       }
     ],
     relatedPostSlugs: ['how-much-does-a-plumber-cost-in-atlanta', 'best-ways-to-avoid-drain-clogs'],
-    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Modern pull-down kitchen sink faucet installation'
+    imageUrl: 'https://images.unsplash.com/photo-1584622781564-1d987f7333c1?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Polished chrome pull-down spray kitchen sink faucet fixture with ceramic disc cartridge'
   },
   {
     id: 'smelly-drains-causes-and-odor-removal',
@@ -1321,8 +1321,8 @@ If a persistent rotten egg or sewer gas smell is wafting from your bathroom or k
       }
     ],
     relatedPostSlugs: ['best-ways-to-avoid-drain-clogs', 'hydro-jetting-vs-snaking-sewer-lines'],
-    imageUrl: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Bathroom sink drain P-trap inspection for odor prevention'
+    imageUrl: 'https://images.unsplash.com/photo-1521207418485-99c705420785?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Diagnosing smelly kitchen and bathroom sink drain P-trap seals and sewer gas blockages'
   },
   {
     id: 'smart-leak-detectors-and-auto-shutoff-valves',
@@ -1358,8 +1358,8 @@ Modern smart home automation now extends to whole-home plumbing protection. Syst
       }
     ],
     relatedPostSlugs: ['burst-washing-machine-hose-prevention', 'signs-of-slab-leak-atlanta-homes'],
-    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Smart automatic water shutoff valve installed on main line'
+    imageUrl: 'https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Smart wireless water leak detector sensor and motorized automatic main shutoff valve'
   },
   {
     id: 'what-to-do-when-sewer-backs-up-into-basement',
@@ -1397,8 +1397,8 @@ A sewage backup is classified as **Category 3 "Black Water"** by the IICRC, cont
       }
     ],
     relatedPostSlugs: ['signs-you-need-emergency-plumbing-repair', 'hydro-jetting-vs-snaking-sewer-lines'],
-    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Emergency sewage backup response crew in Atlanta'
+    imageUrl: 'https://images.unsplash.com/photo-1541888946425-d0fbb186a5b2?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Emergency sewer line backup diagnostic and flooded basement drain intervention equipment'
   },
   // UPCOMING SCHEDULED DRIP-FEED TOPICS (Drip-feeding 1 topic every week)
   {
@@ -1439,8 +1439,8 @@ Autumn in Georgia is the ideal window to inspect, winterize, and tune up your pl
       }
     ],
     relatedPostSlugs: ['how-to-prevent-frozen-pipes-in-georgia', 'water-heater-repair-vs-replacement'],
-    imageUrl: 'https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Fall plumbing maintenance inspection in Georgia home'
+    imageUrl: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Fall plumbing maintenance inspection, water heater service, and home winterization'
   },
   {
     id: 'water-filtration-systems-ro-vs-whole-house',
@@ -1479,8 +1479,8 @@ Installed under the kitchen sink with a dedicated drinking water faucet.
       }
     ],
     relatedPostSlugs: ['hard-water-effects-in-metro-atlanta', 'how-much-does-a-plumber-cost-in-atlanta'],
-    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Reverse osmosis under-sink water filtration installation'
+    imageUrl: 'https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Point-of-use reverse osmosis filter canisters and whole-house drinking water filtration'
   },
   {
     id: 'garbage-disposal-buying-guide-horsepower-and-noise',
@@ -1516,8 +1516,8 @@ A high-performance garbage disposal prevents messy kitchen sink clogs and keeps 
       }
     ],
     relatedPostSlugs: ['how-to-unclog-garbage-disposal-safely', 'best-ways-to-avoid-drain-clogs'],
-    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Stainless steel high horsepower garbage disposal under sink'
+    imageUrl: 'https://images.unsplash.com/photo-1584622781564-1d987f7333c1?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'High-horsepower stainless steel continuous feed kitchen garbage disposal under-sink installation'
   },
   {
     id: 'georgia-plumbing-permits-when-required',
@@ -1559,8 +1559,8 @@ In the State of Georgia and municipalities including the City of Atlanta, Sandy 
       }
     ],
     relatedPostSlugs: ['how-much-does-a-plumber-cost-in-atlanta', 'common-plumbing-problems-in-atlanta-homes'],
-    imageUrl: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Licensed master plumber reviewing official Georgia municipal plumbing permits'
+    imageUrl: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Licensed master plumber architectural blueprints, Georgia plumbing permits, and municipal inspection checklist'
   }
 ];
 
