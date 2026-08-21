@@ -1,6 +1,6 @@
 {
   "name": "Atlanta Plumbing",
-  "description": "Top-rated 24/7 local plumbing service in Atlanta, GA. Emergency plumbing, drain cleaning, water heater repair, sewer replacement, and commercial plumbing.",
+  "description": "Nationwide 24/7 emergency plumbing contractor and rapid local dispatch network across all 50 states. Upfront flat-rate pricing, water heaters, drain clearing, sewer repair, and leak detection.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -8,7 +8,7 @@ interface FreeQuoteWidgetProps {
 
 export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
   title = "Get a Free Instant Plumbing Quote",
-  subtitle = "Fill out the quick form below to connect with top-rated local Atlanta plumbers instantly.",
+  subtitle = "Fill out the quick form below to connect with top-rated licensed plumbers in your local area nationwide.",
   compact = false,
 }) => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -63,14 +63,14 @@ export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
         />
       </div>
 
-      <div className="flex items-center justify-center gap-6 pt-2 text-[11px] text-slate-500 font-medium border-t border-slate-100">
+      <div className="flex items-center justify-center gap-6 pt-2 text-[11px] text-slate-500 font-medium border-t border-slate-100 flex-wrap">
         <span className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
-          100% Free Service
+          Nationwide Coverage
         </span>
         <span className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
-          No Obligation
+          100% Free Service
         </span>
         <span className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>

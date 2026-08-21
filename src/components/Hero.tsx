@@ -17,18 +17,18 @@ export const Hero: React.FC = () => {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
               </span>
-              <span>Available 24/7 Across Atlanta</span>
+              <span>Available 24/7 Nationwide • All 50 States</span>
             </div>
 
             {/* Headline */}
             <h1 className="text-4xl sm:text-6xl font-bold text-slate-900 leading-[1.05] tracking-tight mb-6">
-              Atlanta's Premier <br />
+              Nationwide 24/7 <br />
               <span className="text-blue-900">Plumbing Experts.</span>
             </h1>
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-slate-500 max-w-xl mb-8 leading-relaxed">
-              Fast, licensed, and reliable emergency plumbing services for residential & commercial properties throughout Metro Atlanta. Upfront estimates and guaranteed workmanship.
+              Fast, licensed, and reliable emergency plumbing services for residential & commercial properties nationwide. Upfront estimates, rapid local dispatch in all 50 states, and guaranteed workmanship.
             </p>
 
             {/* Trust Metrics Cards */}
@@ -48,7 +48,7 @@ export const Hero: React.FC = () => {
               <div className="p-4 border border-slate-100 rounded-2xl bg-slate-50">
                 <p className="text-[11px] text-slate-400 font-bold uppercase tracking-wider mb-1">Coverage</p>
                 <p className="text-lg sm:text-xl font-bold text-slate-800 underline decoration-emerald-500 decoration-2 underline-offset-4">
-                  Full Metro
+                  50 States
                 </p>
               </div>
             </div>
@@ -94,7 +94,7 @@ export const Hero: React.FC = () => {
                 <div>
                   <h3 className="text-2xl font-bold mb-2">Need Plumbing Help Fast?</h3>
                   <p className="text-slate-400 text-xs leading-relaxed">
-                    Speak directly with our local Atlanta dispatch team. Immediate dispatch for burst pipes, drain overflows, leaks, and water heater emergencies.
+                    Speak directly with our 24/7 national plumbing dispatch team. Immediate dispatch for burst pipes, drain overflows, leaks, and water heater emergencies across all 50 states.
                   </p>
                 </div>
 

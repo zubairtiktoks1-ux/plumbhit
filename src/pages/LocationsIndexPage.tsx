@@ -11,8 +11,8 @@ export const LocationsIndexPage: React.FC = () => {
 
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Plumber Service Areas Atlanta GA | 20 Local Neighborhoods',
-      description: 'Find local emergency plumbers in your Atlanta neighborhood. 20 local service zones across Buckhead, Midtown, Decatur, Sandy Springs, Alpharetta, Roswell, Marietta & Dunwoody.',
+      title: 'Plumber Service Areas & Nationwide Dispatch | All 50 States',
+      description: 'Find licensed emergency plumbers in your neighborhood or city nationwide. 24/7 rapid dispatch across all 50 US states, with dedicated local response teams in major metropolitan zones.',
       canonicalUrl: 'https://atlantaplumbings.com/service-area',
       schemas: [generateLocalBusinessSchema()]
     });
@@ -33,13 +33,13 @@ export const LocationsIndexPage: React.FC = () => {
         {/* Page Header */}
         <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-2xl space-y-4 text-center max-w-4xl mx-auto">
           <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3.5 py-1.5 rounded-full uppercase tracking-wider">
-            20 Atlanta Service Zones
+            Nationwide Coverage • All 50 States
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-            Local Plumber Coverage Across Metro Atlanta
+            Nationwide Emergency Plumbing Dispatch & Service Zones
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Our local mobile units are positioned strategically across Fulton, DeKalb, and Cobb counties to ensure rapid 25 to 35 minute emergency arrival times.
+            Our nationwide network of certified master plumbers provides 24/7 emergency dispatch and flat-rate plumbing services across all 50 US states. Search your local area or zip code below.
           </p>
 
           {/* Search Box */}
@@ -50,7 +50,7 @@ export const LocationsIndexPage: React.FC = () => {
                 type="text"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                placeholder="Search neighborhood or zip code..."
+                placeholder="Search city, neighborhood, or 5-digit zip code..."
                 className="w-full bg-slate-950 border border-slate-800 rounded-2xl pl-11 pr-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500"
               />
             </div>

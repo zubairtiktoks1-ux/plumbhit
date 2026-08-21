@@ -20,13 +20,13 @@ export const NeighborhoodSelector: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
           <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3.5 py-1.5 rounded-full uppercase tracking-wider">
-            Atlanta Local Coverage
+            Nationwide Coverage • All 50 States
           </span>
           <h2 className="text-3xl sm:text-4xl font-black tracking-tight">
-            20 Metro Atlanta Service Zones
+            Nationwide Dispatch & Local Service Hubs
           </h2>
           <p className="text-slate-300 text-base leading-relaxed">
-            We operate localized mobile plumbing response units across Fulton, DeKalb, and Cobb counties. Select your neighborhood below for customized local response times and local plumbing solutions.
+            We provide 24/7 licensed plumbing dispatch across all 50 US states, with dedicated rapid-response mobile units throughout major metropolitan zones. Search your neighborhood, county, or zip code below.
           </p>
 
           {/* Search Box */}
@@ -37,7 +37,7 @@ export const NeighborhoodSelector: React.FC = () => {
                 type="text"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                placeholder="Search neighborhood, county, or zip code..."
+                placeholder="Search city, neighborhood, or 5-digit zip code..."
                 className="w-full bg-slate-950 border border-slate-800 rounded-2xl pl-11 pr-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500"
               />
             </div>

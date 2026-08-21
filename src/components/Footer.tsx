@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
             </Link>
 
             <p className="text-xs text-slate-500 leading-relaxed max-w-sm">
-              Atlanta Plumbing is Metro Atlanta's top-rated 24/7 master plumbing contractor. Providing emergency plumbing, drain clearing, water heater replacement, trenchless sewer repairs, and leak detection across Fulton, DeKalb, and Cobb counties.
+              Atlanta Plumbing provides nationwide 24/7 emergency plumbing dispatch across all 50 states, connecting residential and commercial property owners with certified, insured local master plumbers for flat-rate drain cleaning, water heater replacement, sewer repair, and leak detection.
             </p>
 
             <div className="space-y-2 text-xs">

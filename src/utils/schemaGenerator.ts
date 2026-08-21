@@ -12,7 +12,7 @@ export const generateLocalBusinessSchema = () => {
     'name': BUSINESS_INFO.name,
     'legalName': BUSINESS_INFO.legalName,
     'alternateName': ['Atlanta Plumbing GA', 'Atlanta Plumbing Company'],
-    'description': "Atlanta's premier 24/7 licensed emergency plumbing contractor providing upfront flat-rate water heater repair, drain clearing, trenchless sewer replacement, slab leak detection, and commercial plumbing across Metro Atlanta.",
+    'description': "Nationwide 24/7 licensed emergency plumbing contractor and certified local dispatch network providing upfront flat-rate water heater repair, drain clearing, trenchless sewer replacement, slab leak detection, and commercial plumbing across all 50 US states.",
     'url': 'https://atlantaplumbings.com',
     'telephone': BUSINESS_INFO.phone,
     'email': BUSINESS_INFO.email,
@@ -67,6 +67,7 @@ export const generateLocalBusinessSchema = () => {
       }
     ],
     'areaServed': [
+      { '@type': 'Country', 'name': 'United States', 'sameAs': 'https://en.wikipedia.org/wiki/United_States' },
       { '@type': 'City', 'name': 'Atlanta', 'sameAs': 'https://en.wikipedia.org/wiki/Atlanta' },
       { '@type': 'City', 'name': 'Buckhead' },
       { '@type': 'City', 'name': 'Midtown Atlanta' },
@@ -130,6 +131,7 @@ export const generateServiceSchema = (service: ServiceItem) => {
       }
     },
     'areaServed': [
+      { '@type': 'Country', 'name': 'United States', 'sameAs': 'https://en.wikipedia.org/wiki/United_States' },
       { '@type': 'City', 'name': 'Atlanta', 'sameAs': 'https://en.wikipedia.org/wiki/Atlanta' },
       { '@type': 'AdministrativeArea', 'name': 'Fulton County' },
       { '@type': 'AdministrativeArea', 'name': 'DeKalb County' },

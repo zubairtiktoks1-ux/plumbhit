@@ -13,13 +13,13 @@ export const SEOContentBlock: React.FC = () => {
         {/* Main Informational Header */}
         <div className="max-w-3xl mx-auto text-center space-y-4">
           <span className="text-xs font-bold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3.5 py-1.5 rounded-full border border-emerald-200">
-            Local Atlanta Plumbing Guide & Authority
+            Nationwide Plumbing Authority & 24/7 Dispatch
           </span>
           <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-            Trusted Emergency Plumbing Solutions Across Metro Atlanta
+            Trusted Emergency Plumbing Solutions Across All 50 States
           </h2>
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-            Atlanta Plumbing provides prompt, state-certified plumbing repairs, installations, and drain clearing for homeowners and commercial businesses in Fulton, DeKalb, and Cobb Counties.
+            We provide prompt, state-certified plumbing repairs, installations, and drain clearing for homeowners and commercial facilities nationwide, with dedicated local response teams stationed across major metropolitan hubs.
           </p>
         </div>
 
@@ -56,10 +56,10 @@ export const SEOContentBlock: React.FC = () => {
               Rapid 24/7 Emergency Response
             </h3>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              Plumbing emergencies don't wait for business hours. A midnight pipe burst or toilet backup can cause thousands of dollars in water damage within minutes. We maintain mobile rapid-response units stationed strategically near major Atlanta arteries.
+              Plumbing emergencies don't wait for business hours. A midnight pipe burst or toilet backup can cause thousands of dollars in water damage within minutes. We maintain nationwide mobile rapid-response networks ready to dispatch in minutes.
             </p>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              Whether you are located in Buckhead, Decatur, Sandy Springs, or Midtown, our dispatch team connects you immediately with an experienced technician equipped to isolate leaks and perform fast repairs.
+              Whether you are located in Atlanta, Chicago, Houston, Phoenix, or anywhere across the country, our 24/7 national dispatch team connects you immediately with a certified local technician equipped to isolate leaks and perform fast repairs.
             </p>
             <div className="pt-2 border-t border-slate-200">
               <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
@@ -80,7 +80,7 @@ export const SEOContentBlock: React.FC = () => {
               We eliminate guesswork with guaranteed upfront flat-rate pricing. Before any repair or installation begins, our technicians evaluate your plumbing system and provide a complete, clear quote with no surprise fees.
             </p>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              All work is executed to exact Georgia State Plumbing Code standards, using high-grade brass fittings, corrosion-resistant PEX piping, and commercial-grade replacement components.
+              All work is executed to exact International Plumbing Code (IPC) and Uniform Plumbing Code (UPC) standards, using high-grade brass fittings, corrosion-resistant PEX piping, and commercial-grade replacement components.
             </p>
             <div className="pt-2 border-t border-slate-200">
               <Link href="/about" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
@@ -96,13 +96,13 @@ export const SEOContentBlock: React.FC = () => {
           <div className="space-y-3 max-w-2xl text-center lg:text-left">
             <div className="inline-flex items-center gap-2 bg-emerald-500/10 text-emerald-400 px-3 py-1 rounded-full text-xs font-bold border border-emerald-500/20">
               <AlertCircle className="w-4 h-4" />
-              <span>Immediate Local Plumbing Assistance</span>
+              <span>Immediate 24/7 Plumbing Assistance</span>
             </div>
             <h3 className="text-2xl sm:text-3xl font-black">
               Experiencing a Burst Pipe or Main Line Backup?
             </h3>
             <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-              Shut off your main water control valve immediately and call our 24/7 Atlanta dispatch line. Our technicians arrive with fully equipped service trucks to protect your home.
+              Shut off your main water control valve immediately and call our 24/7 national dispatch line. Our technicians arrive with fully equipped service trucks to protect your property.
             </p>
           </div>
 
