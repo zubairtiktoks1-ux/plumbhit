@@ -26,7 +26,8 @@ import { updateSEOMetadata } from '../utils/seoHelper';
 import { 
   generateLocalBusinessSchema, 
   generateBlogCollectionSchema, 
-  generateBreadcrumbSchema 
+  generateBreadcrumbSchema,
+  generateAuthorSchema 
 } from '../utils/schemaGenerator';
 
 export const BlogIndexPage: React.FC = () => {
@@ -47,6 +48,7 @@ export const BlogIndexPage: React.FC = () => {
       ogType: 'website',
       schemas: [
         generateLocalBusinessSchema(),
+        generateAuthorSchema(),
         generateBlogCollectionSchema(publishedPosts),
         generateBreadcrumbSchema([
           { name: 'Home', url: 'https://atlantaplumbings.com' },
