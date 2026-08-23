@@ -212,8 +212,12 @@ export const BlogDetailPage: React.FC = () => {
                   <CheckCircle2 className="w-3.5 h-3.5 text-blue-800" />
                   <span>Reviewed by David Sterling, Senior Code Inspector</span>
                 </div>
-                <div className="text-[11px] text-slate-500">
-                  Compliant with 2024 IPC & GA State Amendments (Rule 120-3-3)
+                <div className="text-[11px] text-slate-500 flex items-center gap-1.5 flex-wrap">
+                  <span>Compliant with 2024 IPC & GA Rule 120-3-3</span>
+                  <span>•</span>
+                  <Link href="/editorial-standards" className="text-emerald-700 hover:underline font-medium">
+                    Editorial Standards Policy
+                  </Link>
                 </div>
               </div>
             </div>

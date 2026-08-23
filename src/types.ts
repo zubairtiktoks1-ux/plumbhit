@@ -91,6 +91,14 @@ export interface NeighborhoodItem {
   faqs: { question: string; answer: string }[];
   imageUrl: string;
   imageAlt?: string;
+  waterInfrastructure?: {
+    waterSource: string;
+    typicalWaterPressure: string;
+    predominantSoil: string;
+    predominantPipeAges: string;
+    backflowMandates: string;
+    buildingCodeStandard: string;
+  };
 }
 
 export interface BlogPost {

@@ -16,6 +16,7 @@ import { BlogDetailPage } from './pages/BlogDetailPage';
 import { ContactPage } from './pages/ContactPage';
 import { PrivacyPage } from './pages/PrivacyPage';
 import { TermsPage } from './pages/TermsPage';
+import { EditorialStandardsPage } from './pages/EditorialStandardsPage';
 import { QuotePage } from './pages/QuotePage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
@@ -97,6 +98,14 @@ export function App() {
 
           <Route path="/terms">
             <TermsPage />
+          </Route>
+
+          <Route path="/editorial-standards">
+            <EditorialStandardsPage />
+          </Route>
+
+          <Route path="/editorial-policy">
+            <Redirect to="/editorial-standards" replace />
           </Route>
 
           {/* Fallback 404 Route */}

@@ -26,6 +26,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '25 - 35 Mins',
     nearbyNeighborhoods: ['Midtown Atlanta', 'Old Fourth Ward', 'Inman Park', 'Downtown Decatur'],
+    waterInfrastructure: {
+      waterSource: 'City of Atlanta Hemphill & Chattahoochee Water Treatment Plants',
+      typicalWaterPressure: '80 - 115 PSI (High Pressure Zone - PRV mandatory)',
+      predominantSoil: 'Dense Urban Backfill over Piedmont Mica-Schist Bedrock',
+      predominantPipeAges: '1910s-1940s Cast Iron Stacks & Modern Type-L Copper / PEX-a',
+      backflowMandates: 'Annual DCVA / RPZ Certified Testing Required (City of Atlanta Watershed)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
+    },
     faqs: [
       {
         question: 'Do you work with Downtown Atlanta condo HOA insurance and parking rules?',
@@ -64,6 +72,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '25 - 35 Mins',
     nearbyNeighborhoods: ['Downtown Atlanta', 'Buckhead', 'Virginia-Highland', 'Old Fourth Ward'],
+    waterInfrastructure: {
+      waterSource: 'Chattahoochee Water Treatment Plant & City of Atlanta Watershed',
+      typicalWaterPressure: '75 - 110 PSI (PRV Recommended for High-Rise Levels 1-12)',
+      predominantSoil: 'Piedmont Cecil Clay Loam with High Compaction Resistance',
+      predominantPipeAges: '1920s Bungalow Galvanized/Cast Iron & 2000s High-Rise Copper/CPVC',
+      backflowMandates: 'Annual RPZ Backflow Testing Required on Commercial Lines',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA State Amendments'
+    },
     faqs: [
       {
         question: 'Can you repair tankless water heaters in Midtown Atlanta condos?',
@@ -102,6 +118,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '30 Mins',
     nearbyNeighborhoods: ['Midtown Atlanta', 'Sandy Springs', 'Brookhaven', 'Chastain Park'],
+    waterInfrastructure: {
+      waterSource: 'Fulton County Water System & North Atlanta Pressure Zone 3',
+      typicalWaterPressure: '65 - 90 PSI (Estate Multi-Head Booster Controls in Place)',
+      predominantSoil: 'Deep Red Piedmont Clay with High Subsurface Tree Root Activity',
+      predominantPipeAges: '1950s-1980s Copper/Cast Iron & 2010s Custom PEX-a Expansion Loops',
+      backflowMandates: 'Annual Testing on Irrigation, Pool Fill & Fire Suppression Lines',
+      buildingCodeStandard: '2024 IPC & Fulton County Health & Safety Building Codes'
+    },
     faqs: [
       {
         question: 'Do you offer white-glove floor protection for Buckhead estate homes?',
@@ -140,6 +164,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '30 Mins',
     nearbyNeighborhoods: ['Midtown Atlanta', 'Inman Park', 'Candler Park', 'Morningside'],
+    waterInfrastructure: {
+      waterSource: 'City of Atlanta Hemphill Treatment Station',
+      typicalWaterPressure: '60 - 80 PSI (Moderate Gravity Pressure Profile)',
+      predominantSoil: 'Piedmont Fine Sandy Loam over Dense Clay Layer',
+      predominantPipeAges: '1915-1935 Galvanized Steel Supply & Vitrified Clay Tile Sewer Laterals',
+      backflowMandates: 'Residential Dual Check at Meter; Commercial RPZ for VaHi Retail',
+      buildingCodeStandard: '2024 International Plumbing Code & Historic Preservation Guidelines'
+    },
     faqs: [
       {
         question: 'Can you upgrade plumbing in a 1920s Virginia-Highland bungalow without tearing down plaster walls?',
@@ -174,6 +206,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '25 - 35 Mins',
     nearbyNeighborhoods: ['Old Fourth Ward', 'Virginia-Highland', 'Candler Park', 'Little Five Points'],
+    waterInfrastructure: {
+      waterSource: 'City of Atlanta Watershed Management - East Side Trunk',
+      typicalWaterPressure: '65 - 85 PSI',
+      predominantSoil: 'Piedmont Red Clay with Historic Backfill Sediments',
+      predominantPipeAges: '1890s Victorian Cast Iron Bell-and-Spigot Stacks & Type-L Copper',
+      backflowMandates: 'City of Atlanta Annual Cross-Connection Certification',
+      buildingCodeStandard: '2024 IPC with State of Georgia Standard Plumbing Code'
+    },
     faqs: [
       {
         question: 'Do you service commercial restaurants near Krog Street Market in Inman Park?',
@@ -208,6 +248,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '20 - 30 Mins',
     nearbyNeighborhoods: ['Downtown Atlanta', 'Inman Park', 'Midtown Atlanta', 'Cabbagetown'],
+    waterInfrastructure: {
+      waterSource: 'Hemphill Water Treatment Grid via Boulevard Trunk Line',
+      typicalWaterPressure: '75 - 100 PSI (Commercial Boosters in Multi-Family Lofts)',
+      predominantSoil: 'Urban Fill over Piedmont Quartzite-Gneiss Bedrock',
+      predominantPipeAges: '1920s Industrial Cast Iron, 1990s Polybutylene & 2020s PEX-a',
+      backflowMandates: 'Commercial RPZ Testing for Ponce City Market & BeltLine Commercial Hubs',
+      buildingCodeStandard: '2024 IPC with Georgia Environmental Protection Rule 120-3-3'
+    },
     faqs: [
       {
         question: 'Where is your shop located in relation to Old Fourth Ward?',

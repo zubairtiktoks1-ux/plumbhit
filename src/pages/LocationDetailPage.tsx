@@ -141,6 +141,64 @@ export const LocationDetailPage: React.FC = () => {
                   {challengesText}
                 </p>
 
+                {neighborhood.housingTypes && (
+                  <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-2 text-xs">
+                    <p className="font-bold text-slate-900 uppercase tracking-wider text-[11px]">Dominant Architecture & Housing Stock:</p>
+                    <p className="text-slate-600 leading-relaxed">{neighborhood.housingTypes}</p>
+                  </div>
+                )}
+
+                {/* Municipal Water Infrastructure Specifications (Google 2026 E-E-A-T / Anti-Doorway Depth) */}
+                {neighborhood.waterInfrastructure && (
+                  <div className="bg-blue-50/60 border border-blue-200/80 rounded-2xl p-5 space-y-3">
+                    <div className="flex items-center gap-2 text-blue-900 font-bold text-sm">
+                      <ShieldCheck className="w-5 h-5 text-blue-600" />
+                      <span>{neighborhood.name} Municipal Water & Code Infrastructure Specifications</span>
+                    </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                      <div className="p-3 bg-white border border-blue-100 rounded-xl space-y-1">
+                        <strong className="text-slate-900 block font-bold text-[11px] uppercase tracking-wider text-blue-800">Water Treatment Source:</strong>
+                        <p className="text-slate-600">{neighborhood.waterInfrastructure.waterSource}</p>
+                      </div>
+                      <div className="p-3 bg-white border border-blue-100 rounded-xl space-y-1">
+                        <strong className="text-slate-900 block font-bold text-[11px] uppercase tracking-wider text-blue-800">Typical Static Pressure:</strong>
+                        <p className="text-slate-600">{neighborhood.waterInfrastructure.typicalWaterPressure}</p>
+                      </div>
+                      <div className="p-3 bg-white border border-blue-100 rounded-xl space-y-1">
+                        <strong className="text-slate-900 block font-bold text-[11px] uppercase tracking-wider text-blue-800">Subsurface Soil Dynamics:</strong>
+                        <p className="text-slate-600">{neighborhood.waterInfrastructure.predominantSoil}</p>
+                      </div>
+                      <div className="p-3 bg-white border border-blue-100 rounded-xl space-y-1">
+                        <strong className="text-slate-900 block font-bold text-[11px] uppercase tracking-wider text-blue-800">Historical Pipe Substrates:</strong>
+                        <p className="text-slate-600">{neighborhood.waterInfrastructure.predominantPipeAges}</p>
+                      </div>
+                      <div className="p-3 bg-white border border-blue-100 rounded-xl space-y-1">
+                        <strong className="text-slate-900 block font-bold text-[11px] uppercase tracking-wider text-blue-800">Backflow Mandates:</strong>
+                        <p className="text-slate-600">{neighborhood.waterInfrastructure.backflowMandates}</p>
+                      </div>
+                      <div className="p-3 bg-white border border-blue-100 rounded-xl space-y-1">
+                        <strong className="text-slate-900 block font-bold text-[11px] uppercase tracking-wider text-blue-800">Applicable Code Standard:</strong>
+                        <p className="text-slate-600">{neighborhood.waterInfrastructure.buildingCodeStandard}</p>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
+                {/* Common Local Issues */}
+                {neighborhood.commonPlumbingIssues && neighborhood.commonPlumbingIssues.length > 0 && (
+                  <div className="space-y-3 pt-2">
+                    <h3 className="font-bold text-slate-900 text-sm">Most Common Plumbing Diagnoses in {neighborhood.name}:</h3>
+                    <ul className="space-y-2">
+                      {neighborhood.commonPlumbingIssues.map((issue, idx) => (
+                        <li key={idx} className="flex items-start gap-2.5 text-xs text-slate-700">
+                          <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                          <span>{issue}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
                 <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-5 space-y-3">
                   <h3 className="font-bold text-emerald-900 text-sm flex items-center gap-2">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600" />

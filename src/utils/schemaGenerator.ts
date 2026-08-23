@@ -19,6 +19,19 @@ export const generateLocalBusinessSchema = () => {
     'priceRange': '$$',
     'currenciesAccepted': 'USD',
     'paymentAccepted': 'Cash, Credit Card, Debit Card, Check, Financing',
+    'publishingPrinciples': 'https://atlantaplumbings.com/editorial-standards',
+    'correctionsPolicy': 'https://atlantaplumbings.com/editorial-standards#corrections',
+    'isAccessibleForFree': true,
+    'knowsAbout': [
+      'Emergency Plumbing Repair',
+      'Drain Cleaning & Hydro-Jetting',
+      'Tankless & Conventional Water Heaters',
+      'Trenchless CIPP Sewer Repair',
+      'Electronic Acoustic Slab Leak Detection',
+      'International Plumbing Code (IPC)',
+      'Georgia Minimum Standard Plumbing Code',
+      'Commercial Backflow Prevention Assembly Testing'
+    ],
     'image': 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
     'logo': {
       '@type': 'ImageObject',
@@ -292,6 +305,8 @@ export const generateArticleSchema = (post: BlogPost) => {
     'articleSection': post.category,
     'inLanguage': 'en-US',
     'isAccessibleForFree': 'True',
+    'publishingPrinciples': 'https://atlantaplumbings.com/editorial-standards',
+    'correctionsPolicy': 'https://atlantaplumbings.com/editorial-standards#corrections',
     'author': {
       '@type': 'Person',
       '@id': 'https://atlantaplumbings.com/about#marcus-vance',
