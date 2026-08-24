@@ -37,6 +37,8 @@ import {
   generateLocalBusinessSchema,
   generateAuthorSchema
 } from '../utils/schemaGenerator';
+import { getServicesForBlogPost } from '../utils/internalLinking';
+import { BlogServiceCallout, BlogLocationHubs } from '../components/InternalLinkingWidgets';
 
 export const BlogDetailPage: React.FC = () => {
   const [, params] = useRoute<{ slug: string }>('/blog/:slug');
@@ -45,6 +47,10 @@ export const BlogDetailPage: React.FC = () => {
 
   const post = useMemo(() => getBlogPostBySlug(slug, currentDate), [slug, currentDate]);
   const relatedPosts = useMemo(() => post ? getRelatedPublishedPosts(post, 3, currentDate) : [], [post, currentDate]);
+
+  const { primaryService, secondaryService } = useMemo(() => {
+    return post ? getServicesForBlogPost(post.slug) : { primaryService: undefined, secondaryService: undefined };
+  }, [post]);
 
   const [copiedLink, setCopiedLink] = useState(false);
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
@@ -327,6 +333,9 @@ export const BlogDetailPage: React.FC = () => {
           </div>
         </article>
 
+        {/* Internal Linking: Dedicated Service Callout */}
+        <BlogServiceCallout primaryService={primaryService} secondaryService={secondaryService} />
+
         {/* E-E-A-T Field Diagnostic Experience Box */}
         <section className="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 space-y-4 shadow-md border border-slate-800">
           <div className="flex items-center gap-2 text-emerald-400 text-xs font-bold uppercase tracking-wider">
@@ -485,6 +494,9 @@ export const BlogDetailPage: React.FC = () => {
             </div>
           </section>
         )}
+
+        {/* Internal Linking: Rapid Metro Atlanta Service Hubs */}
+        <BlogLocationHubs />
       </div>
     </div>
   );

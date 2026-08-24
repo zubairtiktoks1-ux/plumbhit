@@ -1,31 +1,48 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useMemo } from 'react';
 import { Link } from 'wouter';
-import { MapPin, Search, Clock, ArrowRight, Phone } from 'lucide-react';
+import { MapPin, Search, Clock, ArrowRight, Phone, Wrench, ShieldCheck, Calculator, BookOpen } from 'lucide-react';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
+import { SERVICES_DATA } from '../data/servicesData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
+import { generateLocalBusinessSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
 
 export const LocationsIndexPage: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState('');
+  const [selectedCounty, setSelectedCounty] = useState<string>('All');
 
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Plumber Service Areas & Nationwide Dispatch | All 50 States',
-      description: 'Find licensed emergency plumbers in your neighborhood or city nationwide. 24/7 rapid dispatch across all 50 US states, with dedicated local response teams in major metropolitan zones.',
+      title: 'Plumber Service Areas & Metro Atlanta Dispatch Hubs',
+      description: 'Find licensed emergency plumbers in your Atlanta neighborhood. 24/7 rapid 25-minute dispatch across Fulton, DeKalb, Cobb & Gwinnett counties.',
       canonicalUrl: 'https://atlantaplumbings.com/service-area',
-      schemas: [generateLocalBusinessSchema()]
+      schemas: [
+        generateLocalBusinessSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: 'https://atlantaplumbings.com' },
+          { name: 'Service Areas', url: 'https://atlantaplumbings.com/service-area' }
+        ])
+      ].filter(Boolean) as object[]
     });
   }, []);
 
-  const filtered = NEIGHBORHOODS_DATA.filter((nh) => {
+  const counties = useMemo(() => {
+    const set = new Set(NEIGHBORHOODS_DATA.map((n) => n.county));
+    return ['All', ...Array.from(set)];
+  }, []);
+
+  const filtered = useMemo(() => {
     const term = searchTerm.toLowerCase();
-    return (
-      nh.name.toLowerCase().includes(term) ||
-      nh.county.toLowerCase().includes(term) ||
-      nh.zipCodes.some((z) => z.includes(term))
-    );
-  });
+    return NEIGHBORHOODS_DATA.filter((nh) => {
+      const matchesSearch = (
+        nh.name.toLowerCase().includes(term) ||
+        nh.county.toLowerCase().includes(term) ||
+        nh.zipCodes.some((z) => z.includes(term))
+      );
+      const matchesCounty = selectedCounty === 'All' || nh.county === selectedCounty;
+      return matchesSearch && matchesCounty;
+    });
+  }, [searchTerm, selectedCounty]);
 
   return (
     <main className="py-16 bg-slate-50 min-h-screen">
@@ -33,13 +50,13 @@ export const LocationsIndexPage: React.FC = () => {
         {/* Page Header */}
         <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-2xl space-y-4 text-center max-w-4xl mx-auto">
           <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3.5 py-1.5 rounded-full uppercase tracking-wider">
-            Nationwide Coverage • All 50 States
+            Metro Atlanta Mobile Coverage
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-            Nationwide Emergency Plumbing Dispatch & Service Zones
+            Metro Atlanta Emergency Plumbing Dispatch & Service Zones
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Our nationwide network of certified master plumbers provides 24/7 emergency dispatch and flat-rate plumbing services across all 50 US states. Search your local area or zip code below.
+            Our fleet of mobile master plumber vans provides 25 to 35-minute rapid response across Fulton, DeKalb, Cobb, and Gwinnett counties with 100% upfront flat-rate quotes.
           </p>
 
           {/* Search Box */}
@@ -50,10 +67,27 @@ export const LocationsIndexPage: React.FC = () => {
                 type="text"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                placeholder="Search city, neighborhood, or 5-digit zip code..."
+                placeholder="Search neighborhood or 5-digit zip code..."
                 className="w-full bg-slate-950 border border-slate-800 rounded-2xl pl-11 pr-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500"
               />
             </div>
+          </div>
+
+          {/* County Filter Pills */}
+          <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
+            {counties.map((county) => (
+              <button
+                key={county}
+                onClick={() => setSelectedCounty(county)}
+                className={`text-xs font-semibold px-3.5 py-1.5 rounded-full border transition-colors ${
+                  selectedCounty === county
+                    ? 'bg-emerald-600 text-white border-emerald-500'
+                    : 'bg-slate-950 text-slate-400 border-slate-800 hover:text-white'
+                }`}
+              >
+                {county}
+              </button>
+            ))}
           </div>
         </div>
 
@@ -77,7 +111,9 @@ export const LocationsIndexPage: React.FC = () => {
                 </div>
 
                 <h2 className="text-xl font-bold text-slate-900">
-                  Plumber {nh.name}
+                  <Link href={`/locations/${nh.slug}`} className="hover:text-emerald-700 transition-colors">
+                    Plumber {nh.name}
+                  </Link>
                 </h2>
 
                 <p className="text-slate-600 text-xs leading-relaxed line-clamp-3">
@@ -92,14 +128,14 @@ export const LocationsIndexPage: React.FC = () => {
               <div className="pt-6 mt-4 border-t border-slate-100 flex items-center gap-2">
                 <Link
                   href={`/locations/${nh.slug}`}
-                  className="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2.5 px-3 rounded-xl text-center flex items-center justify-center gap-1"
+                  className="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2.5 px-3 rounded-xl text-center flex items-center justify-center gap-1 transition-colors"
                 >
                   <span>Zone Details</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
                 <a
                   href={`tel:${BUSINESS_INFO.formattedPhone}`}
-                  className="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-2.5 px-3 rounded-xl text-center shadow-md flex items-center gap-1 shrink-0"
+                  className="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-2.5 px-3 rounded-xl text-center shadow-md flex items-center gap-1 shrink-0 transition-colors"
                 >
                   <Phone className="w-3.5 h-3.5 text-white" />
                   <span>Call Now</span>
@@ -108,6 +144,44 @@ export const LocationsIndexPage: React.FC = () => {
             </div>
           ))}
         </div>
+
+        {/* Cross-linking to Master Services */}
+        <section className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+            <div>
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
+                <Wrench className="w-3.5 h-3.5 text-emerald-600" />
+                <span>Service Catalog Hub</span>
+              </div>
+              <h2 className="text-2xl font-black text-slate-900">
+                Available Across Every Single Atlanta Service Zone
+              </h2>
+            </div>
+            <Link
+              href="/services"
+              className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1 shrink-0"
+            >
+              <span>View All 18 Services</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+            {SERVICES_DATA.slice(0, 12).map((srv) => (
+              <Link
+                key={srv.slug}
+                href={`/service/${srv.slug}`}
+                className="p-3 bg-slate-50 hover:bg-emerald-50 border border-slate-200/80 hover:border-emerald-200 rounded-2xl text-xs font-bold text-slate-800 hover:text-emerald-900 transition-all flex flex-col justify-between space-y-2 group"
+              >
+                <span className="line-clamp-2">{srv.title.replace(' Atlanta GA', '')}</span>
+                <span className="text-[10px] text-emerald-700 font-semibold flex items-center gap-1">
+                  <span>Learn more</span>
+                  <ArrowRight className="w-2.5 h-2.5" />
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
       </div>
     </main>
   );

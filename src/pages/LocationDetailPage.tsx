@@ -1,19 +1,41 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useMemo } from 'react';
 import { useRoute, Link } from 'wouter';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { SERVICES_DATA } from '../data/servicesData';
-import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight } from 'lucide-react';
+import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight, Calculator, BookOpen, FileText } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateLocalBusinessSchema, generateLocationSchema, generateFAQSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { NotFoundPage } from './NotFoundPage';
+import { resolveNeighborhoods } from '../utils/internalLinking';
+import { 
+  LocationAdjacentNeighborhoods, 
+  LocationCategorizedServices 
+} from '../components/InternalLinkingWidgets';
+import { BLOG_POSTS_DATA } from '../data/blogData';
 
 export const LocationDetailPage: React.FC = () => {
   const [match, params] = useRoute<{ slug: string }>('/locations/:slug');
   const slug = params ? params.slug : undefined;
 
   const neighborhood = NEIGHBORHOODS_DATA.find((n) => n.slug === slug);
+
+  const adjacentNeighborhoods = useMemo(() => {
+    return neighborhood ? resolveNeighborhoods(neighborhood.nearbyNeighborhoods || []) : [];
+  }, [neighborhood]);
+
+  const localGuides = useMemo(() => {
+    const guideSlugs = [
+      'how-much-does-a-plumber-cost-in-atlanta',
+      'signs-of-slab-leak-atlanta-homes',
+      'hard-water-effects-in-metro-atlanta',
+      'georgia-plumbing-permits-when-required'
+    ];
+    return guideSlugs
+      .map((s) => BLOG_POSTS_DATA.find((p) => p.slug === s))
+      .filter(Boolean);
+  }, []);
 
   useEffect(() => {
     if (neighborhood) {
@@ -75,18 +97,25 @@ export const LocationDetailPage: React.FC = () => {
                 <p><strong>Key Local Landmarks:</strong> {landmarks.join(', ')}</p>
               </div>
 
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-4">
                 <a
                   href={`tel:${BUSINESS_INFO.formattedPhone}`}
-                  className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-2xl shadow-xl flex items-center justify-center gap-2 text-lg transition-all active:scale-95"
+                  className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-2xl shadow-xl flex items-center justify-center gap-2 text-base sm:text-lg transition-all active:scale-95"
                 >
                   <Phone className="w-5 h-5 text-white animate-pulse" />
                   <span>Call {neighborhood.name} Dispatch: {BUSINESS_INFO.phone}</span>
                 </a>
+                <Link
+                  href="/quote"
+                  className="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold py-4 px-6 rounded-2xl transition-all text-center text-sm flex items-center justify-center gap-2"
+                >
+                  <Calculator className="w-4 h-4 text-emerald-400" />
+                  <span>Free Estimate</span>
+                </Link>
               </div>
             </div>
 
-            {/* Local Dispatch Status Card (No Image) */}
+            {/* Local Dispatch Status Card */}
             <div className="lg:col-span-5">
               <div className="bg-slate-950 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-6 shadow-2xl">
                 <div className="flex items-center justify-between border-b border-slate-800 pb-4">
@@ -112,7 +141,7 @@ export const LocationDetailPage: React.FC = () => {
                   </div>
                 </div>
 
-                <div className="pt-2">
+                <div className="pt-2 flex flex-col gap-2">
                   <a
                     href={`tel:${BUSINESS_INFO.formattedPhone}`}
                     className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-2xl flex items-center justify-center gap-2 text-sm transition-all shadow-lg"
@@ -120,6 +149,12 @@ export const LocationDetailPage: React.FC = () => {
                     <Phone className="w-4 h-4 text-white" />
                     <span>Dispatch {neighborhood.name} Technician</span>
                   </a>
+                  <Link
+                    href="/editorial-standards"
+                    className="text-center text-[11px] text-slate-400 hover:text-emerald-400 transition-colors pt-1"
+                  >
+                    Licensed Master Plumber Quality Standard →
+                  </Link>
                 </div>
               </div>
             </div>
@@ -148,7 +183,7 @@ export const LocationDetailPage: React.FC = () => {
                   </div>
                 )}
 
-                {/* Municipal Water Infrastructure Specifications (Google 2026 E-E-A-T / Anti-Doorway Depth) */}
+                {/* Municipal Water Infrastructure Specifications */}
                 {neighborhood.waterInfrastructure && (
                   <div className="bg-blue-50/60 border border-blue-200/80 rounded-2xl p-5 space-y-3">
                     <div className="flex items-center gap-2 text-blue-900 font-bold text-sm">
@@ -198,26 +233,59 @@ export const LocationDetailPage: React.FC = () => {
                     </ul>
                   </div>
                 )}
+              </div>
 
-                <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-5 space-y-3">
-                  <h3 className="font-bold text-emerald-900 text-sm flex items-center gap-2">
-                    <CheckCircle2 className="w-5 h-5 text-emerald-600" />
-                    Master Services Popular in {neighborhood.name}:
-                  </h3>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-                    {SERVICES_DATA.slice(0, 6).map((srv) => (
+              {/* Internal Linking: Adjacent Neighborhoods Grid */}
+              <LocationAdjacentNeighborhoods 
+                currentNeighborhood={neighborhood} 
+                adjacentNeighborhoods={adjacentNeighborhoods} 
+              />
+
+              {/* Internal Linking: Full 18 Services Catalog */}
+              <LocationCategorizedServices neighborhoodName={neighborhood.name} />
+
+              {/* Internal Linking: Local Atlanta Guides & Resources */}
+              {localGuides.length > 0 && (
+                <section className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-5">
+                  <div className="flex items-center justify-between border-b border-slate-100 pb-3">
+                    <div className="space-y-0.5">
+                      <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-700">
+                        <BookOpen className="w-3.5 h-3.5 text-emerald-600" />
+                        <span>Atlanta Plumbing Knowledge</span>
+                      </div>
+                      <h3 className="text-lg sm:text-xl font-black text-slate-900">
+                        Plumbing Guides Relevant to {neighborhood.name} Residents
+                      </h3>
+                    </div>
+                    <Link href="/blog" className="text-xs font-bold text-blue-900 hover:underline">
+                      All Guides →
+                    </Link>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    {localGuides.map((g) => (
                       <Link
-                        key={srv.slug}
-                        href={`/service/${srv.slug}`}
-                        className="p-2.5 rounded-xl bg-white border border-emerald-100 text-slate-800 font-semibold hover:text-emerald-700 transition-colors flex items-center justify-between"
+                        key={g.slug}
+                        href={`/blog/${g.slug}`}
+                        className="p-4 rounded-2xl bg-slate-50 hover:bg-emerald-50/60 border border-slate-200/80 hover:border-emerald-200 transition-all group flex flex-col justify-between space-y-2"
                       >
-                        <span>{srv.title.replace(' Atlanta GA', '')}</span>
-                        <ArrowRight className="w-3.5 h-3.5 text-emerald-600" />
+                        <div className="space-y-1">
+                          <span className="text-[10px] font-bold text-blue-900 uppercase tracking-wider">
+                            {g.category}
+                          </span>
+                          <h4 className="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-emerald-900 leading-snug line-clamp-2">
+                            {g.title}
+                          </h4>
+                        </div>
+                        <div className="text-[11px] text-emerald-700 font-bold flex items-center justify-between pt-2 border-t border-slate-200/60">
+                          <span>Read Full Guide</span>
+                          <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
+                        </div>
                       </Link>
                     ))}
                   </div>
-                </div>
-              </div>
+                </section>
+              )}
 
               {/* Neighborhood FAQs */}
               <FAQAccordion faqs={neighborhood.faqs} title={`Plumbing FAQs for ${neighborhood.name}`} />
@@ -236,10 +304,10 @@ export const LocationDetailPage: React.FC = () => {
                 </h3>
 
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Our mobile plumbers are stationed near {landmarks[0] || neighborhood.name} for 25-minute emergency response.
+                  Our mobile plumbers are stationed near {landmarks[0] || neighborhood.name} for {neighborhood.averageResponseTime} emergency response.
                 </p>
 
-                <div className="space-y-3 pt-2">
+                <div className="space-y-2.5 pt-2">
                   <a
                     href={`tel:${BUSINESS_INFO.formattedPhone}`}
                     className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-4 rounded-xl shadow-lg text-sm flex items-center justify-center gap-2 transition-all active:scale-95"
@@ -247,6 +315,25 @@ export const LocationDetailPage: React.FC = () => {
                     <Phone className="w-4 h-4 text-white" />
                     <span>Call {BUSINESS_INFO.phone}</span>
                   </a>
+
+                  <Link
+                    href="/quote"
+                    className="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-4 rounded-xl text-xs flex items-center justify-center gap-2 transition-all"
+                  >
+                    <Calculator className="w-3.5 h-3.5 text-slate-600" />
+                    <span>Request Free Estimate</span>
+                  </Link>
+                </div>
+
+                <div className="pt-4 border-t border-slate-100 space-y-2 text-xs text-slate-500">
+                  <div className="flex items-center gap-2">
+                    <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
+                    <span>GA Master Plumber #MP209418</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                    <span>Upfront Flat-Rate Pricing</span>
+                  </div>
                 </div>
               </div>
             </div>

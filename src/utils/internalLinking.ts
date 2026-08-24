@@ -1,0 +1,320 @@
+import { SERVICES_DATA } from '../data/servicesData';
+import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
+import { BLOG_POSTS_DATA } from '../data/blogData';
+import { ServiceItem, NeighborhoodItem, BlogPost } from '../types';
+
+/**
+ * Service to relevant blog posts mapping
+ */
+const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
+  'emergency-plumbing': [
+    'signs-you-need-emergency-plumbing-repair',
+    'emergency-water-shutoff-valve-types-and-locations',
+    'how-to-prevent-frozen-pipes-in-georgia',
+    'how-much-does-a-plumber-cost-in-atlanta'
+  ],
+  'plumbing-repair': [
+    'common-plumbing-problems-in-atlanta-homes',
+    'how-much-does-a-plumber-cost-in-atlanta',
+    'georgia-plumbing-permits-when-required'
+  ],
+  'drain-cleaning': [
+    'best-ways-to-avoid-drain-clogs',
+    'hydro-jetting-vs-snaking-sewer-lines',
+    'smelly-drains-causes-and-odor-removal',
+    'how-to-unclog-garbage-disposal-safely'
+  ],
+  'water-heater-repair': [
+    'water-heater-repair-vs-replacement',
+    'tankless-vs-tank-water-heaters-atlanta',
+    'water-heater-expansion-tank-guide',
+    'hard-water-effects-in-metro-atlanta'
+  ],
+  'water-heater-installation': [
+    'water-heater-repair-vs-replacement',
+    'tankless-vs-tank-water-heaters-atlanta',
+    'water-heater-expansion-tank-guide',
+    'georgia-plumbing-permits-when-required'
+  ],
+  'sewer-repair': [
+    'hydro-jetting-vs-snaking-sewer-lines',
+    'trenchless-pipe-lining-cipp-explained',
+    'sewer-camera-inspection-when-needed',
+    'what-to-do-when-sewer-backs-up-into-basement'
+  ],
+  'sewer-line-replacement': [
+    'trenchless-pipe-lining-cipp-explained',
+    'preventing-tree-root-damage-to-sewer-pipes',
+    'sewer-camera-inspection-when-needed',
+    'what-to-do-when-sewer-backs-up-into-basement'
+  ],
+  'leak-detection': [
+    'signs-of-slab-leak-atlanta-homes',
+    'smart-leak-detectors-and-auto-shutoff-valves',
+    'burst-washing-machine-hose-prevention',
+    'outdoor-hose-bib-spigot-leak-repair'
+  ],
+  'pipe-repair': [
+    'pex-vs-copper-pipes-pros-and-cons',
+    'polybutylene-pipe-replacement-guide-atlanta',
+    'how-to-prevent-frozen-pipes-in-georgia',
+    'low-water-pressure-causes-and-fixes'
+  ],
+  'repiping': [
+    'polybutylene-pipe-replacement-guide-atlanta',
+    'pex-vs-copper-pipes-pros-and-cons',
+    'low-water-pressure-causes-and-fixes',
+    'georgia-plumbing-permits-when-required'
+  ],
+  'faucet-repair': [
+    'kitchen-sink-faucet-installation-guide',
+    'outdoor-hose-bib-spigot-leak-repair',
+    'low-water-pressure-causes-and-fixes'
+  ],
+  'toilet-repair': [
+    'how-to-fix-running-toilet-diy-vs-pro',
+    'how-to-choose-best-toilet-for-atlanta-home',
+    'best-ways-to-avoid-drain-clogs'
+  ],
+  'garbage-disposal-repair': [
+    'how-to-unclog-garbage-disposal-safely',
+    'garbage-disposal-buying-guide-horsepower-and-noise',
+    'best-ways-to-avoid-drain-clogs'
+  ],
+  'sump-pump-repair': [
+    'sump-pump-maintenance-and-basement-flood-protection',
+    'what-to-do-when-sewer-backs-up-into-basement',
+    'fall-plumbing-inspection-checklist-atlanta'
+  ],
+  'commercial-plumbing': [
+    'commercial-plumbing-maintenance-checklist',
+    'backflow-preventer-testing-georgia-requirements',
+    'georgia-plumbing-permits-when-required'
+  ],
+  'gas-line-repair': [
+    'gas-line-leak-safety-and-repair-guide',
+    'tankless-vs-tank-water-heaters-atlanta',
+    'emergency-water-shutoff-valve-types-and-locations'
+  ],
+  'bathroom-plumbing': [
+    'how-to-choose-best-toilet-for-atlanta-home',
+    'how-to-fix-running-toilet-diy-vs-pro',
+    'low-water-pressure-causes-and-fixes',
+    'pex-vs-copper-pipes-pros-and-cons'
+  ],
+  'kitchen-plumbing': [
+    'kitchen-sink-faucet-installation-guide',
+    'how-to-unclog-garbage-disposal-safely',
+    'garbage-disposal-buying-guide-horsepower-and-noise',
+    'water-filtration-systems-ro-vs-whole-house'
+  ]
+};
+
+/**
+ * Service to complementary services mapping
+ */
+const SERVICE_COMPLEMENTARY_MAPPING: Record<string, string[]> = {
+  'emergency-plumbing': ['leak-detection', 'water-heater-repair', 'drain-cleaning', 'pipe-repair'],
+  'plumbing-repair': ['emergency-plumbing', 'faucet-repair', 'toilet-repair', 'pipe-repair'],
+  'drain-cleaning': ['sewer-repair', 'sewer-line-replacement', 'garbage-disposal-repair', 'emergency-plumbing'],
+  'water-heater-repair': ['water-heater-installation', 'gas-line-repair', 'pipe-repair', 'emergency-plumbing'],
+  'water-heater-installation': ['water-heater-repair', 'gas-line-repair', 'repiping', 'kitchen-plumbing'],
+  'sewer-repair': ['sewer-line-replacement', 'drain-cleaning', 'leak-detection', 'pipe-repair'],
+  'sewer-line-replacement': ['sewer-repair', 'drain-cleaning', 'repiping', 'sump-pump-repair'],
+  'leak-detection': ['pipe-repair', 'repiping', 'emergency-plumbing', 'faucet-repair'],
+  'pipe-repair': ['repiping', 'leak-detection', 'emergency-plumbing', 'bathroom-plumbing'],
+  'repiping': ['pipe-repair', 'leak-detection', 'water-heater-installation', 'bathroom-plumbing'],
+  'faucet-repair': ['kitchen-plumbing', 'bathroom-plumbing', 'toilet-repair', 'pipe-repair'],
+  'toilet-repair': ['bathroom-plumbing', 'drain-cleaning', 'faucet-repair', 'pipe-repair'],
+  'garbage-disposal-repair': ['kitchen-plumbing', 'drain-cleaning', 'faucet-repair', 'plumbing-repair'],
+  'sump-pump-repair': ['sewer-repair', 'drain-cleaning', 'emergency-plumbing', 'leak-detection'],
+  'commercial-plumbing': ['drain-cleaning', 'sewer-repair', 'water-heater-installation', 'gas-line-repair'],
+  'gas-line-repair': ['water-heater-repair', 'water-heater-installation', 'commercial-plumbing', 'emergency-plumbing'],
+  'bathroom-plumbing': ['toilet-repair', 'faucet-repair', 'pipe-repair', 'drain-cleaning'],
+  'kitchen-plumbing': ['garbage-disposal-repair', 'faucet-repair', 'drain-cleaning', 'leak-detection']
+};
+
+/**
+ * Blog to primary service mapping
+ */
+const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?: string }> = {
+  'how-much-does-a-plumber-cost-in-atlanta': { primary: 'plumbing-repair', secondary: 'emergency-plumbing' },
+  'signs-you-need-emergency-plumbing-repair': { primary: 'emergency-plumbing', secondary: 'leak-detection' },
+  'common-plumbing-problems-in-atlanta-homes': { primary: 'plumbing-repair', secondary: 'drain-cleaning' },
+  'how-to-prevent-frozen-pipes-in-georgia': { primary: 'emergency-plumbing', secondary: 'pipe-repair' },
+  'water-heater-repair-vs-replacement': { primary: 'water-heater-repair', secondary: 'water-heater-installation' },
+  'best-ways-to-avoid-drain-clogs': { primary: 'drain-cleaning', secondary: 'sewer-repair' },
+  'tankless-vs-tank-water-heaters-atlanta': { primary: 'water-heater-installation', secondary: 'water-heater-repair' },
+  'hydro-jetting-vs-snaking-sewer-lines': { primary: 'drain-cleaning', secondary: 'sewer-repair' },
+  'signs-of-slab-leak-atlanta-homes': { primary: 'leak-detection', secondary: 'pipe-repair' },
+  'polybutylene-pipe-replacement-guide-atlanta': { primary: 'repiping', secondary: 'pipe-repair' },
+  'how-to-unclog-garbage-disposal-safely': { primary: 'garbage-disposal-repair', secondary: 'kitchen-plumbing' },
+  'low-water-pressure-causes-and-fixes': { primary: 'pipe-repair', secondary: 'leak-detection' },
+  'sewer-camera-inspection-when-needed': { primary: 'sewer-repair', secondary: 'drain-cleaning' },
+  'gas-line-leak-safety-and-repair-guide': { primary: 'gas-line-repair', secondary: 'emergency-plumbing' },
+  'commercial-plumbing-maintenance-checklist': { primary: 'commercial-plumbing', secondary: 'drain-cleaning' },
+  'how-to-choose-best-toilet-for-atlanta-home': { primary: 'toilet-repair', secondary: 'bathroom-plumbing' },
+  'hard-water-effects-in-metro-atlanta': { primary: 'water-heater-repair', secondary: 'repiping' },
+  'trenchless-pipe-lining-cipp-explained': { primary: 'sewer-line-replacement', secondary: 'sewer-repair' },
+  'preventing-tree-root-damage-to-sewer-pipes': { primary: 'sewer-repair', secondary: 'drain-cleaning' },
+  'sump-pump-maintenance-and-basement-flood-protection': { primary: 'sump-pump-repair', secondary: 'emergency-plumbing' },
+  'water-heater-expansion-tank-guide': { primary: 'water-heater-repair', secondary: 'water-heater-installation' },
+  'how-to-fix-running-toilet-diy-vs-pro': { primary: 'toilet-repair', secondary: 'bathroom-plumbing' },
+  'emergency-water-shutoff-valve-types-and-locations': { primary: 'emergency-plumbing', secondary: 'pipe-repair' },
+  'backflow-preventer-testing-georgia-requirements': { primary: 'commercial-plumbing', secondary: 'plumbing-repair' },
+  'summer-plumbing-tips-heavy-water-usage-atlanta': { primary: 'plumbing-repair', secondary: 'drain-cleaning' },
+  'pex-vs-copper-pipes-pros-and-cons': { primary: 'repiping', secondary: 'pipe-repair' },
+  'burst-washing-machine-hose-prevention': { primary: 'emergency-plumbing', secondary: 'leak-detection' },
+  'outdoor-hose-bib-spigot-leak-repair': { primary: 'faucet-repair', secondary: 'pipe-repair' },
+  'kitchen-sink-faucet-installation-guide': { primary: 'faucet-repair', secondary: 'kitchen-plumbing' },
+  'smelly-drains-causes-and-odor-removal': { primary: 'drain-cleaning', secondary: 'sewer-repair' },
+  'smart-leak-detectors-and-auto-shutoff-valves': { primary: 'leak-detection', secondary: 'emergency-plumbing' },
+  'what-to-do-when-sewer-backs-up-into-basement': { primary: 'sewer-repair', secondary: 'emergency-plumbing' },
+  'fall-plumbing-inspection-checklist-atlanta': { primary: 'plumbing-repair', secondary: 'water-heater-repair' },
+  'water-filtration-systems-ro-vs-whole-house': { primary: 'kitchen-plumbing', secondary: 'repiping' },
+  'garbage-disposal-buying-guide-horsepower-and-noise': { primary: 'garbage-disposal-repair', secondary: 'kitchen-plumbing' },
+  'georgia-plumbing-permits-when-required': { primary: 'plumbing-repair', secondary: 'water-heater-installation' }
+};
+
+/**
+ * Get related blog posts for a given service slug
+ */
+export function getRelatedBlogPostsForService(serviceSlug: string): BlogPost[] {
+  const blogSlugs = SERVICE_BLOG_MAPPING[serviceSlug] || [
+    'how-much-does-a-plumber-cost-in-atlanta',
+    'signs-you-need-emergency-plumbing-repair',
+    'common-plumbing-problems-in-atlanta-homes'
+  ];
+
+  return blogSlugs
+    .map((slug) => BLOG_POSTS_DATA.find((p) => p.slug === slug))
+    .filter((post): post is BlogPost => Boolean(post));
+}
+
+/**
+ * Get complementary services for a given service slug
+ */
+export function getComplementaryServices(serviceSlug: string): ServiceItem[] {
+  const slugs = SERVICE_COMPLEMENTARY_MAPPING[serviceSlug] || [];
+  return slugs
+    .map((slug) => SERVICES_DATA.find((s) => s.slug === slug))
+    .filter((s): s is ServiceItem => Boolean(s));
+}
+
+/**
+ * Resolve a list of string neighborhood names or slugs into full NeighborhoodItem objects
+ */
+export function resolveNeighborhoods(neighborhoodNamesOrSlugs: string[]): NeighborhoodItem[] {
+  const resolved: NeighborhoodItem[] = [];
+
+  for (const item of neighborhoodNamesOrSlugs) {
+    const clean = item.toLowerCase().trim();
+    // Match by slug
+    let found = NEIGHBORHOODS_DATA.find((nh) => nh.slug.toLowerCase() === clean);
+    if (!found) {
+      // Match by name
+      found = NEIGHBORHOODS_DATA.find((nh) => nh.name.toLowerCase() === clean);
+    }
+    if (!found) {
+      // Fuzzy match (e.g. "Downtown Decatur" -> "decatur", "Midtown" -> "midtown-atlanta")
+      found = NEIGHBORHOODS_DATA.find((nh) => 
+        nh.name.toLowerCase().includes(clean) || 
+        clean.includes(nh.name.toLowerCase()) ||
+        nh.slug.toLowerCase().includes(clean)
+      );
+    }
+    if (found && !resolved.some((r) => r.slug === found!.slug)) {
+      resolved.push(found);
+    }
+  }
+
+  // If none or few found, backfill with premier hubs
+  if (resolved.length < 3) {
+    const defaultHubs = ['buckhead', 'midtown-atlanta', 'decatur', 'sandy-springs', 'virginia-highland'];
+    for (const slug of defaultHubs) {
+      const hub = NEIGHBORHOODS_DATA.find((nh) => nh.slug === slug);
+      if (hub && !resolved.some((r) => r.slug === hub.slug)) {
+        resolved.push(hub);
+      }
+    }
+  }
+
+  return resolved;
+}
+
+/**
+ * Get top service areas for a service page
+ */
+export function getTopLocationsForService(): NeighborhoodItem[] {
+  return NEIGHBORHOODS_DATA.slice(0, 12);
+}
+
+/**
+ * Get primary and secondary service objects for a blog post
+ */
+export function getServicesForBlogPost(blogSlug: string): { primaryService: ServiceItem | undefined; secondaryService: ServiceItem | undefined } {
+  const mapping = BLOG_PRIMARY_SERVICE_MAPPING[blogSlug];
+  if (!mapping) {
+    return {
+      primaryService: SERVICES_DATA.find((s) => s.slug === 'emergency-plumbing'),
+      secondaryService: SERVICES_DATA.find((s) => s.slug === 'plumbing-repair')
+    };
+  }
+
+  const primary = SERVICES_DATA.find((s) => s.slug === mapping.primary);
+  const secondary = mapping.secondary ? SERVICES_DATA.find((s) => s.slug === mapping.secondary) : undefined;
+
+  return {
+    primaryService: primary || SERVICES_DATA.find((s) => s.slug === 'emergency-plumbing'),
+    secondaryService: secondary
+  };
+}
+
+/**
+ * Service categorization for location pages and service index
+ */
+export interface ServiceCategoryGroup {
+  categoryName: string;
+  categoryDescription: string;
+  services: ServiceItem[];
+}
+
+export function getGroupedServices(): ServiceCategoryGroup[] {
+  return [
+    {
+      categoryName: 'Emergency & Urgent Repairs',
+      categoryDescription: '24/7 rapid dispatch for burst pipes, sudden leaks, and complete water shutoffs.',
+      services: SERVICES_DATA.filter((s) =>
+        ['emergency-plumbing', 'plumbing-repair', 'leak-detection', 'gas-line-repair'].includes(s.slug)
+      )
+    },
+    {
+      categoryName: 'Drains & Sewer Infrastructure',
+      categoryDescription: 'High-pressure hydro-jetting, trenchless pipe lining, and video camera inspections.',
+      services: SERVICES_DATA.filter((s) =>
+        ['drain-cleaning', 'sewer-repair', 'sewer-line-replacement', 'sump-pump-repair'].includes(s.slug)
+      )
+    },
+    {
+      categoryName: 'Water Heating Solutions',
+      categoryDescription: 'Tankless on-demand conversion, gas & electric tank repairs, and expansion tanks.',
+      services: SERVICES_DATA.filter((s) =>
+        ['water-heater-repair', 'water-heater-installation'].includes(s.slug)
+      )
+    },
+    {
+      categoryName: 'Whole-Home Piping & Repiping',
+      categoryDescription: 'Eliminate polybutylene and aging galvanized pipes with Uponor PEX-a and Type-L copper.',
+      services: SERVICES_DATA.filter((s) =>
+        ['pipe-repair', 'repiping'].includes(s.slug)
+      )
+    },
+    {
+      categoryName: 'Kitchen, Bath & Commercial',
+      categoryDescription: 'Fixture upgrades, commercial backflow prevention, garbage disposals, and toilets.',
+      services: SERVICES_DATA.filter((s) =>
+        ['kitchen-plumbing', 'bathroom-plumbing', 'faucet-repair', 'toilet-repair', 'garbage-disposal-repair', 'commercial-plumbing'].includes(s.slug)
+      )
+    }
+  ];
+}

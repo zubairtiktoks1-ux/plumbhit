@@ -1,0 +1,398 @@
+import React from 'react';
+import { Link } from 'wouter';
+import { 
+  MapPin, 
+  ArrowRight, 
+  BookOpen, 
+  Wrench, 
+  Clock, 
+  ShieldCheck, 
+  CheckCircle2, 
+  ChevronRight,
+  Phone,
+  Sparkles,
+  Award
+} from 'lucide-react';
+import { ServiceItem, NeighborhoodItem, BlogPost } from '../types';
+import { BUSINESS_INFO } from '../data/businessInfo';
+import { getGroupedServices } from '../utils/internalLinking';
+
+/**
+ * Service to Neighborhoods linking widget
+ */
+export const ServiceLocationsCoverage: React.FC<{
+  service: ServiceItem;
+  locations: NeighborhoodItem[];
+}> = ({ service, locations }) => {
+  const shortTitle = service.title.replace(' Atlanta GA', '');
+
+  return (
+    <section className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+        <div className="space-y-1">
+          <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
+            <MapPin className="w-3.5 h-3.5 text-emerald-600" />
+            <span>Metro Atlanta Service Area Hubs</span>
+          </div>
+          <h3 className="text-xl sm:text-2xl font-black text-slate-900">
+            {shortTitle} Available in Your Neighborhood
+          </h3>
+        </div>
+        <Link
+          href="/service-area"
+          className="text-xs font-bold text-blue-900 hover:text-blue-700 flex items-center gap-1 shrink-0"
+        >
+          <span>All 20 Service Zones</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Link>
+      </div>
+
+      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+        Our mobile emergency dispatch units provide 25 to 35-minute arrival times for <strong>{shortTitle.toLowerCase()}</strong> across the following Metro Atlanta municipalities and counties:
+      </p>
+
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5">
+        {locations.map((loc) => (
+          <Link
+            key={loc.slug}
+            href={`/locations/${loc.slug}`}
+            className="p-3 rounded-2xl bg-slate-50 hover:bg-emerald-50/70 border border-slate-200/80 hover:border-emerald-200 transition-all group flex flex-col justify-between space-y-1.5"
+            title={`${shortTitle} in ${loc.name}, GA`}
+          >
+            <div className="flex items-center justify-between">
+              <span className="text-[10px] font-bold text-emerald-700 uppercase tracking-wider">
+                {loc.county.split(' ')[0]}
+              </span>
+              <ArrowRight className="w-3 h-3 text-slate-400 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-transform" />
+            </div>
+            <div className="text-xs font-bold text-slate-800 group-hover:text-emerald-900 leading-snug">
+              {loc.name}
+            </div>
+            <div className="text-[10px] text-slate-400">
+              Avg: {loc.averageResponseTime}
+            </div>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+/**
+ * Service to Technical Blog Guides widget
+ */
+export const ServiceGuidesWidget: React.FC<{
+  service: ServiceItem;
+  guides: BlogPost[];
+}> = ({ service, guides }) => {
+  if (!guides || guides.length === 0) return null;
+
+  return (
+    <section className="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-xl space-y-6">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-4">
+        <div className="space-y-1">
+          <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-400">
+            <BookOpen className="w-3.5 h-3.5" />
+            <span>Master Plumber Knowledge Base</span>
+          </div>
+          <h3 className="text-xl sm:text-2xl font-black text-white">
+            Related Guides, Costs & Code Standards
+          </h3>
+        </div>
+        <Link
+          href="/blog"
+          className="text-xs font-bold text-emerald-400 hover:text-emerald-300 flex items-center gap-1 shrink-0"
+        >
+          <span>All 36 Weekly Guides</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Link>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        {guides.slice(0, 3).map((guide) => (
+          <article
+            key={guide.slug}
+            className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 flex flex-col justify-between space-y-3 hover:border-emerald-500/50 transition-all group"
+          >
+            <div className="space-y-2">
+              <div className="flex items-center justify-between text-[10px] text-slate-400">
+                <span className="text-emerald-400 font-bold bg-emerald-950/80 border border-emerald-800/60 px-2 py-0.5 rounded-md">
+                  {guide.category}
+                </span>
+                <span>{guide.readTime}</span>
+              </div>
+              <Link href={`/blog/${guide.slug}`} className="block">
+                <h4 className="text-xs sm:text-sm font-bold text-slate-100 group-hover:text-emerald-400 transition-colors leading-snug line-clamp-2">
+                  {guide.title}
+                </h4>
+              </Link>
+              <p className="text-[11px] text-slate-400 line-clamp-2 leading-relaxed">
+                {guide.excerpt}
+              </p>
+            </div>
+
+            <Link
+              href={`/blog/${guide.slug}`}
+              className="pt-2 border-t border-slate-800 text-[11px] font-bold text-emerald-400 flex items-center justify-between group-hover:translate-x-0.5 transition-transform"
+            >
+              <span>Read Guide</span>
+              <ArrowRight className="w-3 h-3" />
+            </Link>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+/**
+ * Complementary Services Box on Service Detail Page
+ */
+export const ComplementaryServicesWidget: React.FC<{
+  currentSlug: string;
+  services: ServiceItem[];
+}> = ({ currentSlug, services }) => {
+  if (!services || services.length === 0) return null;
+
+  return (
+    <div className="bg-slate-900 text-white border border-slate-800 rounded-3xl p-6 space-y-4 shadow-lg">
+      <div className="flex items-center justify-between">
+        <h4 className="font-bold text-xs uppercase tracking-wider text-emerald-400 flex items-center gap-1.5">
+          <Wrench className="w-3.5 h-3.5" />
+          <span>Complementary Services</span>
+        </h4>
+        <Link href="/services" className="text-[11px] text-slate-400 hover:text-white">
+          All Services
+        </Link>
+      </div>
+
+      <div className="space-y-2">
+        {services.map((srv) => (
+          <Link
+            key={srv.slug}
+            href={`/service/${srv.slug}`}
+            className="block p-3 rounded-2xl bg-slate-950 hover:bg-slate-800 border border-slate-800 text-xs font-semibold text-slate-200 hover:text-emerald-400 transition-all group"
+          >
+            <div className="flex items-center justify-between">
+              <span className="truncate">{srv.title.replace(' Atlanta GA', '')}</span>
+              <ChevronRight className="w-3.5 h-3.5 text-slate-500 group-hover:text-emerald-400 group-hover:translate-x-0.5 transition-transform shrink-0" />
+            </div>
+            <p className="text-[10px] text-slate-400 font-normal line-clamp-1 mt-0.5">
+              {srv.shortDescription}
+            </p>
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+/**
+ * Location to Adjacent Neighborhoods Widget
+ */
+export const LocationAdjacentNeighborhoods: React.FC<{
+  currentNeighborhood: NeighborhoodItem;
+  adjacentNeighborhoods: NeighborhoodItem[];
+}> = ({ currentNeighborhood, adjacentNeighborhoods }) => {
+  return (
+    <section className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
+        <div className="space-y-0.5">
+          <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-blue-900">
+            <MapPin className="w-3.5 h-3.5 text-blue-800" />
+            <span>Geographic Neighbor Network</span>
+          </div>
+          <h3 className="text-lg sm:text-xl font-black text-slate-900">
+            Adjacent Service Areas Near {currentNeighborhood.name}
+          </h3>
+        </div>
+        <Link
+          href="/service-area"
+          className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1"
+        >
+          <span>All Locations</span>
+          <ArrowRight className="w-3 h-3" />
+        </Link>
+      </div>
+
+      <p className="text-xs text-slate-600 leading-relaxed">
+        Our plumbing trucks cross municipal borders across Fulton, DeKalb, and Cobb daily. If you are located on the perimeter of {currentNeighborhood.name}, explore our dedicated neighboring zone hubs:
+      </p>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-1">
+        {adjacentNeighborhoods.map((adj) => (
+          <Link
+            key={adj.slug}
+            href={`/locations/${adj.slug}`}
+            className="p-3.5 rounded-2xl bg-slate-50 hover:bg-blue-50/60 border border-slate-200/80 hover:border-blue-200 transition-all group space-y-1"
+          >
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-bold text-slate-900 group-hover:text-blue-900">
+                Plumber {adj.name}
+              </span>
+              <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-blue-900 group-hover:translate-x-0.5 transition-transform" />
+            </div>
+            <div className="text-[11px] text-slate-500 flex items-center gap-2">
+              <span>{adj.county}</span>
+              <span>•</span>
+              <span className="text-emerald-700 font-semibold">{adj.averageResponseTime}</span>
+            </div>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+/**
+ * Location Page Categorized Services Grid
+ */
+export const LocationCategorizedServices: React.FC<{
+  neighborhoodName: string;
+}> = ({ neighborhoodName }) => {
+  const groups = getGroupedServices();
+
+  return (
+    <section className="bg-slate-900 text-white rounded-3xl p-6 sm:p-10 border border-slate-800 shadow-xl space-y-8">
+      <div className="space-y-2 text-center max-w-2xl mx-auto">
+        <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-full">
+          <Wrench className="w-3.5 h-3.5" />
+          <span>Full Master Plumbing Catalog</span>
+        </div>
+        <h3 className="text-2xl sm:text-3xl font-black text-white">
+          All 18 Plumbing Services Available in {neighborhoodName}
+        </h3>
+        <p className="text-xs sm:text-sm text-slate-300">
+          Every repair is executed by Georgia-licensed master plumbers with upfront flat-rate pricing and 100% code compliance.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {groups.map((group, idx) => (
+          <div
+            key={idx}
+            className="bg-slate-950 border border-slate-800 rounded-2xl p-5 space-y-3 flex flex-col justify-between"
+          >
+            <div className="space-y-2">
+              <h4 className="text-sm font-bold text-emerald-400 border-b border-slate-800 pb-2">
+                {group.categoryName}
+              </h4>
+              <p className="text-[11px] text-slate-400 leading-relaxed">
+                {group.categoryDescription}
+              </p>
+              <ul className="space-y-1.5 pt-1">
+                {group.services.map((srv) => (
+                  <li key={srv.slug}>
+                    <Link
+                      href={`/service/${srv.slug}`}
+                      className="text-xs text-slate-200 hover:text-emerald-400 transition-colors flex items-center justify-between py-1 group"
+                    >
+                      <span className="truncate">{srv.title.replace(' Atlanta GA', '')}</span>
+                      <ArrowRight className="w-3 h-3 text-slate-600 group-hover:text-emerald-400 group-hover:translate-x-0.5 transition-transform shrink-0" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+/**
+ * Blog Embedded Recommended Service CTA Box
+ */
+export const BlogServiceCallout: React.FC<{
+  primaryService?: ServiceItem;
+  secondaryService?: ServiceItem;
+}> = ({ primaryService, secondaryService }) => {
+  if (!primaryService) return null;
+
+  return (
+    <div className="bg-gradient-to-br from-emerald-50 via-slate-50 to-blue-50 border-2 border-emerald-200/80 rounded-3xl p-6 sm:p-8 my-8 shadow-sm space-y-4">
+      <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-emerald-800">
+        <Award className="w-4 h-4 text-emerald-600" />
+        <span>Professional Assistance Recommended</span>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+        <div className="md:col-span-8 space-y-2">
+          <h3 className="text-xl sm:text-2xl font-black text-slate-900 leading-snug">
+            Need Expert Help with {primaryService.title.replace(' Atlanta GA', '')}?
+          </h3>
+          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            {primaryService.shortDescription} Our licensed master plumbers provide same-day dispatch across Fulton, DeKalb, and Cobb counties with guaranteed upfront flat rates.
+          </p>
+          {secondaryService && (
+            <div className="text-xs text-slate-500 pt-1">
+              Also see our dedicated guide for{' '}
+              <Link href={`/service/${secondaryService.slug}`} className="text-blue-900 font-bold hover:underline">
+                {secondaryService.title.replace(' Atlanta GA', '')} →
+              </Link>
+            </div>
+          )}
+        </div>
+
+        <div className="md:col-span-4 flex flex-col gap-2.5">
+          <Link
+            href={`/service/${primaryService.slug}`}
+            className="bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold py-3 px-4 rounded-xl text-center shadow-md transition-all flex items-center justify-center gap-1.5"
+          >
+            <span>View {primaryService.title.replace(' Atlanta GA', '')}</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+          <a
+            href={`tel:${BUSINESS_INFO.formattedPhone}`}
+            className="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-3 px-4 rounded-xl text-center shadow-md transition-all flex items-center justify-center gap-1.5"
+          >
+            <Phone className="w-3.5 h-3.5" />
+            <span>Call: {BUSINESS_INFO.phone}</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+/**
+ * Blog Local Service Areas Quick Links Box
+ */
+export const BlogLocationHubs: React.FC = () => {
+  const premierHubs = [
+    { name: 'Buckhead', slug: 'buckhead' },
+    { name: 'Midtown', slug: 'midtown-atlanta' },
+    { name: 'Decatur', slug: 'decatur' },
+    { name: 'Sandy Springs', slug: 'sandy-springs' },
+    { name: 'Alpharetta', slug: 'alpharetta' },
+    { name: 'Marietta', slug: 'marietta' },
+    { name: 'Virginia-Highland', slug: 'virginia-highland' },
+    { name: 'Old Fourth Ward', slug: 'old-fourth-ward' }
+  ];
+
+  return (
+    <div className="bg-slate-50 rounded-2xl border border-slate-200 p-5 space-y-3">
+      <div className="flex items-center justify-between">
+        <span className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
+          <MapPin className="w-3.5 h-3.5 text-emerald-600" />
+          <span>Local Atlanta Dispatch Hubs</span>
+        </span>
+        <Link href="/service-area" className="text-[11px] font-semibold text-blue-900 hover:underline">
+          View All 20 Areas →
+        </Link>
+      </div>
+      <div className="flex flex-wrap gap-2 text-xs">
+        {premierHubs.map((hub) => (
+          <Link
+            key={hub.slug}
+            href={`/locations/${hub.slug}`}
+            className="bg-white hover:bg-blue-50 border border-slate-200 text-slate-700 hover:text-blue-900 px-3 py-1.5 rounded-xl font-medium transition-colors"
+          >
+            Plumber {hub.name}
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+};
