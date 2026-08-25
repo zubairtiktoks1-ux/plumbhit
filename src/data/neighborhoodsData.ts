@@ -891,5 +891,593 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     imageUrl: 'https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80',
     imageAlt: 'Snellville GA master plumbing technician replacing residential water heater and pressure reducing valve'
+  },
+  {
+    id: 'peachtree-city',
+    slug: 'peachtree-city',
+    name: 'Peachtree City',
+    metaTitle: 'Plumbers Peachtree City GA | 24/7 Fayette County Plumbing & Water Heaters',
+    metaDescription: 'Top-rated licensed plumbers in Peachtree City GA. Fast golf-cart accessible service for water heaters, slab leaks, sewer root clearing & repiping in Fayette County.',
+    zipCodes: ['30269', '30270'],
+    county: 'Fayette County',
+    landmark: 'Lake Peachtree, The Avenue Peachtree City & 100+ Miles of Multi-Use Cart Paths',
+    intro: 'Peachtree City is world-famous for its master-planned village layout connected by over 100 miles of multi-use golf cart paths surrounding Lake Peachtree and Lake Kedron. Plumbing needs across Peachtree City\'s villages (Braelinn, Aberdeen, Glenloch, Kedron, and Wilksmoor) center on aging 1970s-1990s copper slab plumbing, high-efficiency tankless water heater retrofits, and municipal backflow compliance. Atlanta Plumbing delivers licensed 24/7 emergency dispatch throughout Peachtree City.',
+    housingTypes: 'Master-planned single-family golf communities, lakefront executive properties, mid-century ranch homes, and modern village townhomes.',
+    commonPlumbingIssues: [
+      'Pinhole leaks in pressurized copper lines embedded under slab foundations',
+      'Water heater failure and mineral scale accumulation from Piedmont water',
+      'Tree root intrusion in sewer lateral lines from mature pine and oak canopy',
+      'Irrigation backflow preventer valve freeze damage during winter dips',
+      'Polybutylene pipe joint failures in 1980s-era village subdivisions'
+    ],
+    servicesOffered: [
+      '24/7 Emergency Leak Repair & Slab Diagnostics',
+      'Tankless Water Heater Installation (Rinnai & Navien)',
+      'Whole-House Uponor PEX-a Repiping',
+      'Trenchless Sewer Line Repair & Hydro-Jetting',
+      'Irrigation Backflow Testing & Winterization'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Fayetteville', 'Stockbridge', 'Newnan', 'East Point'],
+    waterInfrastructure: {
+      waterSource: 'Fayette County Water System (Lake Peachtree, Lake Kedron & Lake Horton)',
+      typicalWaterPressure: '65 - 85 PSI (Well-Regulated with Municipal Zones)',
+      predominantSoil: 'Georgia Piedmont Red Clay with High Quartz Veining',
+      predominantPipeAges: '1970s-1990s Copper / Polybutylene & Modern Type-L Copper / PEX-a',
+      backflowMandates: 'Annual Testing Required by Fayette County Water System on Lawn Irrigation & Commercial Double Checks',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Amendments'
+    },
+    faqs: [
+      {
+        question: 'Do your plumbers service all villages across Peachtree City?',
+        answer: 'Yes! Our mobile service trucks cover Aberdeen, Braelinn, Glenloch, Kedron, and Wilksmoor with fully stocked vans for same-day repairs.'
+      },
+      {
+        question: 'Can you convert my Peachtree City home to a tankless water heater?',
+        answer: 'Yes. We specialize in gas and electric tankless water heater conversions, upgrading gas lines and venting to current Georgia IPC code.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Peachtree City GA licensed plumber van providing residential water heater and repiping service'
+  },
+  {
+    id: 'kennesaw',
+    slug: 'kennesaw',
+    name: 'Kennesaw',
+    metaTitle: 'Plumber Kennesaw GA | 24/7 Emergency Plumbing & Water Heater Repair',
+    metaDescription: 'Trusted 24/7 plumbers in Kennesaw GA. Fast response for burst pipes, drain cleaning, water heaters, PRV valves & sewer camera service in Cobb County.',
+    zipCodes: ['30144', '30152', '30156'],
+    county: 'Cobb County',
+    landmark: 'Kennesaw Mountain National Battlefield Park & Kennesaw State University (KSU)',
+    intro: 'Kennesaw is a historic and energetic Cobb County hub featuring established suburban neighborhoods surrounding Kennesaw Mountain alongside dense modern student housing near KSU. Plumbing systems in Kennesaw frequently experience high municipal water pressure from Cobb County-Marietta Water Authority (CCMWA) trunk lines, polybutylene pipe splits in 1980s-1990s subdivisions, and kitchen grease clogs in multi-family student properties. Atlanta Plumbing provides 24/7 certified master plumbing dispatch across Kennesaw.',
+    housingTypes: '1980s-2000s two-story suburban homes, ranch homes with basements, modern KSU student apartment complexes, and historic downtown cottages.',
+    commonPlumbingIssues: [
+      'High municipal water pressure spikes (90-115 PSI) wearing out pressure reducing valves (PRVs)',
+      'Polybutylene pipe failures in 1980s-1990s swim/tennis communities',
+      'Main sewer line tree root intrusion from protected oak canopies',
+      '50-gallon electric and gas water heater element and tank failures',
+      'Garbage disposal and drain line grease clogs in student rental units'
+    ],
+    servicesOffered: [
+      '24/7 Rapid Emergency Plumbing Dispatch',
+      'Cobb County PRV Valve Replacement & Pressure Testing',
+      'Hydro-Jetting & Video Sewer Camera Inspections',
+      'Tank & Tankless Water Heater Replacement',
+      'Whole-Home PEX-a Repiping',
+      'Toilet, Faucet & Garbage Disposal Repair'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Marietta', 'Woodstock', 'Smyrna', 'Canton'],
+    waterInfrastructure: {
+      waterSource: 'Cobb County-Marietta Water Authority (Lake Allatoona & Chattahoochee River)',
+      typicalWaterPressure: '80 - 115 PSI (High Pressure Zone - Functioning PRV Crucial)',
+      predominantSoil: 'Dense Cobb County Piedmont Ultisol Red Clay over Granite Bedrock',
+      predominantPipeAges: '1980s Polybutylene / Copper & Modern Uponor PEX-a',
+      backflowMandates: 'Annual Testing on Commercial & Dedicated Lawn Irrigation RPZ / DCVA (Cobb Water System)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
+    },
+    faqs: [
+      {
+        question: 'Why is water pressure so high in my Kennesaw home?',
+        answer: 'Cobb County Water Authority maintains high water pressure in main distribution pipes to overcome elevation changes around Kennesaw Mountain. A failing Pressure Reducing Valve (PRV) will allow damaging 100+ PSI pressure into your fixtures.'
+      },
+      {
+        question: 'How fast can a plumber reach my home near Kennesaw Mountain or KSU?',
+        answer: 'Our mobile plumbing units stationed along Cobb Parkway (US-41) and Chastain Road arrive in 25 to 35 minutes for emergency calls.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Kennesaw GA emergency plumber technician installing water heater and pressure reducing valve'
+  },
+  {
+    id: 'woodstock',
+    slug: 'woodstock',
+    name: 'Woodstock',
+    metaTitle: 'Plumber Woodstock GA | 24/7 Cherokee County Master Plumbing',
+    metaDescription: 'Need a licensed plumber in Woodstock GA? 24/7 emergency service for water heaters, slab leaks, sewer repair & drain cleaning in Towne Lake & Downtown Woodstock.',
+    zipCodes: ['30188', '30189'],
+    county: 'Cherokee County',
+    landmark: 'Downtown Woodstock Amphitheater, Towne Lake & Olde Rope Mill Park',
+    intro: 'Woodstock is one of Metro Atlanta\'s most celebrated suburban communities, featuring a historic walkable downtown alongside expansive master-planned golf and lake neighborhoods in Towne Lake. Residential plumbing in Woodstock spans 1990s slab homes with aging polybutylene or copper piping, lakefront properties with specialized drainage, and modern mixed-use townhomes downtown. Atlanta Plumbing is Woodstock\'s premier 24/7 master plumbing contractor.',
+    housingTypes: '1990s master-planned subdivisions in Towne Lake, historic downtown bungalows, modern mixed-use townhomes, and luxury single-family homes.',
+    commonPlumbingIssues: [
+      'Slab foundation water leaks in 1990s Towne Lake homes',
+      'Polybutylene water line deterioration requiring PEX repiping',
+      'Water heater thermal expansion failures and tank sediment buildup',
+      'Sewer line bellies and root intrusion from mature pine trees',
+      'Outdoor hose bibb and irrigation freeze bursts during winter storms'
+    ],
+    servicesOffered: [
+      'Non-Invasive Electronic Slab Leak Detection',
+      'Tankless & Standard Water Heater Replacement',
+      'Whole-Home PEX-a Repiping with Drywall Repair',
+      'Trenchless Sewer Pipe Lining & Hydro-Jetting',
+      'Emergency Water Main Shutoff & Repair',
+      'Crawlspace Drainage & Sump Pump Installation'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Kennesaw', 'Canton', 'Marietta', 'Roswell'],
+    waterInfrastructure: {
+      waterSource: 'Cherokee County Water & Sewerage Authority (CCWSA) / Lake Allatoona Treatment Plant',
+      typicalWaterPressure: '70 - 95 PSI (PRV Recommended for Subdivisions Above 80 PSI)',
+      predominantSoil: 'Cherokee County Red Clay Loam over Quartz Schist',
+      predominantPipeAges: '1990s Polybutylene / Type-M Copper & Modern PEX-a Expansion',
+      backflowMandates: 'Annual Testing on Commercial & Dedicated Irrigation Systems (CCWSA)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Amendments'
+    },
+    faqs: [
+      {
+        question: 'Do you provide slab leak detection in Towne Lake Woodstock homes?',
+        answer: 'Yes! We use non-invasive acoustic sensors and thermal infrared imaging to pinpoint pressurized slab leaks under Towne Lake foundation floors without unnecessary demolition.'
+      },
+      {
+        question: 'How long does a whole-house PEX repipe take in a Woodstock home?',
+        answer: 'Most single-family homes in Woodstock are repiped in 1 to 2 days, with water restored every evening and professional drywall patching included.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Woodstock GA master plumber truck dispatched for residential slab leak and water heater repair'
+  },
+  {
+    id: 'duluth',
+    slug: 'duluth',
+    name: 'Duluth',
+    metaTitle: 'Plumber Duluth GA | 24/7 Gwinnett County Plumbing & Commercial Service',
+    metaDescription: 'Top licensed plumbers in Duluth GA. 24/7 emergency leak repair, commercial grease trap jetting, tankless water heaters & sewer clearing in Gwinnett County.',
+    zipCodes: ['30096', '30097'],
+    county: 'Gwinnett County',
+    landmark: 'Historic Downtown Duluth Town Green, Infinite Energy / Gas South Arena & Chattahoochee River',
+    intro: 'Duluth is an energetic, culturally diverse hub in Gwinnett County, blending a historic town green with thriving commercial corridors along Buford Highway and Peachtree Industrial Boulevard. Plumbing in Duluth requires expertise in both residential homes—facing high municipal water pressure from Gwinnett DWR—and high-volume commercial kitchens requiring grease interceptor maintenance and backflow testing. Atlanta Plumbing delivers licensed 24/7 plumbing services across Duluth.',
+    housingTypes: 'Luxury riverfront single-family homes, established 1980s-1990s subdivisions, modern townhome developments, and high-density retail/restaurant centers.',
+    commonPlumbingIssues: [
+      'Excessive water pressure (90-120 PSI) causing PRV failure and pipe knocking',
+      'Commercial kitchen grease trap backups and drain line FOG buildup',
+      'Tankless water heater mineral scaling from Piedmont water hardness',
+      'Sewer line root intrusion and grease clogs in commercial plazas',
+      'Polybutylene pipe failures in established 1980s residential subdivisions'
+    ],
+    servicesOffered: [
+      '24/7 Emergency Residential & Commercial Plumbing',
+      'Commercial Grease Trap Hydro-Jetting & FOG Maintenance',
+      'Gwinnett County PRV Valve Replacement & Pressure Testing',
+      'Tankless Water Heater Installation (Rinnai, Navien & Rheem)',
+      'Electronic Leak Detection & Yard Line Replacement',
+      'Whole-Home PEX-a Repiping'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Suwanee', 'Peachtree Corners', 'Johns Creek', 'Lawrenceville'],
+    waterInfrastructure: {
+      waterSource: 'Gwinnett County Department of Water Resources (Lake Lanier Treatment Plants)',
+      typicalWaterPressure: '85 - 120 PSI (Extreme Pressure Zone - PRV Mandatory)',
+      predominantSoil: 'Piedmont Red Clay Subsoil over Gwinnett Granitic Bedrock',
+      predominantPipeAges: '1980s Polybutylene / Copper & Modern Uponor PEX-a / Commercial Cast Iron',
+      backflowMandates: 'Annual Certified RPZ / DCVA Testing Required by Gwinnett DWR',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA State Minimum Standard'
+    },
+    faqs: [
+      {
+        question: 'Do you offer commercial restaurant plumbing and grease trap jetting in Duluth?',
+        answer: 'Yes! We provide hydro-jetting, grease trap maintenance, and annual backflow testing for Duluth restaurants along Buford Highway and Peachtree Industrial Blvd.'
+      },
+      {
+        question: 'What should I do if my Duluth water pressure gauge reads over 90 PSI?',
+        answer: 'Pressures over 80 PSI violate Georgia plumbing code and void appliance warranties. We can replace your failing Pressure Reducing Valve (PRV) the same day.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Duluth GA commercial and residential plumber van on emergency dispatch in Gwinnett County'
+  },
+  {
+    id: 'suwanee',
+    slug: 'suwanee',
+    name: 'Suwanee',
+    metaTitle: 'Plumber Suwanee GA | 24/7 Gwinnett Master Plumbing & Tankless Heaters',
+    metaDescription: 'Premier licensed plumbers in Suwanee GA. 24/7 emergency service for tankless water heaters, sewer clearing, leak detection & PRV valves in Gwinnett.',
+    zipCodes: ['30024'],
+    county: 'Gwinnett / Forsyth County',
+    landmark: 'Suwanee Town Center Park, George Pierce Park & Settles Bridge Park on Chattahoochee',
+    intro: 'Suwanee is consistently ranked among America\'s best places to live, celebrated for its vibrant Town Center, award-winning parks, and upscale master-planned neighborhoods. Plumbing in Suwanee demands high craftsmanship—ranging from luxury multi-head walk-in showers and high-capacity tankless water heaters to Gwinnett County PRV water pressure regulation and whole-home filtration. Atlanta Plumbing delivers white-glove 24/7 master plumbing service throughout Suwanee.',
+    housingTypes: 'Upscale executive single-family estates, golf course communities (Laurel Springs, Rivermoore Park), modern townhomes at Town Center, and riverfront properties.',
+    commonPlumbingIssues: [
+      'High municipal water pressure spikes damaging luxury fixture cartridges and water heaters',
+      'Tankless water heater maintenance and descaling needs from continuous high demand',
+      'Main sewer line root infiltration along mature Chattahoochee River tree canopies',
+      'Irrigation backflow preventer leaks and freeze fractures',
+      'Slab foundation leaks and silent toilet leaks causing elevated utility bills'
+    ],
+    servicesOffered: [
+      'Luxury Master Bath Plumbing & Fixture Upgrades',
+      'Tankless Water Heater Installation & Descaling',
+      'Gwinnett DWR PRV Replacement & Pressure Calibration',
+      'Non-Invasive Electronic Leak Detection',
+      'Whole-Home Water Softener & Carbon Filtration Systems',
+      'Trenchless Sewer Video Inspection & Hydro-Jetting'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Duluth', 'Johns Creek', 'Cumming', 'Lawrenceville'],
+    waterInfrastructure: {
+      waterSource: 'Gwinnett County DWR / City of Suwanee Water System (Lake Lanier Source)',
+      typicalWaterPressure: '80 - 110 PSI (High Pressure Zone - PRV Inspection Recommended)',
+      predominantSoil: 'Dense Piedmont Red Clay over Granite Bedrock',
+      predominantPipeAges: '1990s-2000s Copper / CPVC & Modern Uponor PEX-a Expansion',
+      backflowMandates: 'Annual Certified Backflow Assembly Testing (Gwinnett DWR / City of Suwanee)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
+    },
+    faqs: [
+      {
+        question: 'Do you service tankless water heaters in Suwanee luxury subdivisions?',
+        answer: 'Yes! We service, repair, and install Navien, Rinnai, Rheem, and Noritz tankless units throughout Suwanee communities like Laurel Springs and Rivermoore Park.'
+      },
+      {
+        question: 'Can you install a whole-house water filtration system in my Suwanee home?',
+        answer: 'Absolutely. We install multi-stage carbon filtration and water softener systems to eliminate chlorine taste, heavy metals, and scale buildup from your fixtures.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Suwanee GA master plumber service van performing water filtration and tankless heater install'
+  },
+  {
+    id: 'lawrenceville',
+    slug: 'lawrenceville',
+    name: 'Lawrenceville',
+    metaTitle: 'Plumbers Lawrenceville GA | 24/7 Gwinnett County Emergency Plumbing',
+    metaDescription: 'Trusted 24/7 plumbers in Lawrenceville GA. Fast emergency response for burst pipes, water heaters, sewer backups, slab leaks & repiping in Gwinnett County.',
+    zipCodes: ['30043', '30044', '30045', '30046'],
+    county: 'Gwinnett County',
+    landmark: 'Historic Lawrenceville Square, Aurora Theatre & Gwinnett County Government Center',
+    intro: 'Lawrenceville is the historic county seat and geographical heart of Gwinnett County, characterized by a vibrant historic downtown square surrounded by extensive residential subdivisions developed between the 1970s and present day. Common plumbing challenges in Lawrenceville include aging galvanized and polybutylene pipes in established neighborhoods, failing 50-gallon water heaters, and high water pressure from Gwinnett DWR transmission mains. Atlanta Plumbing delivers licensed 24/7 emergency dispatch throughout Lawrenceville.',
+    housingTypes: '1970s-1990s split-level and two-story suburban homes, historic downtown brick residences, modern swim/tennis subdivisions, and townhomes.',
+    commonPlumbingIssues: [
+      'Polybutylene water supply pipe failures causing catastrophic ceiling and drywall leaks',
+      'High municipal water pressure (90-115 PSI) destroying PRV regulators and appliance valves',
+      'Aging cast iron and clay sewer line blockages from root penetration',
+      'Electric and gas water heater ruptures in attics, basements, and garages',
+      'Slab foundation leaks and silent toilet leaks driving up Gwinnett water bills'
+    ],
+    servicesOffered: [
+      '24/7 Rapid Emergency Plumbing Response',
+      'Whole-Home PEX-a Repiping with Sheetrock Repair',
+      'Gwinnett County PRV Valve Replacement & Pressure Testing',
+      'Tank & Tankless Water Heater Replacement',
+      'Hydro-Jetting & Sewer Line Video Camera Inspections',
+      'Underground Water Service Line Replacement'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Duluth', 'Snellville', 'Suwanee', 'Decatur'],
+    waterInfrastructure: {
+      waterSource: 'Gwinnett County Department of Water Resources (Lake Lanier Water Treatment Plants)',
+      typicalWaterPressure: '85 - 115 PSI (High Pressure Zone - PRV Regulators Essential)',
+      predominantSoil: 'Piedmont Ultisol Red Clay with Severe Shrink-Swell Characteristics',
+      predominantPipeAges: '1970s Galvanized / Cast Iron, 1980s-1990s Polybutylene, & Modern PEX-a',
+      backflowMandates: 'Annual Mandatory Testing for Commercial & Dedicated Irrigation Devices (Gwinnett DWR)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA State Amendments'
+    },
+    faqs: [
+      {
+        question: 'Do you replace blue polybutylene pipes in 1980s Lawrenceville subdivisions?',
+        answer: 'Yes! We specialize in whole-home PEX-a repiping for Lawrenceville homeowners, replacing brittle polybutylene with commercial-grade Uponor PEX-a backed by a 25-year warranty.'
+      },
+      {
+        question: 'How fast can an emergency plumber arrive at my Lawrenceville address?',
+        answer: 'With technicians stationed near GA-316, Sugarloaf Parkway, and US-29, we arrive across Lawrenceville zip codes in 25 to 35 minutes.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Lawrenceville GA licensed plumber van providing 24/7 emergency sewer and water heater repair'
+  },
+  {
+    id: 'cumming',
+    slug: 'cumming',
+    name: 'Cumming',
+    metaTitle: 'Plumber Cumming GA | 24/7 Forsyth County Plumbing & Water Heaters',
+    metaDescription: 'Expert licensed plumbers in Cumming GA. 24/7 emergency service for water heaters, well pumps, septic line repairs, sewer jetting & repiping in Forsyth County.',
+    zipCodes: ['30040', '30041'],
+    county: 'Forsyth County',
+    landmark: 'Sawnee Mountain Preserve, Lake Lanier Mary Alice Park & Cumming City Center',
+    intro: 'Cumming is the fast-growing seat of Forsyth County, situated along the picturesque shores of Lake Lanier and the foothills of Sawnee Mountain. Plumbing in Cumming encompasses luxury lakefront homes, rural properties on private well and septic systems, and modern master-planned communities along the GA-400 tech corridor. Atlanta Plumbing provides certified 24/7 master plumbing solutions across Cumming and South Forsyth.',
+    housingTypes: 'Lake Lanier waterfront custom estates, mountain foothill single-family homes, modern swim/tennis master-planned communities, and acreage properties.',
+    commonPlumbingIssues: [
+      'Lakefront and foothill temperature swings causing winter pipe freeze-ups',
+      'Well water sediment, iron staining, and pressure tank switch failures',
+      'Septic tank line blockages and drain field maintenance near Lake Lanier',
+      'Tankless water heater scaling from mineral-heavy well and surface water',
+      'Slab foundation leaks and high water pressure spikes along GA-400'
+    ],
+    servicesOffered: [
+      '24/7 Emergency Plumbing & Winter Freeze Protection',
+      'Well Pump & Pressure Tank Diagnostics',
+      'Tankless Water Heater Installation & Descaling',
+      'Whole-Home PEX Repiping & Filtration Systems',
+      'Sewer Camera Inspection & Hydro-Jetting',
+      'Electronic Slab Leak Detection'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Suwanee', 'Alpharetta', 'Johns Creek', 'Canton'],
+    waterInfrastructure: {
+      waterSource: 'Forsyth County Department of Water & Sewer / City of Cumming (Lake Lanier Source)',
+      typicalWaterPressure: '75 - 100 PSI (PRV Recommended for Subdivisions Exceeding 80 PSI)',
+      predominantSoil: 'Piedmont Red Clay Loam over Hard Granite / Quartz Formations',
+      predominantPipeAges: '1990s-2000s Copper / CPVC & Modern Uponor PEX-a Expansion',
+      backflowMandates: 'Annual Certified Testing Required on Commercial & Dedicated Lawn Irrigation Lines',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
+    },
+    faqs: [
+      {
+        question: 'Do you service private well water systems and pressure tanks in Cumming?',
+        answer: 'Yes! We repair well pressure switches, replace bladder pressure tanks, and install whole-house sediment and iron filtration systems throughout rural Forsyth County.'
+      },
+      {
+        question: 'Can you winterize and protect lakefront plumbing lines on Lake Lanier?',
+        answer: 'Yes, we install frost-free hose bibbs, heat trace cabling, and automated shutoff valves to prevent freeze bursts during freezing North Georgia cold snaps.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Cumming GA master plumber service van on residential water heater and freeze repair call'
+  },
+  {
+    id: 'dunwoody',
+    slug: 'dunwoody',
+    name: 'Dunwoody',
+    metaTitle: 'Plumber Dunwoody GA | 24/7 DeKalb Master Plumbing & Leak Repair',
+    metaDescription: 'Premier licensed plumbers in Dunwoody GA. 24/7 emergency service for slab leaks, PRV water pressure, tankless water heaters & repiping near Perimeter Center.',
+    zipCodes: ['30338', '30346', '30360'],
+    county: 'DeKalb County',
+    landmark: 'Perimeter Mall, Dunwoody Nature Center & Brook Run Park',
+    intro: 'Dunwoody is an affluent, highly desirable DeKalb County community located at the northern top of I-285 near Perimeter Center. Characterized by spacious 1960s-1980s colonial and mid-century ranch homes alongside luxury high-rise residences near Perimeter Mall, Dunwoody properties face unique plumbing challenges. From aging galvanized and cast iron pipes to extreme DeKalb municipal water pressure fluctuations, Atlanta Plumbing provides dependable 24/7 master plumbing service.',
+    housingTypes: '1960s-1980s brick ranch homes, traditional two-story colonial homes, luxury high-rises at Perimeter Center, and modern infill estates.',
+    commonPlumbingIssues: [
+      'Pinhole leaks in aging copper lines embedded beneath slab foundations',
+      'DeKalb County water pressure spikes (85-110 PSI) destroying PRV valves',
+      'Cast iron drain stack corrosion and root infiltration in established tree lots',
+      'Water heater thermal expansion failures in attic and crawlspace installations',
+      'Polybutylene pipe deterioration in 1980s subdivisions'
+    ],
+    servicesOffered: [
+      'Non-Invasive Electronic Slab Leak Detection',
+      'DeKalb County PRV Valve Replacement & Pressure Testing',
+      'Whole-Home PEX-a Repiping with Drywall Repair',
+      'Tankless Water Heater Installation (Navien & Rinnai)',
+      'Trenchless Pipe Lining & Hydro-Jetting',
+      'Sump Pump & Basement Drainage Systems'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Sandy Springs', 'Brookhaven', 'Peachtree Corners', 'Roswell'],
+    waterInfrastructure: {
+      waterSource: 'DeKalb County Department of Watershed Management (Scott Candler WTP / Chattahoochee)',
+      typicalWaterPressure: '80 - 110 PSI (High Pressure Zone - PRV Inspection Essential)',
+      predominantSoil: 'Piedmont Cecil Red Clay Loam over Mica-Schist Bedrock',
+      predominantPipeAges: '1960s-1970s Copper / Cast Iron & Modern Uponor PEX-a',
+      backflowMandates: 'Annual Certified RPZ / DCVA Testing Required (DeKalb Watershed Management)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Amendments'
+    },
+    faqs: [
+      {
+        question: 'Why are slab leaks common in 1960s-1970s Dunwoody ranch homes?',
+        answer: 'During the 1960s and 1970s, thin-walled Type-M copper pipes were embedded directly in concrete without protective sleeves. Decades of soil acidity and friction cause pinhole leaks beneath foundation slabs.'
+      },
+      {
+        question: 'How fast can you dispatch a plumber to Dunwoody or Perimeter Center?',
+        answer: 'Our mobile plumbing units stationed near I-285 and GA-400 arrive at Dunwoody homes in 20 to 30 minutes.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Dunwoody GA master plumber technician performing slab leak detection and PRV replacement'
+  },
+  {
+    id: 'smyrna',
+    slug: 'smyrna',
+    name: 'Smyrna',
+    metaTitle: 'Plumber Smyrna GA | 24/7 Cobb County Master Plumbing & Water Heaters',
+    metaDescription: 'Trusted 24/7 plumbers in Smyrna GA. Fast emergency response for burst pipes, water heaters, sewer jetting, repiping & PRV valves near Truist Park & The Battery.',
+    zipCodes: ['30080', '30081', '30082'],
+    county: 'Cobb County',
+    landmark: 'Market Village, Truist Park & The Battery Atlanta, Silver Comet Trail',
+    intro: 'Smyrna, affectionately known as the "Jonquil City", is a thriving Cobb County community situated just northwest of Atlanta near Truist Park and The Battery. Smyrna features a diverse mix of mid-century brick ranches, historic downtown cottages, and dense modern townhomes. Plumbing systems in Smyrna frequently encounter high Cobb County water pressure, aging galvanized pipes, and sewer root blockages. Atlanta Plumbing delivers licensed 24/7 emergency plumbing throughout Smyrna.',
+    housingTypes: '1950s-1970s brick ranch homes, modern craftsman townhomes, historic cottages near Market Village, and multi-family developments.',
+    commonPlumbingIssues: [
+      'High municipal water pressure (90-115 PSI) causing PRV failure and pipe hammering',
+      'Corroding galvanized supply lines delivering discolored water and low pressure',
+      'Sewer line bellies and root penetration from mature residential tree canopy',
+      'Water heater ruptures and thermal expansion relief valve drips',
+      'Slab foundation leaks in 1960s ranch homes'
+    ],
+    servicesOffered: [
+      '24/7 Emergency Plumbing & Water Main Shutoff',
+      'Cobb County PRV Valve Replacement & Pressure Testing',
+      'Whole-Home PEX-a Repiping',
+      'Tankless & Standard Water Heater Installation',
+      'Hydro-Jetting & Sewer Video Camera Inspections',
+      'Garbage Disposal & Kitchen Faucet Repair'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Vinings', 'Marietta', 'Buckhead', 'Kennesaw'],
+    waterInfrastructure: {
+      waterSource: 'Cobb County-Marietta Water Authority (Chattahoochee River & Lake Allatoona)',
+      typicalWaterPressure: '80 - 115 PSI (High Pressure Zone - PRV Mandatory)',
+      predominantSoil: 'Piedmont Ultisol Red Clay over Granite Bedrock',
+      predominantPipeAges: '1950s-1970s Galvanized / Copper & Modern Uponor PEX-a Expansion',
+      backflowMandates: 'Annual Testing Required on Commercial & Dedicated Lawn Irrigation Devices (Cobb Water)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
+    },
+    faqs: [
+      {
+        question: 'Can you replace rusty galvanized pipes in my Smyrna ranch home?',
+        answer: 'Yes! We perform complete whole-house repiping with flexible PEX-a piping, restoring crisp water pressure and clean water while protecting your walls.'
+      },
+      {
+        question: 'How quickly can your plumber arrive at a Smyrna property near The Battery?',
+        answer: 'Our mobile trucks stationed along Cobb Parkway (US-41) and I-285 reach Smyrna addresses in 20 to 30 minutes.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Smyrna GA emergency master plumber repairing water heater and replacing pressure reducing valve'
+  },
+  {
+    id: 'douglasville',
+    slug: 'douglasville',
+    name: 'Douglasville',
+    metaTitle: 'Plumber Douglasville GA | 24/7 Emergency Plumbing & Water Heaters',
+    metaDescription: 'Reliable 24/7 plumbers in Douglasville GA. Fast emergency repair for clogged drains, water heaters, sewer backups, septic lines & PRVs in Douglas County.',
+    zipCodes: ['30134', '30135'],
+    county: 'Douglas County',
+    landmark: 'Historic Downtown Douglasville, Arbor Place Mall & Boundary Waters Park',
+    intro: 'Douglasville is the thriving commercial and residential center of Douglas County, situated along the I-20 West corridor. Plumbing systems in Douglasville range from municipal sewer connections managed by the Douglasville-Douglas County Water and Sewer Authority (WSA) to rural properties on private septic and well systems. Atlanta Plumbing provides 24/7 certified master plumbing service with upfront flat-rate pricing across Douglasville.',
+    housingTypes: '1980s-2000s single-family suburban subdivisions, historic downtown residences, acreage estates with private septic, and modern townhomes.',
+    commonPlumbingIssues: [
+      'High municipal water pressure spikes from WSA transmission lines damaging PRVs',
+      'Electric and gas water heater element burnout and tank corrosion',
+      'Main sewer line tree root intrusion and septic line backups in outer county areas',
+      'Polybutylene pipe failures in established 1980s-1990s subdivisions',
+      'Underground yard line water leaks caused by shifting heavy red clay'
+    ],
+    servicesOffered: [
+      '24/7 Emergency Water Leak Repair & Main Shutoff',
+      'Douglas WSA PRV Replacement & Water Pressure Testing',
+      'Tankless & Standard Water Heater Replacement',
+      'Trenchless Sewer Repair & Hydro-Jetting',
+      'Whole-Home PEX-a Repiping',
+      'Septic Line & Drain Cleaning Diagnostics'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Smyrna', 'College Park', 'East Point', 'Vinings'],
+    waterInfrastructure: {
+      waterSource: 'Douglasville-Douglas County Water and Sewer Authority (Dog River Reservoir)',
+      typicalWaterPressure: '75 - 105 PSI (PRV Recommended for Pressure Above 80 PSI)',
+      predominantSoil: 'Piedmont Red Clay Subsoil over Granite Bedrock',
+      predominantPipeAges: '1980s Polybutylene / Copper & Modern Uponor PEX-a',
+      backflowMandates: 'Annual Mandatory Testing Required by Douglas WSA for Commercial & Irrigation Devices',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Minimum Standard'
+    },
+    faqs: [
+      {
+        question: 'Do you service homes in both Arbor Place and rural Douglas County?',
+        answer: 'Yes! We service all of Douglasville and surrounding Douglas County communities with fully equipped 4-wheel mobile plumbing units.'
+      },
+      {
+        question: 'Why is my water heater making a popping or rumbling sound in Douglasville?',
+        answer: 'Rumbling or popping sounds indicate heavy mineral sediment accumulation at the bottom of your tank, trapping water and causing micro-boiling. We provide professional tank flushing and replacement.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Douglasville GA master plumber van providing residential water heater and sewer repair'
+  },
+  {
+    id: 'canton',
+    slug: 'canton',
+    name: 'Canton',
+    metaTitle: 'Plumber Canton GA | 24/7 Cherokee County Master Plumbing & Heaters',
+    metaDescription: 'Licensed 24/7 plumbers in Canton GA. Fast emergency response for water heaters, sewer clearing, slab leaks, well pumps & repiping across Cherokee County.',
+    zipCodes: ['30114', '30115'],
+    county: 'Cherokee County',
+    landmark: 'The Mill on Etowah, Historic Downtown Canton Square & Etowah River',
+    intro: 'Canton is the picturesque county seat of Cherokee County, nestled along the Etowah River with a vibrant adaptive-reuse mill district and rapid residential expansion. Homes in Canton face unique plumbing conditions—from historic downtown plumbing connections to rocky granite excavation for new water mains and well-to-sewer conversions. Atlanta Plumbing provides 24/7 licensed master plumbing throughout Canton.',
+    housingTypes: 'Historic downtown mill homes, luxury riverfront properties on the Etowah, modern master-planned golf communities (Woodmont, Bridgemill), and acreage estates.',
+    commonPlumbingIssues: [
+      'Hard water scaling and mineral deposits on tankless water heaters and fixtures',
+      'Rocky terrain shifting underground water service lines causing yard leaks',
+      'Winter freeze bursts in unconditioned crawlspaces and exterior hose bibbs',
+      'Main sewer line tree root intrusion along riverbank soils',
+      'Well pump pressure switch failures and sediment filtration needs'
+    ],
+    servicesOffered: [
+      '24/7 Rapid Emergency Plumbing Dispatch',
+      'Tankless & Standard Water Heater Installation',
+      'Whole-Home PEX-a Repiping & Filtration Systems',
+      'Hydro-Jetting & Sewer Video Camera Inspections',
+      'Electronic Leak Detection & Yard Line Replacement',
+      'Well Pump & Pressure Tank Diagnostics'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Woodstock', 'Cumming', 'Kennesaw', 'Marietta'],
+    waterInfrastructure: {
+      waterSource: 'City of Canton Water Dept / Cherokee County Water & Sewerage Authority (CCWSA / Etowah River)',
+      typicalWaterPressure: '70 - 95 PSI (PRV Recommended in Elevated Subdivisions)',
+      predominantSoil: 'Cherokee County Red Clay Loam over Quartz Granite Formations',
+      predominantPipeAges: '1970s Galvanized / Copper & Modern Uponor PEX-a Expansion',
+      backflowMandates: 'Annual Testing Required on Commercial & Dedicated Lawn Irrigation Devices (City of Canton / CCWSA)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA State Amendments'
+    },
+    faqs: [
+      {
+        question: 'Do you service master-planned communities like Bridgemill and Woodmont in Canton?',
+        answer: 'Yes! We routinely perform water heater replacements, PRV calibrations, and drain cleaning throughout Bridgemill, Woodmont, and Great Sky subdivisions.'
+      },
+      {
+        question: 'How do you protect crawlspace plumbing from freezing during North Georgia winters?',
+        answer: 'We install high-density closed-cell pipe insulation, thermostatically controlled heat trace cables, and frost-proof sillcocks.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Canton GA licensed master plumber truck on emergency water heater and pipe repair call'
+  },
+  {
+    id: 'newnan',
+    slug: 'newnan',
+    name: 'Newnan',
+    metaTitle: 'Plumber Newnan GA | 24/7 Coweta County Master Plumbing Services',
+    metaDescription: 'Top-rated licensed plumbers in Newnan GA. 24/7 emergency service for water heaters, sewer clearing, slab leaks, repiping & PRV valves in Coweta County.',
+    zipCodes: ['30263', '30265'],
+    county: 'Coweta County',
+    landmark: 'Historic Downtown Newnan Square, Ashley Park & Greenville Street Park',
+    intro: 'Newnan, renowned as the "City of Homes" in Coweta County, features magnificent antebellum and Victorian historic architecture alongside thriving modern subdivisions along the I-85 South corridor and Ashley Park. Plumbing in Newnan demands both delicate preservation techniques for historic estates and modern high-efficiency plumbing installations for new construction. Atlanta Plumbing provides 24/7 master-certified plumbing throughout Newnan.',
+    housingTypes: 'Historic Victorian and antebellum estates, established 1980s-1990s subdivisions, modern master-planned communities, and rural acreage properties on septic.',
+    commonPlumbingIssues: [
+      'Aging galvanized supply pipes and cast iron drains in historic downtown homes',
+      'High municipal water pressure spikes from Coweta County Water Authority lines',
+      'Water heater thermal expansion failures and sediment buildup',
+      'Main sewer line tree root intrusion and septic line sluggishness in rural areas',
+      'Slab foundation leaks and silent toilet leaks'
+    ],
+    servicesOffered: [
+      'Historic Home Repiping with Minimal Plaster Disturbance',
+      '24/7 Emergency Plumbing & Water Main Shutoff',
+      'Tankless & Standard Water Heater Installation',
+      'Hydro-Jetting & Sewer Video Camera Inspections',
+      'Coweta County PRV Valve Replacement & Pressure Testing',
+      'Slab Leak Detection & Underground Pipe Repair'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Peachtree City', 'Fayetteville', 'Stockbridge', 'East Point'],
+    waterInfrastructure: {
+      waterSource: 'Newnan Utilities / Coweta County Water & Sewerage Authority (BT Brown Reservoir)',
+      typicalWaterPressure: '70 - 100 PSI (PRV Recommended for Subdivisions Above 80 PSI)',
+      predominantSoil: 'Georgia Piedmont Red Clay Loam with Quartz Schist Formations',
+      predominantPipeAges: 'Historic Galvanized / Cast Iron, 1980s Polybutylene & Modern Uponor PEX-a',
+      backflowMandates: 'Annual Mandatory Testing Required by Newnan Utilities / Coweta Water Authority',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Amendments'
+    },
+    faqs: [
+      {
+        question: 'Can you repipe a historic Victorian home in Newnan without damaging original walls?',
+        answer: 'Yes! We specialize in low-impact PEX-a repiping, feeding flexible cross-linked polyethylene through floor joists and wall cavities with minimal drywall or plaster cuts.'
+      },
+      {
+        question: 'How fast can an emergency plumber arrive at my Newnan home?',
+        answer: 'Our mobile plumbing units stationed near I-85 and GA-34 arrive across Newnan and Coweta County in 25 to 35 minutes.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Newnan GA master plumber service van providing residential repiping and water heater repair'
   }
 ];
+

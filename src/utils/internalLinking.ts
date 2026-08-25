@@ -57,12 +57,17 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'outdoor-hose-bib-spigot-leak-repair'
   ],
   'pipe-repair': [
+    'main-water-line-replacement-cost-atlanta',
+    'water-pressure-reducing-valve-prv-failure-signs',
+    'how-to-thaw-frozen-pipes-safely-georgia',
     'pex-vs-copper-pipes-pros-and-cons',
     'polybutylene-pipe-replacement-guide-atlanta',
     'how-to-prevent-frozen-pipes-in-georgia',
     'low-water-pressure-causes-and-fixes'
   ],
   'repiping': [
+    'main-water-line-replacement-cost-atlanta',
+    'cast-iron-sewer-pipe-deterioration-historic-homes',
     'polybutylene-pipe-replacement-guide-atlanta',
     'pex-vs-copper-pipes-pros-and-cons',
     'low-water-pressure-causes-and-fixes',
@@ -79,16 +84,19 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'best-ways-to-avoid-drain-clogs'
   ],
   'garbage-disposal-repair': [
+    'garbage-disposal-humming-jammed-fix-guide',
     'how-to-unclog-garbage-disposal-safely',
     'garbage-disposal-buying-guide-horsepower-and-noise',
     'best-ways-to-avoid-drain-clogs'
   ],
   'sump-pump-repair': [
+    'sump-pump-vs-gravity-french-drain-atlanta-basements',
     'sump-pump-maintenance-and-basement-flood-protection',
     'what-to-do-when-sewer-backs-up-into-basement',
     'fall-plumbing-inspection-checklist-atlanta'
   ],
   'commercial-plumbing': [
+    'commercial-grease-trap-cleaning-fog-regulations',
     'commercial-plumbing-maintenance-checklist',
     'backflow-preventer-testing-georgia-requirements',
     'georgia-plumbing-permits-when-required'
@@ -177,7 +185,15 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
   'garbage-disposal-buying-guide-horsepower-and-noise': { primary: 'garbage-disposal-repair', secondary: 'kitchen-plumbing' },
   'georgia-plumbing-permits-when-required': { primary: 'plumbing-repair', secondary: 'water-heater-installation' },
   'high-water-bill-no-visible-leak-causes-diagnosis': { primary: 'leak-detection', secondary: 'pipe-repair' },
-  'septic-tank-pumping-and-maintenance-stockbridge-ga': { primary: 'sewer-repair', secondary: 'drain-cleaning' }
+  'septic-tank-pumping-and-maintenance-stockbridge-ga': { primary: 'sewer-repair', secondary: 'drain-cleaning' },
+  'main-water-line-replacement-cost-atlanta': { primary: 'pipe-repair', secondary: 'repiping' },
+  'water-pressure-reducing-valve-prv-failure-signs': { primary: 'pipe-repair', secondary: 'plumbing-repair' },
+  'cast-iron-sewer-pipe-deterioration-historic-homes': { primary: 'repiping', secondary: 'sewer-repair' },
+  'tankless-water-heater-descaling-flushing-guide': { primary: 'water-heater-repair', secondary: 'water-heater-installation' },
+  'commercial-grease-trap-cleaning-fog-regulations': { primary: 'commercial-plumbing', secondary: 'drain-cleaning' },
+  'how-to-thaw-frozen-pipes-safely-georgia': { primary: 'emergency-plumbing', secondary: 'pipe-repair' },
+  'sump-pump-vs-gravity-french-drain-atlanta-basements': { primary: 'sump-pump-repair', secondary: 'emergency-plumbing' },
+  'garbage-disposal-humming-jammed-fix-guide': { primary: 'garbage-disposal-repair', secondary: 'kitchen-plumbing' }
 };
 
 /**
