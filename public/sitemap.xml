@@ -290,6 +290,24 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://atlantaplumbings.com/locations/stockbridge</loc>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://atlantaplumbings.com/locations/fayetteville</loc>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://atlantaplumbings.com/locations/snellville</loc>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Technical Blog Guides & Cost Breakdowns -->
   <url>
     <loc>https://atlantaplumbings.com/blog/how-much-does-a-plumber-cost-in-atlanta</loc>
@@ -504,6 +522,18 @@
   <url>
     <loc>https://atlantaplumbings.com/blog/georgia-plumbing-permits-when-required</loc>
     <lastmod>2026-09-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://atlantaplumbings.com/blog/high-water-bill-no-visible-leak-causes-diagnosis</loc>
+    <lastmod>2026-08-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://atlantaplumbings.com/blog/septic-tank-pumping-and-maintenance-stockbridge-ga</loc>
+    <lastmod>2026-08-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

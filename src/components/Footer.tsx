@@ -117,7 +117,7 @@ export const Footer: React.FC = () => {
               ))}
               <li>
                 <Link href="/service-area" className="text-blue-900 hover:underline font-bold pt-1 inline-block">
-                  View All 20 Service Areas →
+                  View All {NEIGHBORHOODS_DATA.length} Service Areas →
                 </Link>
               </li>
             </ul>

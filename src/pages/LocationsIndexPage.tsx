@@ -14,7 +14,7 @@ export const LocationsIndexPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
       title: 'Plumber Service Areas & Metro Atlanta Dispatch Hubs',
-      description: 'Find licensed emergency plumbers in your Atlanta neighborhood. 24/7 rapid 25-minute dispatch across Fulton, DeKalb, Cobb & Gwinnett counties.',
+      description: 'Find licensed emergency plumbers in your Atlanta neighborhood. 24/7 rapid 25-minute dispatch across Fulton, DeKalb, Cobb, Gwinnett, Henry & Fayette counties.',
       canonicalUrl: 'https://atlantaplumbings.com/service-area',
       schemas: [
         generateLocalBusinessSchema(),
@@ -56,7 +56,7 @@ export const LocationsIndexPage: React.FC = () => {
             Metro Atlanta Emergency Plumbing Dispatch & Service Zones
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Our fleet of mobile master plumber vans provides 25 to 35-minute rapid response across Fulton, DeKalb, Cobb, and Gwinnett counties with 100% upfront flat-rate quotes.
+            Our fleet of mobile master plumber vans provides 25 to 35-minute rapid response across Fulton, DeKalb, Cobb, Gwinnett, Henry, and Fayette counties with 100% upfront flat-rate quotes.
           </p>
 
           {/* Search Box */}

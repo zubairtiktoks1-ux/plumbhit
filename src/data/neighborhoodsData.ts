@@ -740,5 +740,156 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
     imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+  },
+  {
+    id: 'stockbridge',
+    slug: 'stockbridge',
+    name: 'Stockbridge',
+    metaTitle: 'Plumber Stockbridge GA | 24/7 Emergency Plumbing & Septic Repair',
+    metaDescription: 'Top-rated 24/7 plumbers in Stockbridge GA. Expert water heater repair, septic tank diagnostics, sewer snaking & slab leak detection in Henry County.',
+    zipCodes: ['30281', '30253'],
+    county: 'Henry County',
+    landmark: 'Eagles Landing, Panola Mountain State Park & Memorial Park',
+    intro: 'Stockbridge is a thriving South Metro Atlanta community in Henry County, featuring established master-planned golf subdivisions like Eagles Landing alongside spacious acreage properties. Plumbing challenges in Stockbridge range from high municipal water pressure delivered by the Henry County Water Authority (HCWA) to private septic tank and drain field maintenance in established subdivisions. Atlanta Plumbing provides rapid 25-minute emergency plumbing dispatch across Stockbridge and Henry County.',
+    housingTypes: 'Golf course single-family homes in Eagles Landing, mid-century ranch homes, modern subdivisions, and acreage properties on private septic.',
+    commonPlumbingIssues: [
+      'High municipal water pressure spikes (85-110 PSI) blowing out pressure reducing valves (PRVs)',
+      'Septic tank backups, sluggish drain fields, and sewer line tree root intrusion',
+      'Electric and gas water heater element failure from Piedmont mineral deposits',
+      'Underground yard line water leaks caused by shifting heavy Georgia red clay',
+      'Slab foundation leaks and silent toilet flapper leaks causing unexpected high water bills'
+    ],
+    servicesOffered: [
+      '24/7 Emergency Plumbing Dispatch',
+      'Slab Leak & Underground Line Detection',
+      'Septic Line Clearing & Sewer Camera Inspections',
+      'Tankless & Standard Water Heater Installation',
+      'Pressure Reducing Valve (PRV) Replacement',
+      'Whole-Home PEX Repiping'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['McDonough', 'Fayetteville', 'East Point', 'College Park', 'Decatur'],
+    waterInfrastructure: {
+      waterSource: 'Henry County Water Authority (HCWA) Reservoirs (Tussahaw & Long Branch)',
+      typicalWaterPressure: '80 - 110 PSI (High Pressure Zone - PRV Inspection Recommended)',
+      predominantSoil: 'Dense Georgia Piedmont Ultisol Red Clay (Heavy Shrink-Swell Behavior)',
+      predominantPipeAges: '1980s-1990s Polybutylene / Copper & Modern PEX-a Expansion',
+      backflowMandates: 'Annual Testing on Commercial & Dedicated Irrigation Double Checks (HCWA)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
+    },
+    faqs: [
+      {
+        question: 'Do you offer emergency plumbing and leak detection in Stockbridge GA?',
+        answer: 'Yes! We have dedicated South Metro master plumber vans equipped with acoustic leak detectors, sewer cameras, and replacement water heaters stationed near I-75 and GA-138 in Stockbridge.'
+      },
+      {
+        question: 'Why is my water bill suddenly so high in my Stockbridge home with no visible leak?',
+        answer: 'High water bills without visible puddles usually point to an underground service line leak, a silent toilet flapper valve passing 200+ gallons a day, or a pressurized copper slab leak beneath your foundation. We perform comprehensive non-destructive pressure and acoustic leak tests.'
+      },
+      {
+        question: 'How do I know if my Stockbridge home has a septic tank issue or a clogged sewer line?',
+        answer: 'If multiple drains are gurgling and backing up simultaneously, or you smell sulfur/sewage near your yard drain field, your septic tank likely requires immediate inspection or pumping. If only one toilet or sink is slow, it is typically a localized branch line clog.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Stockbridge GA master plumber emergency van on residential call for water heater and sewer repair'
+  },
+  {
+    id: 'fayetteville',
+    slug: 'fayetteville',
+    name: 'Fayetteville',
+    metaTitle: 'Plumbers Fayetteville GA | 24/7 Emergency Master Plumbing Services',
+    metaDescription: 'Trusted licensed plumbers in Fayetteville GA. 24/7 emergency leak repair, tankless water heaters, drain cleaning & sewer line service across Fayette County.',
+    zipCodes: ['30214', '30215'],
+    county: 'Fayette County',
+    landmark: 'Trilith Studios (Pinewood), Historic Downtown Fayetteville Square & Lake Horton',
+    intro: 'Fayetteville is the premier residential and creative hub of Fayette County, celebrated for historic downtown architecture, beautiful lakeside estates, and the world-class Trilith film and media community. Plumbing systems across Fayetteville span vintage downtown homes, custom lakefront properties on private septic, and modern master-planned neighborhoods. Atlanta Plumbing delivers dependable 24/7 plumbing service with upfront flat-rate pricing throughout Fayetteville.',
+    housingTypes: 'Custom brick single-family residences, historic downtown cottages, luxury lakefront homes, and master-planned urban communities at Trilith.',
+    commonPlumbingIssues: [
+      'Pinhole leaks in aging copper lines beneath slab foundations',
+      'Water heater thermal expansion failures and heavy mineral sedimentation',
+      'Deep tree root intrusion in main sewer lateral pipes from mature hardwoods',
+      'Sump pump and crawlspace moisture drainage issues during South Metro storms',
+      'Polybutylene pipe deterioration in 1980s and 1990s subdivisions'
+    ],
+    servicesOffered: [
+      '24/7 Rapid Emergency Plumbing',
+      'Non-Invasive Electronic Leak Detection',
+      'Tankless Water Heater Upgrades (Rinnai & Navien)',
+      'Hydro-Jetting & Sewer Video Inspections',
+      'Whole-House PEX Repiping',
+      'Sump Pump & French Drain Solutions'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Stockbridge', 'Peachtree City', 'College Park', 'East Point'],
+    waterInfrastructure: {
+      waterSource: 'City of Fayetteville Water Dept & Fayette County Water System (Lake Peachtree / Lake Kedron)',
+      typicalWaterPressure: '65 - 85 PSI (Stable with municipal PRV controls)',
+      predominantSoil: 'Georgia Red Clay Loam with High Quartz Granite Formations',
+      predominantPipeAges: '1970s-1990s Copper / Galvanized & Modern Type-L Copper / PEX-a',
+      backflowMandates: 'Annual Certified RPZ / DCVA Testing Required by Fayette County Water System',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA State Amendments'
+    },
+    faqs: [
+      {
+        question: 'Can you service homes and production facilities in the Trilith area of Fayetteville?',
+        answer: 'Yes! We routinely provide residential plumbing repairs, commercial kitchen backflow testing, and high-efficiency tankless water heater maintenance throughout Trilith and surrounding Fayette County communities.'
+      },
+      {
+        question: 'Do you replace polybutylene pipes in 1980s Fayetteville homes?',
+        answer: 'Absolutely. We specialize in turn-key whole-house PEX repiping with minimal drywall disruption, backed by a 25-year manufacturer pipe warranty and our 100% satisfaction guarantee.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Fayetteville GA emergency plumbing service van for residential water heater and repiping'
+  },
+  {
+    id: 'snellville',
+    slug: 'snellville',
+    name: 'Snellville',
+    metaTitle: 'Plumber Snellville GA | 24/7 Gwinnett County Master Plumbing',
+    metaDescription: 'Looking for a reliable plumber in Snellville GA? 24/7 emergency service for clogged drains, water heater bursts, sewer repairs & PRV valves in Gwinnett.',
+    zipCodes: ['30039', '30078'],
+    county: 'Gwinnett County',
+    landmark: 'Briscoe Park, Snellville Towne Center & Scenic Highway Corridor',
+    intro: 'Snellville is one of Gwinnett County\'s most established and rapidly growing suburban centers, situated along the bustling Scenic Highway (GA-124) and US-78 corridor. Homes in Snellville face distinct plumbing challenges, including high water pressure from the Gwinnett County Department of Water Resources (DWR) distribution network, brittle polybutylene piping in established subdivisions, and water heater failures caused by thermal expansion. Atlanta Plumbing delivers licensed, master-certified emergency plumbing across Snellville 24/7.',
+    housingTypes: 'Established 1980s-2000s two-story brick and siding homes, swim/tennis subdivisions, ranch-style slab homes, and modern townhomes.',
+    commonPlumbingIssues: [
+      'Extreme water pressure spikes (90-120 PSI) leading to failed PRVs and leaking appliances',
+      'Polybutylene pipe joint splits and interior ceiling water leaks',
+      '50-gallon tank water heater ruptures and sediment accumulation',
+      'Main sewer line root blockages and kitchen sink grease clogs',
+      'Unexplained water meter movement indicating hidden underground yard leaks'
+    ],
+    servicesOffered: [
+      'Emergency Water Leak Repair & Shutoff',
+      'Gwinnett County PRV Valve Replacement & Pressure Testing',
+      'Water Heater Replacement (Tank & Tankless)',
+      'Trenchless Sewer Repair & Hydro-Jetting',
+      'Whole-Home PEX Repiping',
+      'Garbage Disposal & Kitchen Drain Clearing'
+    ],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Peachtree Corners', 'Johns Creek', 'Decatur', 'Avondale Estates'],
+    waterInfrastructure: {
+      waterSource: 'Gwinnett County Department of Water Resources (Lake Lanier Water Treatment Plants)',
+      typicalWaterPressure: '85 - 120 PSI (Extreme Pressure Zone - Functioning PRV Crucial)',
+      predominantSoil: 'Piedmont Red Clay Subsoil over Gwinnett Granitic Bedrock',
+      predominantPipeAges: '1980s-1990s Polybutylene / CPVC & Modern Uponor PEX-a',
+      backflowMandates: 'Annual Test Required on Commercial & Dedicated Lawn Irrigation Devices (Gwinnett DWR)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Minimum Standard'
+    },
+    faqs: [
+      {
+        question: 'Why do so many Snellville homes have water pressure issues?',
+        answer: 'Gwinnett County DWR pumps water at high pressure (often over 100 PSI) through main transmission lines. If your home’s Pressure Reducing Valve (PRV) fails or wears out after 7-10 years, the excess pressure damages toilet valves, washing machine hoses, and water heater tanks.'
+      },
+      {
+        question: 'How quickly can your plumber reach my Snellville neighborhood?',
+        answer: 'Our mobile plumbing units stationed along US-78 and Scenic Highway arrive at Snellville addresses in 25 to 35 minutes for emergency calls.'
+      }
+    ],
+    imageUrl: 'https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Snellville GA master plumbing technician replacing residential water heater and pressure reducing valve'
   }
 ];

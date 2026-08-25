@@ -37,6 +37,7 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'georgia-plumbing-permits-when-required'
   ],
   'sewer-repair': [
+    'septic-tank-pumping-and-maintenance-stockbridge-ga',
     'hydro-jetting-vs-snaking-sewer-lines',
     'trenchless-pipe-lining-cipp-explained',
     'sewer-camera-inspection-when-needed',
@@ -49,6 +50,7 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'what-to-do-when-sewer-backs-up-into-basement'
   ],
   'leak-detection': [
+    'high-water-bill-no-visible-leak-causes-diagnosis',
     'signs-of-slab-leak-atlanta-homes',
     'smart-leak-detectors-and-auto-shutoff-valves',
     'burst-washing-machine-hose-prevention',
@@ -173,7 +175,9 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
   'fall-plumbing-inspection-checklist-atlanta': { primary: 'plumbing-repair', secondary: 'water-heater-repair' },
   'water-filtration-systems-ro-vs-whole-house': { primary: 'kitchen-plumbing', secondary: 'repiping' },
   'garbage-disposal-buying-guide-horsepower-and-noise': { primary: 'garbage-disposal-repair', secondary: 'kitchen-plumbing' },
-  'georgia-plumbing-permits-when-required': { primary: 'plumbing-repair', secondary: 'water-heater-installation' }
+  'georgia-plumbing-permits-when-required': { primary: 'plumbing-repair', secondary: 'water-heater-installation' },
+  'high-water-bill-no-visible-leak-causes-diagnosis': { primary: 'leak-detection', secondary: 'pipe-repair' },
+  'septic-tank-pumping-and-maintenance-stockbridge-ga': { primary: 'sewer-repair', secondary: 'drain-cleaning' }
 };
 
 /**
