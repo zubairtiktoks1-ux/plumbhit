@@ -13,13 +13,13 @@ export const SEOContentBlock: React.FC = () => {
         {/* Main Informational Header */}
         <div className="max-w-3xl mx-auto text-center space-y-4">
           <span className="text-xs font-bold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3.5 py-1.5 rounded-full border border-emerald-200">
-            Nationwide Plumbing Authority & 24/7 Dispatch
+            24/7 Atlanta Plumbing Authority • Licensed & Insured
           </span>
           <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-            Trusted Emergency Plumbing Solutions Across All 50 States
+            24-Hour Emergency Plumbing, Hydro-Jetting & CIPP Trenchless Sewer Repair in Atlanta GA
           </h2>
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-            We provide prompt, state-certified plumbing repairs, installations, and drain clearing for homeowners and commercial facilities nationwide, with dedicated local response teams stationed across major metropolitan hubs.
+            From midnight pipe bursts and stubborn main line sewer clogs to water heater failures and slab leak detection, Atlanta Plumbing delivers rapid 25–35 minute emergency dispatch and same-day master plumbing repairs across Metro Atlanta.
           </p>
         </div>
 
@@ -32,17 +32,20 @@ export const SEOContentBlock: React.FC = () => {
               <Wrench className="w-6 h-6" />
             </div>
             <h3 className="text-xl font-bold text-slate-900">
-              Atlanta Plumbing & Soil Challenges
+              Hydro-Jetting & Trenchless CIPP Sewer Lining
             </h3>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              Metro Atlanta's heavy red clay soil expands and contracts significantly during seasonal moisture shifts. This ground movement puts tremendous pressure on subterranean cast iron and terra cotta sewer lines, causing offset joints, root intrusion, and sudden line ruptures.
+              Metro Atlanta's heavy red clay soils and mature tree canopies cause severe root intrusion, bellied pipes, and cracking in older cast iron and clay sewer lines. 
             </p>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              Our technicians utilize high-definition fiber-optic sewer camera inspections and trenchless pipe lining to repair damaged lines without tearing up your landscaping or driveway.
+              Our 4,000 PSI hydro-jetting clears 100% of roots, grease, and scale. For cracked or deteriorating pipes, our Cured-in-Place Pipe (CIPP) epoxy lining restores sewer pipes without destroying your lawn, driveway, or historic hardwood floors.
             </p>
-            <div className="pt-2 border-t border-slate-200">
-              <Link href="/service/sewer-line-replacement" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
-                Learn About Sewer Line Replacement →
+            <div className="pt-2 border-t border-slate-200 flex flex-col gap-1.5">
+              <Link href="/service/drain-cleaning" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
+                Hydro-Jetting & Sewer Camera Inspection →
+              </Link>
+              <Link href="/service/sewer-repair" className="text-xs font-bold text-blue-900 hover:text-blue-800 flex items-center gap-1">
+                Trenchless CIPP Pipe Lining Guide →
               </Link>
             </div>
           </div>
@@ -53,17 +56,17 @@ export const SEOContentBlock: React.FC = () => {
               <Clock className="w-6 h-6" />
             </div>
             <h3 className="text-xl font-bold text-slate-900">
-              Rapid 24/7 Emergency Response
+              24-Hour Emergency Plumber Near Me in Atlanta
             </h3>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              Plumbing emergencies don't wait for business hours. A midnight pipe burst or toilet backup can cause thousands of dollars in water damage within minutes. We maintain nationwide mobile rapid-response networks ready to dispatch in minutes.
+              Plumbing catastrophes strike without warning. A ruptured water heater, burst freeze pipe, or raw sewage backing up into your basement requires immediate master plumber intervention to prevent structural rot and mold.
             </p>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              Whether you are located in Atlanta, Chicago, Houston, Phoenix, or anywhere across the country, our 24/7 national dispatch team connects you immediately with a certified local technician equipped to isolate leaks and perform fast repairs.
+              We station fully equipped mobile plumbing vans throughout Midtown, Buckhead, Decatur, Sandy Springs, Johns Creek, Dunwoody, and Downtown Atlanta for guaranteed 25–35 minute on-site emergency arrival.
             </p>
             <div className="pt-2 border-t border-slate-200">
               <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
-                Call Emergency Dispatch Now →
+                Call 24/7 Emergency Dispatch (877) 549-0728 →
               </a>
             </div>
           </div>
@@ -74,17 +77,17 @@ export const SEOContentBlock: React.FC = () => {
               <ShieldCheck className="w-6 h-6" />
             </div>
             <h3 className="text-xl font-bold text-slate-900">
-              Upfront Pricing & Standards
+              Free Estimates & Upfront Flat-Rate Pricing
             </h3>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              We eliminate guesswork with guaranteed upfront flat-rate pricing. Before any repair or installation begins, our technicians evaluate your plumbing system and provide a complete, clear quote with no surprise fees.
+              No hidden travel fees, no surprise overtime charges, and no guesswork. Before our certified Georgia master plumbers begin any repair or installation, we perform a thorough diagnosis and provide a guaranteed, itemized flat-rate quote.
             </p>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              All work is executed to exact International Plumbing Code (IPC) and Uniform Plumbing Code (UPC) standards, using high-grade brass fittings, corrosion-resistant PEX piping, and commercial-grade replacement components.
+              All plumbing repairs adhere strictly to the Georgia State Minimum Standard Plumbing Code (IPC) and come with our 100% Workmanship & Satisfaction Guarantee.
             </p>
             <div className="pt-2 border-t border-slate-200">
-              <Link href="/about" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
-                Our Workmanship Guarantee →
+              <Link href="/quote" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
+                Get a Free Online Plumbing Quote →
               </Link>
             </div>
           </div>
@@ -96,13 +99,13 @@ export const SEOContentBlock: React.FC = () => {
           <div className="space-y-3 max-w-2xl text-center lg:text-left">
             <div className="inline-flex items-center gap-2 bg-emerald-500/10 text-emerald-400 px-3 py-1 rounded-full text-xs font-bold border border-emerald-500/20">
               <AlertCircle className="w-4 h-4" />
-              <span>Immediate 24/7 Plumbing Assistance</span>
+              <span>24/7 Atlanta Emergency Plumbing Dispatch</span>
             </div>
             <h3 className="text-2xl sm:text-3xl font-black">
-              Experiencing a Burst Pipe or Main Line Backup?
+              Burst Pipe, Sewer Backup or Water Heater Emergency?
             </h3>
             <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-              Shut off your main water control valve immediately and call our 24/7 national dispatch line. Our technicians arrive with fully equipped service trucks to protect your property.
+              Shut off your main water valve and call Atlanta Plumbing immediately. Our licensed master plumbers arrive in fully stocked mobile vans within 25–35 minutes across Fulton, DeKalb, Cobb & Gwinnett counties.
             </p>
           </div>
 
@@ -111,7 +114,7 @@ export const SEOContentBlock: React.FC = () => {
             className="bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-4 px-8 rounded-2xl shadow-lg flex items-center gap-3 text-base sm:text-lg shrink-0 transition-transform active:scale-95"
           >
             <Phone className="w-5 h-5 text-white animate-pulse" />
-            <span>Call Dispatch: {BUSINESS_INFO.phone}</span>
+            <span>Call 24/7: {BUSINESS_INFO.phone}</span>
           </a>
         </div>
 

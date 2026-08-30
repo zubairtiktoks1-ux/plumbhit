@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
             </Link>
 
             <p className="text-xs text-slate-500 leading-relaxed max-w-sm">
-              Atlanta Plumbing provides nationwide 24/7 emergency plumbing dispatch across all 50 states, connecting residential and commercial property owners with certified, insured local master plumbers for flat-rate drain cleaning, water heater replacement, sewer repair, and leak detection.
+              Atlanta Plumbing provides 24/7 emergency plumbing dispatch across Metro Atlanta, Fulton, DeKalb, Cobb, and Gwinnett counties. Connecting residential and commercial property owners with certified, insured Georgia master plumbers for flat-rate drain cleaning, water heater replacement, hydro-jetting, sewer repair, and leak detection.
             </p>
 
             <div className="space-y-2 text-xs">

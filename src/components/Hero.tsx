@@ -17,18 +17,18 @@ export const Hero: React.FC = () => {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
               </span>
-              <span>Available 24/7 Nationwide • All 50 States</span>
+              <span>Available 24/7 in Metro Atlanta • 25–35 Min Emergency Dispatch</span>
             </div>
 
             {/* Headline */}
             <h1 className="text-4xl sm:text-6xl font-bold text-slate-900 leading-[1.05] tracking-tight mb-6">
-              Nationwide 24/7 <br />
-              <span className="text-blue-900">Plumbing Experts.</span>
+              24/7 Emergency Plumber <br />
+              <span className="text-blue-900">in Atlanta, GA.</span>
             </h1>
 
             {/* Subtitle */}
-            <p className="text-base sm:text-lg text-slate-500 max-w-xl mb-8 leading-relaxed">
-              Fast, licensed, and reliable emergency plumbing services for residential & commercial properties nationwide. Upfront estimates, rapid local dispatch in all 50 states, and guaranteed workmanship.
+            <p className="text-base sm:text-lg text-slate-600 max-w-xl mb-8 leading-relaxed">
+              Fast, licensed, and trusted 24-hour emergency plumbing and same-day repairs across Fulton, DeKalb, Cobb & Gwinnett counties. Free upfront estimates, zero overtime surcharges, and guaranteed master plumber workmanship.
             </p>
 
             {/* Trust Metrics Cards */}
@@ -42,13 +42,13 @@ export const Hero: React.FC = () => {
               <div className="p-4 border border-slate-100 rounded-2xl bg-slate-50">
                 <p className="text-[11px] text-slate-400 font-bold uppercase tracking-wider mb-1">Availability</p>
                 <p className="text-lg sm:text-xl font-bold text-slate-800 underline decoration-emerald-500 decoration-2 underline-offset-4">
-                  24 / 7
+                  24 / 7 / 365
                 </p>
               </div>
               <div className="p-4 border border-slate-100 rounded-2xl bg-slate-50">
-                <p className="text-[11px] text-slate-400 font-bold uppercase tracking-wider mb-1">Coverage</p>
+                <p className="text-[11px] text-slate-400 font-bold uppercase tracking-wider mb-1">Estimates</p>
                 <p className="text-lg sm:text-xl font-bold text-slate-800 underline decoration-emerald-500 decoration-2 underline-offset-4">
-                  50 States
+                  Upfront Free
                 </p>
               </div>
             </div>
@@ -73,7 +73,7 @@ export const Hero: React.FC = () => {
             </div>
 
             <p className="text-[11px] text-slate-400 font-normal leading-normal">
-              * We are a network of licensed plumbers nationwide connecting property owners with local plumbing contractors. By calling, you consent to call transfer & agree to our <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> & <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
+              * Georgia Master Plumber License #MP209418. 24-hour rapid dispatch across Atlanta, Fulton, DeKalb, Cobb & Gwinnett. By calling, you consent to call routing & agree to our <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> & <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
             </p>
           </div>
 
@@ -85,16 +85,16 @@ export const Hero: React.FC = () => {
 
               <div className="relative z-10 space-y-6">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">24/7 Emergency Line</span>
+                  <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">24/7 Atlanta Emergency Line</span>
                   <span className="text-[10px] bg-emerald-500/20 text-emerald-400 px-2.5 py-0.5 rounded-full border border-emerald-500/30 font-bold">
-                    Line Open
+                    Plumbers On Call
                   </span>
                 </div>
 
                 <div>
-                  <h3 className="text-2xl font-bold mb-2">Need Plumbing Help Fast?</h3>
+                  <h3 className="text-2xl font-bold mb-2">Need an Emergency Plumber in Atlanta?</h3>
                   <p className="text-slate-400 text-xs leading-relaxed">
-                    Speak directly with our 24/7 national plumbing dispatch team. Immediate dispatch for burst pipes, drain overflows, leaks, and water heater emergencies across all 50 states.
+                    Direct local dispatch for burst pipes, sewer backups, leaking water heaters, and clogged drains. Master plumbers on-site in 25–35 minutes with free upfront quotes.
                   </p>
                 </div>
 

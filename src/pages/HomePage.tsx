@@ -18,27 +18,35 @@ export const HomePage: React.FC = () => {
 
   const homeFaqs = [
     {
-      question: 'How fast can a plumber arrive at my house in Atlanta?',
-      answer: 'Our average emergency response time across Metro Atlanta is 25 to 35 minutes. We maintain mobile plumbing service trucks stationed in Midtown, Buckhead, Decatur, Sandy Springs, and Downtown.'
+      question: 'How fast can a 24-hour emergency plumber arrive at my Atlanta home?',
+      answer: 'Our average emergency response time across Metro Atlanta is 25 to 35 minutes. We maintain mobile plumbing service trucks stationed in Midtown, Buckhead, Decatur, Sandy Springs, Johns Creek, and Downtown for immediate dispatch.'
     },
     {
-      question: 'Do you charge by the hour or provide upfront quotes?',
-      answer: 'We provide 100% upfront flat-rate pricing. Before any work begins, our plumber evaluates your plumbing issue and gives you a guaranteed fixed price quote.'
+      question: 'Do you charge extra for late-night, weekend, or 24/7 emergency calls?',
+      answer: 'No! Atlanta Plumbing provides 100% upfront flat-rate pricing with zero surprise overtime fees. Before any work begins, our master plumber evaluates your issue and gives you a guaranteed fixed quote.'
+    },
+    {
+      question: 'Do you provide free plumbing estimates in Atlanta?',
+      answer: 'Yes! We offer free estimates on major repairs, sewer replacements, trenchless CIPP pipe lining, and water heater installations. With any approved repair, our standard diagnostic dispatch fee is 100% waived.'
+    },
+    {
+      question: 'What is the difference between hydro-jetting and traditional sewer snaking?',
+      answer: 'Traditional drain snaking punches a small temporary hole through a clog, while 4,000 PSI hydro-jetting uses high-pressure water streams to blast away 100% of tree roots, cooking grease, and mineral scale, restoring the pipe to its original diameter.'
     },
     {
       question: 'Are your plumbers licensed and insured in Georgia?',
-      answer: 'Yes! Atlanta Plumbing is fully state certified and carries $2,000,000 in active general liability insurance.'
+      answer: 'Yes! Atlanta Plumbing is led by Georgia Master Plumber License #MP209418 and carries $2,000,000 in active general liability insurance and full workers\' compensation.'
     },
     {
-      question: 'What areas of Atlanta do you serve?',
-      answer: 'We serve the entire City of Atlanta and all surrounding communities across Fulton, DeKalb, and Cobb counties, including Buckhead, Midtown, Decatur, Sandy Springs, Alpharetta, Roswell, Marietta, Dunwoody, and Virginia-Highland.'
+      question: 'What areas of Metro Atlanta do you serve?',
+      answer: 'We serve the entire City of Atlanta and surrounding communities across Fulton, DeKalb, Cobb, and Gwinnett counties, including Buckhead, Midtown, Decatur, Sandy Springs, Johns Creek, Alpharetta, Roswell, Marietta, Dunwoody, and Virginia-Highland.'
     }
   ];
 
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Atlanta Plumbing | 24/7 Emergency Local Plumber Atlanta GA',
-      description: 'Atlanta Plumbing is Metro Atlanta\'s top-rated 24/7 emergency local plumbing company. Water heater repair, drain cleaning, sewer line replacement & leak detection. Call (877) 549-0728.',
+      title: '24 Hour Plumber Atlanta GA | 24/7 Emergency Plumbing & Free Estimates',
+      description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing provides 24-hour plumbing, same-day drain cleaning, hydro-jetting & CIPP sewer lining with free upfront estimates. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com',
       schemas: [generateLocalBusinessSchema(), generateFAQSchema(homeFaqs)].filter(Boolean) as object[]
     });
