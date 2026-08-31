@@ -5,7 +5,7 @@ import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { SERVICES_DATA } from '../data/servicesData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
+import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateCollectionPageSchema } from '../utils/schemaGenerator';
 
 export const LocationsIndexPage: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState('');
@@ -18,6 +18,15 @@ export const LocationsIndexPage: React.FC = () => {
       canonicalUrl: 'https://atlantaplumbings.com/service-area',
       schemas: [
         generateLocalBusinessSchema(),
+        generateCollectionPageSchema(
+          'Metro Atlanta Plumbing Service Areas & Coverage Hubs',
+          'Complete directory of emergency plumbing dispatch hubs across 20+ Atlanta neighborhoods and counties.',
+          'https://atlantaplumbings.com/service-area',
+          NEIGHBORHOODS_DATA.map((n) => ({
+            name: `Plumber ${n.name}`,
+            url: `https://atlantaplumbings.com/locations/${n.slug}`
+          }))
+        ),
         generateBreadcrumbSchema([
           { name: 'Home', url: 'https://atlantaplumbings.com' },
           { name: 'Service Areas', url: 'https://atlantaplumbings.com/service-area' }

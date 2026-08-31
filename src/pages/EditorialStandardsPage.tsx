@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { ShieldCheck, Award, FileCheck2, Scale, AlertTriangle, BookOpen, CheckCircle2, UserCheck, RefreshCw, Mail, Phone, ExternalLink } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
+import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateWebPageSchema, generateAuthorSchema } from '../utils/schemaGenerator';
 import { Link } from 'wouter';
 
 export const EditorialStandardsPage: React.FC = () => {
@@ -12,7 +12,9 @@ export const EditorialStandardsPage: React.FC = () => {
       description: 'Our technical editorial guidelines, master plumber peer-review workflow, zero-commercial-bias policy, and code verification standards complying with 2026 search quality guidelines.',
       canonicalUrl: 'https://atlantaplumbings.com/editorial-standards',
       schemas: [
+        generateWebPageSchema('Editorial Standards, Fact-Checking & Technical Policy', 'Our technical editorial guidelines, master plumber peer-review workflow, zero-commercial-bias policy, and code verification standards complying with 2026 search quality guidelines.', 'https://atlantaplumbings.com/editorial-standards'),
         generateLocalBusinessSchema(),
+        generateAuthorSchema(),
         generateBreadcrumbSchema([
           { name: 'Home', url: 'https://atlantaplumbings.com' },
           { name: 'Editorial Standards', url: 'https://atlantaplumbings.com/editorial-standards' }

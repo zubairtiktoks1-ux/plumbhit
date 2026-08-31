@@ -3,7 +3,7 @@ import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { Phone, ShieldCheck, Clock, Award, CheckCircle } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
+import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateWebPageSchema } from '../utils/schemaGenerator';
 
 export const QuotePage: React.FC = () => {
   useEffect(() => {
@@ -11,7 +11,14 @@ export const QuotePage: React.FC = () => {
       title: 'Get a Free Plumbing Quote Nationwide | All 50 States',
       description: 'Request a fast, 100% free plumbing quote from licensed local plumbers nationwide across all 50 states. Emergency repairs, drain cleaning, water heaters & sewer services.',
       canonicalUrl: 'https://atlantaplumbings.com/quote',
-      schemas: [generateLocalBusinessSchema()]
+      schemas: [
+        generateWebPageSchema('Request a Free Plumbing Estimate & Flat-Rate Quote', 'Request a fast, 100% free plumbing quote from licensed local plumbers nationwide across all 50 states. Emergency repairs, drain cleaning, water heaters & sewer services.', 'https://atlantaplumbings.com/quote'),
+        generateLocalBusinessSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: 'https://atlantaplumbings.com' },
+          { name: 'Get a Free Estimate', url: 'https://atlantaplumbings.com/quote' }
+        ])
+      ]
     });
   }, []);
 

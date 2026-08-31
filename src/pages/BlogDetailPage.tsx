@@ -35,7 +35,8 @@ import {
   generateBreadcrumbSchema, 
   generateFAQSchema,
   generateLocalBusinessSchema,
-  generateAuthorSchema
+  generateAuthorSchema,
+  extractHowToFromMarkdown
 } from '../utils/schemaGenerator';
 import { getServicesForBlogPost } from '../utils/internalLinking';
 import { BlogServiceCallout, BlogLocationHubs } from '../components/InternalLinkingWidgets';
@@ -97,6 +98,11 @@ export const BlogDetailPage: React.FC = () => {
         { name: post.title, url: `https://atlantaplumbings.com/blog/${post.slug}` }
       ])
     ];
+
+    const howToSchema = extractHowToFromMarkdown(post);
+    if (howToSchema) {
+      schemas.push(howToSchema);
+    }
 
     if (post.faqs && post.faqs.length > 0) {
       const faqSchema = generateFAQSchema(post.faqs);

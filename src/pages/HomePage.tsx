@@ -10,7 +10,7 @@ import { SEOContentBlock } from '../components/SEOContentBlock';
 import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 import { getPublishedBlogPosts, getCurrentDateString } from '../data/blogData';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateFAQSchema } from '../utils/schemaGenerator';
+import { generateLocalBusinessSchema, generateFAQSchema, generateWebSiteSchema, generateAuthorSchema } from '../utils/schemaGenerator';
 
 export const HomePage: React.FC = () => {
   const currentDate = getCurrentDateString();
@@ -48,7 +48,12 @@ export const HomePage: React.FC = () => {
       title: '24 Hour Plumber Atlanta GA | 24/7 Emergency Plumbing & Free Estimates',
       description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing provides 24-hour plumbing, same-day drain cleaning, hydro-jetting & CIPP sewer lining with free upfront estimates. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com',
-      schemas: [generateLocalBusinessSchema(), generateFAQSchema(homeFaqs)].filter(Boolean) as object[]
+      schemas: [
+        generateWebSiteSchema(),
+        generateLocalBusinessSchema(),
+        generateAuthorSchema(),
+        generateFAQSchema(homeFaqs)
+      ].filter(Boolean) as object[]
     });
   }, []);
 

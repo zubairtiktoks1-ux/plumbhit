@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { ShieldCheck, Award, Users, Wrench, CheckCircle2, Phone, MapPin, FileText, Check, Sparkles, Building2, BookOpen } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateAuthorSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
+import { generateLocalBusinessSchema, generateAuthorSchema, generateBreadcrumbSchema, generateWebPageSchema } from '../utils/schemaGenerator';
 import { Link } from 'wouter';
 
 export const AboutPage: React.FC = () => {
@@ -12,6 +12,7 @@ export const AboutPage: React.FC = () => {
       description: 'Meet Master Plumber Marcus Vance and the team at Atlanta Plumbing. 22+ years of licensed service, upfront flat-rate pricing, and 24/7 emergency dispatch across Metro Atlanta.',
       canonicalUrl: 'https://atlantaplumbings.com/about',
       schemas: [
+        generateWebPageSchema('About Atlanta Plumbing & Master Plumber Leadership', 'Meet Master Plumber Marcus Vance and the team at Atlanta Plumbing. 22+ years of licensed service, upfront flat-rate pricing, and 24/7 emergency dispatch across Metro Atlanta.', 'https://atlantaplumbings.com/about'),
         generateLocalBusinessSchema(),
         generateAuthorSchema(),
         generateBreadcrumbSchema([

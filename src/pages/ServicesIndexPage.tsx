@@ -5,7 +5,7 @@ import { SERVICES_DATA } from '../data/servicesData';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
+import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateCollectionPageSchema } from '../utils/schemaGenerator';
 import { getGroupedServices } from '../utils/internalLinking';
 
 export const ServicesIndexPage: React.FC = () => {
@@ -18,6 +18,15 @@ export const ServicesIndexPage: React.FC = () => {
       canonicalUrl: 'https://atlantaplumbings.com/services',
       schemas: [
         generateLocalBusinessSchema(),
+        generateCollectionPageSchema(
+          'Atlanta Plumbing Services Directory',
+          'Complete directory of 18 professional residential and commercial plumbing services across Metro Atlanta.',
+          'https://atlantaplumbings.com/services',
+          SERVICES_DATA.map((s) => ({
+            name: s.title,
+            url: `https://atlantaplumbings.com/service/${s.slug}`
+          }))
+        ),
         generateBreadcrumbSchema([
           { name: 'Home', url: 'https://atlantaplumbings.com' },
           { name: 'Services', url: 'https://atlantaplumbings.com/services' }

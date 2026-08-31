@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { MapPin, Phone, Mail, Clock, ShieldCheck, ExternalLink, Zap, CheckCircle } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
+import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateWebPageSchema } from '../utils/schemaGenerator';
 import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 
 interface Props {}
@@ -15,7 +15,14 @@ export const ContactPage: React.FC<Props> = () => {
       title: 'Contact Atlanta Plumbing | 24/7 Plumber Phone (877) 549-0728',
       description: 'Contact Atlanta Plumbing in Atlanta GA. Headquarters at 701 John Wesley Dobbs Ave NE Unit W, Atlanta GA 30312. 24/7 Emergency Line: (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/contact',
-      schemas: [generateLocalBusinessSchema()]
+      schemas: [
+        generateWebPageSchema('Contact Atlanta Plumbing Headquarters & 24/7 Dispatch Desk', 'Contact Atlanta Plumbing in Atlanta GA. Headquarters at 701 John Wesley Dobbs Ave NE Unit W, Atlanta GA 30312. 24/7 Emergency Line: (877) 549-0728.', 'https://atlantaplumbings.com/contact'),
+        generateLocalBusinessSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: 'https://atlantaplumbings.com' },
+          { name: 'Contact & 24/7 Dispatch', url: 'https://atlantaplumbings.com/contact' }
+        ])
+      ]
     });
   }, []);
 
