@@ -87,7 +87,13 @@
   </url>
   <url>
     <loc>https://atlantaplumbings.com/service/water-heater-installation</loc>
-    <lastmod>2026-08-23</lastmod>
+    <lastmod>2026-09-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atlantaplumbings.com/service/tankless-water-heater-installation</loc>
+    <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -238,7 +244,13 @@
   </url>
   <url>
     <loc>https://atlantaplumbings.com/locations/smyrna</loc>
-    <lastmod>2026-08-23</lastmod>
+    <lastmod>2026-09-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://atlantaplumbings.com/locations/smyrna-ga</loc>
+    <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

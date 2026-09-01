@@ -60,11 +60,27 @@ export function App() {
             <ServiceDetailPage />
           </Route>
 
+          <Route path="/services/:slug">
+            <ServiceDetailPage />
+          </Route>
+
           <Route path="/service-area">
             <LocationsIndexPage />
           </Route>
 
+          <Route path="/locations">
+            <LocationsIndexPage />
+          </Route>
+
           <Route path="/locations/:slug">
+            <LocationDetailPage />
+          </Route>
+
+          <Route path="/location/:slug">
+            <LocationDetailPage />
+          </Route>
+
+          <Route path="/service-area/:slug">
             <LocationDetailPage />
           </Route>
 

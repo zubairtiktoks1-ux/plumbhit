@@ -439,35 +439,54 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     id: 'smyrna',
     slug: 'smyrna',
     name: 'Smyrna',
-    metaTitle: 'Plumber Smyrna GA | Local Emergency Plumbing Company',
-    metaDescription: 'Top-rated plumbers in Smyrna GA near The Battery Atlanta. Water heaters, drain clearing, toilet repairs & pipe leaks. Call (877) 549-0728.',
-    zipCodes: ['30080', '30082'],
+    metaTitle: 'Plumber Smyrna GA | 24/7 Cobb County Master Plumbing & Water Heaters',
+    metaDescription: 'Trusted 24/7 plumbers in Smyrna GA. Fast emergency response for burst pipes, water heaters, sewer jetting, repiping & PRV valves near Truist Park & The Battery. Call (877) 549-0728.',
+    zipCodes: ['30080', '30081', '30082'],
     county: 'Cobb County',
-    landmark: 'The Battery Atlanta & Truist Park',
-    intro: 'Smyrna ("Jonquil City") is located just northwest of Atlanta near Truist Park and The Battery. Smyrna features a blend of updated brick ranches, new craftsman subdivisions, and high-energy commercial spaces. Atlanta Plumbing delivers fast, reliable plumbing repairs across Smyrna GA.',
-    housingTypes: 'Mid-century brick ranches, modern Craftsman subdivisions, townhomes near The Battery, and commercial spaces.',
+    landmark: 'Market Village, Truist Park & The Battery Atlanta, Silver Comet Trail',
+    intro: 'Smyrna, affectionately known as the "Jonquil City", is a thriving Cobb County community situated just northwest of Atlanta near Truist Park and The Battery. Smyrna features a diverse mix of mid-century brick ranches, historic downtown cottages, and dense modern townhomes. Plumbing systems in Smyrna frequently encounter high Cobb County water pressure, aging galvanized pipes, and sewer root blockages. Atlanta Plumbing delivers licensed 24/7 emergency plumbing throughout Smyrna.',
+    housingTypes: '1950s-1970s brick ranch homes, modern craftsman townhomes, historic cottages near Market Village, and multi-family developments.',
     commonPlumbingIssues: [
-      'Clogged main sewer drains from aging clay sewer lines',
-      'Water heater breakdowns in brick ranch utility rooms',
-      'Leaking kitchen and bathroom faucets',
-      'Sump pump failures in finished basements'
+      'High municipal water pressure (90-115 PSI) causing PRV failure and pipe hammering',
+      'Corroding galvanized supply lines delivering discolored water and low pressure',
+      'Sewer line bellies and root penetration from mature residential tree canopy',
+      'Water heater ruptures and thermal expansion relief valve drips',
+      'Slab foundation leaks in 1960s ranch homes'
     ],
     servicesOffered: [
-      'Drain Hydro-Jetting',
-      'Tankless Water Heater Upgrades',
-      'Toilet & Faucet Repair',
-      'Commercial Restaurant Plumbing'
+      '24/7 Emergency Plumbing & Water Main Shutoff',
+      'Cobb County PRV Valve Replacement & Pressure Testing',
+      'Whole-Home PEX-a Repiping',
+      'Tankless & Standard Water Heater Installation',
+      'Hydro-Jetting & Sewer Video Camera Inspections',
+      'Garbage Disposal & Kitchen Faucet Repair'
     ],
-    averageResponseTime: '30 - 40 Mins',
-    nearbyNeighborhoods: ['Marietta', 'Vinings', 'Atlanta', 'Mableton'],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Vinings', 'Marietta', 'Buckhead', 'Kennesaw'],
+    waterInfrastructure: {
+      waterSource: 'Cobb County-Marietta Water Authority (Chattahoochee River & Lake Allatoona)',
+      typicalWaterPressure: '80 - 115 PSI (High Pressure Zone - PRV Mandatory)',
+      predominantSoil: 'Piedmont Ultisol Red Clay over Granite Bedrock',
+      predominantPipeAges: '1950s-1970s Galvanized / Copper & Modern Uponor PEX-a Expansion',
+      backflowMandates: 'Annual Testing Required on Commercial & Dedicated Lawn Irrigation Devices (Cobb Water)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
+    },
     faqs: [
       {
-        question: 'How fast can a plumber arrive at my Smyrna home near Truist Park?',
-        answer: 'We maintain service vans in Cobb County, allowing us to reach Smyrna locations within 30 to 40 minutes.'
+        question: 'Can you replace rusty galvanized pipes in my Smyrna ranch home?',
+        answer: 'Yes! We perform complete whole-house repiping with flexible PEX-a piping, restoring crisp water pressure and clean water while protecting your walls.'
+      },
+      {
+        question: 'How quickly can your plumber arrive at a Smyrna property near The Battery?',
+        answer: 'Our mobile trucks stationed along Cobb Parkway (US-41) and I-285 reach Smyrna addresses in 20 to 30 minutes.'
+      },
+      {
+        question: 'Do you offer emergency 24/7 plumbing in Smyrna GA on weekends?',
+        answer: 'Yes, our master plumbers provide 24/7/365 emergency dispatch across all Smyrna zip codes (30080, 30081, 30082) with upfront flat-rate pricing.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Smyrna GA emergency master plumber repairing water heater and replacing pressure reducing valve'
   },
   {
     id: 'east-point',
@@ -609,35 +628,54 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     id: 'dunwoody',
     slug: 'dunwoody',
     name: 'Dunwoody',
-    metaTitle: 'Plumber Dunwoody GA | 24/7 Emergency Local Plumbing',
-    metaDescription: 'Trusted plumbers in Dunwoody GA near Perimeter Mall. Water heater repair, sewer replacement, drain cleaning. Call Atlanta Plumbing at (877) 549-0728.',
+    metaTitle: 'Plumber Dunwoody GA | 24/7 DeKalb Master Plumbing & Leak Repair',
+    metaDescription: 'Premier licensed plumbers in Dunwoody GA. 24/7 emergency service for slab leaks, PRV water pressure, tankless water heaters & repiping near Perimeter Center. Call (877) 549-0728.',
     zipCodes: ['30338', '30346', '30360'],
     county: 'DeKalb County',
-    landmark: 'Perimeter Mall & Dunwoody Nature Center',
-    intro: 'Dunwoody is a premier DeKalb County community centered around Perimeter Mall and quiet residential subdivisions of mid-century swim/tennis homes. Homes built in Dunwoody during the 1960s and 1970s often encounter aging galvanized iron pipes, cast iron drain lines, and water heater breakdowns. Atlanta Plumbing provides 24/7 master plumbing across Dunwoody.',
-    housingTypes: '1960s/70s swim/tennis subdivisions, traditional brick two-stories, luxury apartments near Perimeter, and retail.',
+    landmark: 'Perimeter Mall, Dunwoody Nature Center & Brook Run Park',
+    intro: 'Dunwoody is an affluent, highly desirable DeKalb County community located at the northern top of I-285 near Perimeter Center. Characterized by spacious 1960s-1980s colonial and mid-century ranch homes alongside luxury high-rise residences near Perimeter Mall, Dunwoody properties face unique plumbing challenges. From aging galvanized and cast iron pipes to extreme DeKalb municipal water pressure fluctuations, Atlanta Plumbing provides dependable 24/7 master plumbing service.',
+    housingTypes: '1960s-1980s brick ranch homes, traditional two-story colonial homes, luxury high-rises at Perimeter Center, and modern infill estates.',
     commonPlumbingIssues: [
-      'Internal rust buildup in galvanized water pipes causing low pressure',
-      'Cast iron drain stack cracks',
-      'Water heater leaks in utility basements',
-      'Pressure reducing valve failures'
+      'Pinhole leaks in aging copper lines embedded beneath slab foundations',
+      'DeKalb County water pressure spikes (85-110 PSI) destroying PRV valves',
+      'Cast iron drain stack corrosion and root infiltration in established tree lots',
+      'Water heater thermal expansion failures in attic and crawlspace installations',
+      'Polybutylene pipe deterioration in 1980s subdivisions'
     ],
     servicesOffered: [
-      'Whole House PEX Repiping',
-      'Water Heater Repair & Replacement',
-      'Main Line Water Pressure Regulator Repair',
-      'Sewer Camera Diagnostics'
+      'Non-Invasive Electronic Slab Leak Detection',
+      'DeKalb County PRV Valve Replacement & Pressure Testing',
+      'Whole-Home PEX-a Repiping with Drywall Repair',
+      'Tankless Water Heater Installation (Navien & Rinnai)',
+      'Trenchless Pipe Lining & Hydro-Jetting',
+      'Sump Pump & Basement Drainage Systems'
     ],
-    averageResponseTime: '30 Mins',
-    nearbyNeighborhoods: ['Sandy Springs', 'Brookhaven', 'Peachtree Corners', 'Chamblee'],
+    averageResponseTime: '25 - 35 Mins',
+    nearbyNeighborhoods: ['Sandy Springs', 'Brookhaven', 'Peachtree Corners', 'Roswell'],
+    waterInfrastructure: {
+      waterSource: 'DeKalb County Department of Watershed Management (Scott Candler WTP / Chattahoochee)',
+      typicalWaterPressure: '80 - 110 PSI (High Pressure Zone - PRV Inspection Essential)',
+      predominantSoil: 'Piedmont Cecil Red Clay Loam over Mica-Schist Bedrock',
+      predominantPipeAges: '1960s-1970s Copper / Cast Iron & Modern Uponor PEX-a',
+      backflowMandates: 'Annual Certified RPZ / DCVA Testing Required (DeKalb Watershed Management)',
+      buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Amendments'
+    },
     faqs: [
       {
-        question: 'Why is water pressure so low in my 1970s Dunwoody home?',
-        answer: 'Low pressure in older Dunwoody homes is almost always caused by internal rust narrowing your galvanized iron supply pipes or a failing water pressure reducing valve.'
+        question: 'Why are slab leaks common in 1960s-1970s Dunwoody ranch homes?',
+        answer: 'During the 1960s and 1970s, thin-walled Type-M copper pipes were embedded directly in concrete without protective sleeves. Decades of soil acidity and friction cause pinhole leaks beneath foundation slabs.'
+      },
+      {
+        question: 'How fast can you dispatch a plumber to Dunwoody or Perimeter Center?',
+        answer: 'Our mobile plumbing units stationed near I-285 and GA-400 arrive at Dunwoody homes in 20 to 30 minutes.'
+      },
+      {
+        question: 'Do you repair high water pressure in Dunwoody subdivisions?',
+        answer: 'Yes, we test incoming pressure and install heavy-duty Watts or Wilkins Pressure Reducing Valves (PRV) calibrated to 65 PSI to protect appliances and fixtures.'
       }
     ],
-    imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageUrl: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Dunwoody GA master plumber technician performing slab leak detection and PRV replacement'
   },
   {
     id: 'brookhaven',
@@ -1233,104 +1271,6 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     imageUrl: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80',
     imageAlt: 'Cumming GA master plumber service van on residential water heater and freeze repair call'
-  },
-  {
-    id: 'dunwoody',
-    slug: 'dunwoody',
-    name: 'Dunwoody',
-    metaTitle: 'Plumber Dunwoody GA | 24/7 DeKalb Master Plumbing & Leak Repair',
-    metaDescription: 'Premier licensed plumbers in Dunwoody GA. 24/7 emergency service for slab leaks, PRV water pressure, tankless water heaters & repiping near Perimeter Center.',
-    zipCodes: ['30338', '30346', '30360'],
-    county: 'DeKalb County',
-    landmark: 'Perimeter Mall, Dunwoody Nature Center & Brook Run Park',
-    intro: 'Dunwoody is an affluent, highly desirable DeKalb County community located at the northern top of I-285 near Perimeter Center. Characterized by spacious 1960s-1980s colonial and mid-century ranch homes alongside luxury high-rise residences near Perimeter Mall, Dunwoody properties face unique plumbing challenges. From aging galvanized and cast iron pipes to extreme DeKalb municipal water pressure fluctuations, Atlanta Plumbing provides dependable 24/7 master plumbing service.',
-    housingTypes: '1960s-1980s brick ranch homes, traditional two-story colonial homes, luxury high-rises at Perimeter Center, and modern infill estates.',
-    commonPlumbingIssues: [
-      'Pinhole leaks in aging copper lines embedded beneath slab foundations',
-      'DeKalb County water pressure spikes (85-110 PSI) destroying PRV valves',
-      'Cast iron drain stack corrosion and root infiltration in established tree lots',
-      'Water heater thermal expansion failures in attic and crawlspace installations',
-      'Polybutylene pipe deterioration in 1980s subdivisions'
-    ],
-    servicesOffered: [
-      'Non-Invasive Electronic Slab Leak Detection',
-      'DeKalb County PRV Valve Replacement & Pressure Testing',
-      'Whole-Home PEX-a Repiping with Drywall Repair',
-      'Tankless Water Heater Installation (Navien & Rinnai)',
-      'Trenchless Pipe Lining & Hydro-Jetting',
-      'Sump Pump & Basement Drainage Systems'
-    ],
-    averageResponseTime: '25 - 35 Mins',
-    nearbyNeighborhoods: ['Sandy Springs', 'Brookhaven', 'Peachtree Corners', 'Roswell'],
-    waterInfrastructure: {
-      waterSource: 'DeKalb County Department of Watershed Management (Scott Candler WTP / Chattahoochee)',
-      typicalWaterPressure: '80 - 110 PSI (High Pressure Zone - PRV Inspection Essential)',
-      predominantSoil: 'Piedmont Cecil Red Clay Loam over Mica-Schist Bedrock',
-      predominantPipeAges: '1960s-1970s Copper / Cast Iron & Modern Uponor PEX-a',
-      backflowMandates: 'Annual Certified RPZ / DCVA Testing Required (DeKalb Watershed Management)',
-      buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Amendments'
-    },
-    faqs: [
-      {
-        question: 'Why are slab leaks common in 1960s-1970s Dunwoody ranch homes?',
-        answer: 'During the 1960s and 1970s, thin-walled Type-M copper pipes were embedded directly in concrete without protective sleeves. Decades of soil acidity and friction cause pinhole leaks beneath foundation slabs.'
-      },
-      {
-        question: 'How fast can you dispatch a plumber to Dunwoody or Perimeter Center?',
-        answer: 'Our mobile plumbing units stationed near I-285 and GA-400 arrive at Dunwoody homes in 20 to 30 minutes.'
-      }
-    ],
-    imageUrl: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Dunwoody GA master plumber technician performing slab leak detection and PRV replacement'
-  },
-  {
-    id: 'smyrna',
-    slug: 'smyrna',
-    name: 'Smyrna',
-    metaTitle: 'Plumber Smyrna GA | 24/7 Cobb County Master Plumbing & Water Heaters',
-    metaDescription: 'Trusted 24/7 plumbers in Smyrna GA. Fast emergency response for burst pipes, water heaters, sewer jetting, repiping & PRV valves near Truist Park & The Battery.',
-    zipCodes: ['30080', '30081', '30082'],
-    county: 'Cobb County',
-    landmark: 'Market Village, Truist Park & The Battery Atlanta, Silver Comet Trail',
-    intro: 'Smyrna, affectionately known as the "Jonquil City", is a thriving Cobb County community situated just northwest of Atlanta near Truist Park and The Battery. Smyrna features a diverse mix of mid-century brick ranches, historic downtown cottages, and dense modern townhomes. Plumbing systems in Smyrna frequently encounter high Cobb County water pressure, aging galvanized pipes, and sewer root blockages. Atlanta Plumbing delivers licensed 24/7 emergency plumbing throughout Smyrna.',
-    housingTypes: '1950s-1970s brick ranch homes, modern craftsman townhomes, historic cottages near Market Village, and multi-family developments.',
-    commonPlumbingIssues: [
-      'High municipal water pressure (90-115 PSI) causing PRV failure and pipe hammering',
-      'Corroding galvanized supply lines delivering discolored water and low pressure',
-      'Sewer line bellies and root penetration from mature residential tree canopy',
-      'Water heater ruptures and thermal expansion relief valve drips',
-      'Slab foundation leaks in 1960s ranch homes'
-    ],
-    servicesOffered: [
-      '24/7 Emergency Plumbing & Water Main Shutoff',
-      'Cobb County PRV Valve Replacement & Pressure Testing',
-      'Whole-Home PEX-a Repiping',
-      'Tankless & Standard Water Heater Installation',
-      'Hydro-Jetting & Sewer Video Camera Inspections',
-      'Garbage Disposal & Kitchen Faucet Repair'
-    ],
-    averageResponseTime: '25 - 35 Mins',
-    nearbyNeighborhoods: ['Vinings', 'Marietta', 'Buckhead', 'Kennesaw'],
-    waterInfrastructure: {
-      waterSource: 'Cobb County-Marietta Water Authority (Chattahoochee River & Lake Allatoona)',
-      typicalWaterPressure: '80 - 115 PSI (High Pressure Zone - PRV Mandatory)',
-      predominantSoil: 'Piedmont Ultisol Red Clay over Granite Bedrock',
-      predominantPipeAges: '1950s-1970s Galvanized / Copper & Modern Uponor PEX-a Expansion',
-      backflowMandates: 'Annual Testing Required on Commercial & Dedicated Lawn Irrigation Devices (Cobb Water)',
-      buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
-    },
-    faqs: [
-      {
-        question: 'Can you replace rusty galvanized pipes in my Smyrna ranch home?',
-        answer: 'Yes! We perform complete whole-house repiping with flexible PEX-a piping, restoring crisp water pressure and clean water while protecting your walls.'
-      },
-      {
-        question: 'How quickly can your plumber arrive at a Smyrna property near The Battery?',
-        answer: 'Our mobile trucks stationed along Cobb Parkway (US-41) and I-285 reach Smyrna addresses in 20 to 30 minutes.'
-      }
-    ],
-    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Smyrna GA emergency master plumber repairing water heater and replacing pressure reducing valve'
   },
   {
     id: 'douglasville',

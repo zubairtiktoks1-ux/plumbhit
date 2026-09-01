@@ -336,6 +336,80 @@ Atlanta Plumbing provides complete water heater replacement and installation ser
     imageAlt: 'Installation of energy-efficient wall-mounted tankless water heater with copper pipe valves in Atlanta GA'
   },
   {
+    id: 'tankless-water-heater-installation',
+    slug: 'tankless-water-heater-installation',
+    title: 'Tankless Water Heater Installation Atlanta GA',
+    metaTitle: 'Tankless Water Heater Installation Atlanta GA | Endless Hot Water',
+    metaDescription: 'Switch to endless on-demand hot water in Atlanta GA with licensed tankless water heater installation. Rinnai, Navien & Rheem certified. Call (877) 549-0728 for free estimate.',
+    shortDescription: 'Expert installation and conversion of high-efficiency Navien, Rinnai, Rheem, and Noritz gas/electric tankless water heaters in Atlanta. Endless hot water and up to 40% energy savings.',
+    category: 'residential',
+    iconName: 'Flame',
+    estimatedPriceRange: '$1,800 - $4,200',
+    avgResponseTime: 'Same-Day / Next-Day',
+    overview: `Tired of running out of hot water halfway through morning showers? Upgrading to a modern, high-efficiency tankless water heater delivers an endless, uninterrupted supply of on-demand hot water while slashing your household energy consumption by up to 34–40%.
+
+Atlanta Plumbing is Metro Atlanta's premier certified tankless installation team. Our master plumbers specialize in full conversions from aging 40-to-80 gallon storage tanks to compact, wall-mounted Navien, Rinnai, Rheem, and Bradford White tankless units. We handle all technical requirements: calculating peak simultaneous flow rates (Gallons Per Minute / GPM) based on Atlanta's seasonal groundwater temperatures (45°F–70°F), upsizing gas supply lines to 3/4-inch to meet 199,000 BTU burner demand, installing code-compliant concentric direct-vent exhaust lines, and mounting dedicated brass isolation service valves for easy annual descaling.`,
+    commonProblems: [
+      'Running out of hot water rapidly during concurrent showers and laundry loads',
+      'Old 50-80 gallon tank hogging valuable basement, closet, or garage floor space',
+      'High monthly natural gas or electric bills from continuous 24/7 standby tank heating',
+      'Rusty tank water risk and catastrophic flood hazards from 10+ year old tanks',
+      'Inconsistent water temperatures in multi-story Atlanta homes'
+    ],
+    symptoms: [
+      'Hot water runs out in under 10 minutes when multiple fixtures are in use',
+      'Water temperature fluctuates sharply when a toilet is flushed or dishwasher starts',
+      'Visible rust streaks and moisture around an aging tank base',
+      'Rising utility bills despite normal household water consumption'
+    ],
+    causes: [
+      'Undersized conventional tank failing to match modern multi-bathroom household demands',
+      'Standby heat loss radiating constantly from storage tank walls 24 hours a day',
+      'Heavy sediment buildup in old tank reducing effective heating capacity by up to 50%',
+      'Corrosion eating through conventional tank steel after sacrificial anode failure'
+    ],
+    repairProcess: [
+      { step: 1, title: 'Comprehensive Sizing & Flow Rate Calculation', description: 'We calculate peak simultaneous fixture demand (GPM) and temperature rise requirements for your Atlanta home to select the ideal BTU capacity.' },
+      { step: 2, title: 'Gas Line & Venting Infrastructure Audit', description: 'We inspect gas supply lines (ensuring 3/4" feed for 199k BTU units) and plan optimal zero-clearance concentric PVC/polypropylene direct venting.' },
+      { step: 3, title: 'Old Unit Removal & Wall Mount Placement', description: 'We safely drain, extract, and recycle your old water tank, freeing up over 12 square feet of floor space by mounting the new compact unit to the wall.' },
+      { step: 4, title: 'Plumbing, Isolation Valves & Condensate Drain', description: 'We install premium brass service valves (for easy descaling), a thermal expansion tank, sediment pre-filter, and neutralizer condensate drain.' },
+      { step: 5, title: 'Commissioning, Permit Compliance & Demo', description: 'We pull municipal building permits (City of Atlanta / Fulton / DeKalb / Cobb), calibrate digital temperature controllers, and verify flame safety.' }
+    ],
+    pricingFactors: [
+      'Unit capacity (5.0 GPM up to 11.0+ GPM condensing commercial/residential models)',
+      'Fuel source type (Natural Gas, Propane, or 240V Multi-Chamber Electric)',
+      'Gas supply line upsizing distance from gas meter',
+      'Direct-vent wall penetration length and roof flue routing'
+    ],
+    whyChooseUs: [
+      'Factory Certified Master Installers for Navien NPE-A2, Rinnai SENSEI, and Rheem Ikonic',
+      'Up to 15-Year Manufacturer Heat Exchanger Warranty + 2-Year Full Labor Guarantee',
+      'Turnkey service including municipal permits, inspection, and old tank recycling',
+      'Includes brass isolation service valves and expansion tank in every installation quote'
+    ],
+    faqs: [
+      {
+        question: 'How much does tankless water heater installation cost in Atlanta?',
+        answer: 'A turnkey tankless water heater installation in Metro Atlanta typically ranges from $2,200 to $4,200 depending on the unit capacity (GPM/BTU), gas line distance, and venting routing. This includes the high-efficiency unit, isolation valves, expansion tank, permits, and old tank disposal.'
+      },
+      {
+        question: 'Will a tankless water heater keep up with cold Atlanta winters?',
+        answer: 'Yes! When properly sized by a Master Plumber, a 180,000 to 199,000 BTU condensing tankless unit handles Atlanta winter groundwater temperatures (which drop to 45°F-50°F) easily, providing 5.0 to 6.5+ GPM of continuous 120°F water—enough to run two hot showers and a dishwasher simultaneously.'
+      },
+      {
+        question: 'How much space do I save with a tankless water heater?',
+        answer: 'A wall-mounted tankless unit is about the size of a carry-on suitcase (approx. 28" H x 18" W x 10" D), freeing up over 12 to 16 square feet of floor space compared to bulky 50-gallon conventional tanks.'
+      },
+      {
+        question: 'Do tankless water heaters qualify for energy tax credits in Georgia?',
+        answer: 'Yes! High-efficiency condensing tankless models with a Uniform Energy Factor (UEF) of 0.95 or higher qualify for the Federal Section 25C Energy Efficient Home Improvement Credit (up to $600 or 30% of project cost) and local utility rebates from Atlanta Gas Light.'
+      }
+    ],
+    relatedServiceSlugs: ['water-heater-installation', 'water-heater-repair', 'gas-line-repair', 'repiping'],
+    imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Master plumber installing a wall-mounted Navien tankless water heater with copper pipe valves in Atlanta home'
+  },
+  {
     id: 'sewer-repair',
     slug: 'sewer-repair',
     title: 'Sewer Repair Atlanta GA',

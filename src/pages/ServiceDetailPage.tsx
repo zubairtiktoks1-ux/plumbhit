@@ -17,12 +17,80 @@ import {
   ServiceGuidesWidget, 
   ComplementaryServicesWidget 
 } from '../components/InternalLinkingWidgets';
+import { ServiceItem } from '../types';
+
+export const findServiceBySlug = (rawSlug?: string): ServiceItem | undefined => {
+  if (!rawSlug) return undefined;
+  const slug = rawSlug.trim().toLowerCase();
+
+  // 1. Direct match on slug
+  let match = SERVICES_DATA.find((s) => s.slug.toLowerCase() === slug);
+  if (match) return match;
+
+  // 2. Direct match on id
+  match = SERVICES_DATA.find((s) => s.id.toLowerCase() === slug);
+  if (match) return match;
+
+  // 3. Known aliases & variations
+  const aliasMap: Record<string, string> = {
+    'tankless-water-heater-installation': 'tankless-water-heater-installation',
+    'tankless-water-heater': 'tankless-water-heater-installation',
+    'tankless-water-heaters': 'tankless-water-heater-installation',
+    'tankless-installation': 'tankless-water-heater-installation',
+    'tankless-water-heater-atlanta': 'tankless-water-heater-installation',
+    'tankless-water-heater-repair': 'water-heater-repair',
+    'water-heater-repair-atlanta': 'water-heater-repair',
+    'water-heater-installation-atlanta': 'water-heater-installation',
+    'water-heater': 'water-heater-repair',
+    'water-heaters': 'water-heater-repair',
+    'drain-cleaning-atlanta': 'drain-cleaning',
+    'drain-clearing': 'drain-cleaning',
+    'hydro-jetting': 'drain-cleaning',
+    'hydrojetting': 'drain-cleaning',
+    'sewer-cleaning': 'drain-cleaning',
+    'sewer-camera-inspection': 'drain-cleaning',
+    'emergency-plumber': 'emergency-plumbing',
+    'emergency-plumbing-atlanta': 'emergency-plumbing',
+    'trenchless-sewer-repair': 'sewer-repair',
+    'trenchless-sewer': 'sewer-repair',
+    'slab-leak-detection': 'leak-detection',
+    'water-leak-detection': 'leak-detection',
+    'leak-repair': 'leak-detection',
+    'whole-house-repiping': 'repiping',
+    'repipe': 'repiping',
+    'pex-repiping': 'repiping',
+    'toilet-repair-atlanta': 'toilet-repair',
+    'clogged-toilet': 'toilet-repair',
+    'faucet-installation': 'faucet-repair',
+    'gas-line-installation': 'gas-line-repair',
+    'gas-leak-repair': 'gas-line-repair',
+    'backflow-testing': 'commercial-plumbing',
+    'commercial-plumber': 'commercial-plumbing'
+  };
+
+  if (aliasMap[slug]) {
+    match = SERVICES_DATA.find((s) => s.slug === aliasMap[slug]);
+    if (match) return match;
+  }
+
+  // 4. Strip suffixes like '-atlanta', '-ga', '-service', '-services'
+  const strippedSlug = slug.replace(/-(atlanta|ga|service|services)$/i, '');
+  match = SERVICES_DATA.find((s) => s.slug.toLowerCase() === strippedSlug);
+  if (match) return match;
+
+  // 5. Partial/fuzzy match
+  match = SERVICES_DATA.find((s) => s.slug.includes(strippedSlug) || strippedSlug.includes(s.slug));
+  if (match) return match;
+
+  return undefined;
+};
 
 export const ServiceDetailPage: React.FC = () => {
-  const [match, params] = useRoute<{ slug: string }>('/service/:slug');
-  const slug = params ? params.slug : undefined;
+  const [, params1] = useRoute<{ slug: string }>('/service/:slug');
+  const [, params2] = useRoute<{ slug: string }>('/services/:slug');
+  const rawSlug = params1?.slug || params2?.slug || (typeof window !== 'undefined' ? window.location.pathname.split('/').filter(Boolean).pop() : undefined);
 
-  const service = SERVICES_DATA.find((s) => s.slug === slug);
+  const service = findServiceBySlug(rawSlug);
 
   const relatedGuides = useMemo(() => {
     return service ? getRelatedBlogPostsForService(service.slug) : [];
@@ -42,6 +110,7 @@ export const ServiceDetailPage: React.FC = () => {
         title: service.metaTitle,
         description: service.metaDescription,
         canonicalUrl: `https://atlantaplumbings.com/service/${service.slug}`,
+        noIndex: false,
         schemas: [
           generateServiceSchema(service),
           generateFAQSchema(service.faqs),

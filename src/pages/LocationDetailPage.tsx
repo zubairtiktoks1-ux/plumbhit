@@ -14,12 +14,48 @@ import {
   LocationCategorizedServices 
 } from '../components/InternalLinkingWidgets';
 import { BLOG_POSTS_DATA } from '../data/blogData';
+import { NeighborhoodItem } from '../types';
+
+export const findNeighborhoodBySlug = (rawSlug?: string): NeighborhoodItem | undefined => {
+  if (!rawSlug) return undefined;
+  const slug = rawSlug.trim().toLowerCase();
+
+  // 1. Direct match on slug
+  let match = NEIGHBORHOODS_DATA.find((n) => n.slug.toLowerCase() === slug);
+  if (match) return match;
+
+  // 2. Direct match on id
+  match = NEIGHBORHOODS_DATA.find((n) => n.id.toLowerCase() === slug);
+  if (match) return match;
+
+  // 3. Strip trailing '-ga' or '-georgia' (e.g., 'smyrna-ga' -> 'smyrna')
+  const strippedSlug = slug.replace(/-(ga|georgia)$/i, '');
+  match = NEIGHBORHOODS_DATA.find((n) => n.slug.toLowerCase() === strippedSlug || n.id.toLowerCase() === strippedSlug);
+  if (match) return match;
+
+  // 4. Match against slug with '-ga' appended
+  match = NEIGHBORHOODS_DATA.find((n) => `${n.slug.toLowerCase()}-ga` === slug);
+  if (match) return match;
+
+  // 5. Match against name (slugified)
+  const slugify = (str: string) => str.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+  match = NEIGHBORHOODS_DATA.find((n) => slugify(n.name) === strippedSlug || slugify(n.name) === slug);
+  if (match) return match;
+
+  // 6. Match against zip codes
+  match = NEIGHBORHOODS_DATA.find((n) => n.zipCodes?.includes(slug));
+  if (match) return match;
+
+  return undefined;
+};
 
 export const LocationDetailPage: React.FC = () => {
-  const [match, params] = useRoute<{ slug: string }>('/locations/:slug');
-  const slug = params ? params.slug : undefined;
+  const [, params1] = useRoute<{ slug: string }>('/locations/:slug');
+  const [, params2] = useRoute<{ slug: string }>('/location/:slug');
+  const [, params3] = useRoute<{ slug: string }>('/service-area/:slug');
+  const rawSlug = params1?.slug || params2?.slug || params3?.slug || (typeof window !== 'undefined' ? window.location.pathname.split('/').filter(Boolean).pop() : undefined);
 
-  const neighborhood = NEIGHBORHOODS_DATA.find((n) => n.slug === slug);
+  const neighborhood = findNeighborhoodBySlug(rawSlug);
 
   const adjacentNeighborhoods = useMemo(() => {
     return neighborhood ? resolveNeighborhoods(neighborhood.nearbyNeighborhoods || []) : [];
@@ -43,6 +79,7 @@ export const LocationDetailPage: React.FC = () => {
         title: neighborhood.metaTitle,
         description: neighborhood.metaDescription,
         canonicalUrl: `https://atlantaplumbings.com/locations/${neighborhood.slug}`,
+        noIndex: false,
         schemas: [
           generateLocalBusinessSchema(),
           generateLocationSchema(neighborhood),
