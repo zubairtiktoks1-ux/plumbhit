@@ -18,6 +18,7 @@ import { PrivacyPage } from './pages/PrivacyPage';
 import { TermsPage } from './pages/TermsPage';
 import { EditorialStandardsPage } from './pages/EditorialStandardsPage';
 import { QuotePage } from './pages/QuotePage';
+import { DiagnosticPage } from './pages/DiagnosticPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 export function App() {
@@ -50,6 +51,18 @@ export function App() {
 
           <Route path="/free-quote">
             <Redirect to="/quote" replace />
+          </Route>
+
+          <Route path="/diagnostics">
+            <DiagnosticPage />
+          </Route>
+
+          <Route path="/diagnostic-tool">
+            <Redirect to="/diagnostics" replace />
+          </Route>
+
+          <Route path="/troubleshooter">
+            <Redirect to="/diagnostics" replace />
           </Route>
 
           <Route path="/services">

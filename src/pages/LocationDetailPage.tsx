@@ -3,10 +3,11 @@ import { useRoute, Link } from 'wouter';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { SERVICES_DATA } from '../data/servicesData';
-import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight, Calculator, BookOpen, FileText } from 'lucide-react';
+import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight, Calculator, BookOpen, FileText, AlertTriangle, Sparkles, Home } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateLocalBusinessSchema, generateLocationSchema, generateFAQSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
 import { FAQAccordion } from '../components/FAQAccordion';
+import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 import { NotFoundPage } from './NotFoundPage';
 import { resolveNeighborhoods } from '../utils/internalLinking';
 import { 
@@ -125,7 +126,7 @@ export const LocationDetailPage: React.FC = () => {
                 {neighborhood.h1Header || `Emergency Plumber in ${neighborhood.name} Atlanta GA`}
               </h1>
 
-              <p className="text-slate-300 text-base sm:text-lg leading-relaxed font-normal">
+              <p className="location-intro text-slate-300 text-base sm:text-lg leading-relaxed font-normal">
                 {neighborhood.intro}
               </p>
 
@@ -204,18 +205,37 @@ export const LocationDetailPage: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             <div className="lg:col-span-8 space-y-10">
+              {/* Local AEO / GEO Direct Answer Box */}
+              <AEOQuickAnswerBox
+                question={`How fast can an emergency plumber arrive in ${neighborhood.name} Atlanta GA?`}
+                directAnswer={`Atlanta Plumbing dispatches licensed master plumbers to ${neighborhood.name} and throughout ${neighborhood.county} with an average emergency arrival time of ${neighborhood.averageResponseTime}. Our local service trucks carry 4,000 PSI hydro-jetting equipment, digital fiber-optic pipe cameras, and full PEX-a and copper repiping inventory for immediate on-site restoration.`}
+                costRange="$150 - $450 (Flat-Rate Diagnostic)"
+                responseTime={neighborhood.averageResponseTime}
+                codeReference={neighborhood.waterInfrastructure?.buildingCodeStandard || '2024 International Plumbing Code (IPC) & GA Rule 120-3-3'}
+                diyRating="High (Emergency / Professional Required)"
+                permitRequired="Depends on Scope"
+                expertTip={`In ${neighborhood.name}, static water pressure frequently reads between ${neighborhood.waterInfrastructure?.typicalWaterPressure || '70-95 PSI'}. Metro Atlanta municipal spikes above 80 PSI damage water heater expansion tanks and rupture dishwasher solenoid valves if a calibrated Pressure Reducing Valve (PRV) is not maintained.`}
+              />
+
               {/* Local Challenges */}
               <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-5">
-                <h2 className="text-2xl font-black text-slate-900 border-b border-slate-100 pb-3">
-                  Local Plumbing Challenges in {neighborhood.name}
-                </h2>
+                <div className="space-y-1 border-b border-slate-100 pb-3">
+                  <span className="text-xs font-bold text-emerald-700 uppercase tracking-wider">Local Geological & Plumbing Profile</span>
+                  <h2 className="text-2xl font-black text-slate-900">
+                    Local Plumbing Challenges & Soil Dynamics in {neighborhood.name}
+                  </h2>
+                </div>
+                
                 <p className="text-slate-600 text-sm leading-relaxed">
                   {challengesText}
                 </p>
 
                 {neighborhood.housingTypes && (
                   <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-2 text-xs">
-                    <p className="font-bold text-slate-900 uppercase tracking-wider text-[11px]">Dominant Architecture & Housing Stock:</p>
+                    <p className="font-bold text-slate-900 uppercase tracking-wider text-[11px] flex items-center gap-1.5">
+                      <Home className="w-4 h-4 text-slate-700" />
+                      <span>Dominant Architecture & Housing Stock:</span>
+                    </p>
                     <p className="text-slate-600 leading-relaxed">{neighborhood.housingTypes}</p>
                   </div>
                 )}
@@ -270,6 +290,100 @@ export const LocationDetailPage: React.FC = () => {
                     </ul>
                   </div>
                 )}
+              </div>
+
+              {/* Emergency Main Water Shutoff Guide by Housing Architecture (High-Value Search & Voice Intent) */}
+              <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-5">
+                <div className="space-y-1 border-b border-slate-100 pb-3">
+                  <span className="text-xs font-bold text-amber-700 uppercase tracking-wider flex items-center gap-1.5">
+                    <AlertTriangle className="w-4 h-4 text-amber-600" />
+                    <span>Emergency Preparedness Guide</span>
+                  </span>
+                  <h2 className="text-2xl font-black text-slate-900">
+                    How to Locate Your Main Water Shutoff in {neighborhood.name}
+                  </h2>
+                  <p className="text-xs sm:text-sm text-slate-500">
+                    Before our emergency technician arrives, turning off your main valve halts active flooding and prevents thousands of dollars in hardwood subfloor damage.
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                  <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2">
+                    <strong className="text-slate-900 font-bold block text-sm">Slab-on-Grade Ranches:</strong>
+                    <p className="text-slate-600 leading-relaxed">
+                      Check inside the water heater closet or near the front exterior hose bibb. In many mid-century Atlanta ranches, the main shutoff is located inside the underground city meter box near the street curb (requires a 5-sided curb key).
+                    </p>
+                  </div>
+
+                  <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2">
+                    <strong className="text-slate-900 font-bold block text-sm">Basement &amp; Split-Levels:</strong>
+                    <p className="text-slate-600 leading-relaxed">
+                      Look along the front foundation wall facing the street where the copper or PEX supply line punches through the concrete. Look for a brass ball valve with a lever handle (turn 90° clockwise).
+                    </p>
+                  </div>
+
+                  <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2">
+                    <strong className="text-slate-900 font-bold block text-sm">Modern Townhomes:</strong>
+                    <p className="text-slate-600 leading-relaxed">
+                      Typically located in the ground-floor mechanical utility closet next to the tankless or electric water heater, or beneath the master bathroom crawlspace trap door.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* 2026 Local Plumbing Cost & Response Benchmark Table */}
+              <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-5">
+                <div className="space-y-1 border-b border-slate-100 pb-3">
+                  <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Local Rate Transparency</span>
+                  <h2 className="text-2xl font-black text-slate-900">
+                    2026 Plumbing Service &amp; Cost Guide for {neighborhood.name}
+                  </h2>
+                </div>
+
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left text-xs border-collapse">
+                    <thead>
+                      <tr className="border-b border-slate-200 text-slate-500 uppercase tracking-wider text-[11px]">
+                        <th className="py-3 px-3">Service Category</th>
+                        <th className="py-3 px-3">Average Arrival</th>
+                        <th className="py-3 px-3">2026 Metro Cost Range</th>
+                        <th className="py-3 px-3">Warranty &amp; Code Guarantee</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-100 text-slate-700">
+                      <tr>
+                        <td className="py-3 px-3 font-bold text-slate-900">24/7 Emergency Dispatch</td>
+                        <td className="py-3 px-3 text-emerald-700 font-semibold">{neighborhood.averageResponseTime}</td>
+                        <td className="py-3 px-3 font-semibold text-slate-900">$150 - $650+</td>
+                        <td className="py-3 px-3">Flat-Rate • Zero After-Hours Overtime Surcharge</td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 px-3 font-bold text-slate-900">Hydro-Jetting Drain Cleaning</td>
+                        <td className="py-3 px-3 text-slate-600">Same Day</td>
+                        <td className="py-3 px-3 font-semibold text-slate-900">$350 - $750</td>
+                        <td className="py-3 px-3">Includes High-Definition Video Camera Inspection</td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 px-3 font-bold text-slate-900">Water Heater Replacement</td>
+                        <td className="py-3 px-3 text-slate-600">Same Day</td>
+                        <td className="py-3 px-3 font-semibold text-slate-900">$1,650 - $4,200</td>
+                        <td className="py-3 px-3">Permit Filed + Georgia Energy Code Compliant</td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 px-3 font-bold text-slate-900">Trenchless CIPP Sewer Lining</td>
+                        <td className="py-3 px-3 text-slate-600">Scheduled (1-2 Days)</td>
+                        <td className="py-3 px-3 font-semibold text-slate-900">$2,200 - $6,500</td>
+                        <td className="py-3 px-3">50-Year Material Lifespan • No Lawn Excavation</td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 px-3 font-bold text-slate-900">PRV Valve Installation</td>
+                        <td className="py-3 px-3 text-slate-600">Same Day</td>
+                        <td className="py-3 px-3 font-semibold text-slate-900">$380 - $680</td>
+                        <td className="py-3 px-3">Guaranteed PSI Calibration below 80 PSI</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
               </div>
 
               {/* Internal Linking: Adjacent Neighborhoods Grid */}

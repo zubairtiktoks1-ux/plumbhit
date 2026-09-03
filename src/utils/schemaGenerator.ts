@@ -392,7 +392,49 @@ export const generateServiceSchema = (service: ServiceItem) => {
         '@id': `${BASE_URL}/service/${service.slug}#service`
       }
     },
+    'speakable': {
+      '@type': 'SpeakableSpecification',
+      'cssSelector': [
+        'h1',
+        '.service-overview',
+        '.aeo-direct-answer',
+        '.service-quick-facts'
+      ]
+    },
     'termsOfService': `${BASE_URL}/terms`
+  };
+};
+
+/**
+ * HowTo schema dynamically generated from service repairProcess
+ */
+export const generateServiceHowToSchema = (service: ServiceItem) => {
+  if (!service.repairProcess || service.repairProcess.length === 0) return null;
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    '@id': `${BASE_URL}/service/${service.slug}#howto`,
+    'name': `How Professional ${service.title.replace(' Atlanta GA', '')} Is Performed`,
+    'description': `Step-by-step master plumber repair and diagnostic protocol for ${service.title} in Atlanta GA according to Georgia State Plumbing Code standards.`,
+    'totalTime': service.avgResponseTime ? 'PT1H' : 'PT45M',
+    'tool': [
+      { '@type': 'HowToTool', 'name': 'High-Definition Sewer Camera System' },
+      { '@type': 'HowToTool', 'name': 'Electronic Acoustic Leak Detector' },
+      { '@type': 'HowToTool', 'name': 'Hydro-Jetting Machine / Power Auger' },
+      { '@type': 'HowToTool', 'name': 'Calibrated Water Pressure Gauge' }
+    ],
+    'supply': [
+      { '@type': 'HowToSupply', 'name': 'Uponor PEX-a Expansion Tubing & Copper Fittings' },
+      { '@type': 'HowToSupply', 'name': 'Lead-Free Brass Ball Valves & PRV Regulators' },
+      { '@type': 'HowToSupply', 'name': 'Certified NSF Plumbing Sealants' }
+    ],
+    'step': service.repairProcess.map((proc, index) => ({
+      '@type': 'HowToStep',
+      'position': proc.step || index + 1,
+      'name': proc.title,
+      'text': proc.description
+    }))
   };
 };
 
@@ -448,6 +490,15 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
       'reviewCount': BUSINESS_INFO.rating.count.toString(),
       'bestRating': '5',
       'worstRating': '1'
+    },
+    'speakable': {
+      '@type': 'SpeakableSpecification',
+      'cssSelector': [
+        'h1',
+        '.location-intro',
+        '.location-aeo-answer',
+        '.location-water-infrastructure'
+      ]
     }
   };
 };

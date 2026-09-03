@@ -40,6 +40,7 @@ import {
 } from '../utils/schemaGenerator';
 import { getServicesForBlogPost } from '../utils/internalLinking';
 import { BlogServiceCallout, BlogLocationHubs } from '../components/InternalLinkingWidgets';
+import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 
 export const BlogDetailPage: React.FC = () => {
   const [, params] = useRoute<{ slug: string }>('/blog/:slug');
@@ -270,6 +271,18 @@ export const BlogDetailPage: React.FC = () => {
 
       {/* Main Content Layout */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10">
+
+        {/* Direct Answer Engine / GEO Snippet */}
+        <AEOQuickAnswerBox
+          question={post.quickAnswer?.question || `What is the professional solution for: ${post.title.replace(/[?]/g, '')}?`}
+          directAnswer={post.quickAnswer?.answer || post.excerpt}
+          costRange={post.quickAnswer?.estimatedCost || '$175 - $1,250 (Average Atlanta Repair)'}
+          responseTime="30 - 45 Minutes (Emergency Dispatch)"
+          codeReference="2024 International Plumbing Code (IPC) & Georgia Rule 120-3-3"
+          diyRating={post.title.toLowerCase().includes('diy') ? 'Moderate' : 'High (Emergency / Professional Required)'}
+          permitRequired={post.title.toLowerCase().includes('heater') || post.title.toLowerCase().includes('sewer') ? 'Yes (City / County)' : 'Depends on Scope'}
+          expertTip={post.author?.name ? `Master Plumber Recommendation from ${post.author.name}: When diagnosing water or drain issues in Metro Atlanta, always confirm static pressure is under 80 PSI and inspect for expansive red clay pipe intrusion before replacing fixtures.` : 'Always shut off the main water valve at the meter or basement entrance prior to attempting any disassembly.'}
+        />
 
         {/* E-E-A-T Key Takeaways / Executive Summary Box (Featured Snippet Optimized) */}
         <section className="article-key-takeaways bg-gradient-to-br from-blue-50 to-slate-50 border-2 border-blue-200/80 rounded-3xl p-6 sm:p-8 space-y-4 shadow-sm">

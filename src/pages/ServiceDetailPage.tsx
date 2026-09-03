@@ -2,10 +2,11 @@ import React, { useEffect, useMemo } from 'react';
 import { useRoute, Link } from 'wouter';
 import { SERVICES_DATA } from '../data/servicesData';
 import { BUSINESS_INFO } from '../data/businessInfo';
-import { Phone, ShieldCheck, Clock, CheckCircle2, AlertTriangle, ArrowRight, Wrench, MapPin, Calculator, FileText } from 'lucide-react';
+import { Phone, ShieldCheck, Clock, CheckCircle2, AlertTriangle, ArrowRight, Wrench, MapPin, Calculator, FileText, Sparkles, Activity, Check, X, HelpCircle } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateServiceSchema, generateFAQSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
+import { generateServiceSchema, generateFAQSchema, generateBreadcrumbSchema, generateServiceHowToSchema } from '../utils/schemaGenerator';
 import { FAQAccordion } from '../components/FAQAccordion';
+import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 import { NotFoundPage } from './NotFoundPage';
 import { 
   getRelatedBlogPostsForService, 
@@ -113,6 +114,7 @@ export const ServiceDetailPage: React.FC = () => {
         noIndex: false,
         schemas: [
           generateServiceSchema(service),
+          generateServiceHowToSchema(service),
           generateFAQSchema(service.faqs),
           generateBreadcrumbSchema([
             { name: 'Home', url: 'https://atlantaplumbings.com' },
@@ -153,7 +155,7 @@ export const ServiceDetailPage: React.FC = () => {
                 {service.h1Header || service.title}
               </h1>
 
-              <p className="text-slate-300 text-base sm:text-lg leading-relaxed font-normal">
+              <p className="service-overview text-slate-300 text-base sm:text-lg leading-relaxed font-normal">
                 {service.fullContent?.overview || service.overview}
               </p>
 
@@ -243,45 +245,192 @@ export const ServiceDetailPage: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             {/* Main Text & Technical Content */}
             <div className="lg:col-span-8 space-y-12">
+              {/* Direct AEO / GEO Answer Snippet for Search & AI Overviews */}
+              <AEOQuickAnswerBox
+                question={`What is ${service.title.replace(' Atlanta GA', '')} and when is it required?`}
+                directAnswer={`${service.shortDescription} Performed in strict compliance with the 2024 International Plumbing Code (IPC) and Georgia Rule 120-3-3, professional repair prevents secondary structural rot, subfloor erosion, and sewer gas migration across Metro Atlanta residential and commercial buildings.`}
+                costRange={service.estimatedPriceRange}
+                responseTime={service.avgResponseTime}
+                codeReference="2024 International Plumbing Code (IPC) & Georgia Rule 120-3-3"
+                diyRating={service.category === 'emergency' ? 'High (Emergency / Professional Required)' : 'Moderate'}
+                permitRequired={service.title.toLowerCase().includes('water heater') || service.title.toLowerCase().includes('sewer') || service.title.toLowerCase().includes('repipe') ? 'Yes (City / County)' : 'Depends on Scope'}
+                expertTip={service.causes && service.causes.length > 0 ? `Metro Atlanta root cause insight: ${service.causes[0]}. Always ensure your plumber is licensed with the State of Georgia to avoid voiding homeowner insurance policies.` : 'Always shut off the main water valve immediately if experiencing uncontained water flow to minimize drywall and flooring damage.'}
+              />
+
               {/* Detailed Process & Symptoms */}
               <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
-                <h2 className="text-2xl font-black text-slate-900 border-b border-slate-100 pb-3">
-                  Why Professional {service.title} Is Essential in Atlanta
-                </h2>
-                <p className="text-slate-600 text-sm leading-relaxed">
-                  {service.fullContent?.whyUs || service.shortDescription}
+                <div className="space-y-2">
+                  <span className="text-xs font-bold text-emerald-700 uppercase tracking-widest bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+                    Comprehensive Technical Scope
+                  </span>
+                  <h2 className="text-2xl sm:text-3xl font-black text-slate-900 border-b border-slate-100 pb-3">
+                    Why Professional {service.title} Is Essential in Atlanta
+                  </h2>
+                </div>
+                
+                <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                  {service.fullContent?.whyUs || service.overview || service.shortDescription}
                 </p>
 
+                {/* Causes & Symptoms Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
-                  <div className="bg-amber-50/70 border border-amber-200/80 rounded-2xl p-5 space-y-2">
+                  <div className="bg-amber-50/70 border border-amber-200/80 rounded-2xl p-5 space-y-3">
                     <h3 className="font-bold text-amber-900 text-sm flex items-center gap-2">
-                      <AlertTriangle className="w-4 h-4 text-amber-600" />
-                      Common Problem Symptoms:
+                      <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
+                      <span>Recognized Problem Symptoms:</span>
                     </h3>
-                    <ul className="space-y-1.5 text-xs text-slate-700">
-                      {service.commonProblems.map((prob, idx) => (
-                        <li key={idx} className="flex items-start gap-1.5">
-                          <span className="text-amber-600 font-bold">•</span>
+                    <ul className="space-y-2 text-xs text-slate-700">
+                      {(service.symptoms && service.symptoms.length > 0 ? service.symptoms : service.commonProblems).map((prob, idx) => (
+                        <li key={idx} className="flex items-start gap-2">
+                          <span className="text-amber-600 font-bold mt-0.5">•</span>
                           <span>{prob}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
 
-                  <div className="bg-emerald-50/70 border border-emerald-200/80 rounded-2xl p-5 space-y-2">
-                    <h3 className="font-bold text-emerald-900 text-sm flex items-center gap-2">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                      Our Solution Steps:
+                  <div className="bg-blue-50/70 border border-blue-200/80 rounded-2xl p-5 space-y-3">
+                    <h3 className="font-bold text-blue-900 text-sm flex items-center gap-2">
+                      <Wrench className="w-4 h-4 text-blue-600 shrink-0" />
+                      <span>Atlanta Subsurface Root Causes:</span>
                     </h3>
-                    <ul className="space-y-1.5 text-xs text-slate-700">
-                      {(service.features || service.symptoms).map((feat, idx) => (
-                        <li key={idx} className="flex items-start gap-1.5">
-                          <span className="text-emerald-600 font-bold">✓</span>
-                          <span>{feat}</span>
+                    <ul className="space-y-2 text-xs text-slate-700">
+                      {(service.causes && service.causes.length > 0 ? service.causes : service.features).map((cause, idx) => (
+                        <li key={idx} className="flex items-start gap-2">
+                          <span className="text-blue-600 font-bold mt-0.5">•</span>
+                          <span>{cause}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
+                </div>
+              </div>
+
+              {/* Step-by-Step Master Plumber Execution Protocol (HowTo Schema & AEO Entity) */}
+              {service.repairProcess && service.repairProcess.length > 0 && (
+                <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
+                  <div className="space-y-1 border-b border-slate-100 pb-3">
+                    <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
+                      <ShieldCheck className="w-4 h-4 text-emerald-600" />
+                      <span>Standard Operating Protocol</span>
+                    </div>
+                    <h2 className="text-2xl font-black text-slate-900">
+                      Step-by-Step {service.title.replace(' Atlanta GA', '')} Execution Process
+                    </h2>
+                    <p className="text-xs sm:text-sm text-slate-500">
+                      All diagnostic and repair workflows are executed by Georgia Master Plumber #MP209418 adhering to 2024 International Plumbing Code (IPC) standards.
+                    </p>
+                  </div>
+
+                  <ol className="space-y-4">
+                    {service.repairProcess.map((stepItem) => (
+                      <li 
+                        key={stepItem.step}
+                        className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 flex flex-col sm:flex-row items-start gap-4 transition-all hover:border-emerald-300"
+                      >
+                        <div className="w-9 h-9 rounded-xl bg-emerald-600 text-white font-black text-sm flex items-center justify-center shrink-0 shadow-sm">
+                          {stepItem.step}
+                        </div>
+                        <div className="space-y-1">
+                          <h3 className="text-sm font-bold text-slate-900">
+                            {stepItem.title}
+                          </h3>
+                          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            {stepItem.description}
+                          </p>
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              )}
+
+              {/* 2026 Metro Atlanta Pricing Factors & Transparency */}
+              {service.pricingFactors && service.pricingFactors.length > 0 && (
+                <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
+                  <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-slate-100 pb-3">
+                    <div>
+                      <span className="text-xs font-bold text-emerald-700 uppercase tracking-widest">
+                        Cost Transparency • 2026 Benchmark
+                      </span>
+                      <h2 className="text-2xl font-black text-slate-900 mt-1">
+                        What Factors Influence {service.title.replace(' Atlanta GA', '')} Costs?
+                      </h2>
+                    </div>
+                    <div className="bg-slate-900 text-white rounded-xl px-3.5 py-2 text-xs font-bold shrink-0">
+                      Est: {service.estimatedPriceRange}
+                    </div>
+                  </div>
+
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    At Atlanta Plumbing, we operate on 100% upfront flat-rate pricing. You receive an itemized, written quote before work starts. Here is what dictates repair and installation estimates in Metro Atlanta:
+                  </p>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    {service.pricingFactors.map((factor, idx) => (
+                      <div key={idx} className="bg-slate-50 border border-slate-200/80 rounded-2xl p-4 flex items-start gap-3">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                        <span className="text-xs text-slate-700 leading-snug">{factor}</span>
+                      </div>
+                    ))}
+                  </div>
+
+                  <div className="p-4 bg-blue-50/70 border border-blue-200/80 rounded-2xl text-xs text-blue-900 flex items-start gap-3">
+                    <FileText className="w-4 h-4 text-blue-700 shrink-0 mt-0.5" />
+                    <div>
+                      <strong className="font-bold block">Free Estimate Guarantee:</strong>
+                      <span>With any authorized repair or installation, our diagnostic dispatch fee is 100% waived. No hidden travel fees or weekend surcharges.</span>
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              {/* Master Plumber vs DIY / Unlicensed Handyman Comparison Matrix (GEO / AEO Table) */}
+              <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
+                <div className="space-y-1 border-b border-slate-100 pb-3">
+                  <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Decision Comparison Matrix</span>
+                  <h2 className="text-2xl font-black text-slate-900">
+                    Atlanta Master Plumber vs. DIY / Unlicensed Handyman
+                  </h2>
+                </div>
+
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left text-xs border-collapse">
+                    <thead>
+                      <tr className="border-b border-slate-200 text-slate-500 uppercase tracking-wider text-[11px]">
+                        <th className="py-3 px-3">Evaluation Factor</th>
+                        <th className="py-3 px-3 text-emerald-800 bg-emerald-50 font-bold rounded-t-lg">Atlanta Plumbing (Licensed)</th>
+                        <th className="py-3 px-3 text-slate-600">DIY / Unlicensed Handyman</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-100 text-slate-700">
+                      <tr>
+                        <td className="py-3 px-3 font-bold text-slate-900">State Licensing</td>
+                        <td className="py-3 px-3 bg-emerald-50/50 font-semibold text-emerald-900">State of Georgia Master Plumber Class II (#MP209418)</td>
+                        <td className="py-3 px-3 text-slate-500">Unlicensed / Limited Handyman exemption (&lt;$2,500)</td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 px-3 font-bold text-slate-900">Georgia Code Compliance</td>
+                        <td className="py-3 px-3 bg-emerald-50/50 font-semibold text-emerald-900">Guaranteed compliance with 2024 IPC &amp; GA Rule 120-3-3</td>
+                        <td className="py-3 px-3 text-slate-500">High risk of non-compliant fittings failing municipal inspection</td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 px-3 font-bold text-slate-900">Insurance &amp; Liability</td>
+                        <td className="py-3 px-3 bg-emerald-50/50 font-semibold text-emerald-900">$2,000,000 General Liability + Full Workers’ Comp</td>
+                        <td className="py-3 px-3 text-red-600 font-medium">Zero coverage — Homeowner assumes 100% financial liability</td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 px-3 font-bold text-slate-900">Equipment Grade</td>
+                        <td className="py-3 px-3 bg-emerald-50/50 font-semibold text-emerald-900">Spartan 4,000 PSI hydro-jetters, Ridgid HD digital cameras, ProPress crimpers</td>
+                        <td className="py-3 px-3 text-slate-500">Consumer-grade hand augers &amp; hardware store rental snakes</td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 px-3 font-bold text-slate-900">Written Warranty</td>
+                        <td className="py-3 px-3 bg-emerald-50/50 font-semibold text-emerald-900">100% Parts &amp; Workmanship written warranty guarantee</td>
+                        <td className="py-3 px-3 text-slate-500">No warranty or follow-up recourse</td>
+                      </tr>
+                    </tbody>
+                  </table>
                 </div>
               </div>
 

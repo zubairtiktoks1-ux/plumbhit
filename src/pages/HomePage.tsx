@@ -8,6 +8,7 @@ import { TrustGuarantees } from '../components/TrustGuarantees';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { SEOContentBlock } from '../components/SEOContentBlock';
 import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
+import { InteractiveDiagnosticTool } from '../components/InteractiveDiagnosticTool';
 import { getPublishedBlogPosts, getCurrentDateString } from '../data/blogData';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateLocalBusinessSchema, generateFAQSchema, generateWebSiteSchema, generateAuthorSchema } from '../utils/schemaGenerator';
@@ -157,6 +158,13 @@ export const HomePage: React.FC = () => {
           </div>
         </section>
       )}
+
+      {/* Interactive Plumbing Diagnostic & Cost Estimator (GEO/AEO Engagement Hub) */}
+      <section id="diagnostics" className="py-16 bg-slate-100/70 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <InteractiveDiagnosticTool />
+        </div>
+      </section>
 
       <NeighborhoodSelector />
       <SEOContentBlock />

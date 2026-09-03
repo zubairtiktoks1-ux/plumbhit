@@ -117,6 +117,11 @@ export interface BlogPost {
   };
   excerpt: string;
   contentMarkdown: string;
+  quickAnswer?: {
+    question: string;
+    answer: string;
+    estimatedCost?: string;
+  };
   faqs: { question: string; answer: string }[];
   relatedPostSlugs: string[];
   imageUrl: string;
