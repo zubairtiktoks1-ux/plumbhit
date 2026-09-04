@@ -118,6 +118,43 @@ export const updateSEOMetadata = ({
     tag.setAttribute('content', content);
   });
 
+  // Twitter Card Tags
+  const twitterTags: Record<string, string> = {
+    'twitter:card': 'summary_large_image',
+    'twitter:title': title,
+    'twitter:description': description,
+    'twitter:image': ogImage
+  };
+
+  Object.entries(twitterTags).forEach(([name, content]) => {
+    let tag = document.querySelector(`meta[name="${name}"]`);
+    if (!tag) {
+      tag = document.createElement('meta');
+      tag.setAttribute('name', name);
+      document.head.appendChild(tag);
+    }
+    tag.setAttribute('content', content);
+  });
+
+  // Local Atlanta GA Geo Tags & Author
+  const namedMetaTags: Record<string, string> = {
+    'geo.region': 'US-GA',
+    'geo.placename': 'Atlanta',
+    'geo.position': '33.7570;-84.3725',
+    'ICBM': '33.7570, -84.3725',
+    'author': 'Marcus Vance, Georgia Master Plumber #MP209418'
+  };
+
+  Object.entries(namedMetaTags).forEach(([name, content]) => {
+    let tag = document.querySelector(`meta[name="${name}"]`);
+    if (!tag) {
+      tag = document.createElement('meta');
+      tag.setAttribute('name', name);
+      document.head.appendChild(tag);
+    }
+    tag.setAttribute('content', content);
+  });
+
   // Inject dynamic JSON-LD schemas
   const existingScripts = document.querySelectorAll('script[type="application/ld+json"].dynamic-schema');
   existingScripts.forEach((script) => script.remove());

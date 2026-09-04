@@ -102,6 +102,15 @@ export const LocationDetailPage: React.FC = () => {
   const landmarks = neighborhood.keyLandmarks || [neighborhood.landmark];
   const challengesText = neighborhood.localPlumbingChallenges || neighborhood.intro;
 
+  const cleanH1 = useMemo(() => {
+    if (neighborhood.h1Header) return neighborhood.h1Header;
+    const name = neighborhood.name;
+    if (name.toLowerCase().includes('atlanta')) {
+      return `Emergency Plumber in ${name}, GA`;
+    }
+    return `Emergency Plumber in ${name}, Atlanta GA`;
+  }, [neighborhood]);
+
   return (
     <main className="min-h-screen bg-slate-50">
       {/* Location Hero */}
@@ -123,7 +132,7 @@ export const LocationDetailPage: React.FC = () => {
               </div>
 
               <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
-                {neighborhood.h1Header || `Emergency Plumber in ${neighborhood.name} Atlanta GA`}
+                {cleanH1}
               </h1>
 
               <p className="location-intro text-slate-300 text-base sm:text-lg leading-relaxed font-normal">

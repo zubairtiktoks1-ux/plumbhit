@@ -127,7 +127,7 @@ export const Footer: React.FC = () => {
         {/* Network Disclaimer */}
         <div className="pt-8 border-t border-slate-200 text-[11px] text-slate-500 leading-relaxed text-center md:text-left">
           <p>
-            <strong>Service Disclaimer:</strong> atlantaplumbings.com is a network of licensed plumbers nationwide that connects homeowners and businesses with local independent plumbing contractors. All contractors are independent licensed professionals, and users should verify state licensing and insurance directly with their service provider.
+            <strong>Service Disclaimer:</strong> atlantaplumbings.com connects Metro Atlanta homeowners and commercial property managers with top-rated licensed independent local plumbing contractors. All contractors are verified state-licensed plumbing professionals, and property owners are encouraged to confirm specific project licensing and insurance credentials directly with dispatched technicians.
           </p>
         </div>
 

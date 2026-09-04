@@ -40,7 +40,7 @@ export const ContactPage: React.FC<Props> = () => {
             24/7 Contact & Dispatch
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-            Contact Atlanta Plumbing Headquarters
+            Contact Atlanta Plumbing &amp; 24/7 Dispatch Desk
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
             Need emergency service or scheduling a routine installation? Reach out to our 24/7 local Atlanta dispatch desk.

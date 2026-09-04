@@ -15,7 +15,7 @@ export const Header: React.FC = () => {
     <header className="sticky top-0 z-40 bg-white border-b border-slate-200 shadow-sm">
       {/* Top Emergency Bar */}
       <div className="bg-emerald-600 text-white py-2 px-4 sm:px-8 flex justify-between items-center text-xs font-bold uppercase tracking-widest">
-        <span className="truncate">24/7 Emergency Plumbing Services Available Nationwide • All 50 States</span>
+        <span className="truncate">24/7 Emergency Plumbing Services in Metro Atlanta • 25–35 Min Dispatch</span>
         <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="flex items-center gap-2 shrink-0 hover:text-emerald-100">
           <Phone className="w-3.5 h-3.5" />
           <span>{BUSINESS_INFO.phone}</span>

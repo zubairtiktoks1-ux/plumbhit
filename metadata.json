@@ -1,6 +1,6 @@
 {
   "name": "Atlanta Plumbing",
-  "description": "Nationwide 24/7 emergency plumbing contractor and rapid local dispatch network across all 50 states. Upfront flat-rate pricing, water heaters, drain clearing, sewer repair, and leak detection.",
+  "description": "Atlanta's premier 24/7 emergency plumbing contractor. Rapid 25-35 minute dispatch across Fulton, DeKalb, Cobb & Gwinnett counties. Upfront flat-rate pricing, water heaters, drain clearing, sewer repair, and leak detection.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

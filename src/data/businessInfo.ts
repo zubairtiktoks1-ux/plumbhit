@@ -3,7 +3,7 @@ import { BusinessInfo } from '../types';
 export const BUSINESS_INFO: BusinessInfo = {
   name: 'Atlanta Plumbing',
   legalName: 'Atlanta Plumbing Company LLC',
-  tagline: "Nationwide 24/7 Emergency Plumbing Services & Local Certified Dispatch Across All 50 States",
+  tagline: "Metro Atlanta 24/7 Emergency Plumbing Services & Certified Local Dispatch",
   phone: '(877) 549-0728',
   formattedPhone: '8775490728',
   email: 'service@atlantaplumbings.com',
@@ -50,8 +50,8 @@ export const SERVICE_GUARANTEES = [
     icon: 'DollarSign'
   },
   {
-    title: '24/7 Nationwide Emergency Dispatch',
-    description: 'Our licensed network plumbers dispatch in fully stocked diagnostic vehicles across all 50 states within 30-45 minutes.',
+    title: '24/7 Metro Atlanta Emergency Dispatch',
+    description: 'Our licensed local plumbers dispatch in fully stocked diagnostic vehicles across Fulton, DeKalb, Cobb & Gwinnett within 25-35 minutes.',
     icon: 'Clock'
   },
   {
@@ -61,7 +61,7 @@ export const SERVICE_GUARANTEES = [
   },
   {
     title: 'Licensed & Fully Insured',
-    description: 'State-certified master plumbers with up to $2M comprehensive liability coverage nationwide.',
+    description: 'State-certified master plumbers with up to $2M comprehensive liability coverage in Georgia.',
     icon: 'Award'
   }
 ];

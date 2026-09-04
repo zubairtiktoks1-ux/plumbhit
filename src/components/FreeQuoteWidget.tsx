@@ -8,7 +8,7 @@ interface FreeQuoteWidgetProps {
 
 export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
   title = "Get a Free Instant Plumbing Quote",
-  subtitle = "Fill out the quick form below to connect with top-rated licensed plumbers in your local area nationwide.",
+  subtitle = "Fill out the quick form below to connect with top-rated licensed plumbers across Metro Atlanta, Georgia.",
   compact = false,
 }) => {
   const containerRef = useRef<HTMLDivElement>(null);

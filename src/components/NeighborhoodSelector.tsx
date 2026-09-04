@@ -20,13 +20,13 @@ export const NeighborhoodSelector: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
           <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3.5 py-1.5 rounded-full uppercase tracking-wider">
-            Nationwide Coverage • All 50 States
+            Metro Atlanta Coverage • 20+ Service Hubs
           </span>
           <h2 className="text-3xl sm:text-4xl font-black tracking-tight">
-            Nationwide Dispatch & Local Service Hubs
+            Metro Atlanta Dispatch & Local Neighborhood Hubs
           </h2>
           <p className="text-slate-300 text-base leading-relaxed">
-            We provide 24/7 licensed plumbing dispatch across all 50 US states, with dedicated rapid-response mobile units throughout major metropolitan zones. Search your neighborhood, county, or zip code below.
+            We provide 24/7 licensed plumbing dispatch across Fulton, DeKalb, Cobb, and Gwinnett counties, with dedicated rapid-response mobile master plumber units stationed throughout Metro Atlanta. Search your neighborhood, county, or zip code below.
           </p>
 
           {/* Search Box */}
