@@ -80,6 +80,7 @@ export const LocationDetailPage: React.FC = () => {
         title: neighborhood.metaTitle,
         description: neighborhood.metaDescription,
         canonicalUrl: `https://atlantaplumbings.com/locations/${neighborhood.slug}`,
+        ogImage: neighborhood.imageUrl,
         noIndex: false,
         schemas: [
           generateLocalBusinessSchema(),
@@ -214,6 +215,20 @@ export const LocationDetailPage: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             <div className="lg:col-span-8 space-y-10">
+              {/* Local Service Hub Image */}
+              {neighborhood.imageUrl && (
+                <div className="rounded-3xl overflow-hidden shadow-md border border-slate-200 aspect-[16/9] bg-slate-100">
+                  <img
+                    src={neighborhood.imageUrl}
+                    alt={neighborhood.imageAlt || `Emergency plumbing service van dispatched to ${neighborhood.name} Atlanta GA`}
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              )}
+
               {/* Local AEO / GEO Direct Answer Box */}
               <AEOQuickAnswerBox
                 question={`How fast can an emergency plumber arrive in ${neighborhood.name} Atlanta GA?`}

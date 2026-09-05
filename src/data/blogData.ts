@@ -1525,7 +1525,7 @@ A high-performance garbage disposal prevents messy kitchen sink clogs and keeps 
     title: 'When Do You Need a Plumbing Permit in Atlanta & Fulton County?',
     metaTitle: 'Georgia Plumbing Permits Guide | Atlanta & Fulton County Rules',
     metaDescription: 'Do you need a permit for a water heater replacement or bathroom remodel in Atlanta GA? Learn Georgia municipal codes, permit costs, and master plumber requirements.',
-    publishDate: '2026-09-08',
+    publishDate: '2026-08-28',
     readTime: '6 min read',
     category: 'Homeowner Advice',
     author: {
@@ -2310,14 +2310,11 @@ Most modern garbage disposals (InSinkErator, Moen, Waste King) feature a manual 
 
 // Helper to determine current date in YYYY-MM-DD format
 export const getCurrentDateString = (): string => {
-  if (typeof window !== 'undefined') {
-    const now = new Date();
-    const year = now.getFullYear();
-    const month = String(now.getMonth() + 1).padStart(2, '0');
-    const day = String(now.getDate()).padStart(2, '0');
-    return `${year}-${month}-${day}`;
-  }
-  return '2026-08-16';
+  const now = new Date();
+  const year = now.getFullYear();
+  const month = String(now.getMonth() + 1).padStart(2, '0');
+  const day = String(now.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
 };
 
 // Drip-feed filter: returns only articles whose scheduled publishDate is <= current date

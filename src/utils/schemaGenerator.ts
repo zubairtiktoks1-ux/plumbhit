@@ -188,10 +188,7 @@ export const generateLocalBusinessSchema = () => {
       'ratingValue': BUSINESS_INFO.rating.value.toString(),
       'reviewCount': BUSINESS_INFO.rating.count.toString(),
       'bestRating': '5',
-      'worstRating': '1',
-      'itemReviewed': {
-        '@id': `${BASE_URL}/#business`
-      }
+      'worstRating': '1'
     },
     'review': structuredReviews,
     'openingHoursSpecification': [
@@ -468,14 +465,23 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
       'latitude': BUSINESS_INFO.geo.latitude,
       'longitude': BUSINESS_INFO.geo.longitude
     },
-    'areaServed': {
-      '@type': 'AdministrativeArea',
-      'name': `${neighborhood.name}, Atlanta, GA`,
-      'containsPlace': (neighborhood.zipCodes || []).map((zip) => ({
-        '@type': 'PostalCode',
-        'postalCode': zip
+    'areaServed': [
+      {
+        '@type': 'AdministrativeArea',
+        'name': `${neighborhood.name}, GA`
+      },
+      ...(neighborhood.zipCodes || []).map((zip) => ({
+        '@type': 'Place',
+        'name': `ZIP Code ${zip}`,
+        'address': {
+          '@type': 'PostalAddress',
+          'postalCode': zip,
+          'addressLocality': neighborhood.name,
+          'addressRegion': 'GA',
+          'addressCountry': 'US'
+        }
       }))
-    },
+    ],
     'openingHoursSpecification': [
       {
         '@type': 'OpeningHoursSpecification',
@@ -637,7 +643,7 @@ export const generateArticleSchema = (post: BlogPost) => {
     'dateModified': `${post.publishDate}T08:00:00-05:00`,
     'articleSection': post.category,
     'inLanguage': 'en-US',
-    'isAccessibleForFree': 'True',
+    'isAccessibleForFree': true,
     'publishingPrinciples': `${BASE_URL}/editorial-standards`,
     'correctionsPolicy': `${BASE_URL}/editorial-standards#corrections`,
     'author': {

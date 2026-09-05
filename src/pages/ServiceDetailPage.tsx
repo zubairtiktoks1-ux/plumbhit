@@ -111,6 +111,7 @@ export const ServiceDetailPage: React.FC = () => {
         title: service.metaTitle,
         description: service.metaDescription,
         canonicalUrl: `https://atlantaplumbings.com/service/${service.slug}`,
+        ogImage: service.imageUrl,
         noIndex: false,
         schemas: [
           generateServiceSchema(service),
@@ -244,7 +245,21 @@ export const ServiceDetailPage: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             {/* Main Text & Technical Content */}
-            <div className="lg:col-span-8 space-y-12">
+            <div className="lg:col-span-8 space-y-10">
+              {/* Featured Service Action Photo */}
+              {service.imageUrl && (
+                <div className="rounded-3xl overflow-hidden shadow-md border border-slate-200 aspect-[16/9] bg-slate-100">
+                  <img
+                    src={service.imageUrl}
+                    alt={service.imageAlt || `${service.title} in Atlanta GA`}
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              )}
+
               {/* Direct AEO / GEO Answer Snippet for Search & AI Overviews */}
               <AEOQuickAnswerBox
                 question={`What is ${service.title.replace(' Atlanta GA', '')} and when is it required?`}

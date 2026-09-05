@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { Route, Switch, useLocation, Redirect } from 'wouter';
+import { Route, Switch, useLocation, useRoute, Redirect } from 'wouter';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { MobileStickyCallBar } from './components/MobileStickyCallBar';
@@ -20,6 +20,18 @@ import { EditorialStandardsPage } from './pages/EditorialStandardsPage';
 import { QuotePage } from './pages/QuotePage';
 import { DiagnosticPage } from './pages/DiagnosticPage';
 import { NotFoundPage } from './pages/NotFoundPage';
+
+function ServiceSlugRedirect() {
+  const [, params] = useRoute<{ slug: string }>('/services/:slug');
+  return <Redirect to={params?.slug ? `/service/${params.slug}` : '/services'} replace />;
+}
+
+function LocationSlugRedirect() {
+  const [, params1] = useRoute<{ slug: string }>('/location/:slug');
+  const [, params2] = useRoute<{ slug: string }>('/service-area/:slug');
+  const slug = params1?.slug || params2?.slug;
+  return <Redirect to={slug ? `/locations/${slug}` : '/service-area'} replace />;
+}
 
 export function App() {
   const [location] = useLocation();
@@ -69,11 +81,11 @@ export function App() {
             <ServicesIndexPage />
           </Route>
 
-          <Route path="/service/:slug">
-            <ServiceDetailPage />
+          <Route path="/services/:slug">
+            <ServiceSlugRedirect />
           </Route>
 
-          <Route path="/services/:slug">
+          <Route path="/service/:slug">
             <ServiceDetailPage />
           </Route>
 
@@ -82,18 +94,18 @@ export function App() {
           </Route>
 
           <Route path="/locations">
-            <LocationsIndexPage />
-          </Route>
-
-          <Route path="/locations/:slug">
-            <LocationDetailPage />
+            <Redirect to="/service-area" replace />
           </Route>
 
           <Route path="/location/:slug">
-            <LocationDetailPage />
+            <LocationSlugRedirect />
           </Route>
 
           <Route path="/service-area/:slug">
+            <LocationSlugRedirect />
+          </Route>
+
+          <Route path="/locations/:slug">
             <LocationDetailPage />
           </Route>
 
