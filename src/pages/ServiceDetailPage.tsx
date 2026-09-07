@@ -2,7 +2,7 @@ import React, { useEffect, useMemo } from 'react';
 import { useRoute, Link } from 'wouter';
 import { SERVICES_DATA } from '../data/servicesData';
 import { BUSINESS_INFO } from '../data/businessInfo';
-import { Phone, ShieldCheck, Clock, CheckCircle2, AlertTriangle, ArrowRight, Wrench, MapPin, Calculator, FileText, Sparkles, Activity, Check, X, HelpCircle } from 'lucide-react';
+import { Phone, ShieldCheck, Clock, CheckCircle2, AlertTriangle, ArrowRight, Wrench, MapPin, Calculator, FileText, Sparkles, Activity, Check, X, HelpCircle, DollarSign } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateServiceSchema, generateFAQSchema, generateBreadcrumbSchema, generateServiceHowToSchema } from '../utils/schemaGenerator';
 import { FAQAccordion } from '../components/FAQAccordion';
@@ -396,6 +396,49 @@ export const ServiceDetailPage: React.FC = () => {
                       <strong className="font-bold block">Free Estimate Guarantee:</strong>
                       <span>With any authorized repair or installation, our diagnostic dispatch fee is 100% waived. No hidden travel fees or weekend surcharges.</span>
                     </div>
+                  </div>
+                </div>
+              )}
+
+              {/* 2026 Metro Atlanta Long-Tail Repair Scenarios & Price Benchmarks */}
+              {service.repairScenarios && service.repairScenarios.length > 0 && (
+                <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
+                  <div className="space-y-1 border-b border-slate-100 pb-3">
+                    <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
+                      <DollarSign className="w-4 h-4 text-emerald-600" />
+                      <span>2026 Repair Scenarios &amp; Flat-Rate Benchmarks</span>
+                    </div>
+                    <h2 className="text-2xl font-black text-slate-900">
+                      Typical {service.title.replace(' Atlanta GA', '')} Costs by Problem Type
+                    </h2>
+                    <p className="text-xs sm:text-sm text-slate-500">
+                      Transparent cost estimates calibrated to real 2026 plumbing calls across Fulton, DeKalb, Cobb, and Gwinnett counties.
+                    </p>
+                  </div>
+
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-left text-xs border-collapse">
+                      <thead>
+                        <tr className="border-b border-slate-200 text-slate-500 uppercase tracking-wider text-[11px]">
+                          <th className="py-3 px-3">Repair Scenario / Scope</th>
+                          <th className="py-3 px-3">Primary Symptoms</th>
+                          <th className="py-3 px-3 text-emerald-800 font-bold bg-emerald-50/50 rounded-t-lg">2026 Cost Range</th>
+                          <th className="py-3 px-3">Est. Time</th>
+                          <th className="py-3 px-3">Georgia Code Mandate</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-slate-100 text-slate-700">
+                        {service.repairScenarios.map((item, idx) => (
+                          <tr key={idx} className="hover:bg-slate-50/70 transition-colors">
+                            <td className="py-3.5 px-3 font-bold text-slate-900">{item.scenario}</td>
+                            <td className="py-3.5 px-3 text-slate-600">{item.symptoms}</td>
+                            <td className="py-3.5 px-3 font-black text-emerald-700 bg-emerald-50/30 font-mono text-xs">{item.typicalCost2026}</td>
+                            <td className="py-3.5 px-3 font-medium text-slate-600">{item.turnaroundTime}</td>
+                            <td className="py-3.5 px-3 text-[11px] text-slate-500">{item.codeCompliance}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
                   </div>
                 </div>
               )}

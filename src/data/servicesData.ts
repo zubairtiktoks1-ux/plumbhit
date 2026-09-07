@@ -1,6 +1,7 @@
 import { ServiceItem } from '../types';
+import { SERVICE_REPAIR_SCENARIOS, SERVICE_LONG_TAIL_FAQS } from './serviceScenariosData';
 
-export const SERVICES_DATA: ServiceItem[] = [
+const RAW_SERVICES_DATA: ServiceItem[] = [
   {
     id: 'emergency-plumbing',
     slug: 'emergency-plumbing',
@@ -1232,3 +1233,13 @@ Atlanta Plumbing offers complete kitchen plumbing services across Atlanta. We in
     imageAlt: 'Under-sink kitchen plumbing setup with double bowl stainless sink, P-trap, and dishwasher hookup'
   }
 ];
+
+export const SERVICES_DATA: ServiceItem[] = RAW_SERVICES_DATA.map((service) => {
+  const extraFaqs = SERVICE_LONG_TAIL_FAQS[service.slug] || [];
+  const repairScenarios = SERVICE_REPAIR_SCENARIOS[service.slug] || [];
+  return {
+    ...service,
+    repairScenarios,
+    faqs: [...service.faqs, ...extraFaqs]
+  };
+});

@@ -1,6 +1,7 @@
 import { BlogPost } from '../types';
+import { EXTRA_LONG_TAIL_BLOG_POSTS } from './moreBlogPostsData';
 
-export const BLOG_POSTS_DATA: BlogPost[] = [
+const BASE_BLOG_POSTS_DATA: BlogPost[] = [
   {
     id: 'how-much-does-a-plumber-cost-in-atlanta',
     slug: 'how-much-does-a-plumber-cost-in-atlanta',
@@ -2305,6 +2306,11 @@ Most modern garbage disposals (InSinkErator, Moen, Waste King) feature a manual 
     imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
     imageAlt: 'Master plumber repairing kitchen sink garbage disposal unit and clearing jammed impeller blades'
   }
+];
+
+export const BLOG_POSTS_DATA: BlogPost[] = [
+  ...BASE_BLOG_POSTS_DATA,
+  ...EXTRA_LONG_TAIL_BLOG_POSTS
 ];
 
 

@@ -63,6 +63,13 @@ export interface ServiceItem {
   relatedServiceSlugs: string[];
   imageUrl: string;
   imageAlt?: string;
+  repairScenarios?: {
+    scenario: string;
+    symptoms: string;
+    typicalCost2026: string;
+    turnaroundTime: string;
+    codeCompliance: string;
+  }[];
 }
 
 export interface NeighborhoodItem {
@@ -124,6 +131,8 @@ export interface BlogPost {
   };
   faqs: { question: string; answer: string }[];
   relatedPostSlugs: string[];
+  relatedServiceSlugs?: string[];
+  tags?: string[];
   imageUrl: string;
   imageAlt?: string;
 }
