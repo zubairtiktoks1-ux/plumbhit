@@ -1,5 +1,6 @@
 import { BlogPost } from '../types';
 import { EXTRA_LONG_TAIL_BLOG_POSTS } from './moreBlogPostsData';
+import { LATEST_BLOG_POSTS_2026 } from './latestBlogPosts2026';
 
 const BASE_BLOG_POSTS_DATA: BlogPost[] = [
   {
@@ -2310,7 +2311,8 @@ Most modern garbage disposals (InSinkErator, Moen, Waste King) feature a manual 
 
 export const BLOG_POSTS_DATA: BlogPost[] = [
   ...BASE_BLOG_POSTS_DATA,
-  ...EXTRA_LONG_TAIL_BLOG_POSTS
+  ...EXTRA_LONG_TAIL_BLOG_POSTS,
+  ...LATEST_BLOG_POSTS_2026
 ];
 
 

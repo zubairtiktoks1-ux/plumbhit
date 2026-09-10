@@ -19,12 +19,17 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'georgia-plumbing-permits-when-required'
   ],
   'drain-cleaning': [
+    'why-toilet-bubbles-when-shower-drains-atlanta',
+    'sewer-odor-in-house-causes-atlanta',
     'best-ways-to-avoid-drain-clogs',
     'hydro-jetting-vs-snaking-sewer-lines',
     'smelly-drains-causes-and-odor-removal',
     'how-to-unclog-garbage-disposal-safely'
   ],
   'water-heater-repair': [
+    'water-heater-makes-popping-knocking-noise-atlanta',
+    'gas-water-heater-pilot-light-keeps-going-out',
+    'how-to-descale-tankless-water-heater-atlanta',
     'water-heater-repair-vs-replacement',
     'tankless-vs-tank-water-heaters-atlanta',
     'water-heater-expansion-tank-guide',
@@ -193,7 +198,16 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
   'commercial-grease-trap-cleaning-fog-regulations': { primary: 'commercial-plumbing', secondary: 'drain-cleaning' },
   'how-to-thaw-frozen-pipes-safely-georgia': { primary: 'emergency-plumbing', secondary: 'pipe-repair' },
   'sump-pump-vs-gravity-french-drain-atlanta-basements': { primary: 'sump-pump-repair', secondary: 'emergency-plumbing' },
-  'garbage-disposal-humming-jammed-fix-guide': { primary: 'garbage-disposal-repair', secondary: 'kitchen-plumbing' }
+  'garbage-disposal-humming-jammed-fix-guide': { primary: 'garbage-disposal-repair', secondary: 'kitchen-plumbing' },
+  'why-toilet-bubbles-when-shower-drains-atlanta': { primary: 'drain-cleaning', secondary: 'sewer-repair' },
+  'water-meter-spinning-when-water-off-atlanta': { primary: 'leak-detection', secondary: 'pipe-repair' },
+  'how-to-descale-tankless-water-heater-atlanta': { primary: 'water-heater-repair', secondary: 'tankless-water-heater-installation' },
+  'sewer-odor-in-house-causes-atlanta': { primary: 'drain-cleaning', secondary: 'toilet-repair' },
+  'water-heater-makes-popping-knocking-noise-atlanta': { primary: 'water-heater-repair', secondary: 'water-heater-installation' },
+  'burst-pipe-insurance-claim-georgia-homeowners': { primary: 'emergency-plumbing', secondary: 'leak-detection' },
+  'gas-water-heater-pilot-light-keeps-going-out': { primary: 'water-heater-repair', secondary: 'gas-line-repair' },
+  'crawlspace-standing-water-plumbing-leak-atlanta': { primary: 'leak-detection', secondary: 'pipe-repair' },
+  'bidet-seat-installation-plumbing-electrical-atlanta': { primary: 'toilet-repair', secondary: 'bathroom-plumbing' }
 };
 
 /**
