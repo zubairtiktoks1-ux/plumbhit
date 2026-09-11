@@ -35,6 +35,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual DCVA / RPZ Certified Testing Required (City of Atlanta Watershed)',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
     },
+    longTailScenarios: [
+      {
+        issue: 'High-Rise Pressure Reducing Valve (PRV) Failure & Fixture Banging',
+        neighborhoodContext: 'Downtown multi-story residential towers experience municipal pressure fluctuations up to 115 PSI, bursting flexible supply lines and causing severe toilet fill valve whistling.',
+        solution: 'Installation of commercial dual-union brass PRV with calibrated downstream pressure set strictly to 60 PSI, accompanied by water hammer arrestors on laundry lines.',
+        typicalCost2026: '$380 - $650'
+      },
+      {
+        issue: 'Industrial Loft Exposed Copper Pinhole Corrosion',
+        neighborhoodContext: 'Converted Downtown warehouse lofts with exposed copper piping dating to mid-century industrial use suffer from electrolytic corrosion and joint seepage.',
+        solution: 'Precision ultrasonic leak detection and replacement of deteriorated runs with soldered Type-L hard copper or ProPress couplings.',
+        typicalCost2026: '$280 - $620'
+      }
+    ],
     faqs: [
       {
         question: 'Do you work with Downtown Atlanta condo HOA insurance and parking rules?',
@@ -82,6 +96,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual RPZ Backflow Testing Required on Commercial Lines',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA State Amendments'
     },
+    longTailScenarios: [
+      {
+        issue: 'Luxury High-Rise Tankless Water Heater Hard Mineral Scaling',
+        neighborhoodContext: 'Midtown luxury condos along Peachtree Street with continuous hot water demands experience scale buildup in compact Navien and Rinnai heat exchangers, triggering error codes E11 and E12.',
+        solution: 'Recirculating pump virgin food-grade descaler flush, gas manifold pressure calibration, and inline sediment filter screen cleansing.',
+        typicalCost2026: '$195 - $320'
+      },
+      {
+        issue: 'Condo Subfloor Concealed Shower Pan & P-Trap Leak',
+        neighborhoodContext: 'Multi-unit residences near Piedmont Park where slow weeping from shower tile pans or cracked brass P-traps damages drywall in downstairs units.',
+        solution: 'Non-destructive thermal imaging moisture isolation, subfloor acoustic leak testing, and mechanical trap replacement with code-compliant schedule 40 PVC.',
+        typicalCost2026: '$320 - $750'
+      }
+    ],
     faqs: [
       {
         question: 'Can you repair tankless water heaters in Midtown Atlanta condos?',
@@ -129,6 +157,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Testing on Irrigation, Pool Fill & Fire Suppression Lines',
       buildingCodeStandard: '2024 IPC & Fulton County Health & Safety Building Codes'
     },
+    longTailScenarios: [
+      {
+        issue: 'Mature Oak Tree Root Infiltration in 150-Foot Long Sewer Laterals',
+        neighborhoodContext: 'Buckhead estate properties along Tuxedo Road and West Paces Ferry feature long private sewer laterals surrounded by century-old canopy oak root systems that crush clay joints.',
+        solution: 'Continuous 4,000 PSI hydro-jetting with mechanical root cutter head, HD camera inspection, followed by trenchless CIPP epoxy liner restoration without tearing up manicured lawns or stone driveways.',
+        typicalCost2026: '$350 - $750 (Jetting) | $2,400 - $6,200 (Trenchless CIPP)'
+      },
+      {
+        issue: 'Estate Hot Water Recirculation Loop Pump Burnout',
+        neighborhoodContext: 'Sprawling multi-level Buckhead estates relying on dedicated recirculating lines where dry running or failing check valves result in 3-minute hot water delays at master suites.',
+        solution: 'Installation of smart timer-controlled Grundfos or Taco bronze circulator pump with thermal aquastat and integral backflow check valve.',
+        typicalCost2026: '$480 - $850'
+      }
+    ],
     faqs: [
       {
         question: 'Do you offer white-glove floor protection for Buckhead estate homes?',
@@ -176,6 +218,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Residential Dual Check at Meter; Commercial RPZ for VaHi Retail',
       buildingCodeStandard: '2024 International Plumbing Code & Historic Preservation Guidelines'
     },
+    longTailScenarios: [
+      {
+        issue: '1920s Craftsman Narrow Crawl Space Standing Water & Rotten Cast Iron',
+        neighborhoodContext: 'Historic VaHi bungalows built over damp unconditioned crawlspaces where original cast-iron drain hubs fracture from foundation settlement and Georgia red clay moisture.',
+        solution: 'Surgical extraction of split cast iron sections, replacement with ASTM-rated PVC DWV piping using heavy-duty shielded Fernco couplings, and crawl space moisture barrier inspection.',
+        typicalCost2026: '$380 - $850'
+      },
+      {
+        issue: 'Galvanized Supply Pipe Tuberculation & Low Shower Pressure',
+        neighborhoodContext: 'Vintage homes near Orme Park still running original 1920s galvanized steel pipes clogged internally with heavy rust nodules, reducing 1/2-inch pipes to the diameter of a pencil.',
+        solution: 'Minimally invasive Uponor PEX-a whole-home repiping fished through partition framing without destroying original historic heart-pine trim or plaster walls.',
+        typicalCost2026: '$3,800 - $7,800'
+      }
+    ],
     faqs: [
       {
         question: 'Can you upgrade plumbing in a 1920s Virginia-Highland bungalow without tearing down plaster walls?',
@@ -219,6 +275,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'City of Atlanta Annual Cross-Connection Certification',
       buildingCodeStandard: '2024 IPC with State of Georgia Standard Plumbing Code'
     },
+    longTailScenarios: [
+      {
+        issue: 'Victorian Vertical Bell-and-Spigot Cast Iron Stack Splitting',
+        neighborhoodContext: 'Historic multi-story Victorians near Springvale Park where longitudinal cracks develop along legacy cast iron vertical stacks, releasing sewer gases behind drywall.',
+        solution: 'Non-invasive video camera assessment, structural pipe stabilization, and surgical transition to modern schedule 40 PVC DWV using stainless steel shielded mechanical bands.',
+        typicalCost2026: '$650 - $1,450'
+      },
+      {
+        issue: 'Krog Street BeltLine Commercial Kitchen Grease Trap Emulsification Backup',
+        neighborhoodContext: 'High-volume culinary businesses experiencing grease interceptor line solidification and backing up into floor sink drains during weekend peak service.',
+        solution: 'Emergency 4,000 PSI hot-water hydro-jetting with spinning grease nozzles and microbial enzyme treatment to clear grease lines to city main.',
+        typicalCost2026: '$450 - $950'
+      }
+    ],
     faqs: [
       {
         question: 'Do you service commercial restaurants near Krog Street Market in Inman Park?',
@@ -262,6 +332,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Commercial RPZ Testing for Ponce City Market & BeltLine Commercial Hubs',
       buildingCodeStandard: '2024 IPC with Georgia Environmental Protection Rule 120-3-3'
     },
+    longTailScenarios: [
+      {
+        issue: 'Ponce City Market Corridor High-Rise Water Pressure Regulator Failure',
+        neighborhoodContext: 'Multi-family residential buildings near North Ave where excessive municipal static pressure exceeds 90 PSI, blowing out water heater relief valves and flex hoses.',
+        solution: 'Direct replacement with commercial-grade lead-free bronze pressure reducing valve (PRV), thermal expansion tank recharge, and dynamic flow calibration to 65 PSI.',
+        typicalCost2026: '$380 - $680'
+      },
+      {
+        issue: '1990s Loft Polybutylene Transition Joint Leaks',
+        neighborhoodContext: 'Early 90s converted industrial lofts retaining polybutylene piping with acetal plastic fittings that fail abruptly under continuous hot water chloramine degradation.',
+        solution: 'Targeted repiping replacement of vulnerable polybutylene risers with ASTM F1960 cold-expansion Uponor PEX-a and lead-free brass ball shutoffs.',
+        typicalCost2026: '$450 - $1,850'
+      }
+    ],
     faqs: [
       {
         question: 'Where is your shop located in relation to Old Fourth Ward?',

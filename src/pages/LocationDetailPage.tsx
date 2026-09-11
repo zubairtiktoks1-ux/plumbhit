@@ -63,15 +63,21 @@ export const LocationDetailPage: React.FC = () => {
   }, [neighborhood]);
 
   const localGuides = useMemo(() => {
+    // Dynamic matching based on neighborhood context + high intent guides
     const guideSlugs = [
-      'how-much-does-a-plumber-cost-in-atlanta',
+      'burst-pipe-insurance-claim-georgia-homeowners',
+      'crawlspace-standing-water-plumbing-leak-atlanta',
+      'sewer-odor-in-house-causes-atlanta',
       'signs-of-slab-leak-atlanta-homes',
-      'hard-water-effects-in-metro-atlanta',
-      'georgia-plumbing-permits-when-required'
+      'why-toilet-bubbles-when-shower-drains-atlanta',
+      'water-heater-makes-popping-knocking-noise-atlanta',
+      'how-much-does-a-plumber-cost-in-atlanta',
+      'polybutylene-pipes-in-atlanta-homes'
     ];
     return guideSlugs
       .map((s) => BLOG_POSTS_DATA.find((p) => p.slug === s))
-      .filter(Boolean);
+      .filter(Boolean)
+      .slice(0, 6);
   }, []);
 
   useEffect(() => {
@@ -312,6 +318,39 @@ export const LocationDetailPage: React.FC = () => {
                         </li>
                       ))}
                     </ul>
+                  </div>
+                )}
+
+                {/* Specific Local Long-Tail Scenarios & Solutions */}
+                {neighborhood.longTailScenarios && neighborhood.longTailScenarios.length > 0 && (
+                  <div className="space-y-4 pt-4 border-t border-slate-100">
+                    <div className="space-y-1">
+                      <span className="text-[11px] font-bold text-emerald-700 uppercase tracking-wider">
+                        Localized Repair Case Files
+                      </span>
+                      <h3 className="text-base font-black text-slate-900">
+                        Common Hyper-Local Plumbing Scenarios in {neighborhood.name}
+                      </h3>
+                    </div>
+
+                    <div className="grid grid-cols-1 gap-3.5">
+                      {neighborhood.longTailScenarios.map((sc, idx) => (
+                        <div key={idx} className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2 text-xs">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <h4 className="font-bold text-slate-900 text-sm">{sc.issue}</h4>
+                            <span className="bg-emerald-100 text-emerald-800 font-bold px-2.5 py-0.5 rounded-full text-[11px]">
+                              {sc.typicalCost2026}
+                            </span>
+                          </div>
+                          <p className="text-slate-600 leading-relaxed">
+                            <strong className="text-slate-800">Neighborhood Context:</strong> {sc.neighborhoodContext}
+                          </p>
+                          <p className="text-slate-600 leading-relaxed">
+                            <strong className="text-emerald-800">Master Plumber Solution:</strong> {sc.solution}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 )}
               </div>

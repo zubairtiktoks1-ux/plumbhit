@@ -40,6 +40,13 @@ export const SERVICE_REPAIR_SCENARIOS: Record<string, RepairScenarioItem[]> = {
       typicalCost2026: '$380 - $850 (Emergency containment) | $1,800+ (Full replacement)',
       turnaroundTime: '2 - 4 hours',
       codeCompliance: '2024 IPC Chapter 5 & Georgia Energy Code (Thermal expansion & shutoff compliance)'
+    },
+    {
+      scenario: 'Burst Pipe Emergency Insurance Damage Report & Containment',
+      symptoms: 'Sudden ceiling collapse or flooded floorboards from pressurized pipe freeze or joint rupture',
+      typicalCost2026: '$280 - $680 (Containment & full insurance adjuster documentation packet)',
+      turnaroundTime: '1 - 2 hours',
+      codeCompliance: '2024 IPC Chapter 6 & Georgia Insurance Commissioner Property Claims Standards'
     }
   ],
   'plumbing-repair': [
@@ -100,6 +107,13 @@ export const SERVICE_REPAIR_SCENARIOS: Record<string, RepairScenarioItem[]> = {
       typicalCost2026: '$130 - $220',
       turnaroundTime: '45 mins',
       codeCompliance: '2024 IPC Section 1002 (Fixture Trap Seal Depth Standards)'
+    },
+    {
+      scenario: 'Sewer Gas Odor Diagnostic Smoke Testing & Dry Trap Restoration',
+      symptoms: 'Persistent sewage gas smell in bathroom, hallway, or laundry room with no visible leak',
+      typicalCost2026: '$175 - $380',
+      turnaroundTime: '1 - 1.5 hours',
+      codeCompliance: '2024 IPC Section 1002 (Fixture Trap Seal Depth & Sewer Gas Ingress Standards)'
     }
   ],
   'water-heater-repair': [
@@ -130,6 +144,13 @@ export const SERVICE_REPAIR_SCENARIOS: Record<string, RepairScenarioItem[]> = {
       typicalCost2026: '$175 - $320',
       turnaroundTime: '1 hour',
       codeCompliance: 'Manufacturer Cathodic Protection Guidelines & IPC Standards'
+    },
+    {
+      scenario: 'Water Heater Kettling Popping Noise (Bottom Sediment Agitation Flush)',
+      symptoms: 'Loud popping, knocking, or rumbling noises during heating cycle from hard mineral calcification',
+      typicalCost2026: '$175 - $295',
+      turnaroundTime: '1 - 1.5 hours',
+      codeCompliance: '2024 IPC Section 504.7 & Manufacturer Annual Descaling Protocol'
     }
   ],
   'water-heater-installation': [
@@ -280,6 +301,13 @@ export const SERVICE_REPAIR_SCENARIOS: Record<string, RepairScenarioItem[]> = {
       typicalCost2026: '$120 - $220',
       turnaroundTime: '45 mins',
       codeCompliance: 'City of Atlanta Watershed Management Leak Adjustment Form Certification'
+    },
+    {
+      scenario: 'Crawl Space Standing Water Differential Diagnostic (Supply Leak vs Red Clay Seepage)',
+      symptoms: 'Water pooling beneath house, wet floor joists, musty crawlspace odor, spinning water meter dial',
+      typicalCost2026: '$250 - $480',
+      turnaroundTime: '1 - 2 hours',
+      codeCompliance: '2024 IPC Section 305.4 (Crawl Space Plumbing Protection Standards)'
     }
   ],
   'pipe-repair': [
@@ -370,6 +398,13 @@ export const SERVICE_REPAIR_SCENARIOS: Record<string, RepairScenarioItem[]> = {
       typicalCost2026: '$380 - $680 (Including new Kohler/Toto toilet fixture and haul-away)',
       turnaroundTime: '1.5 - 2 hours',
       codeCompliance: 'Georgia Water Stewardship Act (Mandatory ≤1.28 GPF high-efficiency toilets)'
+    },
+    {
+      scenario: 'Bidet Toilet Seat Installation with Metal T-Valve & Backflow Prevention',
+      symptoms: 'Upgrading toilet with electronic heated bidet seat; requires leak-free brass tee supply hookup and backflow compliance',
+      typicalCost2026: '$175 - $320',
+      turnaroundTime: '1 hour',
+      codeCompliance: '2024 IPC Section 424.1 & ASSE 1006 (Backflow Prevention for Bidet Fixtures)'
     }
   ],
   'garbage-disposal-repair': [
@@ -587,6 +622,10 @@ export const SERVICE_LONG_TAIL_FAQS: Record<string, LongTailFAQItem[]> = {
     {
       question: 'What is the difference between clearing a cleanout and snaking through an indoor toilet?',
       answer: 'An outdoor cleanout provides direct ground-level access into the full 4-inch diameter main sewer lateral, allowing our plumbers to run heavy commercial cutter blades and hydro-jetters. Snaking through an indoor toilet or shower drain restricts cable size to 1.5–2 inches, which can only clear minor localized fixture clogs.'
+    },
+    {
+      question: 'Why does my house smell like sewage even when there is no visible plumbing leak?',
+      answer: 'A persistent sewer smell inside the home without visible moisture is almost always caused by a dry fixture P-trap (allowing sewer gas to bypass the water seal), a cracked or deteriorated wax ring beneath a rocking toilet, or an unvented / cracked cast-iron vent stack inside wall framing. Professional smoke testing introduces harmless artificial fog into the drainage system to instantly pinpoint microscopic air leaks.'
     }
   ],
   'water-heater-repair': [
@@ -597,6 +636,10 @@ export const SERVICE_LONG_TAIL_FAQS: Record<string, LongTailFAQItem[]> = {
     {
       question: 'What size thermal expansion tank do I need for a 50-gallon water heater in Georgia?',
       answer: 'For a standard 50-gallon residential water heater with incoming water pressure calibrated between 50 and 60 PSI, a 2-gallon or 4.5-gallon thermal expansion tank (such as an Amtrol Extrol or Watts DET) is required by Section 607.3 of the 2024 International Plumbing Code (IPC).'
+    },
+    {
+      question: 'What causes a gas water heater pilot light to keep going out in Atlanta homes?',
+      answer: 'The most common culprits are a heavily soot-coated or failing thermocouple generating less than the required 20 millivolts DC, a clogged pilot burner orifice restricting gas flow, an obstructed air intake screen at the tank base, or negative house pressure creating a chimney downdraft through the flue. Master plumbers test thermocouple voltage with a multimeter before replacing the assembly.'
     }
   ],
   'tankless-water-heater-installation': [
@@ -627,6 +670,10 @@ export const SERVICE_LONG_TAIL_FAQS: Record<string, LongTailFAQItem[]> = {
     {
       question: 'Why is my water meter dial spinning when all faucets and toilets are shut off?',
       answer: 'If the low-flow indicator triangle or digital dial on your street meter is continuously registering flow while every indoor fixture, toilet valve, and irrigation zone is shut, pressurized water is actively escaping somewhere between the meter and your home. This is the classic indicator of an underground service line break or concrete slab foundation leak.'
+    },
+    {
+      question: 'How do I tell if standing water in my crawl space is a plumbing leak or groundwater runoff?',
+      answer: 'First, test the puddle water using a municipal chlorine test strip. Treated tap water contains measurable chlorine residual, whereas groundwater from Georgia red clay soil contains zero chlorine. Second, check your street water meter while all faucets and toilets are shut off; if the flow indicator dial or triangle is spinning, you have an active pressurized supply line leak.'
     }
   ],
   'repiping': [
@@ -647,6 +694,10 @@ export const SERVICE_LONG_TAIL_FAQS: Record<string, LongTailFAQItem[]> = {
     {
       question: 'What causes ghost flushing where the toilet refills randomly in the middle of the night?',
       answer: 'Ghost flushing is caused by a slow, silent water leak past the rubber flapper or flush valve seal at the bottom of the tank into the bowl. As the tank water level drops below the fill line, the float drops, triggering the fill valve to run for 10–15 seconds to replenish the tank. Replacing the worn flapper with a chlorine-resistant silicone seal resolves the issue.'
+    },
+    {
+      question: 'What plumbing and electrical codes apply to installing an electronic bidet toilet seat in Georgia?',
+      answer: 'Under Section 424.1 of the 2024 International Plumbing Code (IPC), bidet attachments must feature an ASSE 1006 approved backflow prevention device or integral vacuum breaker to prevent toilet bowl water from siphoning into the potable water supply. Furthermore, National Electrical Code (NEC) Article 210 requires a dedicated 120V 15A or 20A GFCI-protected electrical receptacle installed within 3 to 4 feet of the toilet.'
     }
   ],
   'sump-pump-repair': [

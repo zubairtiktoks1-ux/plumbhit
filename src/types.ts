@@ -106,6 +106,12 @@ export interface NeighborhoodItem {
     backflowMandates: string;
     buildingCodeStandard: string;
   };
+  longTailScenarios?: {
+    issue: string;
+    neighborhoodContext: string;
+    solution: string;
+    typicalCost2026: string;
+  }[];
 }
 
 export interface BlogPost {

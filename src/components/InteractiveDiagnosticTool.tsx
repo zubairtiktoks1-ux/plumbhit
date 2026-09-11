@@ -22,7 +22,7 @@ export interface DiagnosticScenario {
   symptomTitle: string;
   shortTag: string;
   category: 'emergency' | 'leaks' | 'water-heater' | 'sewer' | 'gas-pumps';
-  iconType: 'burst' | 'sewer' | 'heater' | 'slab' | 'pressure' | 'drain' | 'poly' | 'gas' | 'toilet' | 'spigot' | 'disposal' | 'pump' | 'cast' | 'meter' | 'tankless' | 'backflow';
+  iconType: 'burst' | 'sewer' | 'heater' | 'slab' | 'pressure' | 'drain' | 'poly' | 'gas' | 'toilet' | 'spigot' | 'disposal' | 'pump' | 'cast' | 'meter' | 'tankless' | 'backflow' | 'crawlspace' | 'bidet' | 'odor' | 'insurance' | 'pilot';
   likelyDiagnosis: string;
   immediateAction: string;
   professionalSolution: string;
@@ -30,6 +30,8 @@ export interface DiagnosticScenario {
   urgencyLevel: 'Immediate Emergency (Shut Water Off)' | 'Immediate Hazard (Evacuate / Shut Gas)' | 'High Urgency (24-48 Hrs)' | 'Moderate Priority';
   codeStandard: string;
   targetServiceSlug: string;
+  relatedBlogSlug?: string;
+  relatedBlogTitle?: string;
   keywords: string[];
 }
 
@@ -47,6 +49,8 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'Immediate Emergency (Shut Water Off)',
     codeStandard: '2024 IPC Chapter 6 & Georgia Rule 120-3-3 (Water Supply & Distribution)',
     targetServiceSlug: 'emergency-plumbing',
+    relatedBlogSlug: 'burst-pipe-insurance-claim-georgia-homeowners',
+    relatedBlogTitle: 'Does Homeowners Insurance Cover Burst Pipes in Georgia?',
     keywords: ['burst pipe', 'water leak ceiling', 'pipe spraying drywall', 'broken pipe crawl space', 'emergency pipe repair atlanta']
   },
   {
@@ -92,6 +96,8 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC Section 603 & Georgia State Residential Foundation Protection Standards',
     targetServiceSlug: 'leak-detection',
+    relatedBlogSlug: 'signs-of-slab-leak-atlanta-homes',
+    relatedBlogTitle: 'Signs of a Slab Leak in Atlanta Homes',
     keywords: ['slab leak warm floor', 'water leak under concrete foundation', 'water meter spinning all faucets off', 'slab leak repair cost atlanta', 'acoustic leak detection']
   },
   {
@@ -107,6 +113,8 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'Moderate Priority',
     codeStandard: '2024 IPC Section 604.8 (Mandatory PRV required whenever street main static pressure exceeds 80 PSI)',
     targetServiceSlug: 'plumbing-repair',
+    relatedBlogSlug: 'water-pressure-reducing-valve-guide',
+    relatedBlogTitle: 'Water Pressure Reducing Valve (PRV) Guide',
     keywords: ['water hammer loud banging pipes', 'prv valve replacement cost atlanta', 'high water pressure fix', 'pressure reducing valve leaking', 'toilet running high pressure']
   },
   {
@@ -137,6 +145,8 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC & Georgia Class Action Insurance Mandates (PB pipes ineligible for many home policies)',
     targetServiceSlug: 'repiping',
+    relatedBlogSlug: 'polybutylene-pipes-in-atlanta-homes',
+    relatedBlogTitle: 'Polybutylene Pipes in Atlanta Homes: Replacement Guide',
     keywords: ['polybutylene pipe replacement atlanta cost', 'gray plumbing pipe leak', 'blue pipe water leak yard', 'repipe polybutylene home georgia', 'uponor pex repipe']
   },
   {
@@ -167,6 +177,8 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC Chapter 9 (Vents & Venting Systems)',
     targetServiceSlug: 'toilet-repair',
+    relatedBlogSlug: 'why-toilet-bubbles-when-shower-drains-atlanta',
+    relatedBlogTitle: 'Why Toilet Bubbles When Shower Drains in Atlanta',
     keywords: ['toilet bubbling when shower drains', 'toilet gurgling washing machine', 'clogged plumbing vent roof', 'sewer smell toilet bubbling', 'gurgling toilet fix atlanta']
   },
   {
@@ -197,6 +209,8 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'Moderate Priority',
     codeStandard: '2024 IPC Section 413 (Food Waste Disposer Units & Electrical Disconnects)',
     targetServiceSlug: 'garbage-disposal-repair',
+    relatedBlogSlug: 'garbage-disposal-humming-jammed-fix-guide',
+    relatedBlogTitle: 'Garbage Disposal Humming Jammed Fix Guide',
     keywords: ['garbage disposal hums but wont spin', 'unclog disposal allen wrench', 'replace garbage disposal cost atlanta', 'leaking garbage disposal bottom', 'insinkerator installation']
   },
   {
@@ -227,6 +241,8 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC Table 702.1 & ASTM F1216 Standard for Inverted CIPP Epoxy Liners',
     targetServiceSlug: 'sewer-repair',
+    relatedBlogSlug: 'cast-iron-sewer-pipe-problems-atlanta',
+    relatedBlogTitle: 'Cast Iron Sewer Pipe Problems in Atlanta Homes',
     keywords: ['cast iron sewer pipe replacement cost atlanta', 'rotted cast iron drain pipe', 'trenchless epoxy lining cast iron', 'sewer camera inspection historic home', 'cast iron to pvc conversion']
   },
   {
@@ -242,6 +258,8 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'Immediate Emergency (Shut Water Off)',
     codeStandard: '2024 IPC Section 603 & Georgia Municipal Water Authority Regulations (Property owner responsibility from meter outlet to house)',
     targetServiceSlug: 'emergency-plumbing',
+    relatedBlogSlug: 'water-meter-spinning-when-water-off-atlanta',
+    relatedBlogTitle: 'Water Meter Spinning When Water Is Off: Atlanta Guide',
     keywords: ['water line leak front yard', 'main water line replacement cost atlanta', 'trenchless water line boring', 'who pays for water leak from meter to house', 'underground pipe leak wet grass']
   },
   {
@@ -257,6 +275,8 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'Moderate Priority',
     codeStandard: 'Manufacturer Certified Maintenance Protocols (Rinnai, Navien, Noritz) & Georgia Energy Code',
     targetServiceSlug: 'tankless-water-heater-installation',
+    relatedBlogSlug: 'how-to-descale-tankless-water-heater-atlanta',
+    relatedBlogTitle: 'How to Descale a Tankless Water Heater in Atlanta',
     keywords: ['tankless water heater error code', 'descaling tankless water heater atlanta', 'tankless water heater going cold in shower', 'navien error code repair', 'rinnai tankless flush service']
   },
   {
@@ -273,6 +293,108 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     codeStandard: 'Georgia Environmental Protection Division (EPD) Rule 391-3-5 & City of Atlanta Cross-Connection Control Mandate',
     targetServiceSlug: 'commercial-plumbing',
     keywords: ['backflow preventer testing atlanta', 'rpz valve spitting water', 'certified backflow inspection fulton county', 'commercial plumbing backflow test', 'backflow repair kit installation']
+  },
+  {
+    id: 'crawlspace-water',
+    symptomTitle: 'Standing water or muddy puddles in crawl space beneath house with musty mildew odor',
+    shortTag: 'Crawl Space Water Leak',
+    category: 'leaks',
+    iconType: 'crawlspace',
+    likelyDiagnosis: 'Pressurized pinhole leak on overhead copper/PEX water supply line, disconnected cast-iron drain stack, or heavy subsurface red clay hydrostatic runoff.',
+    immediateAction: 'Use a municipal chlorine test strip on the puddle. If chlorine is detected, water is from pressurized city drinking water lines. Inspect water meter low-flow dial.',
+    professionalSolution: 'Acoustic pipe leak pinpointing, surgical PEX/copper line coupling, damaged sewer stack replacement with Schedule 40 PVC, and crawl space sump pump installation if groundwater.',
+    costRange2026: '$250 - $650 (Supply/drain line spot repair) | $1,800 - $3,500 (Submersible sump pump & drainage)',
+    urgencyLevel: 'High Urgency (24-48 Hrs)',
+    codeStandard: '2024 IPC Section 305.4 (Physical & Freezing Protection for Piping in Crawl Spaces)',
+    targetServiceSlug: 'leak-detection',
+    relatedBlogSlug: 'crawlspace-standing-water-plumbing-leak-atlanta',
+    relatedBlogTitle: 'Standing Water in Atlanta Crawlspace: Plumbing Leak vs Groundwater Guide',
+    keywords: ['standing water crawl space atlanta', 'water pooling under house', 'crawl space plumbing leak', 'puddles in crawlspace muddy', 'crawl space pipe leak repair']
+  },
+  {
+    id: 'bidet-installation',
+    symptomTitle: 'Adding an electronic heated bidet toilet seat or smart toilet requiring water supply tee & GFCI electrical',
+    shortTag: 'Bidet Seat Installation',
+    category: 'gas-pumps',
+    iconType: 'bidet',
+    likelyDiagnosis: 'Fixture requires solid brass 7/8-inch T-adapter on toilet fill line, static pressure calibration under 80 PSI, backflow vacuum breaker, and dedicated 120V GFCI outlet.',
+    immediateAction: 'Do not cross-thread or over-torque metal T-valves onto plastic toilet fill valve shanks. Avoid plastic T-adapters that crack and flood bathrooms.',
+    professionalSolution: 'Solid lead-free brass T-valve install, braided stainless steel supply line, integral ASSE 1006 backflow vacuum breaker verification, and pressure gauge testing.',
+    costRange2026: '$175 - $320 (Plumbing rough-in & metal T-valve install) | $450 - $950 (Smart integrated toilet suite)',
+    urgencyLevel: 'Moderate Priority',
+    codeStandard: '2024 IPC Section 424.1 & ASSE 1006 (Backflow Prevention for Bidet Fixtures)',
+    targetServiceSlug: 'toilet-repair',
+    relatedBlogSlug: 'bidet-seat-installation-plumbing-electrical-atlanta',
+    relatedBlogTitle: 'Bidet Toilet Seat Installation in Atlanta: Plumbing, GFCI Outlets & Georgia Code',
+    keywords: ['bidet seat installation plumber atlanta', 'smart toilet plumbing rough in', 'bidet outlet gfci code', 'install bidet toilet seat cost', 'bidet t valve leaking']
+  },
+  {
+    id: 'pilot-out',
+    symptomTitle: 'Gas water heater pilot light will not stay lit, repeatedly blows out, or status LED flashes error',
+    shortTag: "Pilot Light Won't Stay Lit",
+    category: 'water-heater',
+    iconType: 'pilot',
+    likelyDiagnosis: 'Heavy carbon soot buildup on thermocouple tip, weakened millivolt DC output (<20 mV), clogged pilot burner orifice, or negative chimney flue downdrafts.',
+    immediateAction: 'Do not repeatedly hold down the pilot ignition knob if you smell raw natural gas. Turn gas control knob to OFF and let combustion chamber ventilate for 10 minutes.',
+    professionalSolution: 'Digital multimeter DC millivolt testing, pilot tube burner vacuuming, replacement of 24-inch snap-action thermocouple or thermopile, and combustion draft hood air testing.',
+    costRange2026: '$160 - $280 (Thermocouple & pilot assembly rebuild) | $380 - $650 (Gas control valve replacement)',
+    urgencyLevel: 'High Urgency (24-48 Hrs)',
+    codeStandard: '2024 International Fuel Gas Code (IFGC) Section 503 & ANSI Z21.10.1 Gas Safety Standards',
+    targetServiceSlug: 'water-heater-repair',
+    relatedBlogSlug: 'gas-water-heater-pilot-light-keeps-going-out',
+    relatedBlogTitle: 'Gas Water Heater Pilot Light Keeps Going Out? 5 Atlanta Fixes',
+    keywords: ['water heater pilot light keeps going out', 'thermocouple replacement cost atlanta', "gas water heater pilot won't stay lit", 'pilot burner clogged', 'water heater status light flashing']
+  },
+  {
+    id: 'pipe-insurance',
+    symptomTitle: 'Burst pipe or sudden indoor plumbing flood requiring emergency containment & insurance claim report',
+    shortTag: 'Burst Pipe Insurance Claim',
+    category: 'emergency',
+    iconType: 'insurance',
+    likelyDiagnosis: 'Sudden freeze rupture, pressure surge burst, or copper joint shear causing active drywall and subfloor flooding covered under Georgia HO-3 / HO-5 homeowner policies.',
+    immediateAction: 'Shut off main water valve immediately. Photograph and video all active leaks and damaged personal property before clean up. Save the ruptured pipe section for insurance adjuster inspection.',
+    professionalSolution: 'Emergency pipe isolation and containment, master plumber technical failure documentation report for insurance adjuster, and complete IPC-compliant piping replacement.',
+    costRange2026: '$250 - $680 (Emergency containment) | Full documentation packet provided for insurance adjuster',
+    urgencyLevel: 'Immediate Emergency (Shut Water Off)',
+    codeStandard: '2024 IPC Chapter 6 & Georgia Insurance Commissioner Policy Claims Documentation Guidelines',
+    targetServiceSlug: 'emergency-plumbing',
+    relatedBlogSlug: 'burst-pipe-insurance-claim-georgia-homeowners',
+    relatedBlogTitle: 'Does Homeowners Insurance Cover Plumbing Leaks & Burst Pipes in Georgia?',
+    keywords: ['does homeowners insurance cover plumbing leaks georgia', 'burst pipe insurance claim atlanta', 'plumber report for insurance company', 'water damage insurance claim plumber', 'sudden pipe burst coverage']
+  },
+  {
+    id: 'water-heater-popping',
+    symptomTitle: 'Water heater making loud popping, banging, rumbling, or boiling teakettle noises during heating',
+    shortTag: 'Popping / Rumbling Water Heater',
+    category: 'water-heater',
+    iconType: 'heater',
+    likelyDiagnosis: 'Hard water calcium and magnesium mineral sediment accumulation at tank bottom creating steam bubble cavitation (kettling), insulating heating elements and overheating tank steel.',
+    immediateAction: 'Avoid turning thermostat to maximum high heat (accelerates sediment baking). Schedule an immediate tank flush before internal glass lining cracks or lower element burns out.',
+    professionalSolution: 'High-volume agitator flush using non-toxic descaling solution, removal of brittle plastic factory drain valve, installation of full-port brass ball drain valve, and element testing.',
+    costRange2026: '$175 - $295 (Professional deep descaling flush & brass drain valve upgrade)',
+    urgencyLevel: 'Moderate Priority',
+    codeStandard: '2024 IPC Section 504.7 (Water Heater Relief Valves & Pan Drainage Compliance)',
+    targetServiceSlug: 'water-heater-repair',
+    relatedBlogSlug: 'water-heater-makes-popping-knocking-noise-atlanta',
+    relatedBlogTitle: 'Why Is My Water Heater Making a Popping or Rumbling Noise? (Atlanta Fix)',
+    keywords: ['water heater popping noise atlanta', 'water heater rumbling sound', 'sediment flush water heater cost', 'water heater knocking sound', 'kettling water heater repair']
+  },
+  {
+    id: 'sewer-odor',
+    symptomTitle: 'Persistent rotten egg or sewage odor inside bathroom, laundry room, or hallway without active puddle',
+    shortTag: 'Sewer Gas Smell in House',
+    category: 'sewer',
+    iconType: 'odor',
+    likelyDiagnosis: 'Evaporated dry water barrier in rarely used P-trap, deteriorated wax ring seal beneath wobbling toilet, cracked cast-iron vent pipe inside wall cavity, or failed Air Admittance Valve (AAV).',
+    immediateAction: 'Pour 1 quart of warm water into every floor drain, guest shower, and laundry box P-trap to restore water barrier. Gently push on toilet base with your foot to check for rocking.',
+    professionalSolution: 'Non-toxic pressurized peppermint or artificial smoke testing through roof vent stack to illuminate invisible wall leaks, toilet removal and extra-thick wax ring replacement with brass closet bolts.',
+    costRange2026: '$175 - $320 (Wax ring replacement & flange repair) | $350 - $550 (Digital smoke test leak isolation)',
+    urgencyLevel: 'High Urgency (24-48 Hrs)',
+    codeStandard: '2024 IPC Section 1002 (Trap Seals & Sewer Gas Barrier Compliance)',
+    targetServiceSlug: 'drain-cleaning',
+    relatedBlogSlug: 'sewer-odor-in-house-causes-atlanta',
+    relatedBlogTitle: 'Why Does My House Smell Like Sewage? 6 Atlanta Plumber Root Causes',
+    keywords: ['house smells like sewer gas atlanta', 'sewer smell bathroom no leak', 'toilet wax ring leaking sewer odor', 'dry p trap sewer smell', 'smoke test plumbing leak cost']
   }
 ];
 
@@ -316,7 +438,13 @@ export const InteractiveDiagnosticTool: React.FC = () => {
     'Smell Gas',
     'Toilet Gurgling',
     'Burst Spigot',
-    'Tankless Flush'
+    'Tankless Flush',
+    'Standing Water Crawlspace',
+    'Bidet Installation',
+    'Pilot Light Out',
+    'Popping Water Heater',
+    'Sewer Smell in House',
+    'Burst Pipe Insurance'
   ];
 
   return (
@@ -330,7 +458,7 @@ export const InteractiveDiagnosticTool: React.FC = () => {
         <div className="space-y-2 max-w-2xl">
           <div className="inline-flex items-center gap-2 text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider border border-emerald-200">
             <Activity className="w-3.5 h-3.5 text-emerald-600" />
-            <span>Interactive Diagnostic & Cost Estimator • 16 Problem Scenarios</span>
+            <span>Interactive Diagnostic & Cost Estimator • {DIAGNOSTIC_SCENARIOS.length} Problem Scenarios</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
             Diagnose Your Atlanta Plumbing Issue in 30 Seconds
@@ -550,6 +678,16 @@ export const InteractiveDiagnosticTool: React.FC = () => {
               <span>View Full Service Guide</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
+
+            {currentScenario.relatedBlogSlug && (
+              <Link
+                href={`/blog/${currentScenario.relatedBlogSlug}`}
+                className="w-full sm:w-auto bg-blue-950/80 hover:bg-blue-900 text-blue-300 font-bold py-3.5 px-4 rounded-xl text-xs flex items-center justify-center gap-1.5 transition-colors border border-blue-700/60"
+              >
+                <span>Read Technical Guide</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            )}
           </div>
         </div>
 
