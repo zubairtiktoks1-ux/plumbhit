@@ -7,8 +7,8 @@ import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
 export const PrivacyPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Privacy Policy & Network Disclosure | Atlanta Plumbing',
-      description: 'Privacy Policy and Licensed Plumber Network Disclosure for Atlanta Plumbing (atlantaplumbings.com). We are a network of licensed plumbers nationwide connecting property owners with top local plumbing contractors.',
+      title: 'Privacy Policy & Network Terms | Atlanta Plumbing GA',
+      description: 'Read the privacy policy and user data protections for Atlanta Plumbing. Learn how we secure your personal information. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/privacy',
       schemas: [generateLocalBusinessSchema()]
     });
@@ -55,10 +55,10 @@ export const PrivacyPage: React.FC = () => {
           
           {/* Section 1: Overview */}
           <section className="space-y-3">
-            <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+            <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <FileText className="w-5 h-5 text-emerald-600" />
               1. Overview & Scope
-            </h3>
+            </h2>
             <p>
               Atlanta Plumbing / <strong>atlantaplumbings.com</strong> ("we," "us," "our," or "the Company"), managed and operated by <strong>Zubair Khan</strong>, respects your privacy and is committed to protecting the personal information you share when visiting our website or communicating with our dispatch center. This Privacy Policy outlines the types of data we collect, how it is used to match you with independent plumbing professionals, and your legal privacy rights.
             </p>
@@ -66,10 +66,10 @@ export const PrivacyPage: React.FC = () => {
 
           {/* Section 2: Information We Collect */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+            <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <ShieldCheck className="w-5 h-5 text-emerald-600" />
               2. Information We Collect
-            </h3>
+            </h2>
             <p>
               When you submit a service request, call our phone dispatch lines, or interact with our website, we may collect the following personal and technical information:
             </p>
@@ -83,10 +83,10 @@ export const PrivacyPage: React.FC = () => {
 
           {/* Section 3: How Information Is Used & Shared */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+            <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <PhoneCall className="w-5 h-5 text-emerald-600" />
               3. Network Dispatch & Partner Sharing
-            </h3>
+            </h2>
             <p>
               Because we operate as a network of licensed plumbers nationwide, the information you provide is shared with independent third-party plumbing companies and local licensed service partners who operate in your specific geographic area.
             </p>
@@ -103,10 +103,10 @@ export const PrivacyPage: React.FC = () => {
 
           {/* Section 4: TCPA & Telephone/SMS Consent */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+            <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <CheckCircle2 className="w-5 h-5 text-emerald-600" />
               4. Telephone Consumer Protection Act (TCPA) Consent
-            </h3>
+            </h2>
             <p>
               By calling our phone number ({BUSINESS_INFO.phone}) or filling out any form on this website, you explicitly consent to be contacted by Atlanta Plumbing and our affiliated independent service partner contractors via telephone, live operator, prerecorded or artificial voice message, and automated SMS/MMS text messages at the phone number provided.
             </p>
@@ -117,9 +117,9 @@ export const PrivacyPage: React.FC = () => {
 
           {/* Section 5: Cookies & Third-Party Tracking */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900">
+            <h2 className="text-xl font-bold text-slate-900">
               5. Cookies & Web Tracking
-            </h3>
+            </h2>
             <p>
               We use standard cookies, browser storage, and web analytics (such as Google Analytics) to understand website performance, track campaign performance, and improve navigation. You can disable cookies at any time through your browser settings, though certain website functions may be impacted.
             </p>
@@ -127,9 +127,9 @@ export const PrivacyPage: React.FC = () => {
 
           {/* Section 6: Data Security & Retention */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900">
+            <h2 className="text-xl font-bold text-slate-900">
               6. Data Security & Confidentiality
-            </h3>
+            </h2>
             <p>
               We maintain administrative, technical, and physical safeguards designed to protect your personal information against unauthorized access, loss, or misuse. However, no data transmission over the internet or cellular network can be guaranteed 100% secure.
             </p>
@@ -137,9 +137,9 @@ export const PrivacyPage: React.FC = () => {
 
           {/* Section 7: Consumer Privacy Rights (CCPA/CPRA/State Laws) */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900">
+            <h2 className="text-xl font-bold text-slate-900">
               7. Consumer Privacy Rights
-            </h3>
+            </h2>
             <p>
               Depending on your jurisdiction, you may have the right to request access to the personal data we hold about you, request corrections, or ask for deletion of your personal information. To exercise your rights, please contact us using the information below.
             </p>
@@ -147,9 +147,9 @@ export const PrivacyPage: React.FC = () => {
 
           {/* Section 8: Contact Us */}
           <section className="space-y-4 pt-6 border-t border-slate-100 bg-slate-50 p-6 rounded-2xl">
-            <h3 className="text-lg font-bold text-slate-900">
+            <h2 className="text-lg font-bold text-slate-900">
               8. Contact & Compliance Inquiries
-            </h3>
+            </h2>
             <p className="text-xs sm:text-sm text-slate-600">
               If you have questions regarding this Privacy Policy or wish to opt out of data processing, please contact our Privacy Representative:
             </p>

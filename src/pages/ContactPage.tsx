@@ -12,8 +12,8 @@ export const ContactPage: React.FC<Props> = () => {
 
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Contact Atlanta Plumbing | 24/7 Plumber Phone (877) 549-0728',
-      description: 'Contact Atlanta Plumbing in Atlanta GA. Headquarters at 701 John Wesley Dobbs Ave NE Unit W, Atlanta GA 30312. 24/7 Emergency Line: (877) 549-0728.',
+      title: 'Contact Atlanta Plumbing | 24/7 Dispatch (877) 549-0728',
+      description: 'Contact Atlanta Plumbing 24/7 for emergency repairs, drain cleaning, and free estimates across Metro Atlanta. Call (877) 549-0728 or book online.',
       canonicalUrl: 'https://atlantaplumbings.com/contact',
       schemas: [
         generateWebPageSchema('Contact Atlanta Plumbing Headquarters & 24/7 Dispatch Desk', 'Contact Atlanta Plumbing in Atlanta GA. Headquarters at 701 John Wesley Dobbs Ave NE Unit W, Atlanta GA 30312. 24/7 Emergency Line: (877) 549-0728.', 'https://atlantaplumbings.com/contact'),
@@ -114,10 +114,10 @@ export const ContactPage: React.FC<Props> = () => {
 
             {/* Google Map Box */}
             <div className="bg-slate-900 text-white rounded-3xl p-6 border border-slate-800 shadow-xl space-y-3">
-              <h3 className="font-bold text-base text-emerald-400 flex items-center gap-2">
+              <h2 className="font-bold text-base text-emerald-400 flex items-center gap-2">
                 <MapPin className="w-4 h-4" />
                 Atlanta Service Radius
-              </h3>
+              </h2>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Stationed near Old Fourth Ward & Downtown Atlanta. Servicing all zip codes in Fulton, DeKalb, and Cobb counties.
               </p>

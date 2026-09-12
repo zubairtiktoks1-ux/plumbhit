@@ -20,73 +20,89 @@ function getRouteMetadata(pathname: string): PageSEO {
 
   if (cleanPath === '' || cleanPath === '/') {
     return {
-      title: 'Atlanta Plumbing | 24/7 Emergency Local Plumber Atlanta GA',
-      description: "Atlanta Plumbing is Metro Atlanta's top-rated 24/7 emergency local plumbing company. Water heater repair, drain cleaning, sewer line replacement & leak detection. Call (877) 549-0728.",
+      title: '24 Hour Plumber Atlanta GA | 24/7 Emergency Plumbing',
+      description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing provides 24/7 dispatch, drain cleaning, water heaters & sewer repairs. Call (877) 549-0728.',
       canonicalUrl: BASE_URL
     };
   }
 
   if (cleanPath === '/services') {
     return {
-      title: 'All Plumbing Services Atlanta GA | Atlanta Plumbing',
-      description: 'Explore all 18 professional plumbing services offered by Atlanta Plumbing. Emergency plumbing, drain cleaning, water heater repair, trenchless sewer replacement & repiping. Call (877) 549-0728.',
+      title: 'Plumbing Services Atlanta GA | 18 Plumbing Solutions',
+      description: 'Explore 18 professional plumbing services in Atlanta GA. Emergency plumbing, drain cleaning, water heaters & trenchless sewers. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/services`
     };
   }
 
   if (cleanPath === '/service-area') {
     return {
-      title: 'Plumbing Service Areas Metro Atlanta | Atlanta Plumbing',
-      description: 'Atlanta Plumbing provides 24/7 emergency plumbing services across 20+ Metro Atlanta neighborhoods including Buckhead, Midtown, Decatur, Sandy Springs, and Alpharetta. Call (877) 549-0728.',
+      title: 'Plumber Service Areas & Metro Atlanta Dispatch Hubs',
+      description: 'Find licensed emergency plumbers in Metro Atlanta. 24/7 rapid 25-minute dispatch across Fulton, DeKalb, Cobb, and Gwinnett. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/service-area`
     };
   }
 
   if (cleanPath === '/quote') {
     return {
-      title: 'Get a Free Plumbing Quote | Atlanta Plumbing',
-      description: 'Request a 100% free, no-obligation upfront quote for local plumbing services across Metro Atlanta. Fast 30-minute emergency response. Call (877) 549-0728.',
+      title: 'Get a Free Plumbing Quote in Atlanta GA | Fast Quotes',
+      description: 'Request a fast, 100% free upfront quote from licensed plumbers in Atlanta GA. Emergency repairs, drains, water heaters & sewers. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/quote`
     };
   }
 
   if (cleanPath === '/about') {
     return {
-      title: 'About Atlanta Plumbing | Licensed Metro Atlanta Plumbers',
-      description: 'Learn about Atlanta Plumbing. 20+ years of trusted residential and commercial plumbing services across Fulton, DeKalb, and Cobb counties. Licensed & insured master plumbers.',
+      title: 'About Atlanta Plumbing | GA Master Plumber #MP209418',
+      description: 'Meet Master Plumber Marcus Vance and the Atlanta Plumbing team. 22+ years of licensed plumbing service across Metro Atlanta. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/about`
     };
   }
 
   if (cleanPath === '/blog') {
     return {
-      title: 'Atlanta Plumbing Blog & Weekly Guides | 2026 Costs & Tips',
-      description: 'Expert Atlanta plumbing guides, 2026 local cost breakdowns, drain care, water heater troubleshooting, and preventative maintenance tips updated weekly.',
+      title: 'Atlanta Plumbing Blog & Weekly Guides | 2026 Advice',
+      description: 'Atlanta plumbing guides, 2026 local repair costs, drain cleaning tips, water heater troubleshooting, and code compliance advice updated weekly.',
       canonicalUrl: `${BASE_URL}/blog`
     };
   }
 
   if (cleanPath === '/contact') {
     return {
-      title: 'Contact Atlanta Plumbing | 24/7 Emergency Dispatch',
-      description: 'Contact Atlanta Plumbing 24/7 for emergency plumbing repairs, drain cleaning, and estimates across Metro Atlanta. Call (877) 549-0728 or submit an online request.',
+      title: 'Contact Atlanta Plumbing | 24/7 Dispatch (877) 549-0728',
+      description: 'Contact Atlanta Plumbing 24/7 for emergency repairs, drain cleaning, and free estimates across Metro Atlanta. Call (877) 549-0728 or book online.',
       canonicalUrl: `${BASE_URL}/contact`
     };
   }
 
   if (cleanPath === '/privacy') {
     return {
-      title: 'Privacy Policy & Network Disclosure | Atlanta Plumbing',
-      description: 'Privacy Policy and Licensed Plumber Network Disclosure for Atlanta Plumbing (atlantaplumbings.com). We are a network of licensed plumbers nationwide connecting property owners with top local plumbing contractors.',
+      title: 'Privacy Policy & Network Terms | Atlanta Plumbing GA',
+      description: 'Read the privacy policy and user data protections for Atlanta Plumbing. Learn how we secure your personal information. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/privacy`
     };
   }
 
   if (cleanPath === '/terms') {
     return {
-      title: 'Terms of Service & Network Agreement | Atlanta Plumbing',
-      description: 'Terms of Service for Atlanta Plumbing (atlantaplumbings.com). We are a network of licensed plumbers nationwide connecting users with independent licensed local plumbing contractors.',
+      title: 'Terms of Service & Agreements | Atlanta Plumbing GA',
+      description: 'Review terms of service and network guidelines for Atlanta Plumbing. Transparent service policies and customer agreements. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/terms`
+    };
+  }
+
+  if (cleanPath === '/diagnostics') {
+    return {
+      title: 'Plumbing Diagnostic Tool & Cost Estimator | Atlanta',
+      description: 'Troubleshoot Atlanta plumbing issues instantly. Diagnose low pressure, clogged drains, water heaters, and slab leaks with 2026 costs.',
+      canonicalUrl: `${BASE_URL}/diagnostics`
+    };
+  }
+
+  if (cleanPath === '/editorial-standards') {
+    return {
+      title: 'Editorial Standards & Review Policy | Atlanta Plumber',
+      description: 'Our technical editorial guidelines, master plumber peer-review process, and Georgia plumbing code verification standards. Call (877) 549-0728.',
+      canonicalUrl: `${BASE_URL}/editorial-standards`
     };
   }
 
@@ -116,11 +132,10 @@ function getRouteMetadata(pathname: string): PageSEO {
     }
   }
 
-  // Dynamic Blog Detail Pages (Strictly checking published drip status)
+  // Dynamic Blog Detail Pages
   if (cleanPath.startsWith('/blog/')) {
     const slug = cleanPath.replace('/blog/', '');
-    const currentDate = getCurrentDateString();
-    const post = getBlogPostBySlug(slug, currentDate);
+    const post = getBlogPostBySlug(slug);
     if (post) {
       return {
         title: post.metaTitle || `${post.title} | Atlanta Plumbing`,
@@ -132,8 +147,8 @@ function getRouteMetadata(pathname: string): PageSEO {
 
   // Fallback 404
   return {
-    title: '404 - Page Not Found | Atlanta Plumbing',
-    description: 'The requested page could not be found on Atlanta Plumbing. Return to homepage or contact our 24/7 emergency dispatch line.',
+    title: '404 Page Not Found | 24/7 Emergency Atlanta Plumbing',
+    description: 'The requested page could not be found. Return to the Atlanta Plumbing homepage or call our 24/7 emergency dispatch line at (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/404`,
     noIndex: true
   };
@@ -235,14 +250,20 @@ function injectPageMetadata(html: string, seo: PageSEO): string {
     result = result.replace(/<meta\s+property="og:description"\s+content=".*?"\s*\/?>/i, `<meta property="og:description" content="${escapeHtml(seo.description)}" />`);
   }
 
-  // Handle noIndex for 404s
-  if (seo.noIndex) {
-    if (/<meta\s+name="robots"\s+content=".*?"\s*\/?>/i.test(result)) {
-      result = result.replace(/<meta\s+name="robots"\s+content=".*?"\s*\/?>/i, `<meta name="robots" content="noindex, nofollow" />`);
-    }
-    if (/<meta\s+name="googlebot"\s+content=".*?"\s*\/?>/i.test(result)) {
-      result = result.replace(/<meta\s+name="googlebot"\s+content=".*?"\s*\/?>/i, `<meta name="googlebot" content="noindex, nofollow" />`);
-    }
+  // Robots & Googlebot tags
+  const robotsDirective = seo.noIndex
+    ? 'noindex, nofollow'
+    : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+
+  if (/<meta\s+name="robots"\s+content=".*?"\s*\/?>/i.test(result)) {
+    result = result.replace(/<meta\s+name="robots"\s+content=".*?"\s*\/?>/i, `<meta name="robots" content="${robotsDirective}" />`);
+  } else {
+    result = result.replace('</head>', `  <meta name="robots" content="${robotsDirective}" />\n</head>`);
+  }
+  if (/<meta\s+name="googlebot"\s+content=".*?"\s*\/?>/i.test(result)) {
+    result = result.replace(/<meta\s+name="googlebot"\s+content=".*?"\s*\/?>/i, `<meta name="googlebot" content="${robotsDirective}" />`);
+  } else {
+    result = result.replace('</head>', `  <meta name="googlebot" content="${robotsDirective}" />\n</head>`);
   }
 
   return result;
@@ -281,8 +302,24 @@ async function startServer() {
     const query = req.originalUrl.includes('?') ? req.originalUrl.substring(req.originalUrl.indexOf('?')) : '';
 
     // Handle known duplicate / alternate route aliases
+    if (pathWithoutQuery === '/index.html' || pathWithoutQuery === '/home') {
+      return res.redirect(301, `/${query}`);
+    }
+
     if (pathWithoutQuery === '/free-quote') {
       return res.redirect(301, `/quote${query}`);
+    }
+
+    if (pathWithoutQuery === '/diagnostic-tool' || pathWithoutQuery === '/troubleshooter') {
+      return res.redirect(301, `/diagnostics${query}`);
+    }
+
+    if (pathWithoutQuery === '/editorial-policy') {
+      return res.redirect(301, `/editorial-standards${query}`);
+    }
+
+    if (pathWithoutQuery === '/posts' || pathWithoutQuery === '/articles') {
+      return res.redirect(301, `/blog${query}`);
     }
 
     if (pathWithoutQuery === '/locations' || pathWithoutQuery === '/locations/') {
@@ -319,12 +356,6 @@ async function startServer() {
       return res.redirect(301, `${lowerPath}${query}`);
     }
 
-    next();
-  });
-
-  // Express global header middleware to ensure Googlebot and crawlers are allowed
-  app.use((_req, res, next) => {
-    res.setHeader('X-Robots-Tag', 'index, follow, all');
     next();
   });
 
@@ -385,7 +416,14 @@ async function startServer() {
         const renderedHtml = injectPageMetadata(template, seo);
 
         const statusCode = seo.noIndex ? 404 : 200;
-        res.status(statusCode).set({ 'Content-Type': 'text/html; charset=utf-8' }).send(renderedHtml);
+        const robotsHeader = seo.noIndex
+          ? 'noindex, nofollow'
+          : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+
+        res.status(statusCode).set({
+          'Content-Type': 'text/html; charset=utf-8',
+          'X-Robots-Tag': robotsHeader
+        }).send(renderedHtml);
       } catch (e) {
         vite.ssrFixStacktrace(e as Error);
         next(e);
@@ -408,7 +446,14 @@ async function startServer() {
           const renderedHtml = injectPageMetadata(template, seo);
 
           const statusCode = seo.noIndex ? 404 : 200;
-          return res.status(statusCode).set({ 'Content-Type': 'text/html; charset=utf-8' }).send(renderedHtml);
+          const robotsHeader = seo.noIndex
+            ? 'noindex, nofollow'
+            : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+
+          return res.status(statusCode).set({
+            'Content-Type': 'text/html; charset=utf-8',
+            'X-Robots-Tag': robotsHeader
+          }).send(renderedHtml);
         }
         res.sendFile(path.join(distPath, 'index.html'));
       } catch {

@@ -42,8 +42,8 @@ export const BlogIndexPage: React.FC = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
     updateSEOMetadata({
-      title: 'Atlanta Plumbing Blog & Weekly Guides | 2026 Costs & Tips',
-      description: 'Expert Atlanta plumbing guides, 2026 local cost breakdowns, drain care, water heater troubleshooting, and preventative maintenance tips updated weekly.',
+      title: 'Atlanta Plumbing Blog & Weekly Guides | 2026 Advice',
+      description: 'Atlanta plumbing guides, 2026 local repair costs, drain cleaning tips, water heater troubleshooting, and code compliance advice updated weekly.',
       canonicalUrl: 'https://atlantaplumbings.com/blog',
       ogType: 'website',
       schemas: [

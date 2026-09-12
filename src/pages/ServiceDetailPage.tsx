@@ -511,9 +511,9 @@ export const ServiceDetailPage: React.FC = () => {
                   <span>On Duty • Dispatching in 30 Mins</span>
                 </div>
 
-                <h3 className="text-xl font-black text-slate-900">
+                <h2 className="text-xl font-black text-slate-900">
                   Call For Service Now
-                </h3>
+                </h2>
 
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Need a licensed master plumber right away? Call our local dispatch line directly for immediate response.

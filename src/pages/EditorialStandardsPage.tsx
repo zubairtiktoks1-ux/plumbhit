@@ -8,8 +8,8 @@ import { Link } from 'wouter';
 export const EditorialStandardsPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Editorial Standards, Fact-Checking & Technical Policy | Atlanta Plumbing',
-      description: 'Our technical editorial guidelines, master plumber peer-review workflow, zero-commercial-bias policy, and code verification standards complying with 2026 search quality guidelines.',
+      title: 'Editorial Standards & Review Policy | Atlanta Plumber',
+      description: 'Our technical editorial guidelines, master plumber peer-review process, and Georgia plumbing code verification standards. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/editorial-standards',
       schemas: [
         generateWebPageSchema('Editorial Standards, Fact-Checking & Technical Policy', 'Our technical editorial guidelines, master plumber peer-review workflow, zero-commercial-bias policy, and code verification standards complying with 2026 search quality guidelines.', 'https://atlantaplumbings.com/editorial-standards'),

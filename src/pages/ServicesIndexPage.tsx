@@ -14,7 +14,7 @@ export const ServicesIndexPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
       title: 'Plumbing Services Atlanta GA | 18 Plumbing Solutions',
-      description: 'Explore all 18 professional plumbing services offered by Atlanta Plumbing. Emergency plumbing, drain cleaning, water heater repair, trenchless sewer replacement & repiping. Call (877) 549-0728.',
+      description: 'Explore 18 professional plumbing services in Atlanta GA. Emergency plumbing, drain cleaning, water heaters & trenchless sewers. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/services',
       schemas: [
         generateLocalBusinessSchema(),
@@ -185,9 +185,9 @@ export const ServicesIndexPage: React.FC = () => {
               <BookOpen className="w-3.5 h-3.5" />
               <span>Plumbing Knowledge Base</span>
             </div>
-            <h3 className="text-xl sm:text-2xl font-black">
+            <h2 className="text-xl sm:text-2xl font-black">
               Need Cost Estimates & Technical Diagnostic Guides?
-            </h3>
+            </h2>
             <p className="text-xs sm:text-sm text-slate-300 max-w-xl">
               Browse our 36 peer-reviewed Atlanta plumbing guides covering pricing benchmarks, permit requirements, and DIY vs Pro diagnosis.
             </p>

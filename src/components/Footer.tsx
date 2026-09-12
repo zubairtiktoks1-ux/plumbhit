@@ -17,9 +17,9 @@ export const Footer: React.FC = () => {
                 AP
               </div>
               <div>
-                <h3 className="text-lg font-bold leading-none text-blue-900 uppercase tracking-tighter">
+                <span className="text-lg font-bold leading-none text-blue-900 uppercase tracking-tighter block">
                   Atlanta Plumbing
-                </h3>
+                </span>
                 <p className="text-[10px] text-emerald-600 font-bold uppercase tracking-widest mt-0.5">
                   Professional Excellence
                 </p>
@@ -75,9 +75,9 @@ export const Footer: React.FC = () => {
 
           {/* Col 2: Top Plumbing Services */}
           <div>
-            <h4 className="text-xs font-bold text-slate-900 uppercase tracking-widest mb-4">
+            <p className="text-xs font-bold text-slate-900 uppercase tracking-widest mb-4">
               Plumbing Services
-            </h4>
+            </p>
             <ul className="space-y-2 text-xs font-medium">
               {SERVICES_DATA.slice(0, 7).map((srv) => (
                 <li key={srv.slug}>
@@ -100,9 +100,9 @@ export const Footer: React.FC = () => {
 
           {/* Col 3: Atlanta Service Areas */}
           <div>
-            <h4 className="text-xs font-bold text-slate-900 uppercase tracking-widest mb-4">
+            <p className="text-xs font-bold text-slate-900 uppercase tracking-widest mb-4">
               Service Areas
-            </h4>
+            </p>
             <ul className="space-y-2 text-xs font-medium">
               {NEIGHBORHOODS_DATA.slice(0, 7).map((nh) => (
                 <li key={nh.slug}>

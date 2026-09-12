@@ -29,8 +29,8 @@ export const DiagnosticPage: React.FC = () => {
 
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Plumbing Issue Diagnostic Tool & Cost Estimator | Atlanta GA',
-      description: 'Troubleshoot Atlanta plumbing symptoms instantly. Identify causes, Georgia code requirements, and 2026 repair costs for low water pressure, drain backups, water heaters, and slab leaks.',
+      title: 'Plumbing Diagnostic Tool & Cost Estimator | Atlanta',
+      description: 'Troubleshoot Atlanta plumbing issues instantly. Diagnose low pressure, clogged drains, water heaters, and slab leaks with 2026 costs.',
       canonicalUrl: 'https://atlantaplumbings.com/diagnostics',
       noIndex: false,
       schemas: [

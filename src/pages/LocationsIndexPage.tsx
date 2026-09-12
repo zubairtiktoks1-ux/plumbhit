@@ -14,7 +14,7 @@ export const LocationsIndexPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
       title: 'Plumber Service Areas & Metro Atlanta Dispatch Hubs',
-      description: 'Find licensed emergency plumbers in your Atlanta neighborhood. 24/7 rapid 25-minute dispatch across Fulton, DeKalb, Cobb, Gwinnett, Henry & Fayette counties.',
+      description: 'Find licensed emergency plumbers in Metro Atlanta. 24/7 rapid 25-minute dispatch across Fulton, DeKalb, Cobb, and Gwinnett. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/service-area',
       schemas: [
         generateLocalBusinessSchema(),

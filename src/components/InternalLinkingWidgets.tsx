@@ -319,9 +319,9 @@ export const BlogServiceCallout: React.FC<{
 
       <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
         <div className="md:col-span-8 space-y-2">
-          <h3 className="text-xl sm:text-2xl font-black text-slate-900 leading-snug">
+          <h2 className="text-xl sm:text-2xl font-black text-slate-900 leading-snug">
             Need Expert Help with {primaryService.title.replace(' Atlanta GA', '')}?
-          </h3>
+          </h2>
           <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
             {primaryService.shortDescription} Our licensed master plumbers provide same-day dispatch across Fulton, DeKalb, and Cobb counties with guaranteed upfront flat rates.
           </p>

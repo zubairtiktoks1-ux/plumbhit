@@ -513,9 +513,9 @@ export const LocationDetailPage: React.FC = () => {
                   <span>{neighborhood.name} Plumber On Duty</span>
                 </div>
 
-                <h3 className="text-xl font-black text-slate-900">
+                <h2 className="text-xl font-black text-slate-900">
                   Fast Dispatch in {neighborhood.name}
-                </h3>
+                </h2>
 
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Our mobile plumbers are stationed near {landmarks[0] || neighborhood.name} for {neighborhood.averageResponseTime} emergency response.

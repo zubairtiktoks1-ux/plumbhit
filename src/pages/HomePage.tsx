@@ -46,8 +46,8 @@ export const HomePage: React.FC = () => {
 
   useEffect(() => {
     updateSEOMetadata({
-      title: '24 Hour Plumber Atlanta GA | 24/7 Emergency Plumbing & Free Estimates',
-      description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing provides 24-hour plumbing, same-day drain cleaning, hydro-jetting & CIPP sewer lining with free upfront estimates. Call (877) 549-0728.',
+      title: '24 Hour Plumber Atlanta GA | 24/7 Emergency Plumbing',
+      description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing provides 24/7 dispatch, drain cleaning, water heaters & sewer repairs. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com',
       schemas: [
         generateWebSiteSchema(),

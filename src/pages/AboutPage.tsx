@@ -8,8 +8,8 @@ import { Link } from 'wouter';
 export const AboutPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'About Atlanta Plumbing | GA Master Plumber License #MP209418',
-      description: 'Meet Master Plumber Marcus Vance and the team at Atlanta Plumbing. 22+ years of licensed service, upfront flat-rate pricing, and 24/7 emergency dispatch across Metro Atlanta.',
+      title: 'About Atlanta Plumbing | GA Master Plumber #MP209418',
+      description: 'Meet Master Plumber Marcus Vance and the Atlanta Plumbing team. 22+ years of licensed plumbing service across Metro Atlanta. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/about',
       schemas: [
         generateWebPageSchema('About Atlanta Plumbing & Master Plumber Leadership', 'Meet Master Plumber Marcus Vance and the team at Atlanta Plumbing. 22+ years of licensed service, upfront flat-rate pricing, and 24/7 emergency dispatch across Metro Atlanta.', 'https://atlantaplumbings.com/about'),

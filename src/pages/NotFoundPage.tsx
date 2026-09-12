@@ -9,8 +9,8 @@ import { updateSEOMetadata } from '../utils/seoHelper';
 export const NotFoundPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: '404 - Page Not Found | Atlanta Plumbing',
-      description: 'The requested page could not be found on Atlanta Plumbing. Return to homepage or contact our 24/7 emergency dispatch line.',
+      title: '404 Page Not Found | 24/7 Emergency Atlanta Plumbing',
+      description: 'The requested page could not be found. Return to the Atlanta Plumbing homepage or call our 24/7 emergency dispatch line at (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/404',
       noIndex: true
     });
@@ -75,10 +75,10 @@ export const NotFoundPage: React.FC = () => {
           {/* Helpful Site Links */}
           <div className="pt-6 border-t border-slate-100 grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
             <div className="space-y-3">
-              <h3 className="text-xs font-black uppercase text-slate-400 tracking-wider flex items-center gap-1.5">
+              <h2 className="text-xs font-black uppercase text-slate-400 tracking-wider flex items-center gap-1.5">
                 <Wrench className="w-3.5 h-3.5 text-emerald-600" />
                 Popular Plumbing Services
-              </h3>
+              </h2>
               <ul className="space-y-2 text-xs font-semibold">
                 {SERVICES_DATA.slice(0, 5).map((srv) => (
                   <li key={srv.slug}>
@@ -95,10 +95,10 @@ export const NotFoundPage: React.FC = () => {
             </div>
 
             <div className="space-y-3">
-              <h3 className="text-xs font-black uppercase text-slate-400 tracking-wider flex items-center gap-1.5">
+              <h2 className="text-xs font-black uppercase text-slate-400 tracking-wider flex items-center gap-1.5">
                 <MapPin className="w-3.5 h-3.5 text-emerald-600" />
                 Top Atlanta Service Areas
-              </h3>
+              </h2>
               <ul className="space-y-2 text-xs font-semibold">
                 {NEIGHBORHOODS_DATA.slice(0, 5).map((loc) => (
                   <li key={loc.slug}>

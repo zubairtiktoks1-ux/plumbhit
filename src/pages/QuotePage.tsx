@@ -8,8 +8,8 @@ import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateWebPageS
 export const QuotePage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Get a Free Plumbing Quote in Atlanta GA | Upfront Estimates',
-      description: 'Request a fast, 100% free plumbing quote from licensed local plumbers in Atlanta GA. Emergency repairs, drain cleaning, water heaters & sewer services. Call (877) 549-0728.',
+      title: 'Get a Free Plumbing Quote in Atlanta GA | Fast Quotes',
+      description: 'Request a fast, 100% free upfront quote from licensed plumbers in Atlanta GA. Emergency repairs, drains, water heaters & sewers. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/quote',
       schemas: [
         generateWebPageSchema('Request a Free Atlanta Plumbing Estimate & Flat-Rate Quote', 'Request a fast, 100% free plumbing quote from licensed local plumbers in Atlanta GA. Emergency repairs, drain cleaning, water heaters & sewer services.', 'https://atlantaplumbings.com/quote'),

@@ -7,8 +7,8 @@ import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
 export const TermsPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Terms of Service & Network Agreement | Atlanta Plumbing',
-      description: 'Terms of Service for Atlanta Plumbing (atlantaplumbings.com). We are a network of licensed plumbers nationwide connecting users with independent licensed local plumbing contractors.',
+      title: 'Terms of Service & Agreements | Atlanta Plumbing GA',
+      description: 'Review terms of service and network guidelines for Atlanta Plumbing. Transparent service policies and customer agreements. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/terms',
       schemas: [generateLocalBusinessSchema()]
     });
@@ -55,10 +55,10 @@ export const TermsPage: React.FC = () => {
           
           {/* Section 1: Acceptance of Terms */}
           <section className="space-y-3">
-            <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+            <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <FileText className="w-5 h-5 text-blue-800" />
               1. Acceptance of Terms
-            </h3>
+            </h2>
             <p>
               By accessing, browsing, calling phone numbers listed on, or submitting service requests through <strong>atlantaplumbings.com</strong> (the "Website"), you agree to be bound by these Terms of Service ("Terms") and our Privacy Policy. If you do not agree with any part of these Terms, you should immediately cease using our platform.
             </p>
@@ -66,10 +66,10 @@ export const TermsPage: React.FC = () => {
 
           {/* Section 2: Network Model */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+            <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <ShieldCheck className="w-5 h-5 text-blue-800" />
               2. Nature of Service & Independent Contractor Network
-            </h3>
+            </h2>
             <p>
               Atlanta Plumbing operates as a network of licensed plumbers nationwide.
             </p>
@@ -83,10 +83,10 @@ export const TermsPage: React.FC = () => {
 
           {/* Section 3: TCPA Consent & Phone Communications */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+            <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <PhoneCall className="w-5 h-5 text-blue-800" />
               3. Telephone Consumer Protection Act (TCPA) Consent
-            </h3>
+            </h2>
             <p>
               By dialing phone numbers displayed on the Website ({BUSINESS_INFO.phone}) or submitting a web form requesting plumbing service:
             </p>
@@ -105,9 +105,9 @@ export const TermsPage: React.FC = () => {
 
           {/* Section 4: Pricing & Estimates */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900">
+            <h2 className="text-xl font-bold text-slate-900">
               4. Service Pricing & Estimates
-            </h3>
+            </h2>
             <p>
               Any pricing, ranges, or cost estimates referenced on the Website or provided over the phone represent general industry estimates and are for informational purposes only. Final pricing is determined solely by the independent plumbing contractor after diagnosing the specific issue on-site at your property.
             </p>
@@ -115,9 +115,9 @@ export const TermsPage: React.FC = () => {
 
           {/* Section 5: Limitation of Liability */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900">
+            <h2 className="text-xl font-bold text-slate-900">
               5. Limitation of Liability
-            </h3>
+            </h2>
             <p>
               To the fullest extent permitted by applicable Georgia law, Atlanta Plumbing, its officers, operators, and affiliates shall not be held liable for any direct, indirect, incidental, consequential, or punitive damages resulting from:
             </p>
@@ -131,9 +131,9 @@ export const TermsPage: React.FC = () => {
 
           {/* Section 6: Intellectual Property */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900">
+            <h2 className="text-xl font-bold text-slate-900">
               6. Intellectual Property
-            </h3>
+            </h2>
             <p>
               All website content, text, branding, graphics, logos, and software code are the intellectual property of Atlanta Plumbing or its content providers and are protected by United States copyright and trademark laws.
             </p>
@@ -141,9 +141,9 @@ export const TermsPage: React.FC = () => {
 
           {/* Section 7: Governing Law */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900">
+            <h2 className="text-xl font-bold text-slate-900">
               7. Governing Law & Dispute Resolution
-            </h3>
+            </h2>
             <p>
               These Terms shall be governed by and construed in accordance with the laws of the State of Georgia, without regard to its conflict of law principles. Any legal action arising from these Terms or use of the Website shall be filed exclusively in Fulton County, Georgia.
             </p>
@@ -151,9 +151,9 @@ export const TermsPage: React.FC = () => {
 
           {/* Section 8: Contact Information */}
           <section className="space-y-4 pt-6 border-t border-slate-100 bg-slate-50 p-6 rounded-2xl">
-            <h3 className="text-lg font-bold text-slate-900">
+            <h2 className="text-lg font-bold text-slate-900">
               8. Contact & Compliance Inquiries
-            </h3>
+            </h2>
             <p className="text-xs sm:text-sm text-slate-600">
               If you have questions regarding these Terms or our network operations, please contact us:
             </p>
