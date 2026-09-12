@@ -59,9 +59,9 @@ export const QuotePage: React.FC = () => {
 
           <div className="lg:col-span-4 space-y-6">
             <div className="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
-              <h3 className="text-lg font-black text-slate-900 border-b border-slate-100 pb-3">
+              <h2 className="text-lg font-black text-slate-900 border-b border-slate-100 pb-3">
                 Why Request a Quote With Us?
-              </h3>
+              </h2>
 
               <div className="space-y-4 text-xs text-slate-700">
                 <div className="flex gap-3">
@@ -69,7 +69,7 @@ export const QuotePage: React.FC = () => {
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="font-bold text-slate-900 text-sm">Rapid Response Time</h4>
+                    <p className="font-bold text-slate-900 text-sm">Rapid Response Time</p>
                     <p className="text-slate-500 mt-0.5">Certified technicians dispatched in 25-35 minutes across Metro Atlanta.</p>
                   </div>
                 </div>
@@ -79,7 +79,7 @@ export const QuotePage: React.FC = () => {
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="font-bold text-slate-900 text-sm">Upfront Flat-Rate Pricing</h4>
+                    <p className="font-bold text-slate-900 text-sm">Upfront Flat-Rate Pricing</p>
                     <p className="text-slate-500 mt-0.5">No surprise hourly rates or hidden fees. Transparent fixed pricing before work starts.</p>
                   </div>
                 </div>
@@ -89,7 +89,7 @@ export const QuotePage: React.FC = () => {
                     <Award className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="font-bold text-slate-900 text-sm">Licensed & Insured Plumbers</h4>
+                    <p className="font-bold text-slate-900 text-sm">Licensed & Insured Plumbers</p>
                     <p className="text-slate-500 mt-0.5">State-certified master plumbers with $2M liability coverage for complete peace of mind.</p>
                   </div>
                 </div>
@@ -97,7 +97,7 @@ export const QuotePage: React.FC = () => {
             </div>
 
             <div className="bg-emerald-900 text-white rounded-3xl p-6 space-y-3">
-              <h4 className="font-bold text-sm text-emerald-300">Need Immediate Emergency Service?</h4>
+              <h2 className="font-bold text-sm text-emerald-300">Need Immediate Emergency Service?</h2>
               <p className="text-xs text-emerald-100 leading-relaxed">
                 For active pipe bursts, major sewer backups, or gas leaks, call our emergency hotline immediately rather than waiting for an online response.
               </p>

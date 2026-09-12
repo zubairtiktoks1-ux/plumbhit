@@ -203,7 +203,7 @@ export const ServiceDetailPage: React.FC = () => {
                       <Clock className="w-5 h-5" />
                     </div>
                     <div>
-                      <h4 className="text-sm font-bold text-white">Average Arrival Time</h4>
+                      <p className="text-sm font-bold text-white">Average Arrival Time</p>
                       <p className="text-xs text-slate-400 mt-0.5">{service.avgResponseTime} for emergency dispatch</p>
                     </div>
                   </div>
@@ -213,7 +213,7 @@ export const ServiceDetailPage: React.FC = () => {
                       <ShieldCheck className="w-5 h-5" />
                     </div>
                     <div>
-                      <h4 className="text-sm font-bold text-white">Upfront Flat-Rate Pricing</h4>
+                      <p className="text-sm font-bold text-white">Upfront Flat-Rate Pricing</p>
                       <p className="text-xs text-slate-400 mt-0.5">Written estimate before any work starts</p>
                     </div>
                   </div>

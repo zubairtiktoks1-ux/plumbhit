@@ -57,9 +57,9 @@ export const NotFoundPage: React.FC = () => {
 
           {/* Emergency Phone Call Banner */}
           <div className="bg-emerald-900 text-white rounded-2xl p-6 shadow-lg space-y-3 max-w-xl mx-auto">
-            <h3 className="font-bold text-sm text-emerald-300 uppercase tracking-wider">
+            <h2 className="font-bold text-sm text-emerald-300 uppercase tracking-wider">
               Need Urgent Plumbing Assistance?
-            </h3>
+            </h2>
             <p className="text-xs text-slate-200">
               Our emergency dispatchers are standing by 24/7 across Metro Atlanta with 30-minute average response times.
             </p>
@@ -75,10 +75,10 @@ export const NotFoundPage: React.FC = () => {
           {/* Helpful Site Links */}
           <div className="pt-6 border-t border-slate-100 grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
             <div className="space-y-3">
-              <h4 className="text-xs font-black uppercase text-slate-400 tracking-wider flex items-center gap-1.5">
+              <h3 className="text-xs font-black uppercase text-slate-400 tracking-wider flex items-center gap-1.5">
                 <Wrench className="w-3.5 h-3.5 text-emerald-600" />
                 Popular Plumbing Services
-              </h4>
+              </h3>
               <ul className="space-y-2 text-xs font-semibold">
                 {SERVICES_DATA.slice(0, 5).map((srv) => (
                   <li key={srv.slug}>
@@ -95,10 +95,10 @@ export const NotFoundPage: React.FC = () => {
             </div>
 
             <div className="space-y-3">
-              <h4 className="text-xs font-black uppercase text-slate-400 tracking-wider flex items-center gap-1.5">
+              <h3 className="text-xs font-black uppercase text-slate-400 tracking-wider flex items-center gap-1.5">
                 <MapPin className="w-3.5 h-3.5 text-emerald-600" />
                 Top Atlanta Service Areas
-              </h4>
+              </h3>
               <ul className="space-y-2 text-xs font-semibold">
                 {NEIGHBORHOODS_DATA.slice(0, 5).map((loc) => (
                   <li key={loc.slug}>

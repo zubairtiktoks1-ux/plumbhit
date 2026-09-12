@@ -381,6 +381,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '30 Mins',
     nearbyNeighborhoods: ['Avondale Estates', 'Candler Park', 'Druid Hills', 'East Lake'],
+    waterInfrastructure: {
+      "waterSource": "City of Decatur Municipal Water (DeKalb County Watershed Management)",
+      "typicalWaterPressure": "55 - 75 PSI",
+      "predominantSoil": "Sandy Loam over DeKalb Piedmont Red Clay",
+      "predominantPipeAges": "1920s-1950s Galvanized Steel & Terracotta / Modern PEX-a",
+      "backflowMandates": "Annual Testing Required on Commercial & Irrigation (DeKalb Watershed)",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with City of Decatur Municipal Amendments"
+},
+    longTailScenarios: [
+      {
+            "issue": "1920s Bungalow Terracotta Sewer Line Oak Root Intrusion",
+            "neighborhoodContext": "Historic Decatur neighborhoods like Oakhurst and Winnona Park feature majestic 80-year-old water oaks whose root systems infiltrate fragile clay pipe joints.",
+            "solution": "Continuous color HD video camera inspection, 4,000 PSI hydro-jetting root excision, followed by seamless CIPP epoxy trenchless pipe lining without digging up landscaping.",
+            "typicalCost2026": "$450 - $2,400"
+      },
+      {
+            "issue": "Corroded Galvanized Water Supply Low Flow & Rust Discoloration",
+            "neighborhoodContext": "Decatur cottage homes built prior to 1960 frequently suffer from calcified interior galvanized iron pipes yielding less than 2.5 GPM at second-floor fixtures.",
+            "solution": "Full home repiping using Uponor PEX-a expansion tubing with individual homerun manifold distribution and lead-free quarter-turn shutoff valves.",
+            "typicalCost2026": "$3,800 - $7,200"
+      }
+],
     faqs: [
       {
         question: 'Do you handle DeKalb County plumbing permits for Decatur homes?',
@@ -416,6 +438,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '30 - 40 Mins',
     nearbyNeighborhoods: ['Buckhead', 'Dunwoody', 'Roswell', 'Brookhaven'],
+    waterInfrastructure: {
+      "waterSource": "Fulton County Water & City of Atlanta Watershed",
+      "typicalWaterPressure": "75 - 110 PSI (PRV Recommended for pressures over 80 PSI)",
+      "predominantSoil": "Rolling Piedmont Silty Clay Loam",
+      "predominantPipeAges": "1960s-1980s Copper & Polybutylene (Blue Max) / Modern PEX-a",
+      "backflowMandates": "Annual Certified Testing Required for Commercial & Sprinkler Systems (Fulton County)",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with GA State Minimum Standards"
+},
+    longTailScenarios: [
+      {
+            "issue": "Perimeter High-Rise & Split-Level PRV Failure Under 100+ PSI",
+            "neighborhoodContext": "Sandy Springs topography creates high static municipal water pressure spikes off Roswell Road that rupture appliance hoses and cause water hammer vibration.",
+            "solution": "Replacement with lead-free Wilkins 1-inch pressure reducing valve and installation of 2-gallon thermal expansion tank on the water heater loop.",
+            "typicalCost2026": "$420 - $750"
+      },
+      {
+            "issue": "1980s Blue-Max Polybutylene Yard Service Line Rupture",
+            "neighborhoodContext": "Subdivisions developed between 1978 and 1995 along Abernathy and Mount Vernon roads feature brittle polybutylene main service pipes prone to catastrophic yard blowouts.",
+            "solution": "Trenchless pneumatic missile pipe-pulling of 1-inch 200 PSI CTS polyethylene tubing from municipal meter box directly to basement shutoff.",
+            "typicalCost2026": "$1,850 - $3,400"
+      }
+],
     faqs: [
       {
         question: 'Why are slab leaks so common in Sandy Springs split-level homes?',
@@ -451,6 +495,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '35 - 45 Mins',
     nearbyNeighborhoods: ['Roswell', 'Johns Creek', 'Milton', 'Cumming'],
+    waterInfrastructure: {
+      "waterSource": "Fulton County Water Resources & Lake Lanier Allocation",
+      "typicalWaterPressure": "65 - 85 PSI",
+      "predominantSoil": "Compacted Red Clay & Quartzite Decomposed Granite",
+      "predominantPipeAges": "1980s-2000s Type-L Copper & Modern PEX-a / PVC DWV",
+      "backflowMandates": "Annual RPZ Backflow Testing Required by North Fulton Water Authority",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with North Fulton Guidelines"
+},
+    longTailScenarios: [
+      {
+            "issue": "Luxury Multi-Head Thermostatic Shower Valve Pressure Imbalance",
+            "neighborhoodContext": "Windward and Country Club of the South custom estates experience mineral scaling in complex digital and thermostatic Grohe or Kohler cartridge systems.",
+            "solution": "Cartridge acid descaling, pressure-balancing spool replacement, and installation of whole-home salt-free water conditioning system.",
+            "typicalCost2026": "$350 - $850"
+      },
+      {
+            "issue": "Dual Navien Tankless Water Heater Hard Water Mineral Scale Error",
+            "neighborhoodContext": "High-volume residential gas tankless units in Alpharetta require routine descaling to prevent heat exchanger error codes (E003 / E110) caused by mineral bake-on.",
+            "solution": "Recirculating food-grade virgin citric acid flush, cold water inlet filter cleaning, and igniter flame sensor burnishing.",
+            "typicalCost2026": "$280 - $450"
+      }
+],
     faqs: [
       {
         question: 'Do you install natural gas lines for outdoor kitchens in Alpharetta?',
@@ -486,6 +552,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '35 - 45 Mins',
     nearbyNeighborhoods: ['Alpharetta', 'Sandy Springs', 'Dunwoody', 'East Cobb'],
+    waterInfrastructure: {
+      "waterSource": "City of Roswell Water Utility & Chattahoochee River",
+      "typicalWaterPressure": "60 - 80 PSI",
+      "predominantSoil": "Alluvial River Valley Silt & Dense Piedmont Clay",
+      "predominantPipeAges": "1960s-1990s Copper & Ductile Iron Mains / Modern CPVC & PEX",
+      "backflowMandates": "Annual Testing for Irrigation & Fire Lines (City of Roswell Water Dept)",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with City of Roswell Amendments"
+},
+    longTailScenarios: [
+      {
+            "issue": "Historic District Septic-to-Sewer Transition Pipe Offset",
+            "neighborhoodContext": "Historic homes near Canton Street converted from old septic tanks to municipal sewer lines often experience ground settling and shear at the foundation transition.",
+            "solution": "Precision excavation of connection joint, PVC SDR-35 transition coupling replacement, and installation of dual two-way exterior sewer cleanouts.",
+            "typicalCost2026": "$950 - $2,200"
+      },
+      {
+            "issue": "Chattahoochee River Valley Crawlspace Moisture Pipe Corrosion",
+            "neighborhoodContext": "High river basin ambient humidity causes premature electrolytic corrosion on uninsulated copper piping and cast iron hangers in Roswell crawlspaces.",
+            "solution": "Copper line remediation, closed-cell foam insulation jacketing, and installation of an automated crawlspace sump pump with check valve.",
+            "typicalCost2026": "$650 - $1,800"
+      }
+],
     faqs: [
       {
         question: 'How do I prevent my crawlspace pipes from freezing in Roswell?',
@@ -521,6 +609,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '35 - 45 Mins',
     nearbyNeighborhoods: ['Smyrna', 'Kennesaw', 'Roswell', 'Sandy Springs'],
+    waterInfrastructure: {
+      "waterSource": "Cobb County-Marietta Water Authority (CCMWA)",
+      "typicalWaterPressure": "65 - 90 PSI",
+      "predominantSoil": "Georgia Red Clay over Kennesaw Granite Bedrock",
+      "predominantPipeAges": "1950s-1980s Cast Iron & Copper / Modern SDR-35 PVC & PEX",
+      "backflowMandates": "Mandatory Annual Backflow Device Certification (CCMWA)",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with Cobb County Code 120-3-3"
+},
+    longTailScenarios: [
+      {
+            "issue": "Cobb County Water Pressure Spikes & Slab Foundation Pinhole Leaks",
+            "neighborhoodContext": "1970s slab-on-grade homes in East Marietta and near Kennesaw Mountain suffer from sub-slab copper pinhole leaks due to soil movement and water velocity.",
+            "solution": "Non-invasive electronic acoustic & thermal imaging slab leak detection, followed by overhead PEX ceiling reroute to avoid jackhammering finished flooring.",
+            "typicalCost2026": "$1,400 - $3,200"
+      },
+      {
+            "issue": "Marietta Square Commercial Grease Interceptor Drain Backup",
+            "neighborhoodContext": "Historic dining establishments on the Marietta Square suffer from heavy FOG (fats, oils, grease) buildup in shared commercial sanitary lines.",
+            "solution": "Scheduled 4,000 PSI hot-water hydro-jetting with degreasing bio-enzymes and quarterly IPC-mandated commercial plumbing inspection.",
+            "typicalCost2026": "$550 - $1,250"
+      }
+],
     faqs: [
       {
         question: 'Do you replace polybutylene pipes in Marietta 1980s homes?',
@@ -567,6 +677,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Testing Required on Commercial & Dedicated Lawn Irrigation Devices (Cobb Water)',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
     },
+    longTailScenarios: [
+      {
+            "issue": "Jonquil City Post-War Ranch Cast Iron Sewer Channel Rot",
+            "neighborhoodContext": "1950s brick ranches along Atlanta Road and Spring Road feature buried cast iron drain lines whose bottoms have corroded through from decades of sulfuric acid exposure.",
+            "solution": "Internal robotic camera inspection followed by CIPP inverted felt epoxy lining, sealing the rusted invert without digging up lawns or concrete driveways.",
+            "typicalCost2026": "$2,200 - $5,500"
+      },
+      {
+            "issue": "Gas Water Heater Thermocouple & Sediment Buildup Failure",
+            "neighborhoodContext": "Aging 40-gallon and 50-gallon atmospheric gas water heaters in Smyrna frequently fail to ignite due to pilot thermocouple carbon soot and heavy bottom sediment.",
+            "solution": "Combustion chamber service, complete bottom tank power-flush, and replacement with 2026 NAECA-compliant high-efficiency Rheem gas unit.",
+            "typicalCost2026": "$320 - $1,850"
+      }
+],
     faqs: [
       {
         question: 'Can you replace rusty galvanized pipes in my Smyrna ranch home?',
@@ -610,6 +734,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '25 - 35 Mins',
     nearbyNeighborhoods: ['College Park', 'Hapeville', 'Downtown Atlanta', 'West End'],
+    waterInfrastructure: {
+      "waterSource": "City of East Point Water & Sewer Department",
+      "typicalWaterPressure": "50 - 70 PSI",
+      "predominantSoil": "South Fulton Piedmont Clay with High Mica Content",
+      "predominantPipeAges": "1940s-1960s Heavy Cast Iron & Galvanized Iron / Modern Schedule 40 PVC",
+      "backflowMandates": "City of East Point Annual Backflow Inspection Program",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with East Point Code Provisions"
+},
+    longTailScenarios: [
+      {
+            "issue": "Cast Iron Drain Stack Heavy Tuberculation & Slow Drainage",
+            "neighborhoodContext": "1940s Tri-Cities bungalows feature 4-inch vertical cast iron stacks choked with iron oxide scale that snags toilet paper and causes frequent main line stoppages.",
+            "solution": "High-speed flexible shaft carbide chain knocking to descale interior pipe walls to original diameter, followed by high-volume hydro-flush.",
+            "typicalCost2026": "$480 - $950"
+      },
+      {
+            "issue": "Municipal Lead Service Line & Gate Valve Seizure",
+            "neighborhoodContext": "Older residences near Main Street feature frozen brass gate valves and aging service lines requiring compliance with the EPA Lead and Copper Rule Improvements.",
+            "solution": "Excavation and replacement of old gate valve with full-port quarter-turn Apollo ball valve and seamless K-copper or CTS PEX service line.",
+            "typicalCost2026": "$850 - $2,600"
+      }
+],
     faqs: [
       {
         question: 'Do you offer emergency 24/7 plumbing in East Point GA?',
@@ -645,6 +791,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '25 - 35 Mins',
     nearbyNeighborhoods: ['East Point', 'Hapeville', 'Union City', 'South Atlanta'],
+    waterInfrastructure: {
+      "waterSource": "City of College Park Water Department",
+      "typicalWaterPressure": "55 - 75 PSI",
+      "predominantSoil": "Compacted Urban Fill & South Fulton Clay",
+      "predominantPipeAges": "1930s-1960s Bell-and-Spigot Cast Iron & Lead Connections / Modern PEX",
+      "backflowMandates": "Annual Commercial Backflow Certification (College Park Public Works)",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with GA Rule 120-3-3"
+},
+    longTailScenarios: [
+      {
+            "issue": "Airport Corridor Jet Vibration Pipe Joint Loosening",
+            "neighborhoodContext": "Homes and boutique hotels adjacent to Hartsfield-Jackson Airport experience persistent low-frequency acoustic vibration that loosens mechanical compression fittings.",
+            "solution": "Inspection and conversion of compression joints to soldered copper or ProPress mechanical crimps with heavy-duty acoustic vibration-dampening pipe clamps.",
+            "typicalCost2026": "$380 - $920"
+      },
+      {
+            "issue": "Historic Main House Emergency Shutoff Valve Failure",
+            "neighborhoodContext": "Turn-of-the-century residences near Woodward Academy often have original curb stops or basement gate valves that snap when shut during an emergency.",
+            "solution": "Curb-side freeze kit pipe isolation, removal of seized gate valve, and installation of a commercial-grade stainless steel ball valve with dual drain ports.",
+            "typicalCost2026": "$320 - $650"
+      }
+],
     faqs: [
       {
         question: 'Can you handle commercial plumbing for hotels in College Park?',
@@ -680,6 +848,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '35 - 45 Mins',
     nearbyNeighborhoods: ['Alpharetta', 'Peachtree Corners', 'Duluth', 'Suwanee'],
+    waterInfrastructure: {
+      "waterSource": "Fulton County Water Resources & Chattahoochee River",
+      "typicalWaterPressure": "60 - 85 PSI",
+      "predominantSoil": "Dense Micaceous Clay over Gwinnett Granitic Gneiss",
+      "predominantPipeAges": "1990s-Present Type-M/L Copper, Polybutylene Transitions & PEX-a",
+      "backflowMandates": "Fulton County Annual Cross-Connection Control Certification",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with Fulton County Amendments"
+},
+    longTailScenarios: [
+      {
+            "issue": "Dual Recirculating Tankless System Cross-Over & Flow Switch Failure",
+            "neighborhoodContext": "St. Ives and Medlock Bridge executive homes utilize parallel tankless water heaters where faulty check valves cause cold water sandwiching and no-hot-water calls.",
+            "solution": "Diagnostic flow sensor calibration, dual check valve replacement, and dedicated Grundfos comfort system thermal sensor tuning.",
+            "typicalCost2026": "$420 - $890"
+      },
+      {
+            "issue": "Irrigation Backflow RPZ Freeze Cracking in Winter",
+            "neighborhoodContext": "Large manicured Johns Creek estates feature exterior Reduced Pressure Zone (RPZ) backflow preventers vulnerable to rapid freeze bursts in January cold snaps.",
+            "solution": "Emergency rebuild of cracked relief valve internal assembly, hydrostatic pressure recertification, and installation of an insulated fiberglass freeze-pouch.",
+            "typicalCost2026": "$340 - $720"
+      }
+],
     faqs: [
       {
         question: 'How often should a tankless water heater be flushed in Johns Creek?',
@@ -715,6 +905,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '35 Mins',
     nearbyNeighborhoods: ['Dunwoody', 'Norcross', 'Johns Creek', 'Berkeley Lake'],
+    waterInfrastructure: {
+      "waterSource": "Gwinnett County Department of Water Resources",
+      "typicalWaterPressure": "70 - 105 PSI (High Pressure Zone - PRV Inspection Recommended)",
+      "predominantSoil": "Piedmont Red Clay with Quartz Veins",
+      "predominantPipeAges": "1970s-1990s Polybutylene, Copper & Modern PEX",
+      "backflowMandates": "Annual Gwinnett DWR Backflow Preventer Certification",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with Gwinnett County Standards"
+},
+    longTailScenarios: [
+      {
+            "issue": "1980s Polybutylene (PB2110) Crimp Ring Dezincification & Joint Leaks",
+            "neighborhoodContext": "Homes in Technology Park and along Peachtree Parkway built with gray polybutylene piping suffer sudden joint ruptures at plastic and cheap brass crimp elbows.",
+            "solution": "Partial or whole-home repiping with lifetime-warrantied PEX-a barrier piping with zero sub-slab joints and manifold shutoffs.",
+            "typicalCost2026": "$3,600 - $6,800"
+      },
+      {
+            "issue": "Main Water Meter Box High Pressure Shock & Leaking PRV",
+            "neighborhoodContext": "Gwinnett municipal water main expansions create pressure spikes exceeding 105 PSI, causing premature pressure regulator diaphragm blowouts.",
+            "solution": "Installation of heavy-duty Watts brass PRV calibrated to 55 PSI with integrated bypass relief and dual union connections.",
+            "typicalCost2026": "$390 - $680"
+      }
+],
     faqs: [
       {
         question: 'Do you serve both Gwinnett and Fulton sides of Peachtree Corners?',
@@ -761,6 +973,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Certified RPZ / DCVA Testing Required (DeKalb Watershed Management)',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Amendments'
     },
+    longTailScenarios: [
+      {
+            "issue": "Mid-Century Basement Sewage Ejector Pump Failure",
+            "neighborhoodContext": "Traditional two-story Dunwoody homes with finished daylight basements rely on submersible sewage ejector pumps that clog from non-dispersible wipes.",
+            "solution": "Replacement with cast-iron 1/2 HP Liberty Pumps vortex impeller sewage grinder pump, heavy-duty silent check valve, and high-water alarm.",
+            "typicalCost2026": "$950 - $1,850"
+      },
+      {
+            "issue": "Cast Iron Under-Slab Kitchen Drain Bellies",
+            "neighborhoodContext": "1960s Dunwoody Club Forest homes have settled red clay beneath slabs that creates dips (bellies) in kitchen horizontal lines where grease and rice collect.",
+            "solution": "Digital camera slope verification, high-pressure hydro-jet scouring, or targeted mini-excavation to re-pitch line to GA code 1/4 inch per foot slope.",
+            "typicalCost2026": "$450 - $2,800"
+      }
+],
     faqs: [
       {
         question: 'Why are slab leaks common in 1960s-1970s Dunwoody ranch homes?',
@@ -804,6 +1030,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '25 - 35 Mins',
     nearbyNeighborhoods: ['Buckhead', 'Dunwoody', 'Sandy Springs', 'Chamblee'],
+    waterInfrastructure: {
+      "waterSource": "DeKalb County Department of Watershed Management",
+      "typicalWaterPressure": "65 - 85 PSI",
+      "predominantSoil": "Granitic Sandy Clay Loam",
+      "predominantPipeAges": "1950s Cast Iron & Copper / Modern Infill PEX & PVC",
+      "backflowMandates": "DeKalb County Watershed Annual Backflow Prevention Program",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with DeKalb County Codes"
+},
+    longTailScenarios: [
+      {
+            "issue": "Finished Basement Slab Foundation Leak Beneath Hardwood",
+            "neighborhoodContext": "Historic and luxury Brookhaven residences in Capital City Club area feature continuous copper lines embedded in concrete that develop high-pressure pinhole sprays.",
+            "solution": "Acoustic micro-sensor listening and FLIR thermal leak mapping followed by an overhead manifold PEX bypass with zero disturbance to antique hardwoods.",
+            "typicalCost2026": "$1,200 - $2,900"
+      },
+      {
+            "issue": "Exterior Foundation Water Hydrostatic Pressure Sump Pump Upgrade",
+            "neighborhoodContext": "Sloped Brookhaven lots suffer from groundwater pooling along foundation walls after intense North Georgia downpours, risking basement flooding.",
+            "solution": "Installation of dual-pump Zoeller cast iron sump system with smart battery-backup inverter pump and dual check valves.",
+            "typicalCost2026": "$1,600 - $3,200"
+      }
+],
     faqs: [
       {
         question: 'Do you offer emergency weekend plumbing in Brookhaven GA?',
@@ -839,6 +1087,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '30 Mins',
     nearbyNeighborhoods: ['Decatur', 'Candler Park', 'Pine Lake', 'East Lake'],
+    waterInfrastructure: {
+      "waterSource": "DeKalb County Department of Watershed Management",
+      "typicalWaterPressure": "55 - 75 PSI",
+      "predominantSoil": "DeKalb Piedmont Fine Sandy Loam",
+      "predominantPipeAges": "1920s-1940s Vitrified Clay Sewer & Galvanized Water / Modern PEX",
+      "backflowMandates": "DeKalb County Annual Backflow Certification",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with Historic Overlay Considerations"
+},
+    longTailScenarios: [
+      {
+            "issue": "Historic Tudor Terracotta Sewer Line Root Choke & Collapse",
+            "neighborhoodContext": "Avondale Estates English Tudor homes constructed in the 1920s feature vitreous clay sewer pipes that have fractured from centuries-old tree roots.",
+            "solution": "Trenchless CIPP pull-in-place pipe restoration creating a seamless structural epoxy pipe within the existing clay conduit.",
+            "typicalCost2026": "$2,400 - $6,200"
+      },
+      {
+            "issue": "Original Brass Faucet Thread Stripping & Valve Stem Calcification",
+            "neighborhoodContext": "Vintage ceramic apron sinks and clawfoot tubs have antique fixtures where modern off-the-shelf cartridges do not seal, causing persistent dripping.",
+            "solution": "Custom machining of brass valve seats, repacking stem glands with Teflon packing, or period-accurate reproduction fixture installation.",
+            "typicalCost2026": "$220 - $550"
+      }
+],
     faqs: [
       {
         question: 'Can you replace plumbing in an Avondale Estates Tudor home without ruining plaster walls?',
@@ -874,6 +1144,28 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     averageResponseTime: '25 - 35 Mins',
     nearbyNeighborhoods: ['Inman Park', 'Virginia-Highland', 'Decatur', 'Lake Claire'],
+    waterInfrastructure: {
+      "waterSource": "City of Atlanta Hemphill Water Treatment Plant",
+      "typicalWaterPressure": "45 - 65 PSI",
+      "predominantSoil": "Atlanta Piedmont Mica Silt Loam",
+      "predominantPipeAges": "1910s-1930s Cast Iron Stacks & Galvanized Supply / Modern PEX-a",
+      "backflowMandates": "City of Atlanta Watershed Management Cross-Connection Testing",
+      "buildingCodeStandard": "2024 International Plumbing Code (IPC) with City of Atlanta Watershed Standards"
+},
+    longTailScenarios: [
+      {
+            "issue": "Ridge Line Low Water Pressure on Second-Story Craftsman Additions",
+            "neighborhoodContext": "Elevated topography in Candler Park often results in lower street pressure (40–45 PSI), leading to weak shower flow when modern master suites are added upstairs.",
+            "solution": "Installation of a variable-speed DAB Mini3 smart booster pump system to maintain guaranteed 60 PSI throughout all bathroom groups.",
+            "typicalCost2026": "$1,450 - $2,600"
+      },
+      {
+            "issue": "Galvanized-to-Copper Dissimilar Metal Dielectric Corrosion",
+            "neighborhoodContext": "Previous remodel repairs in Candler Park often connected copper directly to old galvanized piping without dielectric unions, causing rapid galvanic corrosion.",
+            "solution": "Removal of corroded joints and installation of certified dielectric brass transition unions with clear PEX jumpers.",
+            "typicalCost2026": "$280 - $650"
+      }
+],
     faqs: [
       {
         question: 'How fast can a plumber arrive at my Candler Park home?',
@@ -920,6 +1212,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Testing on Commercial & Dedicated Irrigation Double Checks (HCWA)',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
     },
+    longTailScenarios: [
+      {
+            "issue": "Suburban Electric Water Heater Lower Element Burnout",
+            "neighborhoodContext": "Stockbridge single-family homes with electric water heaters face heavy mineral sediment collecting at the tank base, insulating and burning out lower heating elements.",
+            "solution": "Drain flushing, installation of low-watt-density titanium incoloy heating elements, and replacement of degraded sacrificial magnesium anode rod.",
+            "typicalCost2026": "$240 - $420"
+      },
+      {
+            "issue": "Henry County Expansive Red Clay Sewer Joint Misalignment",
+            "neighborhoodContext": "Seasonal wet-dry cycles in South Metro clay cause soil swelling that pulls apart PVC sewer glue joints on 4-inch SDR-35 residential lateral lines.",
+            "solution": "Excavation and alignment correction with heavy-duty banded Fernco shear couplings and crushed stone bed stabilization.",
+            "typicalCost2026": "$850 - $2,100"
+      }
+],
     faqs: [
       {
         question: 'Do you offer emergency plumbing and leak detection in Stockbridge GA?',
@@ -974,6 +1280,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Certified RPZ / DCVA Testing Required by Fayette County Water System',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA State Amendments'
     },
+    longTailScenarios: [
+      {
+            "issue": "Crawlspace Polyethylene PEX Crimp Fitting Dezincification Leaks",
+            "neighborhoodContext": "1990s developments in Fayetteville using yellow brass crimp fittings experience selective leaching of zinc (dezincification), causing brittle white mineral crust and leaks.",
+            "solution": "Systematic crawlspace inspection and replacement of substandard brass fittings with ASTM F1960 cold expansion polymer PEX-a fittings.",
+            "typicalCost2026": "$580 - $1,650"
+      },
+      {
+            "issue": "Septic Effluent Backup into Ground Floor Showers",
+            "neighborhoodContext": "Older Fayetteville acreage properties with private septic systems suffer from root-clogged baffle tees and hydraulic overload during torrential rainstorms.",
+            "solution": "Emergency sewer line clearing, diagnostic camera verification, and installation of an exterior mainline full-flow backwater check valve.",
+            "typicalCost2026": "$650 - $1,400"
+      }
+],
     faqs: [
       {
         question: 'Can you service homes and production facilities in the Trilith area of Fayetteville?',
@@ -1024,6 +1344,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Test Required on Commercial & Dedicated Lawn Irrigation Devices (Gwinnett DWR)',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Minimum Standard'
     },
+    longTailScenarios: [
+      {
+            "issue": "Closed System Water Thermal Expansion Tank Rupture",
+            "neighborhoodContext": "Snellville homes with backflow check valves at the water meter experience pressure surges up to 140 PSI during water heater cycles when the expansion tank fails.",
+            "solution": "Replacement of waterlogged expansion tank with pre-charged butyl diaphragm thermal expansion tank calibrated to incoming municipal pressure.",
+            "typicalCost2026": "$260 - $480"
+      },
+      {
+            "issue": "Main Water Line Polybutylene Yard Leak Between Meter and House",
+            "neighborhoodContext": "Subdivisions along Scenic Highway built in the 1980s and 1990s face sudden saturated lawn patches where blue polybutylene service lines split.",
+            "solution": "Trenchless directional boring and pull-through of 1-inch 200 PSI blue-stripe poly service line with lifetime brass compression fittings.",
+            "typicalCost2026": "$1,750 - $3,100"
+      }
+],
     faqs: [
       {
         question: 'Why do so many Snellville homes have water pressure issues?',
@@ -1073,6 +1407,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Testing Required by Fayette County Water System on Lawn Irrigation & Commercial Double Checks',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Amendments'
     },
+    longTailScenarios: [
+      {
+            "issue": "Golf Cart Community Slab Leak Acoustic Detection & Bypass",
+            "neighborhoodContext": "Peachtree City master-planned villages feature slab foundations where hot water copper loops run beneath finished living rooms and kitchen islands.",
+            "solution": "Hydrogen-nitrogen tracer gas testing and sub-surface acoustic correlation to pinpoint leaks within 6 inches, followed by non-destructive ceiling bypass.",
+            "typicalCost2026": "$1,300 - $2,800"
+      },
+      {
+            "issue": "Hybrid Heat Pump Water Heater Efficiency & Condensate Drain Clog",
+            "neighborhoodContext": "Energy-conscious Peachtree City homeowners installing hybrid electric heat pump water heaters face acid condensate line blockages and compressor errors.",
+            "solution": "Condensate trap cleanout, neutralization tube installation, and airflow duct inspection complying with Georgia energy conservation code.",
+            "typicalCost2026": "$220 - $480"
+      }
+],
     faqs: [
       {
         question: 'Do your plumbers service all villages across Peachtree City?',
@@ -1123,6 +1471,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Testing on Commercial & Dedicated Lawn Irrigation RPZ / DCVA (Cobb Water System)',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
     },
+    longTailScenarios: [
+      {
+            "issue": "Granite Sub-Base Rock Shallow Sewer Line Freeze Vulnerability",
+            "neighborhoodContext": "Kennesaw Mountain granite bedrock often forces drain and sewer lines to run closer to the 12-inch frost line, risking freeze-ups and joint separation.",
+            "solution": "Insulated trenching with closed-cell polyisocyanurate insulation boards and pipe slope correction to prevent standing water pockets.",
+            "typicalCost2026": "$850 - $2,400"
+      },
+      {
+            "issue": "Exterior Hose Bibb Anti-Siphon Freeze Burst",
+            "neighborhoodContext": "Winter Arctic blasts across Cobb County cause trapped water behind garden hose attachments to split frost-free sillcock copper barrels inside crawlspaces.",
+            "solution": "Removal of split hydrant and installation of Woodford Model 19 anti-burst frost-proof sillcock with integral vacuum breaker.",
+            "typicalCost2026": "$260 - $450"
+      }
+],
     faqs: [
       {
         question: 'Why is water pressure so high in my Kennesaw home?',
@@ -1173,6 +1535,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Testing on Commercial & Dedicated Irrigation Systems (CCWSA)',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Amendments'
     },
+    longTailScenarios: [
+      {
+            "issue": "Cherokee County Municipal Pressure Surges & Water Heater Relief Valve Drips",
+            "neighborhoodContext": "Rapid housing expansion off Highway 92 produces dramatic daytime water pressure fluctuations that trigger temperature and pressure (T&P) safety relief valve discharge.",
+            "solution": "Testing static and dynamic water pressure, installing high-flow brass PRV, and piping new T&P copper discharge line to exterior.",
+            "typicalCost2026": "$380 - $680"
+      },
+      {
+            "issue": "Tankless Gas Water Heater Hard Water Scale Descaling",
+            "neighborhoodContext": "Rinnai and Navien tankless units in Woodstock subdivisions accumulate mineral scale on copper heat exchanger fins, decreasing flow rate.",
+            "solution": "Complete isolation valve descaling flush with commercial-grade food-grade acid, error code reset, and water hardness testing.",
+            "typicalCost2026": "$280 - $420"
+      }
+],
     faqs: [
       {
         question: 'Do you provide slab leak detection in Towne Lake Woodstock homes?',
@@ -1223,6 +1599,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Certified RPZ / DCVA Testing Required by Gwinnett DWR',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA State Minimum Standard'
     },
+    longTailScenarios: [
+      {
+            "issue": "Commercial Restaurant Strip Center Grease Trap Main Sewer Blockage",
+            "neighborhoodContext": "Duluth mixed-use retail corridors along Buford Highway feature heavily loaded commercial kitchen waste lines prone to saponified grease blockages.",
+            "solution": "Commercial hydro-jetting with 35-degree rotating warthog nozzle at 4,000 PSI, grease trap baffle inspection, and compliance certification.",
+            "typicalCost2026": "$650 - $1,500"
+      },
+      {
+            "issue": "Multi-Generational Home High-Capacity Water Demand Shortage",
+            "neighborhoodContext": "Large Duluth residences with 5+ bathrooms face simultaneous morning hot water depletion on traditional single 50-gallon tank setups.",
+            "solution": "Conversion to an endless on-demand 199,000 BTU condensing tankless water heater with integrated recirculation pump.",
+            "typicalCost2026": "$2,800 - $4,600"
+      }
+],
     faqs: [
       {
         question: 'Do you offer commercial restaurant plumbing and grease trap jetting in Duluth?',
@@ -1273,6 +1663,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Certified Backflow Assembly Testing (Gwinnett DWR / City of Suwanee)',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
     },
+    longTailScenarios: [
+      {
+            "issue": "Town Center Mixed-Use Backflow Preventer Annual Certification",
+            "neighborhoodContext": "Suwanee commercial retail and live-work townhome developments require strict annual testing of Double Check Valve Assemblies (DCVA) per Gwinnett Water.",
+            "solution": "Certified backflow testing, differential pressure relief valve recalibration, and official filing of compliance paperwork with municipal authorities.",
+            "typicalCost2026": "$180 - $350"
+      },
+      {
+            "issue": "Water Softener Loop Installation for Hard Mineral Protection",
+            "neighborhoodContext": "Homeowners in Laurel Springs and riverfront communities experience white calcium spotting on glass shower doors and premature faucet aerator clogging.",
+            "solution": "Plumbing rough-in of whole-house filtration and ion-exchange water softener loop with bypass valve and brine discharge line.",
+            "typicalCost2026": "$1,400 - $2,800"
+      }
+],
     faqs: [
       {
         question: 'Do you service tankless water heaters in Suwanee luxury subdivisions?',
@@ -1323,6 +1727,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Mandatory Testing for Commercial & Dedicated Irrigation Devices (Gwinnett DWR)',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA State Amendments'
     },
+    longTailScenarios: [
+      {
+            "issue": "Deep Red Clay Ground Settling Cracking 4-Inch PVC Sewer Laterals",
+            "neighborhoodContext": "Historic Lawrenceville areas experience severe ground shifting during seasonal droughts and downpours, causing shear fractures in underground sewer pipe.",
+            "solution": "Trenchless point repair or CIPP cured-in-place pipe lining to bridge the structural fracture without excavating landscaped yards.",
+            "typicalCost2026": "$1,800 - $4,200"
+      },
+      {
+            "issue": "Cast Iron Kitchen Sink Drain Pipe Internal Wall Corrosion",
+            "neighborhoodContext": "1960s-1970s Lawrenceville ranches feature horizontal cast iron kitchen drain arms that have thinned and leaked inside drywall cavities.",
+            "solution": "Targeted wall access, cut-out of deteriorated cast iron, and replacement with modern schedule 40 PVC DWV piping with cleanout tee.",
+            "typicalCost2026": "$420 - $890"
+      }
+],
     faqs: [
       {
         question: 'Do you replace blue polybutylene pipes in 1980s Lawrenceville subdivisions?',
@@ -1373,6 +1791,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Certified Testing Required on Commercial & Dedicated Lawn Irrigation Lines',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA Rule 120-3-3'
     },
+    longTailScenarios: [
+      {
+            "issue": "Lake Lanier Sloped Topography High Water Pressure Extremes",
+            "neighborhoodContext": "Subdivisions situated on rolling hills near Lake Lanier experience municipal street pressures up to 125 PSI at bottom-elevation cul-de-sacs.",
+            "solution": "Installation of commercial-grade high-capacity dual pressure regulators with downstream pressure gauge and thermal expansion protection.",
+            "typicalCost2026": "$450 - $820"
+      },
+      {
+            "issue": "Lake Property Seasonal Dock Water Line Winterization & Backflow",
+            "neighborhoodContext": "Shoreline residences along Lake Lanier feature long exposed water runs to boat docks susceptible to catastrophic freezing in winter.",
+            "solution": "Installation of freeze-proof stop-and-waste shutoff valves, compressed air blowout ports, and backflow isolation valves.",
+            "typicalCost2026": "$280 - $650"
+      }
+],
     faqs: [
       {
         question: 'Do you service private well water systems and pressure tanks in Cumming?',
@@ -1423,6 +1855,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Mandatory Testing Required by Douglas WSA for Commercial & Irrigation Devices',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Minimum Standard'
     },
+    longTailScenarios: [
+      {
+            "issue": "Douglas County Ridge Pressure Drops & Water Heater Bursting",
+            "neighborhoodContext": "Elevated ridges along Highway 5 experience pressure swings that stress aging water heater storage tanks, leading to sudden tank bottom ruptures.",
+            "solution": "Emergency same-day removal, cleanup, and installation of a 2026 compliant Bradford White or Rheem gas/electric water heater with pan and sensor.",
+            "typicalCost2026": "$1,450 - $2,600"
+      },
+      {
+            "issue": "Slab Foundation Copper Line Pinhole Leak Detection",
+            "neighborhoodContext": "1970s and 1980s ranch homes in Douglasville built directly on red clay slabs develop subterranean copper leaks causing warm spots on floors.",
+            "solution": "Digital acoustic listening, thermal imaging, and overhead PEX repipe routing through attic spaces to eliminate under-slab vulnerability.",
+            "typicalCost2026": "$1,350 - $2,950"
+      }
+],
     faqs: [
       {
         question: 'Do you service homes in both Arbor Place and rural Douglas County?',
@@ -1473,6 +1919,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Testing Required on Commercial & Dedicated Lawn Irrigation Devices (City of Canton / CCWSA)',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with GA State Amendments'
     },
+    longTailScenarios: [
+      {
+            "issue": "Cherokee County Well Water Sediment Clogging Cartridge Faucets",
+            "neighborhoodContext": "Properties on the perimeter of Canton operating on private or community well systems experience fine mica grit that jams ceramic faucet disc cartridges.",
+            "solution": "Installation of a 50-micron automatic spin-down sediment pre-filter followed by complete fixture cartridge disassembly and flushing.",
+            "typicalCost2026": "$320 - $780"
+      },
+      {
+            "issue": "Tankless Water Heater Upgrade on Propane Gas Supply",
+            "neighborhoodContext": "Rural Canton estates utilizing propane (LP) require specialized high-efficiency tankless gas water heater conversions with properly sized gas supply lines.",
+            "solution": "LP conversion kit installation, dedicated 3/4-inch gas line sizing, direct concentric venting through roof, and digital temperature programming.",
+            "typicalCost2026": "$2,600 - $4,400"
+      }
+],
     faqs: [
       {
         question: 'Do you service master-planned communities like Bridgemill and Woodmont in Canton?',
@@ -1523,6 +1983,20 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       backflowMandates: 'Annual Mandatory Testing Required by Newnan Utilities / Coweta Water Authority',
       buildingCodeStandard: '2024 International Plumbing Code (IPC) with Georgia State Amendments'
     },
+    longTailScenarios: [
+      {
+            "issue": "Historic Downtown Coweta Cast Iron Bell & Spigot Joint Leakage",
+            "neighborhoodContext": "Turn-of-the-century Victorian homes in Newnan feature oakum-and-lead packed bell-and-spigot cast iron waste stacks that dry out and leak sewer gas.",
+            "solution": "Smoke testing leak identification, removal of deteriorated joints, and modern mechanical transition with heavy-duty hubless couplings.",
+            "typicalCost2026": "$480 - $1,400"
+      },
+      {
+            "issue": "Suburban Sewer Lateral Belly & Repeated Toilet Stoppages",
+            "neighborhoodContext": "Rapidly developed subdivisions in East Newnan experience uncompacted trench settling that creates dips (bellies) where toilet waste stalls.",
+            "solution": "Color video pipeline inspection with digital depth sonde tracing, spot excavation, and re-laying pipe on compacted gravel bedding.",
+            "typicalCost2026": "$1,200 - $3,200"
+      }
+],
     faqs: [
       {
         question: 'Can you repipe a historic Victorian home in Newnan without damaging original walls?',

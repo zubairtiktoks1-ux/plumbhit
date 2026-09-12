@@ -2307,6 +2307,180 @@ Most modern garbage disposals (InSinkErator, Moen, Waste King) feature a manual 
     imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
     imageAlt: 'Master plumber repairing kitchen sink garbage disposal unit and clearing jammed impeller blades'
   }
+,
+{
+  "id": "post-47",
+  "slug": "diy-plumbing-mistakes-that-fail-georgia-inspection",
+  "title": "10 DIY Plumbing Mistakes That Fail Georgia Code Inspections (2026 Master Plumber Guide)",
+  "metaTitle": "10 DIY Plumbing Mistakes That Fail Georgia Code Inspection",
+  "metaDescription": "Avoid costly DIY plumbing blunders that fail GA building inspections. Learn the top 10 violations, including unvented S-traps, improper slopes, and unpermitted gas work.",
+  "publishDate": "2026-08-28",
+  "readTime": "9 min read",
+  "category": "Plumbing Codes",
+  "author": {
+    "name": "David Sterling",
+    "role": "Senior Plumbing Code Inspector & Consultant",
+    "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=256&q=80"
+  },
+  "excerpt": "Planning a home remodel or DIY plumbing repair in Atlanta? Learn the 10 most common code violations that trigger failed inspections under the 2024 International Plumbing Code (IPC) and Georgia Rule 120-3-3.",
+  "quickAnswer": {
+    "question": "What are the most common DIY plumbing code violations in Georgia?",
+    "answer": "The top DIY code failures in Georgia include unvented S-traps, insufficient drain pipe slope (under 1/4 inch per foot), connecting galvanized steel directly to copper without dielectric isolation, and omitting thermal expansion tanks on closed water heater systems.",
+    "estimatedCost": "$250 - $1,400 to remediate failed DIY work"
+  },
+  "contentMarkdown": "## Why Georgia Plumbing Code Compliance Protects Your Home and Wallet\n\nWhether you are finishing a basement bathroom in Dunwoody, renovating a mid-century kitchen in Decatur, or replacing a water heater in Marietta, plumbing systems in the state of Georgia are governed strictly by the **2024 International Plumbing Code (IPC)** along with **Georgia State Minimum Standard Amendments (Rule 120-3-3)**.\n\nWhen homeowners attempt DIY plumbing or hire unlicensed handymen, common violations can cause health hazards (such as sewer gas infiltration or potable water contamination) and halt real estate sales during buyer home inspections.\n\nBelow are the 10 most frequent plumbing code violations our master plumbers encounter and correct across Metro Atlanta.\n\n---\n\n## The Top 10 Georgia Code Violations\n\n### 1. The Prohibited \"S-Trap\" Under Sinks\n* **The Code Rule (IPC § 1002.4):** Every fixture trap must be protected by an approved plumbing vent. S-traps lack a horizontal vent arm, which causes the rush of draining water to siphon out the water seal, allowing poisonous sewer gas (hydrogen sulfide) to escape into your living spaces.\n* **The Compliant Fix:** Replace with a properly vented **P-trap** configuration. If connecting to a remote wall vent is impossible, install a certified **Air Admittance Valve (AAV / Studor Vent)** located at least 4 inches above the horizontal drain line.\n\n### 2. Inadequate Drain Pipe Pitch and Slope\n* **The Code Rule (IPC § 704.1):** Pipes 2 inches or smaller in diameter must slope downwards at a minimum pitch of **1/4 inch per foot** toward the main stack. Pipes 3 to 6 inches must slope at least **1/8 inch per foot**.\n* **The Consequence:** Too shallow a slope causes solids and toilet paper to stall and calcify; too steep a slope allows water to outrun solids, causing chronic sewer blockages.\n\n### 3. Missing Thermal Expansion Tank on Closed Water Systems\n* **The Code Rule (GA Rule 120-3-3 & IPC § 607.3):** Because water utilities across Fulton, DeKalb, Cobb, and Gwinnett require backflow preventers or check valves at the water meter, residential plumbing systems are classified as **closed loops**. When water heats, it expands. Without an expansion tank, static pressure can spike past 140 PSI, damaging faucets and water heater vessels.\n\n### 4. Galvanized Steel Connected Directly to Copper Without Dielectric Unions\n* **The Violation:** Dissimilar metals in direct contact create a galvanic cell in the presence of water, causing rapid electrolytic corrosion and sudden pinhole blowouts.\n* **The Compliant Fix:** Install certified dielectric brass unions or insert a minimum 6-inch non-conductive PEX or brass bridge between the metals.\n\n### 5. Inaccessible Cleanouts\n* **The Code Rule (IPC § 708):** Cleanouts must remain fully accessible with minimum clearance (typically 18 inches) for diagnostic camera insertion and motorized augering. Covering cleanouts behind finished drywall or flooring during remodels violates code.\n\n### 6. Incorrect Fitting Direction in Drainage Systems\n* **The Violation:** Installing standard 90-degree elbows or directional tees where long-sweep 90s or sanitary tees are required creates high turbulence and frequent snags.\n\n### 7. Uninsulated Water Pipes in Exterior Walls & Unconditioned Spaces\n* **The Code Rule:** In North Georgia climate zone 3A/4, water supply pipes running through crawlspaces, exterior walls, or unheated attics must be wrapped in minimum R-4 closed-cell insulation jacketing to prevent winter freeze bursts.\n\n### 8. Gas Water Heater Inadequate Combustion Air & Improper Flue Pitch\n* **The Code Rule (NFPA 54 / IFGC):** Atmospheric gas water heaters must have dedicated combustion air vents and flue vent pipes pitched upward at a minimum 1/4 inch per foot to prevent carbon monoxide backdrafting.\n\n### 9. Flexible Corrugated \"Accordion\" Drain Extensions Under Sinks\n* **The Violation:** Accordion plastic slip-joint extensions trap food debris, hair, and bacteria inside the ridges and frequently crack, violating IPC smooth-wall drainage standards.\n\n### 10. Failure to Pull Georgia Municipal Plumbing Permits\n* **The Requirement:** In Fulton, DeKalb, and Cobb counties, replacing a water heater, moving drain lines, or repiping requires an official permit and rough-in inspection. Unpermitted work must often be exposed and reinspected at the owner's expense during property sales.",
+  "faqs": [
+    {
+      "question": "Can an Atlanta homeowner perform their own plumbing work legally?",
+      "answer": "Under Georgia law (O.C.G.A. § 43-14-13), a homeowner may perform basic plumbing work on their own single-family primary residence, but must still pull permits where required and pass official municipal code inspections."
+    },
+    {
+      "question": "How do I fix a failed plumbing inspection in Atlanta?",
+      "answer": "If an inspector issues a correction notice, contact a Georgia-licensed Master Plumber (#MP209418). We review the inspection report, correct the piping geometry, and schedule a reinspection."
+    }
+  ],
+  "relatedPostSlugs": [
+    "georgia-plumbing-permits-when-required",
+    "water-heater-expansion-tank-guide",
+    "how-much-does-a-plumber-cost-in-atlanta"
+  ],
+  "relatedServiceSlugs": [
+    "water-heaters",
+    "repiping",
+    "drain-cleaning"
+  ],
+  "imageUrl": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80",
+  "imageAlt": "Plumbing code inspector checking pipe alignment and PEX water lines in Atlanta Georgia"
+},
+{
+  "id": "post-48",
+  "slug": "gas-tankless-vs-electric-hybrid-heat-pump-water-heater",
+  "title": "Gas Tankless vs. Hybrid Heat Pump Water Heater: Atlanta Cost, ROI & Code Comparison (2026)",
+  "metaTitle": "Gas Tankless vs Hybrid Heat Pump Water Heater | Atlanta GA Guide",
+  "metaDescription": "Comparing natural gas tankless vs electric hybrid heat pump water heaters in Metro Atlanta. Discover 2026 Georgia rebate savings, installation costs, and long-term energy ROI.",
+  "publishDate": "2026-09-02",
+  "readTime": "8 min read",
+  "category": "Water Heaters",
+  "author": {
+    "name": "Marcus Vance",
+    "role": "Georgia Master Plumber (License #MP209418)",
+    "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=256&q=80"
+  },
+  "excerpt": "Deciding between a condensing gas tankless or an electric hybrid heat pump water heater in Atlanta? Compare upfront costs, Georgia Power rebates, federal tax credits, and annual operating costs.",
+  "quickAnswer": {
+    "question": "Which is better in Atlanta: Gas Tankless or Hybrid Heat Pump?",
+    "answer": "Gas tankless is best for high-demand families with natural gas lines needing endless hot water and compact wall mounting. Electric hybrid heat pump is ideal for all-electric homes or unfinished basements, cutting water heating electrical bills by up to 70% and qualifying for up to $2,000 in federal 25C tax credits.",
+    "estimatedCost": "$2,400 - $4,800 turnkey installation"
+  },
+  "contentMarkdown": "## Upgrading Your Atlanta Water Heating System in 2026\n\nWith water heating accounting for approximately **18% of the average Georgia household's utility bill**, upgrading an aging 10-to-15-year-old atmospheric water heater is one of the highest-ROI investments you can make.\n\nIn 2026, two energy-efficient technologies dominate Metro Atlanta replacements:\n1. **Condensing Natural Gas Tankless Units** (e.g., Navien NPE-240A2, Rinnai RSC199iN)\n2. **Electric Hybrid Heat Pump Water Heaters** (e.g., Rheem ProTerra, Bradford White AeroTherm)\n\nBelow is an honest, master-plumber comparison tailored to North Georgia climate dynamics, Atlanta utility rates, and municipal installation requirements.\n\n---\n\n## Side-by-Side Comparison: Atlanta 2026 Specs\n\n| Feature | Condensing Gas Tankless | Hybrid Heat Pump (Electric) |\n| :--- | :--- | :--- |\n| **Hot Water Capacity** | Continuous / Endless (Up to 11.2 GPM) | 50, 65, or 80 Gallon Storage |\n| **Space Required** | Wall-mounted (Zero footprint) | Vertical floor space (approx. 10x10 ft room) |\n| **Uniform Energy Factor (UEF)** | 0.95 – 0.97 UEF | 3.50 – 4.07 UEF (350%+ efficiency) |\n| **Average Annual Energy Cost** | $180 – $260 / year (Natural Gas) | $110 – $165 / year (Electricity) |\n| **Turnkey Installed Cost (Atlanta)** | $2,800 – $4,600 | $2,400 – $3,900 |\n| **Federal Tax Credit (IRA 25C)** | Up to $600 | Up to $2,000 (30% of project cost) |\n| **Georgia Power / Utility Rebates** | Scant gas rebates ($100-$200) | Up to $500 – $1,000 utility rebates |\n| **Expected Lifespan** | 20+ Years | 13 – 16 Years |\n\n---\n\n## When to Choose a Gas Tankless System in Atlanta\n\nA condensing natural gas tankless system is the gold standard if:\n* **You have existing natural gas service** with an adequate meter (minimum 200,000 BTU/hr capacity).\n* **You have a large family or multi-shower morning demand:** Tankless heats water on demand at 8 to 11.2 gallons per minute, eliminating the risk of someone running out of hot water.\n* **You need floor space:** Freeing up a 6-foot basement or utility closet floor space for extra storage.\n\n## When to Choose a Hybrid Heat Pump System in Atlanta\n\nAn electric hybrid heat pump is the superior financial decision if:\n* **Your home is all-electric** or upgrading your gas line is cost-prohibitive.\n* **You have an unconditioned basement or large garage:** Heat pumps absorb ambient warmth and exhaust cool, dehumidified air—acting as a free dehumidifier for damp North Georgia basements!\n* **You want maximum tax incentives:** Combining the federal IRA $2,000 tax credit with local utility rebates drops net out-of-pocket costs significantly.",
+  "faqs": [
+    {
+      "question": "Do tankless water heaters require special descaling in Atlanta?",
+      "answer": "Yes. While Atlanta municipal water is relatively soft to moderate, mineral scale bakes onto the copper heat exchanger over time. An annual citric acid flush ($180 - $280) maintains maximum heating efficiency."
+    },
+    {
+      "question": "Will a hybrid heat pump make my basement too cold in winter?",
+      "answer": "In Metro Atlanta basements, hybrid water heaters drop ambient room temperature by roughly 2 to 4°F while running. This cooling is beneficial 8 months of the year and easily managed in winter."
+    }
+  ],
+  "relatedPostSlugs": [
+    "tankless-vs-tank-water-heaters-atlanta",
+    "tankless-water-heater-descaling-flushing-guide",
+    "water-heater-repair-vs-replacement"
+  ],
+  "relatedServiceSlugs": [
+    "water-heaters",
+    "tankless-water-heaters"
+  ],
+  "imageUrl": "https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&w=1200&q=80",
+  "imageAlt": "High-efficiency tankless water heater installed in an Atlanta home basement"
+},
+{
+  "id": "post-49",
+  "slug": "toilet-bubbling-when-shower-runs-drain-vent-fix",
+  "title": "Why Does My Toilet Bubble When the Shower Runs? Drain-Waste-Vent Causes & Fixes",
+  "metaTitle": "Why Does Toilet Bubble When Shower Runs? Causes & Fixes | Atlanta GA",
+  "metaDescription": "Hear gurgling or bubbling from your toilet when showering or running the sink? Learn why blocked plumbing vents or main sewer clogs cause siphonage and how to fix it.",
+  "publishDate": "2026-09-06",
+  "readTime": "7 min read",
+  "category": "Drain Cleaning",
+  "author": {
+    "name": "Marcus Vance",
+    "role": "Georgia Master Plumber (License #MP209418)",
+    "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=256&q=80"
+  },
+  "excerpt": "If your toilet bowl gurgles or bubbles whenever someone takes a shower or drains the bathtub, your plumbing system is gasping for air. Learn the 3 root causes and how master plumbers fix it.",
+  "quickAnswer": {
+    "question": "Why does the toilet bubble when the shower runs?",
+    "answer": "When a shower drains, large volumes of water create negative pressure inside the drain pipe. If the roof vent pipe is blocked or there is a partial mainline blockage, air is sucked through the toilet trap seal, causing bubbling and gurgling sounds.",
+    "estimatedCost": "$150 - $420 for vent clearing or mainline augering"
+  },
+  "contentMarkdown": "## What Causes a Gurgling, Bubbling Toilet?\n\nFew sounds in a home are as unsettling as hearing your toilet bowl **gurgle, sputter, and bubble** while running water in an adjacent shower or bathtub.\n\nIn a properly functioning plumbing system, water flows smoothly down drains because air enters through roof vent stacks, balancing pressure. When a toilet bubbles during a shower, it means your plumbing system has developed a **pressure imbalance (negative pressure vacuum or positive pressure air push)**.\n\nHere is the technical diagnosis of why this happens in Atlanta homes and how to resolve it permanently.\n\n---\n\n## The 3 Most Common Root Causes\n\n### 1. Roof Plumbing Vent Stack Clogged (Most Common in Leafy Atlanta)\nAtlanta is known as the \"City in a Forest,\" with dense canopies of mature oaks, pines, and sweetgum trees. In fall and winter, fallen leaves, pine needles, squirrel nuts, or bird nests frequently fall into uncovered roof plumbing vent pipes.\n* **The Physics:** As shower wastewater rushes down the vertical pipe, it creates a piston effect, drawing air behind it. If the roof vent is blocked, the vacuum pulls air through the toilet bowl trap, breaking the water seal and bubbling loudly.\n\n### 2. Main Sewer Line Developing a Partial Obstruction\nIf the blockage is downstream in your 4-inch main building sewer line (caused by tree root intrusion in clay pipes or accumulated flushable wipes), water draining from the shower fills the pipe and forces trapped air backward through the lowest available fixture—the toilet bowl.\n* **Warning Sign:** If wastewater starts backing up into the shower pan or tub while the toilet bubbles, shut off all water immediately—this indicates an active sewer backup!\n\n### 3. Sagging Pipe Belly in Crawlspace or Yard\nIn older Atlanta neighborhoods like Inman Park, Kirkwood, and East Point, shifting clay soil can cause horizontal drain pipes to settle and dip (a pipe belly). Standing water inside the dip acts like an accidental trap, restricting air movement.\n\n---\n\n## Diagnostic Checklist: What to Test First\n\n1. **Test Other Fixtures:** Does the toilet bubble when you run the bathroom sink? If yes, the issue is close to the bathroom group. If it only bubbles during high-volume drainage (washing machine discharge or shower), the issue is in the main stack or sewer lateral.\n2. **Inspect the Roof Vent:** From a ladder or ground binoculars, check if the plumbing vent flashing and pipe protruding through the roof is clear of leaves and debris.\n3. **Check for Sewer Gas Odor:** If the bubbling is accompanied by a rotten-egg smell, the water trap seal has been broken, allowing dangerous sewer gas into your home.\n\n---\n\n## Professional Solutions\n\n* **Roof Vent Clearing & Hydro-Flush ($150 - $280):** Augering vent stacks from the roofline and installing protective stainless steel mesh debris caps.\n* **Mainline Motorized Snaking & Camera Inspection ($220 - $450):** Clearing tree roots or paper blockages through an exterior cleanout.\n* **High-Pressure 3,500 PSI Hydro-Jetting ($350 - $650):** Restoring full internal diameter to older grease-encrusted pipes.",
+  "faqs": [
+    {
+      "question": "Is a bubbling toilet an immediate plumbing emergency?",
+      "answer": "If water or sewage is rising in your shower or tub while the toilet bubbles, yes—call an emergency plumber immediately. If there is no backup and only bubbling sounds, it is an urgent warning sign that should be serviced within 24 to 48 hours before total stoppage occurs."
+    },
+    {
+      "question": "Can chemical drain cleaners fix a bubbling toilet?",
+      "answer": "No. Chemical drain cleaners will not clear an obstructed roof vent and can generate toxic fumes when combined with sewer gas or splash back onto skin. Never pour chemicals into a gurgling system."
+    }
+  ],
+  "relatedPostSlugs": [
+    "best-ways-to-avoid-drain-clogs",
+    "signs-you-need-emergency-plumbing-repair",
+    "hydro-jetting-vs-snaking-sewer-lines"
+  ],
+  "relatedServiceSlugs": [
+    "drain-cleaning",
+    "sewer-repair"
+  ],
+  "imageUrl": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+  "imageAlt": "Atlanta master plumber diagnosing drain-waste-vent line and clearing toilet gurgling issue"
+},
+{
+  "id": "post-50",
+  "slug": "sub-slab-leak-detection-without-breaking-floors",
+  "title": "Non-Invasive Under-Slab Leak Detection: How Plumbers Pinpoint Leaks Without Tearing Up Flooring",
+  "metaTitle": "Non-Invasive Slab Leak Detection Atlanta | No Damaged Floors",
+  "metaDescription": "Suspicious warm spot on your hardwood or high water bill? Learn how Atlanta plumbers use ultrasonic acoustic sensors and thermal imaging to locate sub-slab leaks without breaking concrete.",
+  "publishDate": "2026-09-10",
+  "readTime": "8 min read",
+  "category": "Leak Detection",
+  "author": {
+    "name": "Marcus Vance",
+    "role": "Georgia Master Plumber (License #MP209418)",
+    "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=256&q=80"
+  },
+  "excerpt": "Suspect a slab leak beneath your Atlanta home? Discover how master plumbers use ultrasonic ground sensors, FLIR thermal imaging, and tracer gas to locate pressurized leaks within inches without jackhammering.",
+  "quickAnswer": {
+    "question": "How do plumbers locate leaks under concrete slabs without digging?",
+    "answer": "Plumbers use electro-acoustic ground microphones that listen for high-frequency water hiss, FLIR thermal imaging cameras that reveal hot water signatures through concrete and flooring, and non-toxic nitrogen-hydrogen tracer gas detectors to pinpoint pipe ruptures within inches.",
+    "estimatedCost": "$350 - $650 for non-invasive diagnostic mapping"
+  },
+  "contentMarkdown": "## The Fear of Slab Leaks: Debunking the \"Jackhammering\" Myth\n\nFor homeowners in Metro Atlanta neighborhoods with slab-on-grade foundations—such as Marietta, Sandy Springs, Peachtree City, and Johns Creek—few words cause as much dread as **\"slab leak.\"**\n\nMany homeowners envision plumbers showing up with sledgehammers, tearing up expensive hardwood floors, and jackhammering through the concrete slab in search of a leaking pipe.\n\nIn modern master plumbing, **destructive exploration is obsolete**. With advanced 2026 electronic leak detection technology, licensed plumbing specialists can pinpoint underground water leaks **within 3 to 6 inches** through solid concrete, tile, and hardwood without causing any property damage.\n\n---\n\n## 4 Non-Invasive Technologies Used by Atlanta Plumbers\n\n### 1. Acoustic Ground Microphones & Frequency Correlators\nPressurized water escaping from a copper or PEX pinhole leak generates a distinct acoustic frequency (typically between 500 Hz and 2,500 Hz) as water vibrates against surrounding soil and concrete.\n* **How It Works:** Plumbers use contact microphones placed on valves and sensitive ground hydrophones moved along the floor surface. Digital noise filters eliminate background ambient noise, amplifying the pressurized leak hiss until the exact peak volume is located.\n\n### 2. High-Resolution FLIR Thermal Imaging\nThermal imaging cameras detect infrared radiation emitted by building surfaces.\n* **How It Works:** When a hot water supply line develops a sub-slab leak, hot water radiates upward through the concrete slab, creating a distinct thermal bloom visible on the thermal screen—even through 3/4-inch solid hardwood or porcelain tile.\n\n### 3. Nitrogen / Hydrogen Tracer Gas Testing\nFor microscopic leaks or deep water lines where ambient noise interferes with acoustic detection, plumbers isolate the line, purge residual water, and inject a safe, non-toxic tracer gas mixture (5% hydrogen, 95% nitrogen).\n* **How It Works:** Hydrogen molecules are smaller than water molecules and rapidly migrate straight upward through concrete pores. A highly sensitive handheld sniffer probe detects the escaping gas at the floor surface within seconds.\n\n### 4. Digital Pipe Tracing & Sonde Location\nBefore any repair, plumbers energize the subterranean copper lines with a low-frequency radio signal, tracking the precise depth and route of the piping layout beneath the floor.\n\n---\n\n## Modern Non-Invasive Slab Leak Repair Options\n\nOnce the leak location is confirmed, Atlanta homeowners rarely have to dig through their living rooms. We evaluate two primary repair strategies:\n\n1. **Overhead PEX-a Repipe Bypass (Recommended):** Instead of digging up concrete, plumbers cap the leaking line at both ends and run a brand-new, seamless Uponor PEX-a water line through attic spaces or interior wall cavities. This eliminates all underground vulnerability forever without touching finished floors.\n2. **Targeted Spot Repair:** If the leak is under an easily accessible utility room, laundry room, or closet tile, a surgical 12x12 inch opening in the concrete is made to replace the damaged copper section with brazed Type-L copper.",
+  "faqs": [
+    {
+      "question": "Does homeowners insurance cover slab leak detection in Georgia?",
+      "answer": "Most Georgia homeowners policies cover the cost of professional leak detection (tear-out and diagnostic access) and resultant water damage restoration, though the plumbing pipe repair itself is typically considered owner maintenance."
+    },
+    {
+      "question": "What are the first signs of a slab leak?",
+      "answer": "Key signs include an unexplained spike in your monthly water bill, the sound of water running when all fixtures are off, a hot or warm spot on the floor, damp baseboards, or a constantly spinning flow indicator on your water meter."
+    }
+  ],
+  "relatedPostSlugs": [
+    "signs-of-slab-leak-atlanta-homes",
+    "high-water-bill-no-visible-leak-causes-diagnosis",
+    "how-much-does-a-plumber-cost-in-atlanta"
+  ],
+  "relatedServiceSlugs": [
+    "leak-detection",
+    "repiping"
+  ],
+  "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+  "imageAlt": "Technician performing electronic ultrasonic slab leak detection on concrete floor in Georgia home"
+}
 ];
 
 export const BLOG_POSTS_DATA: BlogPost[] = [

@@ -34,9 +34,9 @@ export const ServiceLocationsCoverage: React.FC<{
             <MapPin className="w-3.5 h-3.5 text-emerald-600" />
             <span>Metro Atlanta Service Area Hubs</span>
           </div>
-          <h3 className="text-xl sm:text-2xl font-black text-slate-900">
+          <h2 className="text-xl sm:text-2xl font-black text-slate-900">
             {shortTitle} Available in Your Neighborhood
-          </h3>
+          </h2>
         </div>
         <Link
           href="/service-area"
@@ -95,9 +95,9 @@ export const ServiceGuidesWidget: React.FC<{
             <BookOpen className="w-3.5 h-3.5" />
             <span>Master Plumber Knowledge Base</span>
           </div>
-          <h3 className="text-xl sm:text-2xl font-black text-white">
+          <h2 className="text-xl sm:text-2xl font-black text-white">
             Related Guides, Costs & Code Standards
-          </h3>
+          </h2>
         </div>
         <Link
           href="/blog"
@@ -122,9 +122,9 @@ export const ServiceGuidesWidget: React.FC<{
                 <span>{guide.readTime}</span>
               </div>
               <Link href={`/blog/${guide.slug}`} className="block">
-                <h4 className="text-xs sm:text-sm font-bold text-slate-100 group-hover:text-emerald-400 transition-colors leading-snug line-clamp-2">
+                <h3 className="text-xs sm:text-sm font-bold text-slate-100 group-hover:text-emerald-400 transition-colors leading-snug line-clamp-2">
                   {guide.title}
-                </h4>
+                </h3>
               </Link>
               <p className="text-[11px] text-slate-400 line-clamp-2 leading-relaxed">
                 {guide.excerpt}
@@ -157,10 +157,10 @@ export const ComplementaryServicesWidget: React.FC<{
   return (
     <div className="bg-slate-900 text-white border border-slate-800 rounded-3xl p-6 space-y-4 shadow-lg">
       <div className="flex items-center justify-between">
-        <h4 className="font-bold text-xs uppercase tracking-wider text-emerald-400 flex items-center gap-1.5">
+        <p className="font-bold text-xs uppercase tracking-wider text-emerald-400 flex items-center gap-1.5">
           <Wrench className="w-3.5 h-3.5" />
           <span>Complementary Services</span>
-        </h4>
+        </p>
         <Link href="/services" className="text-[11px] text-slate-400 hover:text-white">
           All Services
         </Link>
@@ -202,9 +202,9 @@ export const LocationAdjacentNeighborhoods: React.FC<{
             <MapPin className="w-3.5 h-3.5 text-blue-800" />
             <span>Geographic Neighbor Network</span>
           </div>
-          <h3 className="text-lg sm:text-xl font-black text-slate-900">
+          <h2 className="text-lg sm:text-xl font-black text-slate-900">
             Adjacent Service Areas Near {currentNeighborhood.name}
-          </h3>
+          </h2>
         </div>
         <Link
           href="/service-area"
@@ -259,9 +259,9 @@ export const LocationCategorizedServices: React.FC<{
           <Wrench className="w-3.5 h-3.5" />
           <span>Full Master Plumbing Catalog</span>
         </div>
-        <h3 className="text-2xl sm:text-3xl font-black text-white">
+        <h2 className="text-2xl sm:text-3xl font-black text-white">
           All 18 Plumbing Services Available in {neighborhoodName}
-        </h3>
+        </h2>
         <p className="text-xs sm:text-sm text-slate-300">
           Every repair is executed by Georgia-licensed master plumbers with upfront flat-rate pricing and 100% code compliance.
         </p>
@@ -274,9 +274,9 @@ export const LocationCategorizedServices: React.FC<{
             className="bg-slate-950 border border-slate-800 rounded-2xl p-5 space-y-3 flex flex-col justify-between"
           >
             <div className="space-y-2">
-              <h4 className="text-sm font-bold text-emerald-400 border-b border-slate-800 pb-2">
+              <h3 className="text-sm font-bold text-emerald-400 border-b border-slate-800 pb-2">
                 {group.categoryName}
-              </h4>
+              </h3>
               <p className="text-[11px] text-slate-400 leading-relaxed">
                 {group.categoryDescription}
               </p>

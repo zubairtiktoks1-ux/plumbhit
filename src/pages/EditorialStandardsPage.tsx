@@ -54,7 +54,7 @@ export const EditorialStandardsPage: React.FC = () => {
             />
             <div className="space-y-2 text-center sm:text-left">
               <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
-                <h3 className="text-xl font-bold text-white">Editorial Board & Chief Technical Reviewer</h3>
+                <h2 className="text-xl font-bold text-white">Editorial Board & Chief Technical Reviewer</h2>
                 <span className="bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-[11px] font-bold px-2.5 py-0.5 rounded-full">
                   GA Master License #MP209418
                 </span>

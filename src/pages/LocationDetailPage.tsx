@@ -467,9 +467,9 @@ export const LocationDetailPage: React.FC = () => {
                         <BookOpen className="w-3.5 h-3.5 text-emerald-600" />
                         <span>Atlanta Plumbing Knowledge</span>
                       </div>
-                      <h3 className="text-lg sm:text-xl font-black text-slate-900">
+                      <h2 className="text-lg sm:text-xl font-black text-slate-900">
                         Plumbing Guides Relevant to {neighborhood.name} Residents
-                      </h3>
+                      </h2>
                     </div>
                     <Link href="/blog" className="text-xs font-bold text-blue-900 hover:underline">
                       All Guides →
@@ -487,9 +487,9 @@ export const LocationDetailPage: React.FC = () => {
                           <span className="text-[10px] font-bold text-blue-900 uppercase tracking-wider">
                             {g.category}
                           </span>
-                          <h4 className="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-emerald-900 leading-snug line-clamp-2">
+                          <h3 className="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-emerald-900 leading-snug line-clamp-2">
                             {g.title}
-                          </h4>
+                          </h3>
                         </div>
                         <div className="text-[11px] text-emerald-700 font-bold flex items-center justify-between pt-2 border-t border-slate-200/60">
                           <span>Read Full Guide</span>

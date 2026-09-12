@@ -361,9 +361,9 @@ export const BlogDetailPage: React.FC = () => {
             <Wrench className="w-4 h-4" />
             <span>Field Experience & Diagnostic Standards</span>
           </div>
-          <h3 className="text-xl font-bold text-white">
+          <h2 className="text-xl font-bold text-white">
             How Atlanta Master Plumbers Diagnose and Repair This in the Field
-          </h3>
+          </h2>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
             Our licensed crews use calibrated digital acoustic sensors, Ridgid SeeSnake HD self-leveling sewer inspection cameras with 512Hz sonde transmitters, and Spartan 3,500 PSI commercial hydro-jetters. Every field diagnostic accounts for local municipal water pressure variations (60 to 110+ PSI in hilly Atlanta zones) and Piedmont red clay soil compaction.
           </p>
@@ -385,7 +385,7 @@ export const BlogDetailPage: React.FC = () => {
             />
             <div className="space-y-2 text-center sm:text-left">
               <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
-                <h3 className="text-lg font-black text-slate-900">{post.author.name}</h3>
+                <p className="text-lg font-black text-slate-900">{post.author.name}</p>
                 <span className="bg-emerald-50 text-emerald-800 border border-emerald-300 text-[11px] font-bold px-2.5 py-0.5 rounded-full">
                   GA Master Plumber #MP209418
                 </span>
@@ -447,9 +447,9 @@ export const BlogDetailPage: React.FC = () => {
             <span className="text-xs font-bold uppercase tracking-widest text-emerald-200">
               Need Immediate Help in Metro Atlanta?
             </span>
-            <h3 className="text-2xl font-black">
+            <h2 className="text-2xl font-black">
               Call Our 24/7 Master Plumbers Now
-            </h3>
+            </h2>
             <p className="text-xs text-emerald-100">
               No overtime charges for after-hours emergency calls. Upfront flat-rate pricing guaranteed.
             </p>
@@ -468,10 +468,10 @@ export const BlogDetailPage: React.FC = () => {
         {relatedPosts.length > 0 && (
           <section className="space-y-6 pt-4">
             <div className="flex items-center justify-between">
-              <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+              <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
                 <BookOpen className="w-5 h-5 text-blue-900" />
                 <span>Related Authority Guides</span>
-              </h3>
+              </h2>
               <Link href="/blog" className="text-xs text-blue-900 font-bold hover:underline">
                 View All Guides →
               </Link>
@@ -497,9 +497,9 @@ export const BlogDetailPage: React.FC = () => {
                         {new Date(relPost.publishDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })} • {relPost.readTime}
                       </div>
                       <Link href={`/blog/${relPost.slug}`} className="block">
-                        <h4 className="text-xs font-bold text-slate-900 group-hover:text-blue-900 transition-colors leading-snug line-clamp-2">
+                        <h3 className="text-xs font-bold text-slate-900 group-hover:text-blue-900 transition-colors leading-snug line-clamp-2">
                           {relPost.title}
-                        </h4>
+                        </h3>
                       </Link>
                     </div>
                   </div>

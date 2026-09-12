@@ -92,7 +92,7 @@ export const Hero: React.FC = () => {
                 </div>
 
                 <div>
-                  <h3 className="text-2xl font-bold mb-2">Need an Emergency Plumber in Atlanta?</h3>
+                  <h2 className="text-2xl font-bold mb-2">Need an Emergency Plumber in Atlanta?</h2>
                   <p className="text-slate-400 text-xs leading-relaxed">
                     Direct local dispatch for burst pipes, sewer backups, leaking water heaters, and clogged drains. Master plumbers on-site in 25–35 minutes with free upfront quotes.
                   </p>
@@ -157,7 +157,7 @@ export const Hero: React.FC = () => {
           <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-900 mb-3 group-hover:scale-110 transition-transform">
             <Zap className="w-5 h-5" />
           </div>
-          <h4 className="font-bold text-slate-800 text-sm">24/7 Emergency Plumber</h4>
+          <h3 className="font-bold text-slate-800 text-sm">24/7 Emergency Plumber</h3>
           <p className="text-xs text-slate-500 leading-tight mt-1">Rapid 30-min dispatch for burst pipes, backups & leaks.</p>
         </div>
 
@@ -165,7 +165,7 @@ export const Hero: React.FC = () => {
           <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 mb-3 group-hover:scale-110 transition-transform">
             <Flame className="w-5 h-5" />
           </div>
-          <h4 className="font-bold text-slate-800 text-sm">Water Heater Repair</h4>
+          <h3 className="font-bold text-slate-800 text-sm">Water Heater Repair</h3>
           <p className="text-xs text-slate-500 leading-tight mt-1">Tankless & traditional water heater installs & repair.</p>
         </div>
 
@@ -173,7 +173,7 @@ export const Hero: React.FC = () => {
           <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-900 mb-3 group-hover:scale-110 transition-transform">
             <Droplet className="w-5 h-5" />
           </div>
-          <h4 className="font-bold text-slate-800 text-sm">Drain Hydro-Jetting</h4>
+          <h3 className="font-bold text-slate-800 text-sm">Drain Hydro-Jetting</h3>
           <p className="text-xs text-slate-500 leading-tight mt-1">Camera inspection & high-pressure drain clearing.</p>
         </div>
 
@@ -181,7 +181,7 @@ export const Hero: React.FC = () => {
           <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 mb-3 group-hover:scale-110 transition-transform">
             <ShieldCheck className="w-5 h-5" />
           </div>
-          <h4 className="font-bold text-slate-800 text-sm">Sewer & Leak Repair</h4>
+          <h3 className="font-bold text-slate-800 text-sm">Sewer & Leak Repair</h3>
           <p className="text-xs text-slate-500 leading-tight mt-1">Trenchless sewer line replacement & slab leak detection.</p>
         </div>
       </div>

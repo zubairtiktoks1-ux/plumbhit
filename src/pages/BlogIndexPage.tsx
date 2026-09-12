@@ -356,9 +356,9 @@ export const BlogIndexPage: React.FC = () => {
                       Week {publishedPosts.length + idx + 1}
                     </span>
                   </div>
-                  <h4 className="text-xs font-bold text-white leading-snug line-clamp-2">
+                  <h3 className="text-xs font-bold text-white leading-snug line-clamp-2">
                     {upPost.title}
-                  </h4>
+                  </h3>
                   <p className="text-[11px] text-slate-400 line-clamp-2">
                     {upPost.excerpt}
                   </p>
@@ -377,9 +377,9 @@ export const BlogIndexPage: React.FC = () => {
             <span className="text-xs uppercase font-bold tracking-widest text-emerald-400">
               Atlanta Master Plumber On Call
             </span>
-            <h3 className="text-2xl sm:text-3xl font-black leading-tight">
+            <h2 className="text-2xl sm:text-3xl font-black leading-tight">
               Facing an Active Plumbing Emergency in Atlanta?
-            </h3>
+            </h2>
             <p className="text-sm text-slate-200">
               Burst pipes, sewer overflows, and hot water failures require immediate 24/7 master plumbing dispatch. We arrive in under 45 minutes anywhere in Fulton, DeKalb, and Cobb counties.
             </p>
