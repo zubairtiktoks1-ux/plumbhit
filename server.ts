@@ -5,24 +5,89 @@ import { createServer as createViteServer } from 'vite';
 import { SERVICES_DATA } from './src/data/servicesData';
 import { NEIGHBORHOODS_DATA } from './src/data/neighborhoodsData';
 import { getPublishedBlogPosts, getBlogPostBySlug, getCurrentDateString } from './src/data/blogData';
+import {
+  generateLocalBusinessSchema,
+  generateWebSiteSchema,
+  generateAuthorSchema,
+  generateFAQSchema,
+  generateBreadcrumbSchema,
+  generateCollectionPageSchema,
+  generateServiceSchema,
+  generateServiceHowToSchema,
+  generateLocationSchema,
+  generateBlogCollectionSchema,
+  generateArticleSchema,
+  extractHowToFromMarkdown,
+  generateWebPageSchema
+} from './src/utils/schemaGenerator';
 
 interface PageSEO {
   title: string;
   description: string;
   canonicalUrl: string;
   noIndex?: boolean;
+  schemas?: object[];
 }
 
 const BASE_URL = 'https://atlantaplumbings.com';
 
+const HOME_FAQS = [
+  {
+    question: 'How fast can an emergency plumber arrive at my Atlanta home?',
+    answer: 'Our average emergency dispatch time across Metro Atlanta is 25 to 35 minutes. We maintain strategically positioned mobile service units throughout Fulton, DeKalb, Cobb, and Gwinnett counties ready 24/7/365.'
+  },
+  {
+    question: 'Do you charge extra for nights, weekends, or holidays in Atlanta?',
+    answer: 'No! We believe in transparent, upfront flat-rate pricing. We never inflate dispatch fees for emergencies, Sunday calls, or late-night sewer backups.'
+  },
+  {
+    question: 'Are your plumbers licensed and insured in Georgia?',
+    answer: 'Yes. All technicians operate under Georgia Master Plumbing License #MP209418 led by Marcus Vance. We carry full $2,000,000 commercial liability insurance and worker\'s compensation for your complete peace of mind.'
+  },
+  {
+    question: 'What areas of Metro Atlanta do you serve?',
+    answer: 'We serve the entire City of Atlanta and surrounding communities across Fulton, DeKalb, Cobb, and Gwinnett counties, including Buckhead, Midtown, Decatur, Sandy Springs, Johns Creek, Alpharetta, Roswell, Marietta, Dunwoody, and Virginia-Highland.'
+  }
+];
+
+const DIAGNOSTIC_FAQS = [
+  {
+    question: 'How accurate is this online plumbing diagnostic tool?',
+    answer: 'Our diagnostic tool is calibrated based on historical dispatch records from over 12,000 service calls in Metro Atlanta. It identifies probable root causes, Georgia Plumbing Code mandates, and accurate local cost ranges. However, a licensed master plumber should always conduct on-site acoustic or video camera confirmation before invasive work.'
+  },
+  {
+    question: 'What should I do first during an active plumbing emergency?',
+    answer: 'Immediately locate and close your home\'s main water shutoff valve. If the leak is isolated to an appliance or toilet, use the local chrome angle-stop valve behind the fixture. Next, shut off power to your water heater at your electrical breaker box if water is leaking near heating elements.'
+  },
+  {
+    question: 'Why is plumbing diagnosis in Atlanta different from other regions?',
+    answer: 'Metro Atlanta features dense, iron-rich red clay soil that expands and contracts drastically during seasonal rainfall shifts, causing foundation shear and bellied sewer lines. Additionally, municipal supply pressure frequently exceeds 85–100 PSI, requiring calibrated Pressure Reducing Valves (PRVs) to protect appliances.'
+  },
+  {
+    question: 'Is your in-person diagnostic inspection free?',
+    answer: 'Yes! When you authorize any recommended repair or replacement, our standard diagnostic dispatch fee is 100% credited toward your total bill with zero hidden truck charges.'
+  }
+];
+
 function getRouteMetadata(pathname: string): PageSEO {
   const cleanPath = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+  const currentDate = getCurrentDateString();
+  const publishedPosts = getPublishedBlogPosts(currentDate);
 
   if (cleanPath === '' || cleanPath === '/') {
     return {
       title: '24 Hour Plumber Atlanta GA | 24/7 Emergency Plumbing',
       description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing provides 24/7 dispatch, drain cleaning, water heaters & sewer repairs. Call (877) 549-0728.',
-      canonicalUrl: BASE_URL
+      canonicalUrl: BASE_URL,
+      schemas: [
+        generateWebSiteSchema(),
+        generateLocalBusinessSchema(),
+        generateAuthorSchema(),
+        generateFAQSchema(HOME_FAQS),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL }
+        ])
+      ].filter(Boolean) as object[]
     };
   }
 
@@ -30,7 +95,23 @@ function getRouteMetadata(pathname: string): PageSEO {
     return {
       title: 'Plumbing Services Atlanta GA | 18 Plumbing Solutions',
       description: 'Explore 18 professional plumbing services in Atlanta GA. Emergency plumbing, drain cleaning, water heaters & trenchless sewers. Call (877) 549-0728.',
-      canonicalUrl: `${BASE_URL}/services`
+      canonicalUrl: `${BASE_URL}/services`,
+      schemas: [
+        generateLocalBusinessSchema(),
+        generateCollectionPageSchema(
+          'Atlanta Plumbing Services Directory',
+          'Complete directory of 18 professional residential and commercial plumbing services across Metro Atlanta.',
+          `${BASE_URL}/services`,
+          SERVICES_DATA.map((s) => ({
+            name: s.title,
+            url: `${BASE_URL}/service/${s.slug}`
+          }))
+        ),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL },
+          { name: 'Services', url: `${BASE_URL}/services` }
+        ])
+      ].filter(Boolean) as object[]
     };
   }
 
@@ -38,7 +119,23 @@ function getRouteMetadata(pathname: string): PageSEO {
     return {
       title: 'Plumber Service Areas & Metro Atlanta Dispatch Hubs',
       description: 'Find licensed emergency plumbers in Metro Atlanta. 24/7 rapid 25-minute dispatch across Fulton, DeKalb, Cobb, and Gwinnett. Call (877) 549-0728.',
-      canonicalUrl: `${BASE_URL}/service-area`
+      canonicalUrl: `${BASE_URL}/service-area`,
+      schemas: [
+        generateLocalBusinessSchema(),
+        generateCollectionPageSchema(
+          'Metro Atlanta Plumbing Service Areas & Coverage Hubs',
+          'Complete directory of emergency plumbing dispatch hubs across 20+ Atlanta neighborhoods and counties.',
+          `${BASE_URL}/service-area`,
+          NEIGHBORHOODS_DATA.map((n) => ({
+            name: `Plumber ${n.name}`,
+            url: `${BASE_URL}/locations/${n.slug}`
+          }))
+        ),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL },
+          { name: 'Service Areas', url: `${BASE_URL}/service-area` }
+        ])
+      ].filter(Boolean) as object[]
     };
   }
 
@@ -46,7 +143,19 @@ function getRouteMetadata(pathname: string): PageSEO {
     return {
       title: 'Get a Free Plumbing Quote in Atlanta GA | Fast Quotes',
       description: 'Request a fast, 100% free upfront quote from licensed plumbers in Atlanta GA. Emergency repairs, drains, water heaters & sewers. Call (877) 549-0728.',
-      canonicalUrl: `${BASE_URL}/quote`
+      canonicalUrl: `${BASE_URL}/quote`,
+      schemas: [
+        generateWebPageSchema(
+          'Request a Free Atlanta Plumbing Estimate & Flat-Rate Quote',
+          'Request a fast, 100% free plumbing quote from licensed local plumbers in Atlanta GA. Emergency repairs, drain cleaning, water heaters & sewer services.',
+          `${BASE_URL}/quote`
+        ),
+        generateLocalBusinessSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL },
+          { name: 'Get a Free Estimate', url: `${BASE_URL}/quote` }
+        ])
+      ].filter(Boolean) as object[]
     };
   }
 
@@ -54,7 +163,20 @@ function getRouteMetadata(pathname: string): PageSEO {
     return {
       title: 'About Atlanta Plumbing | GA Master Plumber #MP209418',
       description: 'Meet Master Plumber Marcus Vance and the Atlanta Plumbing team. 22+ years of licensed plumbing service across Metro Atlanta. Call (877) 549-0728.',
-      canonicalUrl: `${BASE_URL}/about`
+      canonicalUrl: `${BASE_URL}/about`,
+      schemas: [
+        generateWebPageSchema(
+          'About Atlanta Plumbing & Master Plumber Leadership',
+          'Meet Master Plumber Marcus Vance and the team at Atlanta Plumbing. 22+ years of licensed service, upfront flat-rate pricing, and 24/7 emergency dispatch across Metro Atlanta.',
+          `${BASE_URL}/about`
+        ),
+        generateLocalBusinessSchema(),
+        generateAuthorSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL },
+          { name: 'About Us & Master Plumber Leadership', url: `${BASE_URL}/about` }
+        ])
+      ].filter(Boolean) as object[]
     };
   }
 
@@ -62,7 +184,16 @@ function getRouteMetadata(pathname: string): PageSEO {
     return {
       title: 'Atlanta Plumbing Blog & Weekly Guides | 2026 Advice',
       description: 'Atlanta plumbing guides, 2026 local repair costs, drain cleaning tips, water heater troubleshooting, and code compliance advice updated weekly.',
-      canonicalUrl: `${BASE_URL}/blog`
+      canonicalUrl: `${BASE_URL}/blog`,
+      schemas: [
+        generateLocalBusinessSchema(),
+        generateAuthorSchema(),
+        generateBlogCollectionSchema(publishedPosts),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL },
+          { name: 'Blog & Weekly Guides', url: `${BASE_URL}/blog` }
+        ])
+      ].filter(Boolean) as object[]
     };
   }
 
@@ -70,7 +201,19 @@ function getRouteMetadata(pathname: string): PageSEO {
     return {
       title: 'Contact Atlanta Plumbing | 24/7 Dispatch (877) 549-0728',
       description: 'Contact Atlanta Plumbing 24/7 for emergency repairs, drain cleaning, and free estimates across Metro Atlanta. Call (877) 549-0728 or book online.',
-      canonicalUrl: `${BASE_URL}/contact`
+      canonicalUrl: `${BASE_URL}/contact`,
+      schemas: [
+        generateWebPageSchema(
+          'Contact Atlanta Plumbing Headquarters & 24/7 Dispatch Desk',
+          'Contact Atlanta Plumbing in Atlanta GA. Headquarters at 701 John Wesley Dobbs Ave NE Unit W, Atlanta GA 30312. 24/7 Emergency Line: (877) 549-0728.',
+          `${BASE_URL}/contact`
+        ),
+        generateLocalBusinessSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL },
+          { name: 'Contact & 24/7 Dispatch', url: `${BASE_URL}/contact` }
+        ])
+      ].filter(Boolean) as object[]
     };
   }
 
@@ -78,7 +221,14 @@ function getRouteMetadata(pathname: string): PageSEO {
     return {
       title: 'Privacy Policy & Network Terms | Atlanta Plumbing GA',
       description: 'Read the privacy policy and user data protections for Atlanta Plumbing. Learn how we secure your personal information. Call (877) 549-0728.',
-      canonicalUrl: `${BASE_URL}/privacy`
+      canonicalUrl: `${BASE_URL}/privacy`,
+      schemas: [
+        generateLocalBusinessSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL },
+          { name: 'Privacy Policy', url: `${BASE_URL}/privacy` }
+        ])
+      ].filter(Boolean) as object[]
     };
   }
 
@@ -86,7 +236,14 @@ function getRouteMetadata(pathname: string): PageSEO {
     return {
       title: 'Terms of Service & Agreements | Atlanta Plumbing GA',
       description: 'Review terms of service and network guidelines for Atlanta Plumbing. Transparent service policies and customer agreements. Call (877) 549-0728.',
-      canonicalUrl: `${BASE_URL}/terms`
+      canonicalUrl: `${BASE_URL}/terms`,
+      schemas: [
+        generateLocalBusinessSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL },
+          { name: 'Terms of Service', url: `${BASE_URL}/terms` }
+        ])
+      ].filter(Boolean) as object[]
     };
   }
 
@@ -94,7 +251,24 @@ function getRouteMetadata(pathname: string): PageSEO {
     return {
       title: 'Plumbing Diagnostic Tool & Cost Estimator | Atlanta',
       description: 'Troubleshoot Atlanta plumbing issues instantly. Diagnose low pressure, clogged drains, water heaters, and slab leaks with 2026 costs.',
-      canonicalUrl: `${BASE_URL}/diagnostics`
+      canonicalUrl: `${BASE_URL}/diagnostics`,
+      schemas: [
+        generateLocalBusinessSchema(),
+        generateFAQSchema(DIAGNOSTIC_FAQS),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL },
+          { name: 'Plumbing Diagnostic Tool', url: `${BASE_URL}/diagnostics` }
+        ]),
+        {
+          '@context': 'https://schema.org',
+          '@type': 'WebApplication',
+          'name': 'Atlanta Plumbing Interactive Diagnostic Tool',
+          'url': `${BASE_URL}/diagnostics`,
+          'applicationCategory': 'UtilitiesApplication',
+          'operatingSystem': 'Any',
+          'description': 'Interactive diagnostic software tool for identifying plumbing malfunctions, root causes, and repair costs in Atlanta GA.'
+        }
+      ].filter(Boolean) as object[]
     };
   }
 
@@ -102,7 +276,20 @@ function getRouteMetadata(pathname: string): PageSEO {
     return {
       title: 'Editorial Standards & Review Policy | Atlanta Plumber',
       description: 'Our technical editorial guidelines, master plumber peer-review process, and Georgia plumbing code verification standards. Call (877) 549-0728.',
-      canonicalUrl: `${BASE_URL}/editorial-standards`
+      canonicalUrl: `${BASE_URL}/editorial-standards`,
+      schemas: [
+        generateWebPageSchema(
+          'Editorial Standards, Fact-Checking & Technical Policy',
+          'Our technical editorial guidelines, master plumber peer-review workflow, zero-commercial-bias policy, and code verification standards complying with 2026 search quality guidelines.',
+          `${BASE_URL}/editorial-standards`
+        ),
+        generateLocalBusinessSchema(),
+        generateAuthorSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL },
+          { name: 'Editorial Standards', url: `${BASE_URL}/editorial-standards` }
+        ])
+      ].filter(Boolean) as object[]
     };
   }
 
@@ -114,7 +301,18 @@ function getRouteMetadata(pathname: string): PageSEO {
       return {
         title: service.metaTitle,
         description: service.metaDescription,
-        canonicalUrl: `${BASE_URL}/service/${service.slug}`
+        canonicalUrl: `${BASE_URL}/service/${service.slug}`,
+        schemas: [
+          generateLocalBusinessSchema(),
+          generateServiceSchema(service),
+          generateServiceHowToSchema(service),
+          generateFAQSchema(service.faqs),
+          generateBreadcrumbSchema([
+            { name: 'Home', url: BASE_URL },
+            { name: 'Services', url: `${BASE_URL}/services` },
+            { name: service.title, url: `${BASE_URL}/service/${service.slug}` }
+          ])
+        ].filter(Boolean) as object[]
       };
     }
   }
@@ -127,7 +325,17 @@ function getRouteMetadata(pathname: string): PageSEO {
       return {
         title: neighborhood.metaTitle,
         description: neighborhood.metaDescription,
-        canonicalUrl: `${BASE_URL}/locations/${neighborhood.slug}`
+        canonicalUrl: `${BASE_URL}/locations/${neighborhood.slug}`,
+        schemas: [
+          generateLocalBusinessSchema(),
+          generateLocationSchema(neighborhood),
+          generateFAQSchema(neighborhood.faqs),
+          generateBreadcrumbSchema([
+            { name: 'Home', url: BASE_URL },
+            { name: 'Service Areas', url: `${BASE_URL}/service-area` },
+            { name: `Plumber ${neighborhood.name}`, url: `${BASE_URL}/locations/${neighborhood.slug}` }
+          ])
+        ].filter(Boolean) as object[]
       };
     }
   }
@@ -140,7 +348,20 @@ function getRouteMetadata(pathname: string): PageSEO {
       return {
         title: post.metaTitle || `${post.title} | Atlanta Plumbing`,
         description: post.metaDescription,
-        canonicalUrl: `${BASE_URL}/blog/${post.slug}`
+        canonicalUrl: `${BASE_URL}/blog/${post.slug}`,
+        schemas: [
+          generateLocalBusinessSchema(),
+          generateAuthorSchema(),
+          generateArticleSchema(post),
+          generateBreadcrumbSchema([
+            { name: 'Home', url: BASE_URL },
+            { name: 'Blog', url: `${BASE_URL}/blog` },
+            { name: post.category, url: `${BASE_URL}/blog?category=${encodeURIComponent(post.category)}` },
+            { name: post.title, url: `${BASE_URL}/blog/${post.slug}` }
+          ]),
+          extractHowToFromMarkdown(post),
+          generateFAQSchema(post.faqs || [])
+        ].filter(Boolean) as object[]
       };
     }
   }
@@ -159,29 +380,31 @@ function generateDynamicSitemap(): string {
   const publishedPosts = getPublishedBlogPosts(currentDate);
 
   const staticUrls = [
-    { loc: `${BASE_URL}`, priority: '1.0', changefreq: 'daily', lastmod: '2026-08-16' },
-    { loc: `${BASE_URL}/services`, priority: '0.9', changefreq: 'weekly', lastmod: '2026-08-16' },
-    { loc: `${BASE_URL}/service-area`, priority: '0.9', changefreq: 'weekly', lastmod: '2026-08-16' },
-    { loc: `${BASE_URL}/blog`, priority: '0.9', changefreq: 'weekly', lastmod: '2026-08-16' },
-    { loc: `${BASE_URL}/quote`, priority: '0.85', changefreq: 'weekly', lastmod: '2026-08-16' },
-    { loc: `${BASE_URL}/about`, priority: '0.8', changefreq: 'monthly', lastmod: '2026-08-16' },
-    { loc: `${BASE_URL}/contact`, priority: '0.8', changefreq: 'monthly', lastmod: '2026-08-16' },
-    { loc: `${BASE_URL}/privacy`, priority: '0.5', changefreq: 'monthly', lastmod: '2026-08-16' },
-    { loc: `${BASE_URL}/terms`, priority: '0.5', changefreq: 'monthly', lastmod: '2026-08-16' },
+    { loc: `${BASE_URL}`, priority: '1.0', changefreq: 'daily', lastmod: currentDate },
+    { loc: `${BASE_URL}/services`, priority: '0.9', changefreq: 'weekly', lastmod: currentDate },
+    { loc: `${BASE_URL}/service-area`, priority: '0.9', changefreq: 'weekly', lastmod: currentDate },
+    { loc: `${BASE_URL}/blog`, priority: '0.9', changefreq: 'daily', lastmod: currentDate },
+    { loc: `${BASE_URL}/quote`, priority: '0.85', changefreq: 'weekly', lastmod: currentDate },
+    { loc: `${BASE_URL}/diagnostics`, priority: '0.85', changefreq: 'weekly', lastmod: currentDate },
+    { loc: `${BASE_URL}/about`, priority: '0.8', changefreq: 'monthly', lastmod: currentDate },
+    { loc: `${BASE_URL}/contact`, priority: '0.8', changefreq: 'monthly', lastmod: currentDate },
+    { loc: `${BASE_URL}/editorial-standards`, priority: '0.7', changefreq: 'monthly', lastmod: currentDate },
+    { loc: `${BASE_URL}/privacy`, priority: '0.5', changefreq: 'monthly', lastmod: currentDate },
+    { loc: `${BASE_URL}/terms`, priority: '0.5', changefreq: 'monthly', lastmod: currentDate },
   ];
 
   const serviceUrls = SERVICES_DATA.map((srv) => ({
     loc: `${BASE_URL}/service/${srv.slug}`,
     priority: '0.85',
     changefreq: 'weekly',
-    lastmod: '2026-08-16'
+    lastmod: currentDate
   }));
 
   const locationUrls = NEIGHBORHOODS_DATA.map((nh) => ({
     loc: `${BASE_URL}/locations/${nh.slug}`,
     priority: '0.8',
     changefreq: 'weekly',
-    lastmod: '2026-08-16'
+    lastmod: currentDate
   }));
 
   const blogUrls = publishedPosts.map((post) => ({
@@ -266,6 +489,17 @@ function injectPageMetadata(html: string, seo: PageSEO): string {
     result = result.replace('</head>', `  <meta name="googlebot" content="${robotsDirective}" />\n</head>`);
   }
 
+  // Inject JSON-LD Schema scripts server-side into head for Google rich results
+  if (seo.schemas && seo.schemas.length > 0) {
+    const schemaScripts = seo.schemas
+      .map(
+        (schema) =>
+          `    <script type="application/ld+json" class="dynamic-schema">\n${JSON.stringify(schema, null, 2)}\n    </script>`
+      )
+      .join('\n');
+    result = result.replace('</head>', `${schemaScripts}\n  </head>`);
+  }
+
   return result;
 }
 
@@ -306,11 +540,11 @@ async function startServer() {
       return res.redirect(301, `/${query}`);
     }
 
-    if (pathWithoutQuery === '/free-quote') {
+    if (pathWithoutQuery === '/free-quote' || pathWithoutQuery === '/free-estimate' || pathWithoutQuery === '/estimate' || pathWithoutQuery === '/pricing' || pathWithoutQuery === '/rates') {
       return res.redirect(301, `/quote${query}`);
     }
 
-    if (pathWithoutQuery === '/diagnostic-tool' || pathWithoutQuery === '/troubleshooter') {
+    if (pathWithoutQuery === '/diagnostic-tool' || pathWithoutQuery === '/troubleshooter' || pathWithoutQuery === '/diagnostics-tool') {
       return res.redirect(301, `/diagnostics${query}`);
     }
 
@@ -318,30 +552,51 @@ async function startServer() {
       return res.redirect(301, `/editorial-standards${query}`);
     }
 
-    if (pathWithoutQuery === '/posts' || pathWithoutQuery === '/articles') {
-      return res.redirect(301, `/blog${query}`);
+    // Redirect /service-area/:slug to /locations/:slug
+    if (pathWithoutQuery.startsWith('/service-area/') && pathWithoutQuery !== '/service-area/' && pathWithoutQuery !== '/service-area') {
+      const slug = pathWithoutQuery.replace(/^\/service-area\//, '').replace(/\/$/, '');
+      if (slug) {
+        return res.redirect(301, `/locations/${slug}${query}`);
+      }
     }
 
-    if (pathWithoutQuery === '/locations' || pathWithoutQuery === '/locations/') {
+    // Redirect /location/:slug to /locations/:slug
+    if (pathWithoutQuery.startsWith('/location/')) {
+      const slug = pathWithoutQuery.replace(/^\/location\//, '').replace(/\/$/, '');
+      if (slug) {
+        return res.redirect(301, `/locations/${slug}${query}`);
+      }
+    }
+
+    // Redirect /service-areas, /locations, /areas to /service-area
+    if (['/service-areas', '/service-areas/', '/locations', '/locations/', '/areas', '/areas/', '/coverage', '/coverage/'].includes(pathWithoutQuery)) {
       return res.redirect(301, `/service-area${query}`);
     }
 
-    if (pathWithoutQuery === '/services/') {
+    // Redirect /service to /services
+    if (pathWithoutQuery === '/service' || pathWithoutQuery === '/service/' || pathWithoutQuery === '/services/') {
       return res.redirect(301, `/services${query}`);
     }
 
-    if (pathWithoutQuery === '/service' || pathWithoutQuery === '/service/') {
-      return res.redirect(301, `/services${query}`);
-    }
-
-    if (pathWithoutQuery.startsWith('/location/')) {
-      const slug = pathWithoutQuery.replace(/^\/location\//, '').replace(/\/$/, '');
-      return res.redirect(301, `/locations/${slug}${query}`);
-    }
-
-    if (pathWithoutQuery.startsWith('/services/') && pathWithoutQuery.length > 10) {
+    // Redirect /services/:slug to /service/:slug
+    if (pathWithoutQuery.startsWith('/services/')) {
       const slug = pathWithoutQuery.replace(/^\/services\//, '').replace(/\/$/, '');
-      return res.redirect(301, `/service/${slug}${query}`);
+      if (slug) {
+        return res.redirect(301, `/service/${slug}${query}`);
+      }
+    }
+
+    // Redirect /posts/:slug, /post/:slug, /articles/:slug, /article/:slug to /blog/:slug
+    if (/^\/(posts|post|articles|article)\//.test(pathWithoutQuery)) {
+      const slug = pathWithoutQuery.replace(/^\/(posts|post|articles|article)\//, '').replace(/\/$/, '');
+      if (slug) {
+        return res.redirect(301, `/blog/${slug}${query}`);
+      }
+    }
+
+    // Redirect /posts, /articles, /news to /blog
+    if (['/posts', '/posts/', '/articles', '/articles/', '/news', '/news/'].includes(pathWithoutQuery)) {
+      return res.redirect(301, `/blog${query}`);
     }
 
     // Trailing slash redirect for any non-root path

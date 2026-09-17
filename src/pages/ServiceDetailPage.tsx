@@ -4,7 +4,7 @@ import { SERVICES_DATA } from '../data/servicesData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { Phone, ShieldCheck, Clock, CheckCircle2, AlertTriangle, ArrowRight, Wrench, MapPin, Calculator, FileText, Sparkles, Activity, Check, X, HelpCircle, DollarSign } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateServiceSchema, generateFAQSchema, generateBreadcrumbSchema, generateServiceHowToSchema } from '../utils/schemaGenerator';
+import { generateServiceSchema, generateFAQSchema, generateBreadcrumbSchema, generateServiceHowToSchema, generateLocalBusinessSchema } from '../utils/schemaGenerator';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 import { NotFoundPage } from './NotFoundPage';
@@ -114,6 +114,7 @@ export const ServiceDetailPage: React.FC = () => {
         ogImage: service.imageUrl,
         noIndex: false,
         schemas: [
+          generateLocalBusinessSchema(),
           generateServiceSchema(service),
           generateServiceHowToSchema(service),
           generateFAQSchema(service.faqs),

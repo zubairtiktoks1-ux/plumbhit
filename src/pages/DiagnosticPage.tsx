@@ -5,7 +5,7 @@ import { InteractiveDiagnosticTool, DIAGNOSTIC_SCENARIOS } from '../components/I
 import { FAQAccordion } from '../components/FAQAccordion';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateBreadcrumbSchema, generateFAQSchema } from '../utils/schemaGenerator';
+import { generateBreadcrumbSchema, generateFAQSchema, generateLocalBusinessSchema } from '../utils/schemaGenerator';
 
 export const DiagnosticPage: React.FC = () => {
   const diagnosticFaqs = [
@@ -34,6 +34,7 @@ export const DiagnosticPage: React.FC = () => {
       canonicalUrl: 'https://atlantaplumbings.com/diagnostics',
       noIndex: false,
       schemas: [
+        generateLocalBusinessSchema(),
         generateFAQSchema(diagnosticFaqs),
         generateBreadcrumbSchema([
           { name: 'Home', url: 'https://atlantaplumbings.com' },

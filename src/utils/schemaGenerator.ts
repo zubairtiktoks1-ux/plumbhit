@@ -81,6 +81,9 @@ export const generateAuthorSchema = () => {
 export const generateLocalBusinessSchema = () => {
   const structuredReviews = REVIEWS_DATA.slice(0, 6).map((rev) => ({
     '@type': 'Review',
+    'itemReviewed': {
+      '@id': `${BASE_URL}/#business`
+    },
     'author': {
       '@type': 'Person',
       'name': rev.author
@@ -98,7 +101,7 @@ export const generateLocalBusinessSchema = () => {
 
   return {
     '@context': 'https://schema.org',
-    '@type': ['LocalBusiness', 'PlumbingContractor', 'HomeAndConstructionBusiness'],
+    '@type': ['Plumber', 'LocalBusiness', 'PlumbingContractor', 'HomeAndConstructionBusiness'],
     '@id': `${BASE_URL}/#business`,
     'name': BUSINESS_INFO.name,
     'legalName': BUSINESS_INFO.legalName,
@@ -123,7 +126,9 @@ export const generateLocalBusinessSchema = () => {
       'Georgia Minimum Standard Plumbing Code',
       'Commercial Backflow Prevention Assembly Testing'
     ],
-    'image': 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+    'image': [
+      'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
+    ],
     'logo': {
       '@type': 'ImageObject',
       'url': `${BASE_URL}/logo.png`,
@@ -325,8 +330,11 @@ export const generateServiceSchema = (service: ServiceItem) => {
     'name': service.title,
     'serviceType': service.category || 'Plumbing Service',
     'description': service.metaDescription,
+    'image': [
+      service.imageUrl || 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
+    ],
     'provider': {
-      '@type': ['LocalBusiness', 'PlumbingContractor'],
+      '@type': ['Plumber', 'LocalBusiness', 'PlumbingContractor'],
       '@id': `${BASE_URL}/#business`,
       'name': BUSINESS_INFO.name,
       'telephone': BUSINESS_INFO.phone,
@@ -441,7 +449,7 @@ export const generateServiceHowToSchema = (service: ServiceItem) => {
 export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
   return {
     '@context': 'https://schema.org',
-    '@type': ['LocalBusiness', 'PlumbingContractor'],
+    '@type': ['Plumber', 'LocalBusiness', 'PlumbingContractor'],
     '@id': `${BASE_URL}/locations/${neighborhood.slug}#local-service`,
     'name': `${BUSINESS_INFO.name} - ${neighborhood.name}`,
     'description': neighborhood.metaDescription || `Local emergency plumber servicing ${neighborhood.name}, GA in ${neighborhood.county}. Fast ${neighborhood.averageResponseTime} response with upfront flat-rate pricing.`,
@@ -449,6 +457,9 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
     'telephone': BUSINESS_INFO.phone,
     'email': BUSINESS_INFO.email,
     'priceRange': '$$',
+    'image': [
+      neighborhood.imageUrl || 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
+    ],
     'parentOrganization': {
       '@id': `${BASE_URL}/#business`
     },
@@ -652,6 +663,7 @@ export const generateArticleSchema = (post: BlogPost) => {
       'name': post.author.name,
       'jobTitle': post.author.role,
       'image': post.author.avatarUrl,
+      'url': `${BASE_URL}/about#marcus-vance`,
       'description': 'Georgia Master Plumber License #MP209418 with 22+ years field experience in Metro Atlanta plumbing repairs.',
       'worksFor': {
         '@type': 'Organization',
