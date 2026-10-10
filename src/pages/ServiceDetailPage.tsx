@@ -16,7 +16,8 @@ import {
 import { 
   ServiceLocationsCoverage, 
   ServiceGuidesWidget, 
-  ComplementaryServicesWidget 
+  ComplementaryServicesWidget,
+  ServiceDiagnosticCheckWidget 
 } from '../components/InternalLinkingWidgets';
 import { ServiceItem } from '../types';
 
@@ -496,7 +497,10 @@ export const ServiceDetailPage: React.FC = () => {
               {/* Internal Linking: Local Metro Atlanta Service Area Coverage Grid */}
               <ServiceLocationsCoverage service={service} locations={topLocations} />
 
-              {/* Internal Linking: Technical Blog Guides & Cost Breakdowns */}
+              {/* Related Diagnostic Troubleshooting Check */}
+              <ServiceDiagnosticCheckWidget serviceSlug={service.slug} serviceTitle={service.title} />
+
+              {/* Internal Linking: Technical Blog Guides & Cost Breakdowns (6 Guides) */}
               <ServiceGuidesWidget service={service} guides={relatedGuides} />
 
               {/* Service FAQs */}

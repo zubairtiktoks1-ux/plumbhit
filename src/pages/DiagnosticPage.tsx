@@ -1,13 +1,35 @@
 import React, { useEffect } from 'react';
 import { Link } from 'wouter';
-import { ShieldCheck, Phone, Clock, ArrowRight, HelpCircle, AlertTriangle, Wrench, Activity, DollarSign, CheckCircle2, Bookmark } from 'lucide-react';
+import { ShieldCheck, Phone, Clock, ArrowRight, HelpCircle, AlertTriangle, Wrench, Activity, DollarSign, CheckCircle2, Bookmark, BookOpen, MapPin } from 'lucide-react';
 import { InteractiveDiagnosticTool, DIAGNOSTIC_SCENARIOS } from '../components/InteractiveDiagnosticTool';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateBreadcrumbSchema, generateFAQSchema, generateLocalBusinessSchema } from '../utils/schemaGenerator';
+import { BLOG_POSTS_DATA } from '../data/blogData';
 
 export const DiagnosticPage: React.FC = () => {
+  const diagnosticGuides = [
+    'signs-you-need-emergency-plumbing-repair',
+    'signs-of-slab-leak-atlanta-homes',
+    'water-heater-makes-popping-knocking-noise-atlanta',
+    'why-toilet-bubbles-when-shower-drains-atlanta',
+    'water-pressure-reducing-valve-prv-failure-signs',
+    'how-much-does-a-plumber-cost-in-atlanta'
+  ]
+    .map((s) => BLOG_POSTS_DATA.find((p) => p.slug === s))
+    .filter(Boolean);
+
+  const topDispatchHubs = [
+    { name: 'Buckhead', slug: 'buckhead', time: '25 mins' },
+    { name: 'Midtown', slug: 'midtown-atlanta', time: '20 mins' },
+    { name: 'Decatur', slug: 'decatur', time: '25 mins' },
+    { name: 'Sandy Springs', slug: 'sandy-springs', time: '30 mins' },
+    { name: 'Alpharetta', slug: 'alpharetta', time: '35 mins' },
+    { name: 'Marietta', slug: 'marietta', time: '30 mins' },
+    { name: 'Virginia-Highland', slug: 'virginia-highland', time: '20 mins' },
+    { name: 'Dunwoody', slug: 'dunwoody', time: '30 mins' }
+  ];
   const diagnosticFaqs = [
     {
       question: 'How accurate is this online plumbing diagnostic tool?',
@@ -198,6 +220,100 @@ export const DiagnosticPage: React.FC = () => {
               <Phone className="w-5 h-5 text-white animate-bounce" />
               <span>Call Dispatch: {BUSINESS_INFO.phone}</span>
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Related In-Depth Technical Repair Guides */}
+      <section className="py-16 bg-slate-50 border-t border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-4">
+            <div>
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
+                <BookOpen className="w-4 h-4 text-emerald-600" />
+                <span>Expert Plumbing Documentation</span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-black text-slate-900">
+                Related Diagnostic &amp; Code Compliance Guides
+              </h2>
+            </div>
+            <Link
+              href="/blog"
+              className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1 shrink-0"
+            >
+              <span>Explore All 36 Technical Guides</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {diagnosticGuides.map((guide) => (
+              <article
+                key={guide.slug}
+                className="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group"
+              >
+                <div>
+                  <Link href={`/blog/${guide.slug}`} className="block aspect-[16/10] overflow-hidden bg-slate-100">
+                    <img
+                      src={guide.imageUrl}
+                      alt={guide.imageAlt || guide.title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      loading="lazy"
+                    />
+                  </Link>
+                  <div className="p-6 space-y-3">
+                    <div className="flex items-center justify-between text-[10px]">
+                      <span className="bg-emerald-50 text-emerald-800 font-bold px-2.5 py-0.5 rounded-md border border-emerald-200">
+                        {guide.category}
+                      </span>
+                      <span className="text-slate-400 font-medium">
+                        {guide.readTime}
+                      </span>
+                    </div>
+                    <Link href={`/blog/${guide.slug}`} className="block">
+                      <h3 className="text-sm sm:text-base font-bold text-slate-900 group-hover:text-blue-900 transition-colors leading-snug line-clamp-2">
+                        {guide.title}
+                      </h3>
+                    </Link>
+                    <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed">
+                      {guide.excerpt}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="px-6 py-4 bg-slate-50 border-t border-slate-100 text-xs text-blue-900 font-bold flex items-center justify-between group-hover:bg-blue-50/50 transition-colors">
+                  <span>Read Full Guide</span>
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                </div>
+              </article>
+            ))}
+          </div>
+
+          {/* Related Rapid Dispatch Zones */}
+          <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
+              <span className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
+                <MapPin className="w-4 h-4 text-emerald-600" />
+                <span>On-Site Acoustic &amp; Video Diagnostic Service Hubs</span>
+              </span>
+              <Link href="/service-area" className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1">
+                <span>View All 20 Metro Zones</span>
+                <ArrowRight className="w-3 h-3" />
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+              {topDispatchHubs.map((hub) => (
+                <Link
+                  key={hub.slug}
+                  href={`/locations/${hub.slug}`}
+                  className="bg-slate-50 hover:bg-emerald-50/70 border border-slate-200 text-slate-700 hover:text-emerald-900 p-3 rounded-2xl font-medium transition-colors flex items-center justify-between group"
+                >
+                  <span className="font-bold text-slate-900 group-hover:text-emerald-900 truncate">Plumber {hub.name}</span>
+                  <span className="text-[10px] text-emerald-700 font-semibold shrink-0 ml-1">{hub.time}</span>
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
       </section>

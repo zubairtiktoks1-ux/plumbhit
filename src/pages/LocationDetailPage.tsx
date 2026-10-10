@@ -3,7 +3,7 @@ import { useRoute, Link } from 'wouter';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { SERVICES_DATA } from '../data/servicesData';
-import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight, Calculator, BookOpen, FileText, AlertTriangle, Sparkles, Home } from 'lucide-react';
+import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight, Calculator, BookOpen, FileText, AlertTriangle, Sparkles, Home, Activity, Wrench } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateLocalBusinessSchema, generateLocationSchema, generateFAQSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
 import { FAQAccordion } from '../components/FAQAccordion';
@@ -458,38 +458,96 @@ export const LocationDetailPage: React.FC = () => {
               {/* Internal Linking: Full 18 Services Catalog */}
               <LocationCategorizedServices neighborhoodName={neighborhood.name} />
 
-              {/* Internal Linking: Local Atlanta Guides & Resources */}
+              {/* Common Plumbing Malfunctions & Diagnostic Factors in this Zone */}
+              <section className="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-xl space-y-6">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-4">
+                  <div className="space-y-1">
+                    <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-400">
+                      <Activity className="w-3.5 h-3.5" />
+                      <span>Local Malfunction Diagnosis</span>
+                    </div>
+                    <h2 className="text-xl sm:text-2xl font-black text-white">
+                      Top Plumbing Challenges Diagnosed in {neighborhood.name}
+                    </h2>
+                  </div>
+                  <Link
+                    href="/diagnostics"
+                    className="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl flex items-center gap-1.5 shrink-0 transition-colors shadow-md"
+                  >
+                    <span>Run Diagnostic Tool</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 space-y-2">
+                    <div className="flex items-center gap-2 text-emerald-400 font-bold text-xs uppercase">
+                      <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0" />
+                      <span>High Water Pressure</span>
+                    </div>
+                    <p className="text-xs text-slate-300 leading-relaxed">
+                      Municipal pressure in {neighborhood.name} regularly exceeds 85–100 PSI, requiring calibrated Pressure Reducing Valves (PRVs) to prevent ruptured appliance hoses and water heater damage.
+                    </p>
+                  </div>
+
+                  <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 space-y-2">
+                    <div className="flex items-center gap-2 text-emerald-400 font-bold text-xs uppercase">
+                      <Wrench className="w-4 h-4 text-emerald-400 shrink-0" />
+                      <span>Piedmont Red Clay Soil</span>
+                    </div>
+                    <p className="text-xs text-slate-300 leading-relaxed">
+                      Seasonal expansion and contraction in {neighborhood.county} red clay shears underground sewer lines and causes low-pitch pipe bellies prone to standing wastewater clogs.
+                    </p>
+                  </div>
+
+                  <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 space-y-2">
+                    <div className="flex items-center gap-2 text-emerald-400 font-bold text-xs uppercase">
+                      <ShieldCheck className="w-4 h-4 text-blue-400 shrink-0" />
+                      <span>Aging Supply Piping</span>
+                    </div>
+                    <p className="text-xs text-slate-300 leading-relaxed">
+                      Pre-1990 homes across {neighborhood.name} frequently feature deteriorating galvanized or polybutylene pipes that require non-invasive acoustic leak detection or PEX-a repiping.
+                    </p>
+                  </div>
+                </div>
+              </section>
+
+              {/* Internal Linking: Local Atlanta Guides & Resources (6 Curated Guides) */}
               {localGuides.length > 0 && (
-                <section className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-5">
-                  <div className="flex items-center justify-between border-b border-slate-100 pb-3">
+                <section className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
                     <div className="space-y-0.5">
                       <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-700">
                         <BookOpen className="w-3.5 h-3.5 text-emerald-600" />
                         <span>Atlanta Plumbing Knowledge</span>
                       </div>
-                      <h2 className="text-lg sm:text-xl font-black text-slate-900">
+                      <h2 className="text-lg sm:text-2xl font-black text-slate-900">
                         Plumbing Guides Relevant to {neighborhood.name} Residents
                       </h2>
                     </div>
-                    <Link href="/blog" className="text-xs font-bold text-blue-900 hover:underline">
-                      All Guides →
+                    <Link href="/blog" className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1">
+                      <span>All 36 Guides</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                     {localGuides.map((g) => (
                       <Link
                         key={g.slug}
                         href={`/blog/${g.slug}`}
-                        className="p-4 rounded-2xl bg-slate-50 hover:bg-emerald-50/60 border border-slate-200/80 hover:border-emerald-200 transition-all group flex flex-col justify-between space-y-2"
+                        className="p-4 rounded-2xl bg-slate-50 hover:bg-emerald-50/60 border border-slate-200/80 hover:border-emerald-200 transition-all group flex flex-col justify-between space-y-3"
                       >
-                        <div className="space-y-1">
-                          <span className="text-[10px] font-bold text-blue-900 uppercase tracking-wider">
+                        <div className="space-y-2">
+                          <span className="text-[10px] font-bold text-blue-900 uppercase tracking-wider bg-white border border-slate-200 px-2 py-0.5 rounded-md">
                             {g.category}
                           </span>
                           <h3 className="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-emerald-900 leading-snug line-clamp-2">
                             {g.title}
                           </h3>
+                          <p className="text-[11px] text-slate-500 line-clamp-2 leading-relaxed">
+                            {g.excerpt}
+                          </p>
                         </div>
                         <div className="text-[11px] text-emerald-700 font-bold flex items-center justify-between pt-2 border-t border-slate-200/60">
                           <span>Read Full Guide</span>

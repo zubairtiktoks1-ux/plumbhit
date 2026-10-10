@@ -39,7 +39,11 @@ import {
   extractHowToFromMarkdown
 } from '../utils/schemaGenerator';
 import { getServicesForBlogPost } from '../utils/internalLinking';
-import { BlogServiceCallout, BlogLocationHubs } from '../components/InternalLinkingWidgets';
+import { 
+  BlogServiceCallout, 
+  BlogLocationHubs, 
+  BlogRelatedDiagnosticWidget 
+} from '../components/InternalLinkingWidgets';
 import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 
 export const BlogDetailPage: React.FC = () => {
@@ -48,7 +52,7 @@ export const BlogDetailPage: React.FC = () => {
   const currentDate = getCurrentDateString();
 
   const post = useMemo(() => getBlogPostBySlug(slug, currentDate), [slug, currentDate]);
-  const relatedPosts = useMemo(() => post ? getRelatedPublishedPosts(post, 3, currentDate) : [], [post, currentDate]);
+  const relatedPosts = useMemo(() => post ? getRelatedPublishedPosts(post, 6, currentDate) : [], [post, currentDate]);
 
   const { primaryService, secondaryService } = useMemo(() => {
     return post ? getServicesForBlogPost(post.slug) : { primaryService: undefined, secondaryService: undefined };
@@ -375,6 +379,9 @@ export const BlogDetailPage: React.FC = () => {
           </div>
         </section>
 
+        {/* Interactive Symptom Troubleshooter for this Guide */}
+        <BlogRelatedDiagnosticWidget blogSlug={post.slug} category={post.category} />
+
         {/* Master Plumber Bio & Editorial Standards Card */}
         <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
           <div className="flex flex-col sm:flex-row items-center gap-6">
@@ -464,27 +471,33 @@ export const BlogDetailPage: React.FC = () => {
           </a>
         </section>
 
-        {/* Related Articles */}
+        {/* Expanded Related Articles (6 Curated Guides) */}
         {relatedPosts.length > 0 && (
           <section className="space-y-6 pt-4">
-            <div className="flex items-center justify-between">
-              <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
-                <BookOpen className="w-5 h-5 text-blue-900" />
-                <span>Related Authority Guides</span>
-              </h2>
-              <Link href="/blog" className="text-xs text-blue-900 font-bold hover:underline">
-                View All Guides →
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
+              <div>
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 uppercase tracking-wider">
+                  <BookOpen className="w-4 h-4 text-emerald-600" />
+                  <span>Curated Plumbing Knowledge</span>
+                </div>
+                <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+                  Related Atlanta Guides &amp; Repair Manuals
+                </h2>
+              </div>
+              <Link href="/blog" className="text-xs text-blue-900 font-bold hover:underline flex items-center gap-1 shrink-0">
+                <span>View All 36 Published Guides</span>
+                <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {relatedPosts.map((relPost) => (
                 <article
                   key={relPost.slug}
-                  className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between group"
+                  className="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group"
                 >
                   <div>
-                    <Link href={`/blog/${relPost.slug}`} className="block aspect-video overflow-hidden bg-slate-100">
+                    <Link href={`/blog/${relPost.slug}`} className="block aspect-[16/10] overflow-hidden bg-slate-100">
                       <img
                         src={relPost.imageUrl}
                         alt={relPost.imageAlt || relPost.title}
@@ -492,21 +505,29 @@ export const BlogDetailPage: React.FC = () => {
                         loading="lazy"
                       />
                     </Link>
-                    <div className="p-4 space-y-2">
-                      <div className="text-[10px] text-slate-400 font-medium">
-                        {new Date(relPost.publishDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })} • {relPost.readTime}
+                    <div className="p-5 space-y-2.5">
+                      <div className="flex items-center justify-between text-[10px]">
+                        <span className="bg-emerald-50 text-emerald-800 font-bold px-2.5 py-0.5 rounded-md border border-emerald-200">
+                          {relPost.category}
+                        </span>
+                        <span className="text-slate-400 font-medium">
+                          {relPost.readTime}
+                        </span>
                       </div>
                       <Link href={`/blog/${relPost.slug}`} className="block">
-                        <h3 className="text-xs font-bold text-slate-900 group-hover:text-blue-900 transition-colors leading-snug line-clamp-2">
+                        <h3 className="text-sm font-bold text-slate-900 group-hover:text-blue-900 transition-colors leading-snug line-clamp-2">
                           {relPost.title}
                         </h3>
                       </Link>
+                      <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed">
+                        {relPost.excerpt}
+                      </p>
                     </div>
                   </div>
 
-                  <div className="px-4 py-3 bg-slate-50 border-t border-slate-100 text-[11px] text-blue-900 font-bold flex items-center justify-between">
-                    <span>Read Guide</span>
-                    <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
+                  <div className="px-5 py-3.5 bg-slate-50 border-t border-slate-100 text-xs text-blue-900 font-bold flex items-center justify-between group-hover:bg-blue-50/50 transition-colors">
+                    <span>Read Full Guide</span>
+                    <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </div>
                 </article>
               ))}

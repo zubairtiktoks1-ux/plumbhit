@@ -2,6 +2,7 @@ import { SERVICES_DATA } from '../data/servicesData';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { BLOG_POSTS_DATA } from '../data/blogData';
 import { ServiceItem, NeighborhoodItem, BlogPost } from '../types';
+import { DIAGNOSTIC_SCENARIOS, DiagnosticScenario } from '../components/InteractiveDiagnosticTool';
 
 /**
  * Service to relevant blog posts mapping
@@ -211,7 +212,7 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
 };
 
 /**
- * Get related blog posts for a given service slug
+ * Get related blog posts for a given service slug (up to 6 guides)
  */
 export function getRelatedBlogPostsForService(serviceSlug: string): BlogPost[] {
   const blogSlugs = SERVICE_BLOG_MAPPING[serviceSlug] || [
@@ -220,9 +221,74 @@ export function getRelatedBlogPostsForService(serviceSlug: string): BlogPost[] {
     'common-plumbing-problems-in-atlanta-homes'
   ];
 
-  return blogSlugs
+  const matched = blogSlugs
     .map((slug) => BLOG_POSTS_DATA.find((p) => p.slug === slug))
     .filter((post): post is BlogPost => Boolean(post));
+
+  // If fewer than 6, fill with relevant published posts
+  if (matched.length < 6) {
+    const extra = BLOG_POSTS_DATA.filter((p) => !matched.some((m) => m.slug === p.slug));
+    return [...matched, ...extra].slice(0, 6);
+  }
+
+  return matched.slice(0, 6);
+}
+
+/**
+ * Get matching diagnostic scenarios for a given service slug
+ */
+export function getDiagnosticScenariosForService(serviceSlug: string): DiagnosticScenario[] {
+  const exact = DIAGNOSTIC_SCENARIOS.filter((s) => s.targetServiceSlug === serviceSlug);
+  if (exact.length > 0) return exact;
+
+  const fallback = DIAGNOSTIC_SCENARIOS.filter((s) => 
+    s.symptomTitle.toLowerCase().includes(serviceSlug.replace(/-/g, ' ')) ||
+    s.likelyDiagnosis.toLowerCase().includes(serviceSlug.replace(/-/g, ' '))
+  );
+
+  return fallback.length > 0 ? fallback : DIAGNOSTIC_SCENARIOS.slice(0, 2);
+}
+
+/**
+ * Get matching diagnostic scenario for a blog post
+ */
+export function getDiagnosticScenarioForBlog(blogSlug: string, category?: string): DiagnosticScenario {
+  // Check exact relatedBlogSlug match
+  const exact = DIAGNOSTIC_SCENARIOS.find((s) => s.relatedBlogSlug === blogSlug);
+  if (exact) return exact;
+
+  // Category match
+  if (category) {
+    const catLower = category.toLowerCase();
+    if (catLower.includes('water heater')) {
+      const match = DIAGNOSTIC_SCENARIOS.find((s) => s.id === 'water-heater' || s.id === 'gas-smell');
+      if (match) return match;
+    }
+    if (catLower.includes('drain') || catLower.includes('sewer')) {
+      const match = DIAGNOSTIC_SCENARIOS.find((s) => s.id === 'sewer-backup' || s.id === 'gurgling-drain');
+      if (match) return match;
+    }
+    if (catLower.includes('leak') || catLower.includes('pipe')) {
+      const match = DIAGNOSTIC_SCENARIOS.find((s) => s.id === 'slab-leak' || s.id === 'burst-pipe');
+      if (match) return match;
+    }
+  }
+
+  // Keyword match on blog slug
+  if (blogSlug.includes('water-heater') || blogSlug.includes('tankless')) {
+    return DIAGNOSTIC_SCENARIOS.find((s) => s.id === 'water-heater') || DIAGNOSTIC_SCENARIOS[2];
+  }
+  if (blogSlug.includes('sewer') || blogSlug.includes('drain') || blogSlug.includes('clog')) {
+    return DIAGNOSTIC_SCENARIOS.find((s) => s.id === 'sewer-backup') || DIAGNOSTIC_SCENARIOS[1];
+  }
+  if (blogSlug.includes('slab') || blogSlug.includes('leak') || blogSlug.includes('meter')) {
+    return DIAGNOSTIC_SCENARIOS.find((s) => s.id === 'slab-leak') || DIAGNOSTIC_SCENARIOS[3];
+  }
+  if (blogSlug.includes('pressure') || blogSlug.includes('prv')) {
+    return DIAGNOSTIC_SCENARIOS.find((s) => s.id === 'high-pressure') || DIAGNOSTIC_SCENARIOS[4];
+  }
+
+  return DIAGNOSTIC_SCENARIOS[0];
 }
 
 /**

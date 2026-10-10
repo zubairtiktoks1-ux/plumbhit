@@ -11,11 +11,22 @@ import {
   ChevronRight,
   Phone,
   Sparkles,
-  Award
+  Award,
+  Activity,
+  AlertTriangle,
+  DollarSign,
+  FileText,
+  HelpCircle,
+  Calculator
 } from 'lucide-react';
 import { ServiceItem, NeighborhoodItem, BlogPost } from '../types';
 import { BUSINESS_INFO } from '../data/businessInfo';
-import { getGroupedServices } from '../utils/internalLinking';
+import { 
+  getGroupedServices, 
+  getDiagnosticScenariosForService, 
+  getDiagnosticScenarioForBlog 
+} from '../utils/internalLinking';
+import { DiagnosticScenario } from './InteractiveDiagnosticTool';
 
 /**
  * Service to Neighborhoods linking widget
@@ -79,13 +90,15 @@ export const ServiceLocationsCoverage: React.FC<{
 };
 
 /**
- * Service to Technical Blog Guides widget
+ * Service to Technical Blog Guides widget (supports up to 6 guides)
  */
 export const ServiceGuidesWidget: React.FC<{
   service: ServiceItem;
   guides: BlogPost[];
 }> = ({ service, guides }) => {
   if (!guides || guides.length === 0) return null;
+
+  const displayGuides = guides.slice(0, 6);
 
   return (
     <section className="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-xl space-y-6">
@@ -96,7 +109,7 @@ export const ServiceGuidesWidget: React.FC<{
             <span>Master Plumber Knowledge Base</span>
           </div>
           <h2 className="text-xl sm:text-2xl font-black text-white">
-            Related Guides, Costs & Code Standards
+            Related Guides, Costs &amp; Code Standards
           </h2>
         </div>
         <Link
@@ -108,8 +121,8 @@ export const ServiceGuidesWidget: React.FC<{
         </Link>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-        {guides.slice(0, 3).map((guide) => (
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        {displayGuides.map((guide) => (
           <article
             key={guide.slug}
             className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 flex flex-col justify-between space-y-3 hover:border-emerald-500/50 transition-all group"
@@ -135,10 +148,89 @@ export const ServiceGuidesWidget: React.FC<{
               href={`/blog/${guide.slug}`}
               className="pt-2 border-t border-slate-800 text-[11px] font-bold text-emerald-400 flex items-center justify-between group-hover:translate-x-0.5 transition-transform"
             >
-              <span>Read Guide</span>
+              <span>Read Full Guide</span>
               <ArrowRight className="w-3 h-3" />
             </Link>
           </article>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+/**
+ * Related Diagnostic Troubleshooting Widget for Service Detail Page
+ */
+export const ServiceDiagnosticCheckWidget: React.FC<{
+  serviceSlug: string;
+  serviceTitle: string;
+}> = ({ serviceSlug, serviceTitle }) => {
+  const scenarios = getDiagnosticScenariosForService(serviceSlug);
+  if (!scenarios || scenarios.length === 0) return null;
+
+  return (
+    <section className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+        <div className="space-y-1">
+          <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+            <Activity className="w-3.5 h-3.5 text-emerald-600" />
+            <span>Diagnostic Cross-Check</span>
+          </div>
+          <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+            Common Symptoms Requiring {serviceTitle.replace(' Atlanta GA', '')}
+          </h2>
+        </div>
+        <Link
+          href="/diagnostics"
+          className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1 shrink-0"
+        >
+          <span>Run Interactive Tool</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Link>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {scenarios.map((scen) => (
+          <div
+            key={scen.id}
+            className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3 flex flex-col justify-between hover:border-emerald-300 transition-all group"
+          >
+            <div className="space-y-2">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700">
+                  {scen.shortTag}
+                </span>
+                <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                  scen.urgencyLevel.includes('Emergency')
+                    ? 'bg-rose-100 text-rose-800'
+                    : 'bg-amber-100 text-amber-800'
+                }`}>
+                  {scen.urgencyLevel.split(' ')[0]} Urgency
+                </span>
+              </div>
+              <h3 className="text-sm font-bold text-slate-900 leading-snug">
+                {scen.symptomTitle}
+              </h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                <strong className="text-slate-800 font-semibold">Diagnosis: </strong>
+                {scen.likelyDiagnosis}
+              </p>
+            </div>
+
+            <div className="pt-3 border-t border-slate-200 flex items-center justify-between text-xs">
+              <div>
+                <span className="text-[10px] uppercase font-bold text-slate-400 block">Est. Repair</span>
+                <span className="font-bold text-emerald-700">{scen.costRange2026.split('|')[0].trim()}</span>
+              </div>
+              <Link
+                href="/diagnostics"
+                className="inline-flex items-center gap-1 font-bold text-xs text-emerald-700 group-hover:text-emerald-800"
+              >
+                <span>Troubleshoot</span>
+                <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
+              </Link>
+            </div>
+          </div>
         ))}
       </div>
     </section>
@@ -357,42 +449,116 @@ export const BlogServiceCallout: React.FC<{
 };
 
 /**
+ * Blog Diagnostic Troubleshooter Callout Widget
+ */
+export const BlogRelatedDiagnosticWidget: React.FC<{
+  blogSlug: string;
+  category?: string;
+}> = ({ blogSlug, category }) => {
+  const scenario = getDiagnosticScenarioForBlog(blogSlug, category);
+
+  return (
+    <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-4 my-8">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+        <div className="space-y-1">
+          <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+            <Activity className="w-3.5 h-3.5 text-emerald-600" />
+            <span>Interactive Troubleshooting</span>
+          </div>
+          <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+            Diagnose This Plumbing Symptom Instantly
+          </h2>
+        </div>
+        <Link
+          href="/diagnostics"
+          className="bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold px-4 py-2.5 rounded-xl flex items-center gap-1.5 shrink-0 transition-colors shadow-sm"
+        >
+          <span>Launch Troubleshooter</span>
+          <ArrowRight className="w-3.5 h-3.5 text-emerald-400" />
+        </Link>
+      </div>
+
+      <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="text-xs font-black uppercase text-emerald-800 bg-emerald-100/70 px-2.5 py-0.5 rounded-md">
+            Symptom: {scenario.shortTag}
+          </span>
+          <span className="text-xs font-bold text-slate-500">
+            Est. 2026 Cost: <strong className="text-slate-900 font-extrabold">{scenario.costRange2026.split('|')[0].trim()}</strong>
+          </span>
+        </div>
+
+        <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
+          {scenario.symptomTitle}
+        </p>
+
+        <div className="text-xs text-slate-600 bg-white p-3 rounded-xl border border-slate-200/80">
+          <strong className="text-slate-900 font-bold">Probable Cause: </strong>
+          {scenario.likelyDiagnosis}
+        </div>
+
+        <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+          <span className="text-[11px] text-slate-500 font-medium">
+            Standard: {scenario.codeStandard}
+          </span>
+          <Link
+            href="/diagnostics"
+            className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1 hover:underline"
+          >
+            <span>Test all symptoms &amp; calculate exact repair cost</span>
+            <ArrowRight className="w-3 h-3" />
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+/**
  * Blog Local Service Areas Quick Links Box
  */
 export const BlogLocationHubs: React.FC = () => {
   const premierHubs = [
-    { name: 'Buckhead', slug: 'buckhead' },
-    { name: 'Midtown', slug: 'midtown-atlanta' },
-    { name: 'Decatur', slug: 'decatur' },
-    { name: 'Sandy Springs', slug: 'sandy-springs' },
-    { name: 'Alpharetta', slug: 'alpharetta' },
-    { name: 'Marietta', slug: 'marietta' },
-    { name: 'Virginia-Highland', slug: 'virginia-highland' },
-    { name: 'Old Fourth Ward', slug: 'old-fourth-ward' }
+    { name: 'Buckhead', slug: 'buckhead', time: '25 mins' },
+    { name: 'Midtown', slug: 'midtown-atlanta', time: '20 mins' },
+    { name: 'Decatur', slug: 'decatur', time: '25 mins' },
+    { name: 'Sandy Springs', slug: 'sandy-springs', time: '30 mins' },
+    { name: 'Alpharetta', slug: 'alpharetta', time: '35 mins' },
+    { name: 'Marietta', slug: 'marietta', time: '30 mins' },
+    { name: 'Virginia-Highland', slug: 'virginia-highland', time: '20 mins' },
+    { name: 'Dunwoody', slug: 'dunwoody', time: '30 mins' },
+    { name: 'Roswell', slug: 'roswell', time: '35 mins' },
+    { name: 'Johns Creek', slug: 'johns-creek', time: '35 mins' },
+    { name: 'Old Fourth Ward', slug: 'old-fourth-ward', time: '20 mins' },
+    { name: 'Smyrna', slug: 'smyrna', time: '25 mins' }
   ];
 
   return (
-    <div className="bg-slate-50 rounded-2xl border border-slate-200 p-5 space-y-3">
-      <div className="flex items-center justify-between">
+    <div className="bg-slate-50 rounded-2xl border border-slate-200 p-6 space-y-4">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200/70 pb-3">
         <span className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
-          <MapPin className="w-3.5 h-3.5 text-emerald-600" />
-          <span>Local Atlanta Dispatch Hubs</span>
+          <MapPin className="w-4 h-4 text-emerald-600" />
+          <span>Metro Atlanta Emergency Dispatch Hubs</span>
         </span>
-        <Link href="/service-area" className="text-[11px] font-semibold text-blue-900 hover:underline">
-          View All 20 Areas →
+        <Link href="/service-area" className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1">
+          <span>View All 20 Zones</span>
+          <ArrowRight className="w-3 h-3" />
         </Link>
       </div>
-      <div className="flex flex-wrap gap-2 text-xs">
+
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2.5 text-xs">
         {premierHubs.map((hub) => (
           <Link
             key={hub.slug}
             href={`/locations/${hub.slug}`}
-            className="bg-white hover:bg-blue-50 border border-slate-200 text-slate-700 hover:text-blue-900 px-3 py-1.5 rounded-xl font-medium transition-colors"
+            className="bg-white hover:bg-emerald-50 border border-slate-200 text-slate-700 hover:text-emerald-900 px-3 py-2 rounded-xl font-medium transition-colors flex items-center justify-between group"
           >
-            Plumber {hub.name}
+            <span className="font-bold text-slate-800 group-hover:text-emerald-900 truncate">{hub.name}</span>
+            <span className="text-[10px] text-emerald-700 font-semibold shrink-0 ml-1">{hub.time}</span>
           </Link>
         ))}
       </div>
     </div>
   );
 };
+
