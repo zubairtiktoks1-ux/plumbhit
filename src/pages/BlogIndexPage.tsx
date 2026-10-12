@@ -29,6 +29,7 @@ import {
   generateBreadcrumbSchema,
   generateAuthorSchema 
 } from '../utils/schemaGenerator';
+import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 
 export const BlogIndexPage: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All Topics');
@@ -370,6 +371,15 @@ export const BlogIndexPage: React.FC = () => {
             </div>
           </section>
         )}
+
+        {/* Problem to Solution Diagnostic Cross-Linking */}
+        <RelatedSolutionsBySymptom 
+          title="Common Atlanta Plumbing Failures Covered in Our Guides"
+          subtitle="Explore quick symptom diagnoses, probable root causes, and licensed Georgia repair standards."
+        />
+
+        {/* Georgia Plumbing Code Compliance Box */}
+        <GeorgiaCodeStandardsBox topic="Atlanta Homeowner Plumbing Guides &amp; Code Standards" />
 
         {/* Emergency Plumbing Callout Banner */}
         <section className="bg-blue-900 rounded-3xl p-8 sm:p-10 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">

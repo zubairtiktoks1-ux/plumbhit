@@ -116,7 +116,7 @@ export const ServiceGuidesWidget: React.FC<{
           href="/blog"
           className="text-xs font-bold text-emerald-400 hover:text-emerald-300 flex items-center gap-1 shrink-0"
         >
-          <span>All 36 Weekly Guides</span>
+          <span>Explore All Technical Guides</span>
           <ArrowRight className="w-3.5 h-3.5" />
         </Link>
       </div>
@@ -561,4 +561,184 @@ export const BlogLocationHubs: React.FC = () => {
     </div>
   );
 };
+
+/**
+ * Common Homeowner Symptom to Dedicated Solution Cross-Link Grid
+ */
+export const RelatedSolutionsBySymptom: React.FC<{
+  title?: string;
+  subtitle?: string;
+}> = ({
+  title = "Related Atlanta Plumbing Solutions by Problem Type",
+  subtitle = "Direct emergency solutions diagnosed and repaired by Georgia Master Plumber Class II #MP209418."
+}) => {
+  const commonSymptoms = [
+    {
+      symptom: "Water Pooling Around Water Heater Base",
+      likelyCause: "Tank corrosion or failed temperature & pressure relief valve",
+      serviceSlug: "water-heater-repair",
+      serviceName: "Water Heater Repair",
+      guideSlug: "water-heater-leaking-from-bottom-causes-fixes",
+      costRange: "$180 - $450",
+      urgency: "High"
+    },
+    {
+      symptom: "Whole House Backing Up into Showers & Toilets",
+      likelyCause: "Main sewer line blockage, tree root intrusion, or pipe belly",
+      serviceSlug: "sewer-repair",
+      serviceName: "Emergency Sewer Repair",
+      guideSlug: "what-to-do-when-sewer-backs-up-into-basement",
+      costRange: "$350 - $850",
+      urgency: "Emergency"
+    },
+    {
+      symptom: "Unexplained High Water Bill with No Visible Leaks",
+      likelyCause: "Concealed underground slab leak or cracked yard main line",
+      serviceSlug: "leak-detection",
+      serviceName: "Acoustic Leak Detection",
+      guideSlug: "high-water-bill-no-visible-leak-causes-diagnosis",
+      costRange: "$275 - $650",
+      urgency: "Medium"
+    },
+    {
+      symptom: "Loud Banging / Shuddering When Faucets Turn Off",
+      likelyCause: "Water hammer from failed PRV valve exceeding 80 PSI municipal limit",
+      serviceSlug: "pipe-repair",
+      serviceName: "PRV Valve & Pipe Repair",
+      guideSlug: "water-pressure-reducing-valve-prv-failure-signs",
+      costRange: "$380 - $680",
+      urgency: "Medium"
+    },
+    {
+      symptom: "Gurgling Sinks When Washing Machine Drains",
+      likelyCause: "Blocked roof plumbing vent stack or main drain restriction",
+      serviceSlug: "drain-cleaning",
+      serviceName: "Hydro-Jetting Drain Cleaning",
+      guideSlug: "gurgling-drain-causes-and-solutions",
+      costRange: "$225 - $495",
+      urgency: "Medium"
+    },
+    {
+      symptom: "Rotten Egg / Sulfur Smell in Basement or Yard",
+      likelyCause: "Natural gas line micro-leak or dry sewer trap seal breach",
+      serviceSlug: "gas-line-repair",
+      serviceName: "Gas Line & Sewer Gas Repair",
+      guideSlug: "gas-line-leak-safety-and-repair-guide",
+      costRange: "$250 - $750",
+      urgency: "Emergency"
+    }
+  ];
+
+  return (
+    <section className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+        <div className="space-y-1">
+          <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+            <Activity className="w-3.5 h-3.5 text-emerald-600" />
+            <span>Problem to Solution Mapping</span>
+          </div>
+          <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+            {title}
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-500">
+            {subtitle}
+          </p>
+        </div>
+        <Link
+          href="/diagnostics"
+          className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1 shrink-0 bg-emerald-50 hover:bg-emerald-100 px-4 py-2 rounded-xl transition-colors"
+        >
+          <span>Run Diagnostic Tool</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Link>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        {commonSymptoms.map((item, idx) => (
+          <div
+            key={idx}
+            className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between space-y-3 hover:border-emerald-300 transition-all group"
+          >
+            <div className="space-y-2">
+              <div className="flex items-center justify-between gap-2">
+                <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                  item.urgency === 'Emergency'
+                    ? 'bg-rose-100 text-rose-800'
+                    : item.urgency === 'High'
+                    ? 'bg-amber-100 text-amber-800'
+                    : 'bg-blue-100 text-blue-800'
+                }`}>
+                  {item.urgency} Urgency
+                </span>
+                <span className="text-[11px] font-bold text-emerald-700">
+                  Est: {item.costRange}
+                </span>
+              </div>
+              <h3 className="text-sm font-bold text-slate-900 leading-snug group-hover:text-emerald-900">
+                {item.symptom}
+              </h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                <strong className="text-slate-800 font-medium">Root Cause: </strong>
+                {item.likelyCause}
+              </p>
+            </div>
+
+            <div className="pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs gap-2">
+              <Link
+                href={`/service/${item.serviceSlug}`}
+                className="font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1 truncate"
+              >
+                <span>{item.serviceName}</span>
+                <ChevronRight className="w-3.5 h-3.5 shrink-0" />
+              </Link>
+              <Link
+                href={`/blog/${item.guideSlug}`}
+                className="text-[11px] text-slate-500 hover:text-blue-900 underline shrink-0"
+              >
+                Read Guide
+              </Link>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+/**
+ * Georgia Plumbing Code Compliance & Safety Standard Box
+ */
+export const GeorgiaCodeStandardsBox: React.FC<{
+  topic?: string;
+}> = ({ topic = "Residential & Commercial Plumbing" }) => {
+  return (
+    <section className="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-xl space-y-4">
+      <div className="flex items-center gap-2 text-emerald-400 text-xs font-bold uppercase tracking-wider">
+        <ShieldCheck className="w-4 h-4 text-emerald-400" />
+        <span>Georgia State Plumbing Code &amp; Safety Compliance</span>
+      </div>
+      <h3 className="text-xl font-bold text-white">
+        Why State Licensing &amp; IPC Compliance Matters for {topic}
+      </h3>
+      <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+        Under Georgia Department of Community Affairs regulations and Georgia Rule 120-3-3, all major water heater replacements, sewer line excavations, backflow assemblies, and supply line re-routes require permitting and sign-off by a licensed Georgia Master Plumber (Class II). Unlicensed handyman repairs risk voiding homeowner insurance coverage and create cross-contamination hazards with Atlanta municipal water supplies.
+      </p>
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-xs">
+        <div className="p-3 bg-slate-950 rounded-xl border border-slate-800">
+          <strong className="text-emerald-400 block font-bold text-[11px] uppercase">State License:</strong>
+          <span className="text-slate-300">Georgia Master Plumber #MP209418</span>
+        </div>
+        <div className="p-3 bg-slate-950 rounded-xl border border-slate-800">
+          <strong className="text-emerald-400 block font-bold text-[11px] uppercase">Building Code:</strong>
+          <span className="text-slate-300">2024 International Plumbing Code (IPC)</span>
+        </div>
+        <div className="p-3 bg-slate-950 rounded-xl border border-slate-800">
+          <strong className="text-emerald-400 block font-bold text-[11px] uppercase">Liability Insurance:</strong>
+          <span className="text-slate-300">$2,000,000 Commercial Coverage</span>
+        </div>
+      </div>
+    </section>
+  );
+};
+
 

@@ -17,7 +17,8 @@ import {
   ServiceLocationsCoverage, 
   ServiceGuidesWidget, 
   ComplementaryServicesWidget,
-  ServiceDiagnosticCheckWidget 
+  ServiceDiagnosticCheckWidget,
+  RelatedSolutionsBySymptom
 } from '../components/InternalLinkingWidgets';
 import { ServiceItem } from '../types';
 
@@ -494,6 +495,64 @@ export const ServiceDetailPage: React.FC = () => {
                 </div>
               </div>
 
+              {/* Materials & Diagnostic Equipment Standard (E-E-A-T Quality Section) */}
+              <div className="bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 text-white rounded-3xl p-8 border border-slate-800 shadow-xl space-y-6">
+                <div className="space-y-1 border-b border-slate-800 pb-4">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-400">
+                    <ShieldCheck className="w-4 h-4 text-emerald-400" />
+                    <span>Commercial Equipment &amp; Material Standards</span>
+                  </div>
+                  <h2 className="text-2xl font-black text-white">
+                    Industrial Materials &amp; Diagnostic Fleet Deployed for {service.title.replace(' Atlanta GA', '')}
+                  </h2>
+                  <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    We never install builder-grade plastics or uncertified overseas fittings. All installations feature ASTM-certified commercial materials backed by our 100% written warranty.
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                  <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-2">
+                    <strong className="text-emerald-400 font-bold text-xs uppercase tracking-wider block flex items-center gap-1.5">
+                      <Wrench className="w-3.5 h-3.5 text-emerald-400" />
+                      Diagnostic &amp; Tooling Fleet
+                    </strong>
+                    <p className="text-slate-300 leading-relaxed">
+                      Spartan 4,000 PSI commercial hydro-jetters with root-cutting warthog nozzles, Ridgid SeeSnake HD self-leveling color cameras with 512Hz sonde locators, and SubSurface acoustic leak detection sensors.
+                    </p>
+                  </div>
+
+                  <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-2">
+                    <strong className="text-emerald-400 font-bold text-xs uppercase tracking-wider block flex items-center gap-1.5">
+                      <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
+                      Approved Pipe &amp; Fitting Alloys
+                    </strong>
+                    <p className="text-slate-300 leading-relaxed">
+                      Uponor ProPEX expansion PEX-a (ASTM F1960), heavy-gauge Type-L seamless copper (ASTM B88), Charlotte Pipe Schedule 40 DWV PVC, and lead-free dezincification-resistant brass ball valves.
+                    </p>
+                  </div>
+
+                  <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-2">
+                    <strong className="text-emerald-400 font-bold text-xs uppercase tracking-wider block flex items-center gap-1.5">
+                      <FileText className="w-3.5 h-3.5 text-emerald-400" />
+                      Governing Georgia Codes
+                    </strong>
+                    <p className="text-slate-300 leading-relaxed">
+                      2024 International Plumbing Code (IPC) with Georgia State Amendments (Rule 120-3-3), City of Atlanta Watershed Management Sanitary Standards, and Georgia Water Conservation Act flow ratings.
+                    </p>
+                  </div>
+
+                  <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-2">
+                    <strong className="text-emerald-400 font-bold text-xs uppercase tracking-wider block flex items-center gap-1.5">
+                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
+                      Written Warranty &amp; Insurance
+                    </strong>
+                    <p className="text-slate-300 leading-relaxed">
+                      Every installation includes an itemized written warranty covering parts and labor. We carry full $2,000,000 commercial liability coverage and Georgia Workers' Compensation.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
               {/* Internal Linking: Local Metro Atlanta Service Area Coverage Grid */}
               <ServiceLocationsCoverage service={service} locations={topLocations} />
 
@@ -502,6 +561,12 @@ export const ServiceDetailPage: React.FC = () => {
 
               {/* Internal Linking: Technical Blog Guides & Cost Breakdowns (6 Guides) */}
               <ServiceGuidesWidget service={service} guides={relatedGuides} />
+
+              {/* Related Symptoms & Problem to Solution Cross-Linking */}
+              <RelatedSolutionsBySymptom 
+                title={`Related Atlanta Plumbing Malfunctions & Diagnostics`}
+                subtitle={`Explore other common emergency symptoms frequently diagnosed alongside ${service.title.replace(' Atlanta GA', '')}.`}
+              />
 
               {/* Service FAQs */}
               <FAQAccordion faqs={service.faqs} title={`${service.title} FAQs`} />

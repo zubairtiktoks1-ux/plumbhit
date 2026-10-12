@@ -21,7 +21,10 @@ import {
   AlertTriangle,
   Flame,
   Wrench,
-  Sparkles
+  Sparkles,
+  Printer,
+  Activity,
+  Hammer
 } from 'lucide-react';
 import { 
   getBlogPostBySlug, 
@@ -42,7 +45,9 @@ import { getServicesForBlogPost } from '../utils/internalLinking';
 import { 
   BlogServiceCallout, 
   BlogLocationHubs, 
-  BlogRelatedDiagnosticWidget 
+  BlogRelatedDiagnosticWidget,
+  GeorgiaCodeStandardsBox,
+  RelatedSolutionsBySymptom
 } from '../components/InternalLinkingWidgets';
 import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 
@@ -60,6 +65,25 @@ export const BlogDetailPage: React.FC = () => {
 
   const [copiedLink, setCopiedLink] = useState(false);
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
+  const [scrollProgress, setScrollProgress] = useState(0);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const totalScroll = document.documentElement.scrollTop;
+      const windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      if (windowHeight > 0) {
+        setScrollProgress((totalScroll / windowHeight) * 100);
+      }
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const handlePrint = () => {
+    if (typeof window !== 'undefined') {
+      window.print();
+    }
+  };
 
   // Extract Table of Contents headers from Markdown
   const tableOfContents = useMemo(() => {
@@ -160,6 +184,16 @@ export const BlogDetailPage: React.FC = () => {
 
   return (
     <div className="bg-slate-50 min-h-screen">
+      {/* Dynamic Reading Progress Bar */}
+      <div 
+        className="fixed top-0 left-0 h-1 bg-gradient-to-r from-emerald-500 via-teal-500 to-blue-600 z-50 transition-all duration-150"
+        style={{ width: `${scrollProgress}%` }}
+        role="progressbar"
+        aria-valuenow={Math.round(scrollProgress)}
+        aria-valuemin={0}
+        aria-valuemax={100}
+      />
+
       {/* Top Breadcrumb Header */}
       <div className="bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
@@ -241,6 +275,14 @@ export const BlogDetailPage: React.FC = () => {
 
             <div className="flex items-center gap-2 self-end md:self-center">
               <button
+                onClick={handlePrint}
+                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-2 rounded-xl transition-colors shadow-sm"
+                title="Print or Save PDF"
+              >
+                <Printer className="w-3.5 h-3.5 text-slate-500" />
+                <span className="hidden sm:inline">Print</span>
+              </button>
+              <button
                 onClick={handleCopyLink}
                 className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3.5 py-2 rounded-xl transition-colors shadow-sm"
                 title="Copy Article Link"
@@ -270,6 +312,41 @@ export const BlogDetailPage: React.FC = () => {
             alt={post.imageAlt || post.title}
             className="w-full h-full object-cover"
           />
+        </div>
+
+        {/* Master Plumber Quick Technical Specs Bar */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
+          <div className="bg-white border border-slate-200 rounded-2xl p-3 text-center shadow-xs">
+            <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Difficulty Level</span>
+            <span className="text-xs font-black text-slate-900 mt-0.5 flex items-center justify-center gap-1">
+              <Hammer className="w-3.5 h-3.5 text-emerald-600" />
+              <span>{post.category === 'Emergency Plumbing' ? 'Pro Mandatory' : 'DIY Moderate'}</span>
+            </span>
+          </div>
+
+          <div className="bg-white border border-slate-200 rounded-2xl p-3 text-center shadow-xs">
+            <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Diagnostic Time</span>
+            <span className="text-xs font-black text-slate-900 mt-0.5 flex items-center justify-center gap-1">
+              <Clock className="w-3.5 h-3.5 text-blue-600" />
+              <span>15 - 30 Minutes</span>
+            </span>
+          </div>
+
+          <div className="bg-white border border-slate-200 rounded-2xl p-3 text-center shadow-xs">
+            <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Georgia Code</span>
+            <span className="text-xs font-black text-slate-900 mt-0.5 flex items-center justify-center gap-1">
+              <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
+              <span>2024 IPC &amp; Rule 120-3-3</span>
+            </span>
+          </div>
+
+          <div className="bg-white border border-slate-200 rounded-2xl p-3 text-center shadow-xs">
+            <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Est. Atlanta Cost</span>
+            <span className="text-xs font-black text-emerald-700 mt-0.5 flex items-center justify-center gap-1">
+              <Activity className="w-3.5 h-3.5 text-emerald-600" />
+              <span>{post.quickAnswer?.estimatedCost ? post.quickAnswer.estimatedCost.split('|')[0].trim() : '$175 - $750'}</span>
+            </span>
+          </div>
         </div>
       </div>
 
@@ -407,6 +484,9 @@ export const BlogDetailPage: React.FC = () => {
           </div>
         </section>
 
+        {/* Georgia Code Standards and Permitting Box */}
+        <GeorgiaCodeStandardsBox topic={post.category || "Georgia Plumbing Standards"} />
+
         {/* Frequently Asked Questions Section */}
         {post.faqs && post.faqs.length > 0 && (
           <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
@@ -485,7 +565,7 @@ export const BlogDetailPage: React.FC = () => {
                 </h2>
               </div>
               <Link href="/blog" className="text-xs text-blue-900 font-bold hover:underline flex items-center gap-1 shrink-0">
-                <span>View All 36 Published Guides</span>
+                <span>Explore All Technical Guides</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -534,6 +614,12 @@ export const BlogDetailPage: React.FC = () => {
             </div>
           </section>
         )}
+
+        {/* Related Solutions By Common Symptom */}
+        <RelatedSolutionsBySymptom 
+          title="Related Atlanta Plumbing Symptoms & Diagnostic Cross-Links"
+          subtitle="Explore frequently paired root causes and code-compliant repairs across Fulton, DeKalb, Cobb, and Gwinnett."
+        />
 
         {/* Internal Linking: Rapid Metro Atlanta Service Hubs */}
         <BlogLocationHubs />

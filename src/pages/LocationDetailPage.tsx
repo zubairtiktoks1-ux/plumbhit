@@ -12,7 +12,9 @@ import { NotFoundPage } from './NotFoundPage';
 import { resolveNeighborhoods } from '../utils/internalLinking';
 import { 
   LocationAdjacentNeighborhoods, 
-  LocationCategorizedServices 
+  LocationCategorizedServices,
+  RelatedSolutionsBySymptom,
+  GeorgiaCodeStandardsBox
 } from '../components/InternalLinkingWidgets';
 import { BLOG_POSTS_DATA } from '../data/blogData';
 import { NeighborhoodItem } from '../types';
@@ -526,7 +528,7 @@ export const LocationDetailPage: React.FC = () => {
                       </h2>
                     </div>
                     <Link href="/blog" className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1">
-                      <span>All 36 Guides</span>
+                      <span>Explore All Technical Guides</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -558,6 +560,15 @@ export const LocationDetailPage: React.FC = () => {
                   </div>
                 </section>
               )}
+
+              {/* Related Symptoms & Problem to Solution Cross-Linking */}
+              <RelatedSolutionsBySymptom 
+                title={`Common Plumbing Malfunctions & Solutions in ${neighborhood.name}`}
+                subtitle={`Hyper-local diagnostic cross-checks calibrated to ${neighborhood.county} soil conditions and water pressures.`}
+              />
+
+              {/* Georgia Code Standards and Permitting Box */}
+              <GeorgiaCodeStandardsBox topic={`Plumbing in ${neighborhood.name}, GA (${neighborhood.county})`} />
 
               {/* Neighborhood FAQs */}
               <FAQAccordion faqs={neighborhood.faqs} title={`Plumbing FAQs for ${neighborhood.name}`} />

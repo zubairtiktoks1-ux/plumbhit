@@ -9,6 +9,7 @@ import { FAQAccordion } from '../components/FAQAccordion';
 import { SEOContentBlock } from '../components/SEOContentBlock';
 import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 import { InteractiveDiagnosticTool } from '../components/InteractiveDiagnosticTool';
+import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 import { getPublishedBlogPosts, getCurrentDateString } from '../data/blogData';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateLocalBusinessSchema, generateFAQSchema, generateWebSiteSchema, generateAuthorSchema } from '../utils/schemaGenerator';
@@ -159,6 +160,16 @@ export const HomePage: React.FC = () => {
         </section>
       )}
 
+      {/* Problem to Solution Diagnostic Cross-Linking */}
+      <section className="py-12 bg-white border-t border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <RelatedSolutionsBySymptom 
+            title="Common Atlanta Home Plumbing Symptoms & Solutions"
+            subtitle="Match sudden leaks, backups, and pressure drops directly to flat-rate solutions and master plumber guides."
+          />
+        </div>
+      </section>
+
       {/* Interactive Plumbing Diagnostic & Cost Estimator (GEO/AEO Engagement Hub) */}
       <section id="diagnostics" className="py-16 bg-slate-100/70 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -168,6 +179,14 @@ export const HomePage: React.FC = () => {
 
       <NeighborhoodSelector />
       <SEOContentBlock />
+
+      {/* Georgia State Plumbing Code Compliance Box */}
+      <section className="py-10 bg-slate-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <GeorgiaCodeStandardsBox topic="Atlanta Residential & Commercial Plumbing" />
+        </div>
+      </section>
+
       <FAQAccordion faqs={homeFaqs} />
     </main>
   );

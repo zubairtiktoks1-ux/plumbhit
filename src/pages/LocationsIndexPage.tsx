@@ -6,6 +6,7 @@ import { SERVICES_DATA } from '../data/servicesData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateCollectionPageSchema } from '../utils/schemaGenerator';
+import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 
 export const LocationsIndexPage: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState('');
@@ -154,6 +155,12 @@ export const LocationsIndexPage: React.FC = () => {
           ))}
         </div>
 
+        {/* Problem to Solution Diagnostic Cross-Linking */}
+        <RelatedSolutionsBySymptom 
+          title="Common Plumbing Failures Across Atlanta Neighborhoods"
+          subtitle="Direct emergency repair solutions dispatched across Fulton, DeKalb, Cobb, and Gwinnett County."
+        />
+
         {/* Cross-linking to Master Services */}
         <section className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
@@ -191,6 +198,9 @@ export const LocationsIndexPage: React.FC = () => {
             ))}
           </div>
         </section>
+
+        {/* Georgia Plumbing Code Compliance Box */}
+        <GeorgiaCodeStandardsBox topic="Metro Atlanta Municipal Plumbing Infrastructure" />
       </div>
     </main>
   );

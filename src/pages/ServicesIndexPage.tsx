@@ -7,6 +7,7 @@ import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateCollectionPageSchema } from '../utils/schemaGenerator';
 import { getGroupedServices } from '../utils/internalLinking';
+import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 
 export const ServicesIndexPage: React.FC = () => {
   const categoryGroups = getGroupedServices();
@@ -143,6 +144,12 @@ export const ServicesIndexPage: React.FC = () => {
           ))}
         </div>
 
+        {/* Problem to Solution Diagnostic Cross-Linking */}
+        <RelatedSolutionsBySymptom 
+          title="Common Atlanta Plumbing Failures & Direct Repair Solutions"
+          subtitle="Match your home's symptoms directly to flat-rate solutions, Georgia building codes, and diagnostic guides."
+        />
+
         {/* Cross-linking to Service Area Neighborhoods */}
         <section className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
@@ -178,6 +185,9 @@ export const ServicesIndexPage: React.FC = () => {
           </div>
         </section>
 
+        {/* Georgia Plumbing Code Compliance Box */}
+        <GeorgiaCodeStandardsBox topic="All 18 Residential & Commercial Plumbing Services" />
+
         {/* Cross-linking to Blog & Editorial Standards */}
         <section className="bg-slate-900 text-white rounded-3xl p-8 border border-slate-800 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-2 text-center md:text-left">
@@ -189,7 +199,7 @@ export const ServicesIndexPage: React.FC = () => {
               Need Cost Estimates & Technical Diagnostic Guides?
             </h2>
             <p className="text-xs sm:text-sm text-slate-300 max-w-xl">
-              Browse our 36 peer-reviewed Atlanta plumbing guides covering pricing benchmarks, permit requirements, and DIY vs Pro diagnosis.
+              Browse our peer-reviewed Atlanta plumbing guides covering pricing benchmarks, permit requirements, and DIY vs Pro diagnosis.
             </p>
           </div>
 

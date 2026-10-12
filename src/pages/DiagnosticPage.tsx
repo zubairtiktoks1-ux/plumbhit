@@ -7,6 +7,7 @@ import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateBreadcrumbSchema, generateFAQSchema, generateLocalBusinessSchema } from '../utils/schemaGenerator';
 import { BLOG_POSTS_DATA } from '../data/blogData';
+import { GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 
 export const DiagnosticPage: React.FC = () => {
   const diagnosticGuides = [
@@ -241,7 +242,7 @@ export const DiagnosticPage: React.FC = () => {
               href="/blog"
               className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1 shrink-0"
             >
-              <span>Explore All 36 Technical Guides</span>
+              <span>Explore All Technical Guides</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -315,6 +316,9 @@ export const DiagnosticPage: React.FC = () => {
               ))}
             </div>
           </div>
+
+          {/* Georgia State Plumbing Code Compliance Box */}
+          <GeorgiaCodeStandardsBox topic="Atlanta Home Plumbing Diagnostics & Repair Scenarios" />
         </div>
       </section>
 
