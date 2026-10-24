@@ -34,17 +34,33 @@ import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../component
 export const BlogIndexPage: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All Topics');
   const [searchQuery, setSearchQuery] = useState<string>('');
+  const [currentPage, setCurrentPage] = useState<number>(1);
+  const POSTS_PER_PAGE = 18;
 
   const currentDate = getCurrentDateString();
   const publishedPosts = useMemo(() => getPublishedBlogPosts(currentDate), [currentDate]);
   const upcomingPosts = useMemo(() => getUpcomingBlogPosts(currentDate), [currentDate]);
   const categories = useMemo(() => getPublishedCategories(currentDate), [currentDate]);
 
+  // Category counts
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = { 'All Topics': publishedPosts.length };
+    publishedPosts.forEach((p) => {
+      counts[p.category] = (counts[p.category] || 0) + 1;
+    });
+    return counts;
+  }, [publishedPosts]);
+
+  // Reset page when category or search changes
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [selectedCategory, searchQuery]);
+
   useEffect(() => {
     window.scrollTo(0, 0);
     updateSEOMetadata({
-      title: 'Atlanta Plumbing Blog & Weekly Guides | 2026 Advice',
-      description: 'Atlanta plumbing guides, 2026 local repair costs, drain cleaning tips, water heater troubleshooting, and code compliance advice updated weekly.',
+      title: 'Atlanta Plumbing Blog & Technical Guides | 2026 Advice',
+      description: 'Explore 360+ Atlanta plumbing guides, 2026 local repair costs, drain cleaning tips, water heater troubleshooting, and code compliance advice.',
       canonicalUrl: 'https://atlantaplumbings.com/blog',
       ogType: 'website',
       schemas: [
@@ -67,13 +83,18 @@ export const BlogIndexPage: React.FC = () => {
         searchQuery === '' ||
         post.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
         post.excerpt.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        post.category.toLowerCase().includes(searchQuery.toLowerCase());
+        post.category.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        (post.tags && post.tags.some((t) => t.toLowerCase().includes(searchQuery.toLowerCase())));
       return matchesCategory && matchesSearch;
     });
   }, [publishedPosts, selectedCategory, searchQuery]);
 
   const featuredPost = publishedPosts[0];
   const remainingPosts = filteredPosts.filter((p) => p.slug !== featuredPost?.slug || selectedCategory !== 'All Topics' || searchQuery !== '');
+
+  const displayList = selectedCategory === 'All Topics' && searchQuery === '' ? remainingPosts : filteredPosts;
+  const totalPages = Math.ceil(displayList.length / POSTS_PER_PAGE);
+  const paginatedPosts = displayList.slice((currentPage - 1) * POSTS_PER_PAGE, currentPage * POSTS_PER_PAGE);
 
   return (
     <div className="bg-slate-50 min-h-screen">
@@ -151,21 +172,50 @@ export const BlogIndexPage: React.FC = () => {
                 <button
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
-                  className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                  className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all flex items-center gap-1.5 ${
                     selectedCategory === cat
                       ? 'bg-blue-900 text-white shadow-sm'
                       : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                   }`}
                 >
-                  {cat}
+                  <span>{cat}</span>
+                  <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-bold ${
+                    selectedCategory === cat ? 'bg-white/20 text-white' : 'bg-slate-200 text-slate-700'
+                  }`}>
+                    {categoryCounts[cat] || 0}
+                  </span>
                 </button>
               ))}
             </div>
           </div>
+
+          {/* High CTR Popular Search Tags Row */}
+          <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center gap-1.5 text-xs">
+            <span className="font-bold text-slate-700 text-[11px] uppercase tracking-wider mr-1">Trending Topics:</span>
+            {[
+              'Water Heater Leaks',
+              'Slab Leak Warning',
+              'PRV Failure 80 PSI',
+              'Hydro-Jetting Roots',
+              'PEX-a vs Copper',
+              'Cast Iron Pipe Rot',
+              'Main Sewer Backup',
+              'Frozen Pipe Thaw',
+              'Garbage Disposal Jammed'
+            ].map((query) => (
+              <button
+                key={query}
+                onClick={() => setSearchQuery(query)}
+                className="bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 hover:border-emerald-200 border border-slate-200 text-slate-700 px-2.5 py-1 rounded-lg text-[11px] transition-colors font-medium"
+              >
+                {query}
+              </button>
+            ))}
+          </div>
         </section>
 
-        {/* Featured Latest Published Post (Only when no search/filter active) */}
-        {selectedCategory === 'All Topics' && searchQuery === '' && featuredPost && (
+        {/* Featured Latest Published Post (Only when on page 1 and no search/filter active) */}
+        {currentPage === 1 && selectedCategory === 'All Topics' && searchQuery === '' && featuredPost && (
           <section className="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-md hover:shadow-lg transition-shadow">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-0">
               <div className="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between space-y-6">
@@ -230,20 +280,23 @@ export const BlogIndexPage: React.FC = () => {
         )}
 
         {/* Published Articles Grid */}
-        <section className="space-y-6">
-          <div className="flex items-center justify-between">
+        <section className="space-y-6" id="guides-grid">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
             <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <BookOpen className="w-5 h-5 text-blue-900" />
               <span>
                 {selectedCategory === 'All Topics' ? 'Published Authority Guides' : `${selectedCategory} Articles`}
               </span>
               <span className="text-xs bg-slate-200 text-slate-700 font-bold px-2 py-0.5 rounded-full">
-                {filteredPosts.length}
+                {displayList.length}
               </span>
             </h2>
+            <div className="text-xs text-slate-500">
+              Page {currentPage} of {Math.max(1, totalPages)}
+            </div>
           </div>
 
-          {filteredPosts.length === 0 ? (
+          {displayList.length === 0 ? (
             <div className="bg-white rounded-2xl border border-slate-200 p-12 text-center space-y-4">
               <Search className="w-10 h-10 text-slate-300 mx-auto" />
               <h3 className="text-lg font-bold text-slate-800">No articles matched your search</h3>
@@ -261,67 +314,135 @@ export const BlogIndexPage: React.FC = () => {
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {(selectedCategory === 'All Topics' && searchQuery === '' ? remainingPosts : filteredPosts).map((post) => (
-                <article
-                  key={post.slug}
-                  className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between group"
-                >
-                  <div>
-                    {/* Card Image */}
-                    <Link href={`/blog/${post.slug}`} className="block relative aspect-video overflow-hidden bg-slate-100">
-                      <img
-                        src={post.imageUrl}
-                        alt={post.imageAlt || post.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                        loading="lazy"
-                      />
-                      <div className="absolute top-3 left-3 bg-blue-900/90 backdrop-blur-sm text-white text-[10px] font-bold px-2.5 py-1 rounded-lg uppercase tracking-wider">
-                        {post.category}
-                      </div>
-                    </Link>
-
-                    {/* Card Content */}
-                    <div className="p-5 space-y-3">
-                      <div className="flex items-center gap-3 text-xs text-slate-400 font-medium">
-                        <span className="flex items-center gap-1">
-                          <Calendar className="w-3.5 h-3.5" />
-                          {new Date(post.publishDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
-                        </span>
-                        <span>•</span>
-                        <span className="flex items-center gap-1">
-                          <Clock className="w-3.5 h-3.5" />
-                          {post.readTime}
-                        </span>
-                      </div>
-
-                      <Link href={`/blog/${post.slug}`} className="block">
-                        <h3 className="text-base font-bold text-slate-900 group-hover:text-blue-900 transition-colors leading-snug line-clamp-2">
-                          {post.title}
-                        </h3>
+            <div className="space-y-8">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {paginatedPosts.map((post) => (
+                  <article
+                    key={post.slug}
+                    className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between group"
+                  >
+                    <div>
+                      {/* Card Image */}
+                      <Link href={`/blog/${post.slug}`} className="block relative aspect-video overflow-hidden bg-slate-100">
+                        <img
+                          src={post.imageUrl}
+                          alt={post.imageAlt || post.title}
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                          loading="lazy"
+                        />
+                        <div className="absolute top-3 left-3 bg-blue-900/90 backdrop-blur-sm text-white text-[10px] font-bold px-2.5 py-1 rounded-lg uppercase tracking-wider">
+                          {post.category}
+                        </div>
+                        {post.quickAnswer?.estimatedCost && (
+                          <div className="absolute top-3 right-3 bg-emerald-700/90 backdrop-blur-sm text-white text-[10px] font-bold px-2 py-0.5 rounded-lg shadow-sm">
+                            Est: {post.quickAnswer.estimatedCost.split('|')[0].trim()}
+                          </div>
+                        )}
                       </Link>
 
-                      <p className="text-xs text-slate-500 leading-relaxed line-clamp-3">
-                        {post.excerpt}
-                      </p>
-                    </div>
-                  </div>
+                      {/* Card Content */}
+                      <div className="p-5 space-y-3">
+                        <div className="flex items-center gap-3 text-xs text-slate-400 font-medium">
+                          <span className="flex items-center gap-1">
+                            <Calendar className="w-3.5 h-3.5" />
+                            {new Date(post.publishDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+                          </span>
+                          <span>•</span>
+                          <span className="flex items-center gap-1">
+                            <Clock className="w-3.5 h-3.5" />
+                            {post.readTime}
+                          </span>
+                        </div>
 
-                  {/* Card Footer */}
-                  <div className="px-5 py-3.5 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs">
-                    <span className="text-slate-600 font-medium truncate max-w-[150px]">
-                      By {post.author.name.replace('Master Plumber ', '')}
-                    </span>
-                    <Link
-                      href={`/blog/${post.slug}`}
-                      className="text-blue-900 font-bold hover:text-blue-700 flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
+                        <Link href={`/blog/${post.slug}`} className="block">
+                          <h3 className="text-base font-bold text-slate-900 group-hover:text-blue-900 transition-colors leading-snug line-clamp-2">
+                            {post.title}
+                          </h3>
+                        </Link>
+
+                        <p className="text-xs text-slate-500 leading-relaxed line-clamp-3">
+                          {post.excerpt}
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* Card Footer */}
+                    <div className="px-5 py-3.5 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs">
+                      <span className="text-slate-600 font-medium truncate max-w-[150px]">
+                        By {post.author.name.replace('Master Plumber ', '')}
+                      </span>
+                      <Link
+                        href={`/blog/${post.slug}`}
+                        className="text-blue-900 font-bold hover:text-blue-700 flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
+                      >
+                        <span>Read Guide</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </Link>
+                    </div>
+                  </article>
+                ))}
+              </div>
+
+              {/* Pagination Controls */}
+              {totalPages > 1 && (
+                <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-slate-200">
+                  <p className="text-xs text-slate-500">
+                    Showing <strong className="text-slate-900 font-bold">{(currentPage - 1) * POSTS_PER_PAGE + 1}</strong> to{' '}
+                    <strong className="text-slate-900 font-bold">{Math.min(currentPage * POSTS_PER_PAGE, displayList.length)}</strong> of{' '}
+                    <strong className="text-slate-900 font-bold">{displayList.length}</strong> Technical Guides
+                  </p>
+
+                  <div className="flex items-center gap-1.5">
+                    <button
+                      onClick={() => {
+                        setCurrentPage((prev) => Math.max(1, prev - 1));
+                        const el = document.getElementById('guides-grid');
+                        if (el) el.scrollIntoView({ behavior: 'smooth' });
+                      }}
+                      disabled={currentPage === 1}
+                      className="px-3.5 py-2 text-xs font-bold rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed transition-all"
                     >
-                      <span>Read Guide</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
+                      Previous
+                    </button>
+
+                    {Array.from({ length: Math.min(5, totalPages) }, (_, i) => {
+                      let pageNum = i + 1;
+                      if (totalPages > 5 && currentPage > 3) {
+                        pageNum = Math.min(currentPage - 2 + i, totalPages - 4 + i);
+                      }
+                      return (
+                        <button
+                          key={pageNum}
+                          onClick={() => {
+                            setCurrentPage(pageNum);
+                            const el = document.getElementById('guides-grid');
+                            if (el) el.scrollIntoView({ behavior: 'smooth' });
+                          }}
+                          className={`w-9 h-9 text-xs font-bold rounded-xl border transition-all ${
+                            currentPage === pageNum
+                              ? 'bg-blue-900 text-white border-blue-900 shadow-sm'
+                              : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
+                          }`}
+                        >
+                          {pageNum}
+                        </button>
+                      );
+                    })}
+
+                    <button
+                      onClick={() => {
+                        setCurrentPage((prev) => Math.min(totalPages, prev + 1));
+                        const el = document.getElementById('guides-grid');
+                        if (el) el.scrollIntoView({ behavior: 'smooth' });
+                      }}
+                      disabled={currentPage === totalPages}
+                      className="px-3.5 py-2 text-xs font-bold rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed transition-all"
+                    >
+                      Next
+                    </button>
                   </div>
-                </article>
-              ))}
+                </div>
+              )}
             </div>
           )}
         </section>

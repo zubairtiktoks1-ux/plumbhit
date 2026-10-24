@@ -29,6 +29,7 @@ import {
 import { 
   getBlogPostBySlug, 
   getRelatedPublishedPosts, 
+  getPublishedBlogPosts,
   getCurrentDateString 
 } from '../data/blogData';
 import { BUSINESS_INFO } from '../data/businessInfo';
@@ -58,6 +59,17 @@ export const BlogDetailPage: React.FC = () => {
 
   const post = useMemo(() => getBlogPostBySlug(slug, currentDate), [slug, currentDate]);
   const relatedPosts = useMemo(() => post ? getRelatedPublishedPosts(post, 6, currentDate) : [], [post, currentDate]);
+  const allPosts = useMemo(() => getPublishedBlogPosts(currentDate), [currentDate]);
+
+  const { prevPost, nextPost } = useMemo(() => {
+    if (!post || allPosts.length === 0) return { prevPost: null, nextPost: null };
+    const currentIndex = allPosts.findIndex(p => p.slug === post.slug);
+    if (currentIndex === -1) return { prevPost: null, nextPost: null };
+
+    const prev = currentIndex > 0 ? allPosts[currentIndex - 1] : allPosts[allPosts.length - 1];
+    const next = currentIndex < allPosts.length - 1 ? allPosts[currentIndex + 1] : allPosts[0];
+    return { prevPost: prev, nextPost: next };
+  }, [post, allPosts]);
 
   const { primaryService, secondaryService } = useMemo(() => {
     return post ? getServicesForBlogPost(post.slug) : { primaryService: undefined, secondaryService: undefined };
@@ -550,6 +562,57 @@ export const BlogDetailPage: React.FC = () => {
             <span>Call: {BUSINESS_INFO.phone}</span>
           </a>
         </section>
+
+        {/* Previous & Next Article Navigation Cards (High-CTR Retention) */}
+        {(prevPost || nextPost) && (
+          <nav aria-label="Adjacent Articles" className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+            {prevPost && (
+              <Link
+                href={`/blog/${prevPost.slug}`}
+                className="group p-5 bg-white rounded-2xl border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all flex items-start gap-4"
+              >
+                <div className="w-10 h-10 rounded-xl bg-slate-100 text-slate-700 group-hover:bg-blue-50 group-hover:text-blue-900 flex items-center justify-center shrink-0 transition-colors">
+                  <ArrowLeft className="w-5 h-5 group-hover:-translate-x-0.5 transition-transform" />
+                </div>
+                <div className="space-y-1 min-w-0">
+                  <div className="flex items-center gap-2">
+                    <span className="text-[10px] uppercase tracking-wider font-bold text-slate-400">Previous Guide</span>
+                    <span className="text-[10px] bg-slate-100 text-slate-600 font-semibold px-2 py-0.5 rounded">
+                      {prevPost.category}
+                    </span>
+                  </div>
+                  <h4 className="text-sm font-bold text-slate-900 group-hover:text-blue-900 line-clamp-2 leading-snug transition-colors">
+                    {prevPost.title}
+                  </h4>
+                  <p className="text-[11px] text-slate-400 font-medium">{prevPost.readTime}</p>
+                </div>
+              </Link>
+            )}
+
+            {nextPost && (
+              <Link
+                href={`/blog/${nextPost.slug}`}
+                className="group p-5 bg-white rounded-2xl border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all flex items-start justify-between gap-4 md:text-right"
+              >
+                <div className="space-y-1 min-w-0 flex-1 md:order-1">
+                  <div className="flex items-center gap-2 md:justify-end">
+                    <span className="text-[10px] bg-slate-100 text-slate-600 font-semibold px-2 py-0.5 rounded">
+                      {nextPost.category}
+                    </span>
+                    <span className="text-[10px] uppercase tracking-wider font-bold text-slate-400">Next Guide</span>
+                  </div>
+                  <h4 className="text-sm font-bold text-slate-900 group-hover:text-blue-900 line-clamp-2 leading-snug transition-colors">
+                    {nextPost.title}
+                  </h4>
+                  <p className="text-[11px] text-slate-400 font-medium">{nextPost.readTime}</p>
+                </div>
+                <div className="w-10 h-10 rounded-xl bg-slate-100 text-slate-700 group-hover:bg-blue-50 group-hover:text-blue-900 flex items-center justify-center shrink-0 transition-colors md:order-2">
+                  <ArrowRight className="w-5 h-5 group-hover:translate-x-0.5 transition-transform" />
+                </div>
+              </Link>
+            )}
+          </nav>
+        )}
 
         {/* Expanded Related Articles (6 Curated Guides) */}
         {relatedPosts.length > 0 && (
