@@ -2,7 +2,12 @@ import React, { useEffect } from 'react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { ShieldCheck, Award, Users, Wrench, CheckCircle2, Phone, MapPin, FileText, Check, Sparkles, Building2, BookOpen } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateAuthorSchema, generateBreadcrumbSchema, generateWebPageSchema } from '../utils/schemaGenerator';
+import { 
+  generateLocalBusinessSchema, 
+  generateAuthorSchema, 
+  generateBreadcrumbSchema, 
+  generateAboutPageSchema 
+} from '../utils/schemaGenerator';
 import { Link } from 'wouter';
 
 export const AboutPage: React.FC = () => {
@@ -11,8 +16,10 @@ export const AboutPage: React.FC = () => {
       title: 'About Atlanta Plumbing | GA Master Plumber #MP209418',
       description: 'Meet Master Plumber Marcus Vance and the Atlanta Plumbing team. 22+ years of licensed plumbing service across Metro Atlanta. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/about',
+      ogImage: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Master Plumber Marcus Vance, Georgia License #MP209418',
       schemas: [
-        generateWebPageSchema('About Atlanta Plumbing & Master Plumber Leadership', 'Meet Master Plumber Marcus Vance and the team at Atlanta Plumbing. 22+ years of licensed service, upfront flat-rate pricing, and 24/7 emergency dispatch across Metro Atlanta.', 'https://atlantaplumbings.com/about'),
+        generateAboutPageSchema(),
         generateLocalBusinessSchema(),
         generateAuthorSchema(),
         generateBreadcrumbSchema([

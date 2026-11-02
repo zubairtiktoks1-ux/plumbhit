@@ -88,7 +88,9 @@ export const LocationDetailPage: React.FC = () => {
         title: neighborhood.metaTitle,
         description: neighborhood.metaDescription,
         canonicalUrl: `https://atlantaplumbings.com/locations/${neighborhood.slug}`,
+        ogType: 'website',
         ogImage: neighborhood.imageUrl,
+        ogImageAlt: `Emergency Plumber in ${neighborhood.name} GA`,
         noIndex: false,
         schemas: [
           generateLocalBusinessSchema(),

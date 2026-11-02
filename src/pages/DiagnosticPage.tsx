@@ -5,7 +5,12 @@ import { InteractiveDiagnosticTool, DIAGNOSTIC_SCENARIOS } from '../components/I
 import { FAQAccordion } from '../components/FAQAccordion';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateBreadcrumbSchema, generateFAQSchema, generateLocalBusinessSchema } from '../utils/schemaGenerator';
+import { 
+  generateBreadcrumbSchema, 
+  generateFAQSchema, 
+  generateLocalBusinessSchema,
+  generateWebApplicationSchema
+} from '../utils/schemaGenerator';
 import { BLOG_POSTS_DATA } from '../data/blogData';
 import { GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 
@@ -55,23 +60,17 @@ export const DiagnosticPage: React.FC = () => {
       title: 'Plumbing Diagnostic Tool & Cost Estimator | Atlanta',
       description: 'Troubleshoot Atlanta plumbing issues instantly. Diagnose low pressure, clogged drains, water heaters, and slab leaks with 2026 costs.',
       canonicalUrl: 'https://atlantaplumbings.com/diagnostics',
+      ogImage: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing Interactive Diagnostic Tool & Cost Estimator',
       noIndex: false,
       schemas: [
         generateLocalBusinessSchema(),
+        generateWebApplicationSchema(),
         generateFAQSchema(diagnosticFaqs),
         generateBreadcrumbSchema([
           { name: 'Home', url: 'https://atlantaplumbings.com' },
           { name: 'Plumbing Diagnostic Tool', url: 'https://atlantaplumbings.com/diagnostics' }
-        ]),
-        {
-          '@context': 'https://schema.org',
-          '@type': 'WebApplication',
-          'name': 'Atlanta Plumbing Interactive Diagnostic Tool',
-          'url': 'https://atlantaplumbings.com/diagnostics',
-          'applicationCategory': 'UtilitiesApplication',
-          'operatingSystem': 'Any',
-          'description': 'Interactive diagnostic software tool for identifying plumbing malfunctions, root causes, and repair costs in Atlanta GA.'
-        }
+        ])
       ]
     });
   }, []);

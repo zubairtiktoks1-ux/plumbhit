@@ -788,3 +788,77 @@ export const generateWebPageSchema = (name: string, description: string, url: st
     'inLanguage': 'en-US'
   };
 };
+
+/**
+ * WebApplication Schema for Interactive Diagnostics & Cost Calculator
+ */
+export const generateWebApplicationSchema = () => {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    '@id': `${BASE_URL}/diagnostics#app`,
+    'name': 'Atlanta Plumbing Interactive Diagnostic Tool & Cost Estimator',
+    'url': `${BASE_URL}/diagnostics`,
+    'applicationCategory': 'UtilitiesApplication',
+    'operatingSystem': 'All',
+    'browserRequirements': 'Requires JavaScript. Requires HTML5.',
+    'description': 'Interactive diagnostic software tool for identifying plumbing malfunctions, root causes, Georgia Plumbing Code rules, and upfront repair costs in Atlanta GA.',
+    'inLanguage': 'en-US',
+    'isAccessibleForFree': true,
+    'offers': {
+      '@type': 'Offer',
+      'price': '0',
+      'priceCurrency': 'USD',
+      'availability': 'https://schema.org/InStock'
+    },
+    'featureList': [
+      'Instant symptom diagnosis for water heaters, PRV valves, drains, and slab leaks',
+      'Georgia Plumbing Code (IPC) compliance requirement identification',
+      'Real-time 2026 upfront flat-rate repair cost estimates',
+      'Immediate 24/7 Atlanta emergency plumber dispatch connection'
+    ],
+    'creator': {
+      '@type': 'Organization',
+      '@id': `${BASE_URL}/#business`,
+      'name': BUSINESS_INFO.name,
+      'url': BASE_URL
+    }
+  };
+};
+
+/**
+ * ContactPage Schema with structured headquarters and emergency dispatch desk
+ */
+export const generateContactPageSchema = () => {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ContactPage',
+    '@id': `${BASE_URL}/contact#contactpage`,
+    'name': 'Contact Atlanta Plumbing & 24/7 Dispatch Desk',
+    'description': 'Contact Atlanta Plumbing headquarters in Old Fourth Ward, Atlanta GA. 24/7 emergency dispatch line: (877) 549-0728.',
+    'url': `${BASE_URL}/contact`,
+    'mainEntity': {
+      '@id': `${BASE_URL}/#business`
+    },
+    'inLanguage': 'en-US'
+  };
+};
+
+/**
+ * AboutPage Schema with founder entity and technical credentials
+ */
+export const generateAboutPageSchema = () => {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    '@id': `${BASE_URL}/about#aboutpage`,
+    'name': 'About Atlanta Plumbing & Master Plumber Leadership',
+    'description': 'Learn about Atlanta Plumbing, Master Plumber Marcus Vance (License #MP209418), and our 22+ years of licensed emergency plumbing service across Metro Atlanta.',
+    'url': `${BASE_URL}/about`,
+    'mainEntity': {
+      '@id': `${BASE_URL}/#business`
+    },
+    'inLanguage': 'en-US'
+  };
+};
+

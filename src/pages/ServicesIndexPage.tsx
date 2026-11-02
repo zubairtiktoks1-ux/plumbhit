@@ -17,6 +17,9 @@ export const ServicesIndexPage: React.FC = () => {
       title: 'Plumbing Services Atlanta GA | 18 Plumbing Solutions',
       description: 'Explore 18 professional plumbing services in Atlanta GA. Emergency plumbing, drain cleaning, water heaters & trenchless sewers. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/services',
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing 18 Master Plumbing Solutions',
       schemas: [
         generateLocalBusinessSchema(),
         generateCollectionPageSchema(

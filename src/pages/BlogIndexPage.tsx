@@ -63,6 +63,8 @@ export const BlogIndexPage: React.FC = () => {
       description: 'Explore 360+ Atlanta plumbing guides, 2026 local repair costs, drain cleaning tips, water heater troubleshooting, and code compliance advice.',
       canonicalUrl: 'https://atlantaplumbings.com/blog',
       ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing Technical Knowledge Base & Guides',
       schemas: [
         generateLocalBusinessSchema(),
         generateAuthorSchema(),

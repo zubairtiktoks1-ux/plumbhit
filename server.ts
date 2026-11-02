@@ -18,7 +18,10 @@ import {
   generateBlogCollectionSchema,
   generateArticleSchema,
   extractHowToFromMarkdown,
-  generateWebPageSchema
+  generateWebPageSchema,
+  generateWebApplicationSchema,
+  generateContactPageSchema,
+  generateAboutPageSchema
 } from './src/utils/schemaGenerator';
 
 interface PageSEO {
@@ -26,6 +29,15 @@ interface PageSEO {
   description: string;
   canonicalUrl: string;
   noIndex?: boolean;
+  ogType?: string;
+  ogImage?: string;
+  ogImageAlt?: string;
+  article?: {
+    publishedTime?: string;
+    modifiedTime?: string;
+    section?: string;
+    author?: string;
+  };
   schemas?: object[];
 }
 
@@ -79,6 +91,9 @@ function getRouteMetadata(pathname: string): PageSEO {
       title: '24 Hour Plumber Atlanta GA | 24/7 Emergency Plumbing',
       description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing provides 24/7 dispatch, drain cleaning, water heaters & sewer repairs. Call (877) 549-0728.',
       canonicalUrl: BASE_URL,
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing 24/7 Emergency Dispatch Truck and Master Plumber Team',
       schemas: [
         generateWebSiteSchema(),
         generateLocalBusinessSchema(),
@@ -96,6 +111,9 @@ function getRouteMetadata(pathname: string): PageSEO {
       title: 'Plumbing Services Atlanta GA | 18 Plumbing Solutions',
       description: 'Explore 18 professional plumbing services in Atlanta GA. Emergency plumbing, drain cleaning, water heaters & trenchless sewers. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/services`,
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing 18 Master Plumbing Solutions',
       schemas: [
         generateLocalBusinessSchema(),
         generateCollectionPageSchema(
@@ -120,6 +138,9 @@ function getRouteMetadata(pathname: string): PageSEO {
       title: 'Plumber Service Areas & Metro Atlanta Dispatch Hubs',
       description: 'Find licensed emergency plumbers in Metro Atlanta. 24/7 rapid 25-minute dispatch across Fulton, DeKalb, Cobb, and Gwinnett. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/service-area`,
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Metro Atlanta Plumbing Dispatch Hubs & Service Areas',
       schemas: [
         generateLocalBusinessSchema(),
         generateCollectionPageSchema(
@@ -144,6 +165,9 @@ function getRouteMetadata(pathname: string): PageSEO {
       title: 'Get a Free Plumbing Quote in Atlanta GA | Fast Quotes',
       description: 'Request a fast, 100% free upfront quote from licensed plumbers in Atlanta GA. Emergency repairs, drains, water heaters & sewers. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/quote`,
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Free Atlanta Plumbing Estimate & Upfront Flat-Rate Quote',
       schemas: [
         generateWebPageSchema(
           'Request a Free Atlanta Plumbing Estimate & Flat-Rate Quote',
@@ -164,12 +188,11 @@ function getRouteMetadata(pathname: string): PageSEO {
       title: 'About Atlanta Plumbing | GA Master Plumber #MP209418',
       description: 'Meet Master Plumber Marcus Vance and the Atlanta Plumbing team. 22+ years of licensed plumbing service across Metro Atlanta. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/about`,
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Master Plumber Marcus Vance, Georgia License #MP209418',
       schemas: [
-        generateWebPageSchema(
-          'About Atlanta Plumbing & Master Plumber Leadership',
-          'Meet Master Plumber Marcus Vance and the team at Atlanta Plumbing. 22+ years of licensed service, upfront flat-rate pricing, and 24/7 emergency dispatch across Metro Atlanta.',
-          `${BASE_URL}/about`
-        ),
+        generateAboutPageSchema(),
         generateLocalBusinessSchema(),
         generateAuthorSchema(),
         generateBreadcrumbSchema([
@@ -185,6 +208,9 @@ function getRouteMetadata(pathname: string): PageSEO {
       title: 'Atlanta Plumbing Blog & Weekly Guides | 2026 Advice',
       description: 'Atlanta plumbing guides, 2026 local repair costs, drain cleaning tips, water heater troubleshooting, and code compliance advice updated weekly.',
       canonicalUrl: `${BASE_URL}/blog`,
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing Technical Knowledge Base & Guides',
       schemas: [
         generateLocalBusinessSchema(),
         generateAuthorSchema(),
@@ -202,12 +228,11 @@ function getRouteMetadata(pathname: string): PageSEO {
       title: 'Contact Atlanta Plumbing | 24/7 Dispatch (877) 549-0728',
       description: 'Contact Atlanta Plumbing 24/7 for emergency repairs, drain cleaning, and free estimates across Metro Atlanta. Call (877) 549-0728 or book online.',
       canonicalUrl: `${BASE_URL}/contact`,
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing Headquarters & 24/7 Dispatch Desk',
       schemas: [
-        generateWebPageSchema(
-          'Contact Atlanta Plumbing Headquarters & 24/7 Dispatch Desk',
-          'Contact Atlanta Plumbing in Atlanta GA. Headquarters at 701 John Wesley Dobbs Ave NE Unit W, Atlanta GA 30312. 24/7 Emergency Line: (877) 549-0728.',
-          `${BASE_URL}/contact`
-        ),
+        generateContactPageSchema(),
         generateLocalBusinessSchema(),
         generateBreadcrumbSchema([
           { name: 'Home', url: BASE_URL },
@@ -222,6 +247,7 @@ function getRouteMetadata(pathname: string): PageSEO {
       title: 'Privacy Policy & Network Terms | Atlanta Plumbing GA',
       description: 'Read the privacy policy and user data protections for Atlanta Plumbing. Learn how we secure your personal information. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/privacy`,
+      ogType: 'website',
       schemas: [
         generateLocalBusinessSchema(),
         generateBreadcrumbSchema([
@@ -237,6 +263,7 @@ function getRouteMetadata(pathname: string): PageSEO {
       title: 'Terms of Service & Agreements | Atlanta Plumbing GA',
       description: 'Review terms of service and network guidelines for Atlanta Plumbing. Transparent service policies and customer agreements. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/terms`,
+      ogType: 'website',
       schemas: [
         generateLocalBusinessSchema(),
         generateBreadcrumbSchema([
@@ -252,22 +279,17 @@ function getRouteMetadata(pathname: string): PageSEO {
       title: 'Plumbing Diagnostic Tool & Cost Estimator | Atlanta',
       description: 'Troubleshoot Atlanta plumbing issues instantly. Diagnose low pressure, clogged drains, water heaters, and slab leaks with 2026 costs.',
       canonicalUrl: `${BASE_URL}/diagnostics`,
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing Interactive Diagnostic Tool & Cost Estimator',
       schemas: [
         generateLocalBusinessSchema(),
+        generateWebApplicationSchema(),
         generateFAQSchema(DIAGNOSTIC_FAQS),
         generateBreadcrumbSchema([
           { name: 'Home', url: BASE_URL },
           { name: 'Plumbing Diagnostic Tool', url: `${BASE_URL}/diagnostics` }
-        ]),
-        {
-          '@context': 'https://schema.org',
-          '@type': 'WebApplication',
-          'name': 'Atlanta Plumbing Interactive Diagnostic Tool',
-          'url': `${BASE_URL}/diagnostics`,
-          'applicationCategory': 'UtilitiesApplication',
-          'operatingSystem': 'Any',
-          'description': 'Interactive diagnostic software tool for identifying plumbing malfunctions, root causes, and repair costs in Atlanta GA.'
-        }
+        ])
       ].filter(Boolean) as object[]
     };
   }
@@ -277,6 +299,9 @@ function getRouteMetadata(pathname: string): PageSEO {
       title: 'Editorial Standards & Review Policy | Atlanta Plumber',
       description: 'Our technical editorial guidelines, master plumber peer-review process, and Georgia plumbing code verification standards. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/editorial-standards`,
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing Technical Editorial Standards & Review Policy',
       schemas: [
         generateWebPageSchema(
           'Editorial Standards, Fact-Checking & Technical Policy',
@@ -302,6 +327,9 @@ function getRouteMetadata(pathname: string): PageSEO {
         title: service.metaTitle,
         description: service.metaDescription,
         canonicalUrl: `${BASE_URL}/service/${service.slug}`,
+        ogType: 'website',
+        ogImage: service.imageUrl || 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+        ogImageAlt: `${service.title} in Atlanta GA`,
         schemas: [
           generateLocalBusinessSchema(),
           generateServiceSchema(service),
@@ -326,6 +354,9 @@ function getRouteMetadata(pathname: string): PageSEO {
         title: neighborhood.metaTitle,
         description: neighborhood.metaDescription,
         canonicalUrl: `${BASE_URL}/locations/${neighborhood.slug}`,
+        ogType: 'website',
+        ogImage: neighborhood.imageUrl || 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+        ogImageAlt: `Emergency Plumber in ${neighborhood.name} GA`,
         schemas: [
           generateLocalBusinessSchema(),
           generateLocationSchema(neighborhood),
@@ -349,6 +380,15 @@ function getRouteMetadata(pathname: string): PageSEO {
         title: post.metaTitle || `${post.title} | Atlanta Plumbing`,
         description: post.metaDescription,
         canonicalUrl: `${BASE_URL}/blog/${post.slug}`,
+        ogType: 'article',
+        ogImage: post.imageUrl,
+        ogImageAlt: post.imageAlt || post.title,
+        article: {
+          publishedTime: `${post.publishDate}T08:00:00-05:00`,
+          modifiedTime: `${post.publishDate}T08:00:00-05:00`,
+          section: post.category,
+          author: post.author.name
+        },
         schemas: [
           generateLocalBusinessSchema(),
           generateAuthorSchema(),
@@ -442,6 +482,10 @@ function escapeHtml(str: string): string {
 
 function injectPageMetadata(html: string, seo: PageSEO): string {
   let result = html;
+  const defaultImage = 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80';
+  const ogImg = seo.ogImage || defaultImage;
+  const ogImgAlt = seo.ogImageAlt || 'Atlanta Plumbing 24/7 Emergency Dispatch Truck and Master Plumber Team';
+  const ogTypeVal = seo.ogType || 'website';
 
   // Replace <title>
   result = result.replace(/<title>.*?<\/title>/i, `<title>${escapeHtml(seo.title)}</title>`);
@@ -463,6 +507,11 @@ function injectPageMetadata(html: string, seo: PageSEO): string {
     result = result.replace(/<meta\s+property="og:url"\s+content=".*?"\s*\/?>/i, `<meta property="og:url" content="${seo.canonicalUrl}" />`);
   }
 
+  // Replace or add og:type
+  if (/<meta\s+property="og:type"\s+content=".*?"\s*\/?>/i.test(result)) {
+    result = result.replace(/<meta\s+property="og:type"\s+content=".*?"\s*\/?>/i, `<meta property="og:type" content="${ogTypeVal}" />`);
+  }
+
   // Replace or add og:title
   if (/<meta\s+property="og:title"\s+content=".*?"\s*\/?>/i.test(result)) {
     result = result.replace(/<meta\s+property="og:title"\s+content=".*?"\s*\/?>/i, `<meta property="og:title" content="${escapeHtml(seo.title)}" />`);
@@ -471,6 +520,50 @@ function injectPageMetadata(html: string, seo: PageSEO): string {
   // Replace or add og:description
   if (/<meta\s+property="og:description"\s+content=".*?"\s*\/?>/i.test(result)) {
     result = result.replace(/<meta\s+property="og:description"\s+content=".*?"\s*\/?>/i, `<meta property="og:description" content="${escapeHtml(seo.description)}" />`);
+  }
+
+  // Replace or add og:image
+  if (/<meta\s+property="og:image"\s+content=".*?"\s*\/?>/i.test(result)) {
+    result = result.replace(/<meta\s+property="og:image"\s+content=".*?"\s*\/?>/i, `<meta property="og:image" content="${ogImg}" />`);
+  }
+
+  // Replace or add og:image:alt
+  if (/<meta\s+property="og:image:alt"\s+content=".*?"\s*\/?>/i.test(result)) {
+    result = result.replace(/<meta\s+property="og:image:alt"\s+content=".*?"\s*\/?>/i, `<meta property="og:image:alt" content="${escapeHtml(ogImgAlt)}" />`);
+  }
+
+  // Replace or add twitter:title
+  if (/<meta\s+name="twitter:title"\s+content=".*?"\s*\/?>/i.test(result)) {
+    result = result.replace(/<meta\s+name="twitter:title"\s+content=".*?"\s*\/?>/i, `<meta name="twitter:title" content="${escapeHtml(seo.title)}" />`);
+  }
+
+  // Replace or add twitter:description
+  if (/<meta\s+name="twitter:description"\s+content=".*?"\s*\/?>/i.test(result)) {
+    result = result.replace(/<meta\s+name="twitter:description"\s+content=".*?"\s*\/?>/i, `<meta name="twitter:description" content="${escapeHtml(seo.description)}" />`);
+  }
+
+  // Replace or add twitter:image
+  if (/<meta\s+name="twitter:image"\s+content=".*?"\s*\/?>/i.test(result)) {
+    result = result.replace(/<meta\s+name="twitter:image"\s+content=".*?"\s*\/?>/i, `<meta name="twitter:image" content="${ogImg}" />`);
+  }
+
+  // Replace or add twitter:image:alt
+  if (/<meta\s+name="twitter:image:alt"\s+content=".*?"\s*\/?>/i.test(result)) {
+    result = result.replace(/<meta\s+name="twitter:image:alt"\s+content=".*?"\s*\/?>/i, `<meta name="twitter:image:alt" content="${escapeHtml(ogImgAlt)}" />`);
+  }
+
+  // Article metadata tags for blog posts
+  if (seo.ogType === 'article' && seo.article) {
+    const articleTags = [
+      seo.article.publishedTime ? `    <meta property="article:published_time" content="${seo.article.publishedTime}" />` : '',
+      seo.article.modifiedTime ? `    <meta property="article:modified_time" content="${seo.article.modifiedTime}" />` : '',
+      seo.article.section ? `    <meta property="article:section" content="${escapeHtml(seo.article.section)}" />` : '',
+      seo.article.author ? `    <meta property="article:author" content="${escapeHtml(seo.article.author)}" />` : ''
+    ].filter(Boolean).join('\n');
+
+    if (articleTags) {
+      result = result.replace('</head>', `${articleTags}\n  </head>`);
+    }
   }
 
   // Robots & Googlebot tags

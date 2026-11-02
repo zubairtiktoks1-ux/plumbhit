@@ -50,6 +50,9 @@ export const HomePage: React.FC = () => {
       title: '24 Hour Plumber Atlanta GA | 24/7 Emergency Plumbing',
       description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing provides 24/7 dispatch, drain cleaning, water heaters & sewer repairs. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com',
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing 24/7 Emergency Dispatch Truck and Master Plumber Team',
       schemas: [
         generateWebSiteSchema(),
         generateLocalBusinessSchema(),

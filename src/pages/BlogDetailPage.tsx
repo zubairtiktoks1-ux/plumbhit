@@ -156,6 +156,13 @@ export const BlogDetailPage: React.FC = () => {
       canonicalUrl: `https://atlantaplumbings.com/blog/${post.slug}`,
       ogType: 'article',
       ogImage: post.imageUrl,
+      ogImageAlt: post.imageAlt || post.title,
+      article: {
+        publishedTime: `${post.publishDate}T08:00:00-05:00`,
+        modifiedTime: `${post.publishDate}T08:00:00-05:00`,
+        section: post.category,
+        author: post.author.name
+      },
       schemas
     });
   }, [post]);

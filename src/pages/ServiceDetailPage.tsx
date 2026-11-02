@@ -113,7 +113,9 @@ export const ServiceDetailPage: React.FC = () => {
         title: service.metaTitle,
         description: service.metaDescription,
         canonicalUrl: `https://atlantaplumbings.com/service/${service.slug}`,
+        ogType: 'website',
         ogImage: service.imageUrl,
+        ogImageAlt: `${service.title} in Atlanta GA`,
         noIndex: false,
         schemas: [
           generateLocalBusinessSchema(),

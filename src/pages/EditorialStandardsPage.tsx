@@ -11,6 +11,9 @@ export const EditorialStandardsPage: React.FC = () => {
       title: 'Editorial Standards & Review Policy | Atlanta Plumber',
       description: 'Our technical editorial guidelines, master plumber peer-review process, and Georgia plumbing code verification standards. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/editorial-standards',
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing Technical Editorial Standards & Review Policy',
       schemas: [
         generateWebPageSchema('Editorial Standards, Fact-Checking & Technical Policy', 'Our technical editorial guidelines, master plumber peer-review workflow, zero-commercial-bias policy, and code verification standards complying with 2026 search quality guidelines.', 'https://atlantaplumbings.com/editorial-standards'),
         generateLocalBusinessSchema(),

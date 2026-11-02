@@ -11,6 +11,9 @@ export const QuotePage: React.FC = () => {
       title: 'Get a Free Plumbing Quote in Atlanta GA | Fast Quotes',
       description: 'Request a fast, 100% free upfront quote from licensed plumbers in Atlanta GA. Emergency repairs, drains, water heaters & sewers. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/quote',
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Free Atlanta Plumbing Estimate & Upfront Flat-Rate Quote',
       schemas: [
         generateWebPageSchema('Request a Free Atlanta Plumbing Estimate & Flat-Rate Quote', 'Request a fast, 100% free plumbing quote from licensed local plumbers in Atlanta GA. Emergency repairs, drain cleaning, water heaters & sewer services.', 'https://atlantaplumbings.com/quote'),
         generateLocalBusinessSchema(),

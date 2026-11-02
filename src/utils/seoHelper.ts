@@ -4,8 +4,15 @@ export interface MetaTagProps {
   canonicalUrl?: string;
   ogType?: string;
   ogImage?: string;
+  ogImageAlt?: string;
   schemas?: object[];
   noIndex?: boolean;
+  article?: {
+    publishedTime?: string;
+    modifiedTime?: string;
+    section?: string;
+    author?: string;
+  };
 }
 
 const BASE_CANONICAL_DOMAIN = 'https://atlantaplumbings.com';
@@ -44,8 +51,10 @@ export const updateSEOMetadata = ({
   canonicalUrl,
   ogType = 'website',
   ogImage = 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+  ogImageAlt = 'Atlanta Plumbing - Emergency Plumber in Atlanta GA',
   schemas = [],
-  noIndex = false
+  noIndex = false,
+  article
 }: MetaTagProps) => {
   const normalizedCanonical = normalizeCanonicalUrl(canonicalUrl);
 
@@ -105,8 +114,19 @@ export const updateSEOMetadata = ({
     'og:type': ogType,
     'og:url': normalizedCanonical,
     'og:image': ogImage,
-    'og:site_name': 'Atlanta Plumbing'
+    'og:image:alt': ogImageAlt,
+    'og:image:width': '1200',
+    'og:image:height': '630',
+    'og:site_name': 'Atlanta Plumbing',
+    'og:locale': 'en_US'
   };
+
+  if (ogType === 'article' && article) {
+    if (article.publishedTime) ogTags['article:published_time'] = article.publishedTime;
+    if (article.modifiedTime) ogTags['article:modified_time'] = article.modifiedTime;
+    if (article.section) ogTags['article:section'] = article.section;
+    if (article.author) ogTags['article:author'] = article.author;
+  }
 
   Object.entries(ogTags).forEach(([property, content]) => {
     let tag = document.querySelector(`meta[property="${property}"]`);
@@ -123,7 +143,9 @@ export const updateSEOMetadata = ({
     'twitter:card': 'summary_large_image',
     'twitter:title': title,
     'twitter:description': description,
-    'twitter:image': ogImage
+    'twitter:image': ogImage,
+    'twitter:image:alt': ogImageAlt,
+    'twitter:site': '@AtlantaPlumbing'
   };
 
   Object.entries(twitterTags).forEach(([name, content]) => {

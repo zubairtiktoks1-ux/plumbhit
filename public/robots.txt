@@ -1,5 +1,15 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
-# Sitemap Location
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Canonical Sitemap Index
 Sitemap: https://atlantaplumbings.com/sitemap.xml
