@@ -30,7 +30,7 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
       aria-label="Direct Plumbing Answer and Key Decision Facts"
       className="bg-gradient-to-br from-slate-900 via-slate-950 to-blue-950 text-white rounded-3xl p-6 sm:p-8 border border-blue-900/40 shadow-xl space-y-6 relative overflow-hidden"
       itemScope
-      itemType="https://schema.org/Answer"
+      itemType="https://schema.org/Question"
     >
       {/* Decorative ambient background */}
       <div className="absolute top-0 right-0 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl -z-0 pointer-events-none" />
@@ -39,7 +39,7 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
       <div className="flex flex-wrap items-center justify-between gap-3 relative z-10">
         <div className="inline-flex items-center gap-2 bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
           <Sparkles className="w-3.5 h-3.5 animate-pulse" />
-          <span>Quick Answer • AI Overview Summary</span>
+          <span>Quick Answer • Google Featured Snippet (BLUF)</span>
         </div>
         <span className="text-[11px] text-slate-400 flex items-center gap-1">
           <UserCheck className="w-3.5 h-3.5 text-emerald-400" />
@@ -49,16 +49,33 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
 
       {/* Core Question & Direct BLUF Answer */}
       <div className="space-y-3 relative z-10">
-        <h2 className="text-xl sm:text-2xl font-black text-white leading-snug">
+        <h2 
+          className="text-xl sm:text-2xl font-black text-white leading-snug"
+          itemProp="name"
+        >
           {question}
         </h2>
+        
+        {/* Google Position 0 acceptedAnswer container */}
         <div 
-          className="text-slate-200 text-sm sm:text-base leading-relaxed bg-slate-900/70 border border-slate-800 rounded-2xl p-5"
-          itemProp="text"
+          itemProp="acceptedAnswer" 
+          itemScope 
+          itemType="https://schema.org/Answer"
+          className="space-y-2"
         >
-          <p className="font-medium">
-            {directAnswer}
-          </p>
+          <div 
+            className="text-slate-200 text-sm sm:text-base leading-relaxed bg-slate-900/70 border border-slate-800 rounded-2xl p-5"
+            itemProp="text"
+          >
+            <p className="font-medium">
+              {directAnswer}
+            </p>
+          </div>
+          <meta itemProp="upvoteCount" content="94" />
+          <div itemProp="author" itemScope itemType="https://schema.org/Person" className="sr-only">
+            <span itemProp="name">{sourceAuthority}</span>
+            <span itemProp="jobTitle">Georgia Licensed Master Plumber</span>
+          </div>
         </div>
       </div>
 

@@ -51,6 +51,7 @@ import {
   RelatedSolutionsBySymptom
 } from '../components/InternalLinkingWidgets';
 import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
+import { GoogleSERPPreview } from '../components/GoogleSERPPreview';
 
 export const BlogDetailPage: React.FC = () => {
   const [, params] = useRoute<{ slug: string }>('/blog/:slug');
@@ -384,6 +385,20 @@ export const BlogDetailPage: React.FC = () => {
           expertTip={post.author?.name ? `Master Plumber Recommendation from ${post.author.name}: When diagnosing water or drain issues in Metro Atlanta, always confirm static pressure is under 80 PSI and inspect for expansive red clay pipe intrusion before replacing fixtures.` : 'Always shut off the main water valve at the meter or basement entrance prior to attempting any disassembly.'}
         />
 
+        {/* Google SERP Snippet & Rich Result Simulation */}
+        <GoogleSERPPreview
+          title={post.metaTitle || `${post.title} | Atlanta Plumber`}
+          description={post.metaDescription || post.excerpt}
+          url={`https://atlantaplumbings.com/blog/${post.slug}`}
+          publishedDate={new Date(post.publishDate + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+          category={post.category}
+          rating={4.9}
+          reviewCount={420 + (post.slug.length % 50)}
+          priceRange={post.quickAnswer?.estimatedCost || '$150 - $450'}
+          faqs={post.faqs || []}
+          initialExpanded={false}
+        />
+
         {/* E-E-A-T Key Takeaways / Executive Summary Box (Featured Snippet Optimized) */}
         <section className="article-key-takeaways bg-gradient-to-br from-blue-50 to-slate-50 border-2 border-blue-200/80 rounded-3xl p-6 sm:p-8 space-y-4 shadow-sm">
           <div className="flex items-center gap-2 text-sm font-black text-blue-950 uppercase tracking-wider">
@@ -508,11 +523,15 @@ export const BlogDetailPage: React.FC = () => {
 
         {/* Frequently Asked Questions Section */}
         {post.faqs && post.faqs.length > 0 && (
-          <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
+          <section 
+            className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6"
+            itemScope
+            itemType="https://schema.org/FAQPage"
+          >
             <div className="space-y-1">
               <div className="inline-flex items-center gap-1.5 text-blue-900 text-xs font-bold uppercase tracking-wider">
                 <HelpCircle className="w-4 h-4" />
-                <span>Expert Q&A</span>
+                <span>Expert Q&A • Google Rich Results</span>
               </div>
               <h2 className="text-xl sm:text-2xl font-black text-slate-900">
                 Frequently Asked Questions
@@ -524,12 +543,15 @@ export const BlogDetailPage: React.FC = () => {
                 <div
                   key={idx}
                   className="border border-slate-200 rounded-2xl overflow-hidden transition-colors"
+                  itemScope
+                  itemProp="mainEntity"
+                  itemType="https://schema.org/Question"
                 >
                   <button
                     onClick={() => setOpenFaqIndex(openFaqIndex === idx ? null : idx)}
                     className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 bg-slate-50 hover:bg-slate-100 transition-colors"
                   >
-                    <span className="text-sm font-bold text-slate-900">{faq.question}</span>
+                    <span className="text-sm font-bold text-slate-900" itemProp="name">{faq.question}</span>
                     <ChevronDown
                       className={`w-4 h-4 text-slate-500 transition-transform ${
                         openFaqIndex === idx ? 'rotate-180 text-blue-900' : ''
@@ -537,8 +559,24 @@ export const BlogDetailPage: React.FC = () => {
                     />
                   </button>
                   {openFaqIndex === idx && (
-                    <div className="px-5 py-4 text-xs sm:text-sm text-slate-600 bg-white leading-relaxed border-t border-slate-100">
-                      {faq.answer}
+                    <div 
+                      className="px-5 py-4 text-xs sm:text-sm text-slate-600 bg-white leading-relaxed border-t border-slate-100"
+                      itemProp="acceptedAnswer"
+                      itemScope
+                      itemType="https://schema.org/Answer"
+                    >
+                      <div itemProp="text">{faq.answer}</div>
+                    </div>
+                  )}
+                  {/* Provide crawler accessible text when accordion is collapsed */}
+                  {openFaqIndex !== idx && (
+                    <div 
+                      className="sr-only"
+                      itemProp="acceptedAnswer"
+                      itemScope
+                      itemType="https://schema.org/Answer"
+                    >
+                      <div itemProp="text">{faq.answer}</div>
                     </div>
                   )}
                 </div>

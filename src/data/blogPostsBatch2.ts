@@ -5,8 +5,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "sewer-odor-from-bathroom-sinks-dry-traps-vent-stack-blocks",
     "slug": "sewer-odor-from-bathroom-sinks-dry-traps-vent-stack-blocks",
     "title": "Sewer Odor Coming from Bathroom Sinks: Dry P-Traps & Vent Stack Blocks",
-    "metaTitle": "Sewer Odor Coming from Bathroom Sinks: Dry P-Traps & | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for sewer odor coming from bathroom sinks: dry p-traps & vent st. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Sewer Odor Coming from Bathroom Sinks | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Sewer Odor Coming from Bathroom Sinks: Dry. 2026 Atlanta costs ($140 - $320), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-22",
     "readTime": "7 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -52,15 +52,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Sewer Odor Coming from Bathroom Sinks: Dry P-Traps & Vent Stack Blocks - Atlanta GA Plumbing"
   },
   {
     "id": "pipe-bursting-vs-cipp-lining-choosing-sewer-replacement",
     "slug": "pipe-bursting-vs-cipp-lining-choosing-sewer-replacement",
     "title": "Pipe Bursting vs CIPP Lining: Choosing the Right Sewer Replacement",
-    "metaTitle": "Pipe Bursting vs CIPP Lining: Choosing the Right Sew | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for pipe bursting vs cipp lining: choosing the right sewer repla. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Pipe Bursting vs CIPP Lining: Choosing | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Pipe Bursting vs CIPP Lining: Choosing the. 2026 Atlanta costs ($2,500 - $6,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-22",
     "readTime": "8 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -106,15 +106,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Pipe Bursting vs CIPP Lining: Choosing the Right Sewer Replacement - Atlanta GA Plumbing"
   },
   {
     "id": "how-red-clay-soil-shifts-break-pvc-clay-sewer-pipes-georgia",
     "slug": "how-red-clay-soil-shifts-break-pvc-clay-sewer-pipes-georgia",
     "title": "How Red Clay Soil Shifts Break PVC & Clay Sewer Pipes in Georgia",
-    "metaTitle": "How Red Clay Soil Shifts Break PVC & Clay Sewer Pipe | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for how red clay soil shifts break pvc & clay sewer pipes in geo. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "How Red Clay Soil Shifts Break PVC & Clay | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for How Red Clay Soil Shifts Break PVC & Clay. 2026 Atlanta costs ($1,600 - $4,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-23",
     "readTime": "9 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -160,15 +160,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "How Red Clay Soil Shifts Break PVC & Clay Sewer Pipes in Georgia - Atlanta GA Plumbing"
   },
   {
     "id": "kitchen-sink-drain-clogged-past-p-trap-commercial-auger",
     "slug": "kitchen-sink-drain-clogged-past-p-trap-commercial-auger",
     "title": "Kitchen Sink Drain Clogged Past P-Trap: Commercial Augering Guide",
-    "metaTitle": "Kitchen Sink Drain Clogged Past P-Trap: Commercial A | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for kitchen sink drain clogged past p-trap: commercial augering . 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Kitchen Sink Drain Clogged Past P-Trap | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Kitchen Sink Drain Clogged Past P-Trap. 2026 Atlanta costs ($165 - $320), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-24",
     "readTime": "10 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -214,15 +214,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Kitchen Sink Drain Clogged Past P-Trap: Commercial Augering Guide - Atlanta GA Plumbing"
   },
   {
     "id": "preventing-sewer-line-freezes-north-georgia-winters",
     "slug": "preventing-sewer-line-freezes-north-georgia-winters",
     "title": "Preventing Sewer Line Freezes in Cold North Georgia Winters",
-    "metaTitle": "Preventing Sewer Line Freezes in Cold North Georgia  | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for preventing sewer line freezes in cold north georgia winters. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Preventing Sewer Line Freezes in Cold North Georgia Winters",
+    "metaDescription": "Master plumber guide for Preventing Sewer Line Freezes in Cold North. 2026 Atlanta costs ($150 - $380), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-24",
     "readTime": "11 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -268,15 +268,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Preventing Sewer Line Freezes in Cold North Georgia Winters - Atlanta GA Plumbing"
   },
   {
     "id": "backwater-valve-installation-prevent-city-sewer-floods",
     "slug": "backwater-valve-installation-prevent-city-sewer-floods",
     "title": "Backwater Valve Installation to Prevent City Sewer Lateral Floods",
-    "metaTitle": "Backwater Valve Installation to Prevent City Sewer L | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for backwater valve installation to prevent city sewer lateral f. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Backwater Valve Installation to Prevent | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Backwater Valve Installation to Prevent City. 2026 Atlanta costs ($950 - $2,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-25",
     "readTime": "7 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -322,15 +322,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Backwater Valve Installation to Prevent City Sewer Lateral Floods - Atlanta GA Plumbing"
   },
   {
     "id": "garbage-disposal-humming-not-draining-jammed-impeller-fix",
     "slug": "garbage-disposal-humming-not-draining-jammed-impeller-fix",
     "title": "Garbage Disposal Humming but Not Draining: Jammed Impeller Fix",
-    "metaTitle": "Garbage Disposal Humming but Not Draining: Jammed Im | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for garbage disposal humming but not draining: jammed impeller f. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Garbage Disposal Humming but Not | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Garbage Disposal Humming but Not Draining: Jammed. 2026 Atlanta costs ($120 - $250), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-26",
     "readTime": "8 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -376,15 +376,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Garbage Disposal Humming but Not Draining: Jammed Impeller Fix - Atlanta GA Plumbing"
   },
   {
     "id": "sewer-gas-infiltration-atlanta-basements-smoke-testing",
     "slug": "sewer-gas-infiltration-atlanta-basements-smoke-testing",
     "title": "Sewer Gas Infiltration into Atlanta Basements: Smoke Testing Protocols",
-    "metaTitle": "Sewer Gas Infiltration into Atlanta Basements: Smoke | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for sewer gas infiltration into atlanta basements: smoke testing. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Sewer Gas Infiltration into Atlanta | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Sewer Gas Infiltration into Atlanta Basements. 2026 Atlanta costs ($350 - $750), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-26",
     "readTime": "9 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -430,15 +430,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Sewer Gas Infiltration into Atlanta Basements: Smoke Testing Protocols - Atlanta GA Plumbing"
   },
   {
     "id": "unclogging-bathroom-floor-drains-heavy-rains-decatur",
     "slug": "unclogging-bathroom-floor-drains-heavy-rains-decatur",
     "title": "Unclogging Bathroom Floor Drains After Heavy Rains in Decatur",
-    "metaTitle": "Unclogging Bathroom Floor Drains After Heavy Rains i | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for unclogging bathroom floor drains after heavy rains in decatu. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Unclogging Bathroom Floor Drains After | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Unclogging Bathroom Floor Drains After Heavy. 2026 Atlanta costs ($180 - $380), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-27",
     "readTime": "10 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -484,15 +484,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Unclogging Bathroom Floor Drains After Heavy Rains in Decatur - Atlanta GA Plumbing"
   },
   {
     "id": "sump-pump-battery-backup-systems-protecting-basements-outages",
     "slug": "sump-pump-battery-backup-systems-protecting-basements-outages",
     "title": "Sump Pump Battery Backup Systems: Protecting Basements During Outages",
-    "metaTitle": "Sump Pump Battery Backup Systems: Protecting Basemen | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for sump pump battery backup systems: protecting basements durin. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Sump Pump Battery Backup Systems | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Sump Pump Battery Backup Systems: Protecting. 2026 Atlanta costs ($550 - $1,250), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-28",
     "readTime": "11 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -538,15 +538,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Sump Pump Battery Backup Systems: Protecting Basements During Outages - Atlanta GA Plumbing"
   },
   {
     "id": "how-often-commercial-kitchens-hydro-jet-drain-lines",
     "slug": "how-often-commercial-kitchens-hydro-jet-drain-lines",
     "title": "How Often Should Atlanta Commercial Kitchens Hydro-Jet Drain Lines?",
-    "metaTitle": "How Often Should Atlanta Commercial Kitchens Hydro-J | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for how often should atlanta commercial kitchens hydro-jet drain. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "How Often Should Atlanta Commercial | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for How Often Should Atlanta Commercial Kitchens. 2026 Atlanta costs ($450 - $950), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-29",
     "readTime": "7 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -599,8 +599,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "slow-draining-bathtub-hair-clog-vs-vent-obstruction",
     "slug": "slow-draining-bathtub-hair-clog-vs-vent-obstruction",
     "title": "Slow Draining Bathtub: Hair Clog Removal vs Main Vent Obstruction",
-    "metaTitle": "Slow Draining Bathtub: Hair Clog Removal vs Main Ven | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for slow draining bathtub: hair clog removal vs main vent obstru. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Slow Draining Bathtub: Hair Clog Removal | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Slow Draining Bathtub: Hair Clog Removal vs Main. 2026 Atlanta costs ($120 - $280), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-29",
     "readTime": "8 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -653,8 +653,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "sewer-pipe-relining-lifespan-epoxy-cipp-50-years",
     "slug": "sewer-pipe-relining-lifespan-epoxy-cipp-50-years",
     "title": "Sewer Pipe Relining Lifespan: Does Epoxy CIPP Really Last 50 Years?",
-    "metaTitle": "Sewer Pipe Relining Lifespan: Does Epoxy CIPP Really | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for sewer pipe relining lifespan: does epoxy cipp really last 50. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Sewer Pipe Relining Lifespan: Does Epoxy | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Sewer Pipe Relining Lifespan: Does Epoxy CIPP. 2026 Atlanta costs ($2,200 - $5,800), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-30",
     "readTime": "9 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -707,8 +707,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "rootx-foaming-root-killer-vs-mechanical-cutting-comparison",
     "slug": "rootx-foaming-root-killer-vs-mechanical-cutting-comparison",
     "title": "RootX Foaming Root Killer vs Mechanical Cutting: What Master Plumbers Use",
-    "metaTitle": "RootX Foaming Root Killer vs Mechanical Cutting: Wha | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for rootx foaming root killer vs mechanical cutting: what master. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "RootX Foaming Root Killer vs Mechanical | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for RootX Foaming Root Killer vs Mechanical Cutting. 2026 Atlanta costs ($180 - $420), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-31",
     "readTime": "10 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -761,8 +761,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "why-drain-smells-like-rotten-eggs-running-water-causes",
     "slug": "why-drain-smells-like-rotten-eggs-running-water-causes",
     "title": "Why Does My Drain Smell Like Rotten Eggs Even When Running Water?",
-    "metaTitle": "Why Does My Drain Smell Like Rotten Eggs Even When R | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for why does my drain smell like rotten eggs even when running w. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Why Does My Drain Smell Like Rotten Eggs | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Why Does My Drain Smell Like Rotten Eggs Even. 2026 Atlanta costs ($150 - $320), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-03-31",
     "readTime": "11 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -815,8 +815,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "high-definition-color-sewer-camera-sonde-locators-explained",
     "slug": "high-definition-color-sewer-camera-sonde-locators-explained",
     "title": "High-Definition Color Sewer Camera Sonde Locators Explained",
-    "metaTitle": "High-Definition Color Sewer Camera Sonde Locators Ex | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for high-definition color sewer camera sonde locators explained. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "High-Definition Color Sewer Camera Sonde Locators Explained",
+    "metaDescription": "Master plumber guide for High-Definition Color Sewer Camera Sonde Locators. 2026 Atlanta costs ($195 - $380), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-01",
     "readTime": "7 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -869,8 +869,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "clearing-main-sewer-blockages-roof-vent-stacks-safely",
     "slug": "clearing-main-sewer-blockages-roof-vent-stacks-safely",
     "title": "Clearing Main Sewer Blockages Through Roof Vent Stacks Safely",
-    "metaTitle": "Clearing Main Sewer Blockages Through Roof Vent Stac | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for clearing main sewer blockages through roof vent stacks safel. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Clearing Main Sewer Blockages Through | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Clearing Main Sewer Blockages Through Roof Vent. 2026 Atlanta costs ($250 - $550), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-02",
     "readTime": "8 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -923,8 +923,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "sewage-ejector-pump-floating-switch-failure-replacement",
     "slug": "sewage-ejector-pump-floating-switch-failure-replacement",
     "title": "Sewage Ejector Pump Floating Switch Failure: Symptoms & Replacement",
-    "metaTitle": "Sewage Ejector Pump Floating Switch Failure: Symptom | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for sewage ejector pump floating switch failure: symptoms & repl. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Sewage Ejector Pump Floating Switch | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Sewage Ejector Pump Floating Switch Failure. 2026 Atlanta costs ($280 - $650), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-02",
     "readTime": "9 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -970,15 +970,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Sewage Ejector Pump Floating Switch Failure: Symptoms & Replacement - Atlanta GA Plumbing"
   },
   {
     "id": "city-of-atlanta-sewer-lateral-repair-policy-property-line",
     "slug": "city-of-atlanta-sewer-lateral-repair-policy-property-line",
     "title": "City of Atlanta Sewer Lateral Repair Policy: Property Line vs Street",
-    "metaTitle": "City of Atlanta Sewer Lateral Repair Policy: Propert | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for city of atlanta sewer lateral repair policy: property line v. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "City of Atlanta Sewer Lateral Repair | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for City of Atlanta Sewer Lateral Repair Policy. 2026 Atlanta costs ($1,800 - $5,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-03",
     "readTime": "10 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1024,15 +1024,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "City of Atlanta Sewer Lateral Repair Policy: Property Line vs Street - Atlanta GA Plumbing"
   },
   {
     "id": "hydro-jetting-frozen-sewer-lines-pressure-heat-settings",
     "slug": "hydro-jetting-frozen-sewer-lines-pressure-heat-settings",
     "title": "Hydro-Jetting Frozen Sewer Lines: Pressure & Heat Settings",
-    "metaTitle": "Hydro-Jetting Frozen Sewer Lines: Pressure & Heat Se | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for hydro-jetting frozen sewer lines: pressure & heat settings. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Hydro-Jetting Frozen Sewer Lines: Pressure & Heat Settings",
+    "metaDescription": "Master plumber guide for Hydro-Jetting Frozen Sewer Lines: Pressure & Heat. 2026 Atlanta costs ($380 - $850), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-04",
     "readTime": "11 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1078,15 +1078,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Hydro-Jetting Frozen Sewer Lines: Pressure & Heat Settings - Atlanta GA Plumbing"
   },
   {
     "id": "shower-gurgles-when-flushing-toilet-negative-air-pressure",
     "slug": "shower-gurgles-when-flushing-toilet-negative-air-pressure",
     "title": "Shower Gurgles When Flushing Toilet: Negative Air Pressure Explained",
-    "metaTitle": "Shower Gurgles When Flushing Toilet: Negative Air Pr | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for shower gurgles when flushing toilet: negative air pressure e. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Shower Gurgles When Flushing Toilet | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Shower Gurgles When Flushing Toilet: Negative Air. 2026 Atlanta costs ($160 - $350), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-05",
     "readTime": "7 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1132,15 +1132,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Shower Gurgles When Flushing Toilet: Negative Air Pressure Explained - Atlanta GA Plumbing"
   },
   {
     "id": "cast-iron-descaling-picote-high-speed-chain-knocking",
     "slug": "cast-iron-descaling-picote-high-speed-chain-knocking",
     "title": "Cast Iron Descaling & Picote High-Speed Chain Knocking in Atlanta",
-    "metaTitle": "Cast Iron Descaling & Picote High-Speed Chain Knocki | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for cast iron descaling & picote high-speed chain knocking in at. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Cast Iron Descaling & Picote High-Speed | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Cast Iron Descaling & Picote High-Speed Chain. 2026 Atlanta costs ($650 - $1,450), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-05",
     "readTime": "8 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1186,15 +1186,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Cast Iron Descaling & Picote High-Speed Chain Knocking in Atlanta - Atlanta GA Plumbing"
   },
   {
     "id": "french-drains-vs-sump-pumps-piedmont-red-clay-drainage",
     "slug": "french-drains-vs-sump-pumps-piedmont-red-clay-drainage",
     "title": "French Drains vs Sump Pumps for Piedmont Red Clay Drainage",
-    "metaTitle": "French Drains vs Sump Pumps for Piedmont Red Clay Dr | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for french drains vs sump pumps for piedmont red clay drainage. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "French Drains vs Sump Pumps for Piedmont Red Clay Drainage",
+    "metaDescription": "Master plumber guide for French Drains vs Sump Pumps for Piedmont Red. 2026 Atlanta costs ($1,200 - $3,500), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-06",
     "readTime": "9 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1240,15 +1240,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "French Drains vs Sump Pumps for Piedmont Red Clay Drainage - Atlanta GA Plumbing"
   },
   {
     "id": "sewer-line-belly-vs-collapsed-pipe-video-indicators",
     "slug": "sewer-line-belly-vs-collapsed-pipe-video-indicators",
     "title": "Sewer Line Belly vs Collapsed Pipe: Diagnostic Video Indicators",
-    "metaTitle": "Sewer Line Belly vs Collapsed Pipe: Diagnostic Video | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for sewer line belly vs collapsed pipe: diagnostic video indicat. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Sewer Line Belly vs Collapsed Pipe | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Sewer Line Belly vs Collapsed Pipe: Diagnostic. 2026 Atlanta costs ($225 - $450), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-07",
     "readTime": "10 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1294,15 +1294,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Sewer Line Belly vs Collapsed Pipe: Diagnostic Video Indicators - Atlanta GA Plumbing"
   },
   {
     "id": "why-commercial-restaurants-need-hydro-jetting-twice-year",
     "slug": "why-commercial-restaurants-need-hydro-jetting-twice-year",
     "title": "Why Commercial Restaurants Need Hydro-Jetting Twice a Year in Atlanta",
-    "metaTitle": "Why Commercial Restaurants Need Hydro-Jetting Twice  | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for why commercial restaurants need hydro-jetting twice a year i. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Why Commercial Restaurants Need | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Why Commercial Restaurants Need Hydro-Jetting. 2026 Atlanta costs ($450 - $890), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-07",
     "readTime": "11 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1348,15 +1348,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Why Commercial Restaurants Need Hydro-Jetting Twice a Year in Atlanta - Atlanta GA Plumbing"
   },
   {
     "id": "preventing-wet-wipe-fatbergs-residential-atlanta-sewer-lines",
     "slug": "preventing-wet-wipe-fatbergs-residential-atlanta-sewer-lines",
     "title": "Preventing Wet Wipe Fatbergs in Residential Atlanta Sewer Lines",
-    "metaTitle": "Preventing Wet Wipe Fatbergs in Residential Atlanta  | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for preventing wet wipe fatbergs in residential atlanta sewer li. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Preventing Wet Wipe Fatbergs in | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Preventing Wet Wipe Fatbergs in Residential. 2026 Atlanta costs ($220 - $480), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-08",
     "readTime": "7 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1402,15 +1402,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Preventing Wet Wipe Fatbergs in Residential Atlanta Sewer Lines - Atlanta GA Plumbing"
   },
   {
     "id": "hydro-jetting-warthog-nozzle-capabilities-hard-scale-concrete",
     "slug": "hydro-jetting-warthog-nozzle-capabilities-hard-scale-concrete",
     "title": "Hydro-Jetting Warthog Nozzle Capabilities for Hard Scale & Concrete",
-    "metaTitle": "Hydro-Jetting Warthog Nozzle Capabilities for Hard S | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for hydro-jetting warthog nozzle capabilities for hard scale & c. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Hydro-Jetting Warthog Nozzle Capabilities | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Hydro-Jetting Warthog Nozzle Capabilities for. 2026 Atlanta costs ($380 - $750), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-09",
     "readTime": "8 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1456,15 +1456,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Hydro-Jetting Warthog Nozzle Capabilities for Hard Scale & Concrete - Atlanta GA Plumbing"
   },
   {
     "id": "replacing-rotten-cast-iron-toilet-flange-concrete-slab",
     "slug": "replacing-rotten-cast-iron-toilet-flange-concrete-slab",
     "title": "Replacing a Rotten Cast Iron Toilet Flange on Concrete Slab",
-    "metaTitle": "Replacing a Rotten Cast Iron Toilet Flange on Concre | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for replacing a rotten cast iron toilet flange on concrete slab. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Replacing a Rotten Cast Iron Toilet Flange on Concrete Slab",
+    "metaDescription": "Master plumber guide for Replacing a Rotten Cast Iron Toilet Flange on. 2026 Atlanta costs ($220 - $480), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-09",
     "readTime": "9 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1510,15 +1510,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Replacing a Rotten Cast Iron Toilet Flange on Concrete Slab - Atlanta GA Plumbing"
   },
   {
     "id": "basement-floor-drain-backwater-prevention-valve-guide",
     "slug": "basement-floor-drain-backwater-prevention-valve-guide",
     "title": "Basement Floor Drain Backwater Prevention Valve Installation Guide",
-    "metaTitle": "Basement Floor Drain Backwater Prevention Valve Inst | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for basement floor drain backwater prevention valve installation. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Basement Floor Drain Backwater Prevention | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Basement Floor Drain Backwater Prevention Valve. 2026 Atlanta costs ($450 - $950), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-10",
     "readTime": "10 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1564,15 +1564,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Basement Floor Drain Backwater Prevention Valve Installation Guide - Atlanta GA Plumbing"
   },
   {
     "id": "root-intrusion-orangeburg-sewer-pipe-replacement-guide",
     "slug": "root-intrusion-orangeburg-sewer-pipe-replacement-guide",
     "title": "Root Intrusion in Orangeburg Sewer Pipe: Complete Replacement Guide",
-    "metaTitle": "Root Intrusion in Orangeburg Sewer Pipe: Complete Re | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for root intrusion in orangeburg sewer pipe: complete replacemen. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Root Intrusion in Orangeburg Sewer Pipe | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Root Intrusion in Orangeburg Sewer Pipe. 2026 Atlanta costs ($2,800 - $6,500), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-11",
     "readTime": "11 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1618,15 +1618,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Root Intrusion in Orangeburg Sewer Pipe: Complete Replacement Guide - Atlanta GA Plumbing"
   },
   {
     "id": "septic-tank-to-city-sewer-conversion-north-fulton-2026",
     "slug": "septic-tank-to-city-sewer-conversion-north-fulton-2026",
     "title": "Septic Tank to City Sewer Conversion in North Fulton: 2026 Process",
-    "metaTitle": "Septic Tank to City Sewer Conversion in North Fulton | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for septic tank to city sewer conversion in north fulton: 2026 p. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Septic Tank to City Sewer Conversion in | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Septic Tank to City Sewer Conversion in North. 2026 Atlanta costs ($4,500 - $9,500), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-12",
     "readTime": "7 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1672,15 +1672,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Septic Tank to City Sewer Conversion in North Fulton: 2026 Process - Atlanta GA Plumbing"
   },
   {
     "id": "air-admittance-valves-studor-vents-georgia-code-rules",
     "slug": "air-admittance-valves-studor-vents-georgia-code-rules",
     "title": "Air Admittance Valves (Studor Vents) Georgia Code Rules & Placement",
-    "metaTitle": "Air Admittance Valves (Studor Vents) Georgia Code Ru | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for air admittance valves (studor vents) georgia code rules & pl. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Air Admittance Valves (Studor Vents) | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Air Admittance Valves (Studor Vents) Georgia Code. 2026 Atlanta costs ($150 - $320), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-12",
     "readTime": "8 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1726,15 +1726,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Air Admittance Valves (Studor Vents) Georgia Code Rules & Placement - Atlanta GA Plumbing"
   },
   {
     "id": "grease-trap-sizing-calculations-georgia-food-facilities",
     "slug": "grease-trap-sizing-calculations-georgia-food-facilities",
     "title": "Grease Trap Sizing Calculations for Georgia Food Service Facilities",
-    "metaTitle": "Grease Trap Sizing Calculations for Georgia Food Ser | Atlanta Plumber",
-    "metaDescription": "Master plumber guide for grease trap sizing calculations for georgia food service fac. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.",
+    "metaTitle": "Grease Trap Sizing Calculations for | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Grease Trap Sizing Calculations for Georgia. 2026 Atlanta costs ($1,200 - $4,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-13",
     "readTime": "9 min read",
     "category": "Drains & Sewer Infrastructure",
@@ -1780,15 +1780,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "trenchless sewer",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Grease Trap Sizing Calculations for Georgia Food Service Facilities - Atlanta GA Plumbing"
   },
   {
     "id": "uponor-pex-a-expansion-vs-copper-pipes-2026-atlanta",
     "slug": "uponor-pex-a-expansion-vs-copper-pipes-2026-atlanta",
     "title": "Uponor PEX-a Expansion vs Copper Pipes: 2026 Atlanta Repiping Guide",
-    "metaTitle": "Uponor PEX-a Expansion vs Copper Pipes: 2026 Atlanta | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for uponor pex-a expansion vs copper pipes: 2026 atlanta repipin. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Uponor PEX-a Expansion vs Copper Pipes | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Uponor PEX-a Expansion vs Copper Pipes: 2026. 2026 Atlanta costs ($3,800 - $8,500), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-14",
     "readTime": "10 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -1834,15 +1834,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Uponor PEX-a Expansion vs Copper Pipes: 2026 Atlanta Repiping Guide - Atlanta GA Plumbing"
   },
   {
     "id": "polybutylene-pipe-replacement-atlanta-insurance-risks",
     "slug": "polybutylene-pipe-replacement-atlanta-insurance-risks",
     "title": "Polybutylene Pipe Replacement in Atlanta: Insurance & Failure Risks",
-    "metaTitle": "Polybutylene Pipe Replacement in Atlanta: Insurance  | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for polybutylene pipe replacement in atlanta: insurance & failur. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Polybutylene Pipe Replacement in Atlanta | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Polybutylene Pipe Replacement in Atlanta. 2026 Atlanta costs ($3,500 - $7,500), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-14",
     "readTime": "11 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -1888,15 +1888,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Polybutylene Pipe Replacement in Atlanta: Insurance & Failure Risks - Atlanta GA Plumbing"
   },
   {
     "id": "whole-house-repiping-cost-2-story-atlanta-home-2026",
     "slug": "whole-house-repiping-cost-2-story-atlanta-home-2026",
     "title": "Whole House Repiping Cost for a 2-Story Atlanta Home in 2026",
-    "metaTitle": "Whole House Repiping Cost for a 2-Story Atlanta Home | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for whole house repiping cost for a 2-story atlanta home in 2026. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Whole House Repiping Cost for a 2-Story Atlanta Home in 2026",
+    "metaDescription": "Master plumber guide for Whole House Repiping Cost for a 2-Story. 2026 Atlanta costs ($4,200 - $9,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-15",
     "readTime": "7 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -1942,15 +1942,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Whole House Repiping Cost for a 2-Story Atlanta Home in 2026 - Atlanta GA Plumbing"
   },
   {
     "id": "type-l-vs-type-m-copper-georgia-building-code",
     "slug": "type-l-vs-type-m-copper-georgia-building-code",
     "title": "Type-L Copper vs Type-M Copper: Georgia Building Code Differences",
-    "metaTitle": "Type-L Copper vs Type-M Copper: Georgia Building Cod | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for type-l copper vs type-m copper: georgia building code differ. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Type-L Copper vs Type-M Copper: Georgia | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Type-L Copper vs Type-M Copper: Georgia Building. 2026 Atlanta costs ($250 - $850), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-16",
     "readTime": "8 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -1996,15 +1996,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Type-L Copper vs Type-M Copper: Georgia Building Code Differences - Atlanta GA Plumbing"
   },
   {
     "id": "replacing-aging-galvanized-pipes-midtown-atlanta-historic",
     "slug": "replacing-aging-galvanized-pipes-midtown-atlanta-historic",
     "title": "Replacing Aging Galvanized Pipes in Midtown Atlanta Historic Homes",
-    "metaTitle": "Replacing Aging Galvanized Pipes in Midtown Atlanta  | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for replacing aging galvanized pipes in midtown atlanta historic. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Replacing Aging Galvanized Pipes in | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Replacing Aging Galvanized Pipes in Midtown. 2026 Atlanta costs ($3,900 - $8,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-16",
     "readTime": "9 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2050,15 +2050,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Replacing Aging Galvanized Pipes in Midtown Atlanta Historic Homes - Atlanta GA Plumbing"
   },
   {
     "id": "sharkbite-push-fit-fittings-legal-behind-walls-georgia",
     "slug": "sharkbite-push-fit-fittings-legal-behind-walls-georgia",
     "title": "SharkBite Push-Fit Fittings: Are They Legal Behind Walls in Georgia?",
-    "metaTitle": "SharkBite Push-Fit Fittings: Are They Legal Behind W | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for sharkbite push-fit fittings: are they legal behind walls in . Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "SharkBite Push-Fit Fittings: Are They | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for SharkBite Push-Fit Fittings: Are They Legal. 2026 Atlanta costs ($150 - $450), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-17",
     "readTime": "10 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2104,15 +2104,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "SharkBite Push-Fit Fittings: Are They Legal Behind Walls in Georgia? - Atlanta GA Plumbing"
   },
   {
     "id": "lead-solder-pre-1986-atlanta-homes-drinking-water-testing",
     "slug": "lead-solder-pre-1986-atlanta-homes-drinking-water-testing",
     "title": "Lead Solder in Pre-1986 Atlanta Homes: Drinking Water Testing & Safety",
-    "metaTitle": "Lead Solder in Pre-1986 Atlanta Homes: Drinking Wate | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for lead solder in pre-1986 atlanta homes: drinking water testin. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Lead Solder in Pre-1986 Atlanta Homes | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Lead Solder in Pre-1986 Atlanta Homes: Drinking. 2026 Atlanta costs ($180 - $480), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-18",
     "readTime": "11 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2158,15 +2158,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Lead Solder in Pre-1986 Atlanta Homes: Drinking Water Testing & Safety - Atlanta GA Plumbing"
   },
   {
     "id": "how-long-does-whole-home-repiping-take-occupied-home",
     "slug": "how-long-does-whole-home-repiping-take-occupied-home",
     "title": "How Long Does Whole-Home Repiping Take in an Occupied Atlanta Home?",
-    "metaTitle": "How Long Does Whole-Home Repiping Take in an Occupie | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for how long does whole-home repiping take in an occupied atlant. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "How Long Does Whole-Home Repiping Take in | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for How Long Does Whole-Home Repiping Take in an. 2026 Atlanta costs ($3,500 - $8,000), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-19",
     "readTime": "7 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2212,15 +2212,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "How Long Does Whole-Home Repiping Take in an Occupied Atlanta Home? - Atlanta GA Plumbing"
   },
   {
     "id": "propress-copper-crimping-vs-traditional-sweat-soldering",
     "slug": "propress-copper-crimping-vs-traditional-sweat-soldering",
     "title": "ProPress Copper Crimping Technology vs Traditional Sweat Soldering",
-    "metaTitle": "ProPress Copper Crimping Technology vs Traditional S | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for propress copper crimping technology vs traditional sweat sol. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "ProPress Copper Crimping Technology vs | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for ProPress Copper Crimping Technology vs. 2026 Atlanta costs ($250 - $750), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-19",
     "readTime": "8 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2266,15 +2266,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "ProPress Copper Crimping Technology vs Traditional Sweat Soldering - Atlanta GA Plumbing"
   },
   {
     "id": "pex-a-expansion-vs-pex-b-crimp-master-plumber-choice",
     "slug": "pex-a-expansion-vs-pex-b-crimp-master-plumber-choice",
     "title": "PEX-a Expansion (ASTM F1960) vs PEX-b Crimp: Why Master Plumbers Choose PEX-a",
-    "metaTitle": "PEX-a Expansion (ASTM F1960) vs PEX-b Crimp: Why Mas | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for pex-a expansion (astm f1960) vs pex-b crimp: why master plum. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "PEX-a Expansion (ASTM F1960) vs PEX-b | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for PEX-a Expansion (ASTM F1960) vs PEX-b Crimp. 2026 Atlanta costs ($3,200 - $7,800), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-20",
     "readTime": "9 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2320,15 +2320,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "PEX-a Expansion (ASTM F1960) vs PEX-b Crimp: Why Master Plumbers Choose PEX-a - Atlanta GA Plumbing"
   },
   {
     "id": "low-water-pressure-entire-house-pipe-rust-vs-prv-failure",
     "slug": "low-water-pressure-entire-house-pipe-rust-vs-prv-failure",
     "title": "Low Water Pressure Throughout Entire House: Pipe Rust vs PRV Failure",
-    "metaTitle": "Low Water Pressure Throughout Entire House: Pipe Rus | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for low water pressure throughout entire house: pipe rust vs prv. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Low Water Pressure Throughout Entire | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Low Water Pressure Throughout Entire House. 2026 Atlanta costs ($280 - $1,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-21",
     "readTime": "10 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2374,15 +2374,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Low Water Pressure Throughout Entire House: Pipe Rust vs PRV Failure - Atlanta GA Plumbing"
   },
   {
     "id": "cpvc-pipe-brittleness-spontaneous-cracking-georgia-attics",
     "slug": "cpvc-pipe-brittleness-spontaneous-cracking-georgia-attics",
     "title": "CPVC Pipe Brittleness & Spontaneous Cracking in Georgia Attics",
-    "metaTitle": "CPVC Pipe Brittleness & Spontaneous Cracking in Geor | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for cpvc pipe brittleness & spontaneous cracking in georgia atti. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "CPVC Pipe Brittleness & Spontaneous | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for CPVC Pipe Brittleness & Spontaneous Cracking. 2026 Atlanta costs ($1,800 - $6,500), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-21",
     "readTime": "11 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2428,15 +2428,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "CPVC Pipe Brittleness & Spontaneous Cracking in Georgia Attics - Atlanta GA Plumbing"
   },
   {
     "id": "drywall-repair-paint-after-whole-home-repipe-guide",
     "slug": "drywall-repair-paint-after-whole-home-repipe-guide",
     "title": "Drywall Repair & Paint After Whole-Home Repipe: What to Expect",
-    "metaTitle": "Drywall Repair & Paint After Whole-Home Repipe: What | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for drywall repair & paint after whole-home repipe: what to expe. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Drywall Repair & Paint After Whole-Home | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Drywall Repair & Paint After Whole-Home Repipe. 2026 Atlanta costs ($850 - $2,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-22",
     "readTime": "7 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2482,15 +2482,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Drywall Repair & Paint After Whole-Home Repipe: What to Expect - Atlanta GA Plumbing"
   },
   {
     "id": "water-filtration-systems-hard-water-chlorine-fulton-county",
     "slug": "water-filtration-systems-hard-water-chlorine-fulton-county",
     "title": "Water Filtration Systems for Hard Water & Chlorine in Fulton County",
-    "metaTitle": "Water Filtration Systems for Hard Water & Chlorine i | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for water filtration systems for hard water & chlorine in fulton. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Water Filtration Systems for Hard Water | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Water Filtration Systems for Hard Water. 2026 Atlanta costs ($1,200 - $3,500), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-23",
     "readTime": "8 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2536,15 +2536,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Water Filtration Systems for Hard Water & Chlorine in Fulton County - Atlanta GA Plumbing"
   },
   {
     "id": "pex-pipe-rodent-chewing-risks-shielding-solutions",
     "slug": "pex-pipe-rodent-chewing-risks-shielding-solutions",
     "title": "Cross-Linked Polyethylene (PEX) Rodent Chewing Risks & Shielding",
-    "metaTitle": "Cross-Linked Polyethylene (PEX) Rodent Chewing Risks | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for cross-linked polyethylene (pex) rodent chewing risks & shiel. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Cross-Linked Polyethylene (PEX) Rodent | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Cross-Linked Polyethylene (PEX) Rodent Chewing. 2026 Atlanta costs ($220 - $550), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-23",
     "readTime": "9 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2590,15 +2590,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Cross-Linked Polyethylene (PEX) Rodent Chewing Risks & Shielding - Atlanta GA Plumbing"
   },
   {
     "id": "georgia-plumbing-permit-requirements-whole-house-repipe",
     "slug": "georgia-plumbing-permit-requirements-whole-house-repipe",
     "title": "Georgia Plumbing Permit Requirements for Whole House Water Repiping",
-    "metaTitle": "Georgia Plumbing Permit Requirements for Whole House | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for georgia plumbing permit requirements for whole house water r. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Georgia Plumbing Permit Requirements for | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Georgia Plumbing Permit Requirements for Whole. 2026 Atlanta costs ($150 - $350), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-24",
     "readTime": "10 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2644,15 +2644,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Georgia Plumbing Permit Requirements for Whole House Water Repiping - Atlanta GA Plumbing"
   },
   {
     "id": "how-to-identify-polybutylene-pipes-grey-stamp-markings",
     "slug": "how-to-identify-polybutylene-pipes-grey-stamp-markings",
     "title": "How to Identify Polybutylene Pipes by Grey Color and Stamp Markings",
-    "metaTitle": "How to Identify Polybutylene Pipes by Grey Color and | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for how to identify polybutylene pipes by grey color and stamp m. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "How to Identify Polybutylene Pipes by | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for How to Identify Polybutylene Pipes by Grey Color. 2026 Atlanta costs ($120 - $250), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-25",
     "readTime": "11 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2698,15 +2698,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "How to Identify Polybutylene Pipes by Grey Color and Stamp Markings - Atlanta GA Plumbing"
   },
   {
     "id": "copper-pipe-electrolysis-dielectric-union-code-standards",
     "slug": "copper-pipe-electrolysis-dielectric-union-code-standards",
     "title": "Copper Pipe Electrolysis & Dielectric Union Code Standards 2026",
-    "metaTitle": "Copper Pipe Electrolysis & Dielectric Union Code Sta | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for copper pipe electrolysis & dielectric union code standards 2. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Copper Pipe Electrolysis & Dielectric | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Copper Pipe Electrolysis & Dielectric Union Code. 2026 Atlanta costs ($180 - $420), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-26",
     "readTime": "7 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2752,15 +2752,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Copper Pipe Electrolysis & Dielectric Union Code Standards 2026 - Atlanta GA Plumbing"
   },
   {
     "id": "rerouting-water-supply-lines-concrete-slab-to-attic-atlanta",
     "slug": "rerouting-water-supply-lines-concrete-slab-to-attic-atlanta",
     "title": "Re-routing Water Supply Lines from Concrete Slab to Attic in Atlanta",
-    "metaTitle": "Re-routing Water Supply Lines from Concrete Slab to  | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for re-routing water supply lines from concrete slab to attic in. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Re-routing Water Supply Lines from | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Re-routing Water Supply Lines from Concrete. 2026 Atlanta costs ($2,200 - $5,400), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-26",
     "readTime": "8 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2806,15 +2806,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Re-routing Water Supply Lines from Concrete Slab to Attic in Atlanta - Atlanta GA Plumbing"
   },
   {
     "id": "commercial-pex-tubing-installations-multifamily-condos-atlanta",
     "slug": "commercial-pex-tubing-installations-multifamily-condos-atlanta",
     "title": "Commercial PEX Tubing Installations in Multi-Family Atlanta Condos",
-    "metaTitle": "Commercial PEX Tubing Installations in Multi-Family  | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for commercial pex tubing installations in multi-family atlanta . Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Commercial PEX Tubing Installations in | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Commercial PEX Tubing Installations in. 2026 Atlanta costs ($5,500 - $16,000), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-27",
     "readTime": "9 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2860,15 +2860,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Commercial PEX Tubing Installations in Multi-Family Atlanta Condos - Atlanta GA Plumbing"
   },
   {
     "id": "insulating-attic-water-pipes-deep-south-polar-vortex",
     "slug": "insulating-attic-water-pipes-deep-south-polar-vortex",
     "title": "Insulating Attic Water Pipes Against Sudden Deep South Polar Vortexes",
-    "metaTitle": "Insulating Attic Water Pipes Against Sudden Deep Sou | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for insulating attic water pipes against sudden deep south polar. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Insulating Attic Water Pipes Against | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Insulating Attic Water Pipes Against Sudden Deep. 2026 Atlanta costs ($180 - $450), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-28",
     "readTime": "10 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2914,15 +2914,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Insulating Attic Water Pipes Against Sudden Deep South Polar Vortexes - Atlanta GA Plumbing"
   },
   {
     "id": "main-water-shutoff-ball-valve-installation-pex-vs-copper",
     "slug": "main-water-shutoff-ball-valve-installation-pex-vs-copper",
     "title": "Main Water Shutoff Ball Valve Installation on PEX vs Copper",
-    "metaTitle": "Main Water Shutoff Ball Valve Installation on PEX vs | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for main water shutoff ball valve installation on pex vs copper. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Main Water Shutoff Ball Valve Installation on PEX vs Copper",
+    "metaDescription": "Master plumber guide for Main Water Shutoff Ball Valve Installation on PEX. 2026 Atlanta costs ($250 - $490), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-28",
     "readTime": "11 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -2968,15 +2968,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Main Water Shutoff Ball Valve Installation on PEX vs Copper - Atlanta GA Plumbing"
   },
   {
     "id": "cast-iron-stack-replacement-converting-schedule-40-pvc",
     "slug": "cast-iron-stack-replacement-converting-schedule-40-pvc",
     "title": "Cast Iron Stack Replacement: Converting to Charlotte Schedule 40 PVC",
-    "metaTitle": "Cast Iron Stack Replacement: Converting to Charlotte | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for cast iron stack replacement: converting to charlotte schedul. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Cast Iron Stack Replacement: Converting | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Cast Iron Stack Replacement: Converting to. 2026 Atlanta costs ($1,650 - $3,800), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-29",
     "readTime": "7 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3022,15 +3022,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Cast Iron Stack Replacement: Converting to Charlotte Schedule 40 PVC - Atlanta GA Plumbing"
   },
   {
     "id": "water-pressure-booster-pumps-multistory-buckhead-mansions",
     "slug": "water-pressure-booster-pumps-multistory-buckhead-mansions",
     "title": "Water Pressure Booster Pumps for Multi-Story Buckhead Mansions",
-    "metaTitle": "Water Pressure Booster Pumps for Multi-Story Buckhea | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for water pressure booster pumps for multi-story buckhead mansio. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Water Pressure Booster Pumps for | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Water Pressure Booster Pumps for Multi-Story. 2026 Atlanta costs ($1,400 - $3,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-30",
     "readTime": "8 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3076,15 +3076,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Water Pressure Booster Pumps for Multi-Story Buckhead Mansions - Atlanta GA Plumbing"
   },
   {
     "id": "whole-house-water-shutoff-automation-moen-flo-phyn-plus",
     "slug": "whole-house-water-shutoff-automation-moen-flo-phyn-plus",
     "title": "Whole House Water Shutoff Automation with Moen Flo or Phyn Plus",
-    "metaTitle": "Whole House Water Shutoff Automation with Moen Flo o | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for whole house water shutoff automation with moen flo or phyn p. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Whole House Water Shutoff Automation with | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Whole House Water Shutoff Automation with Moen. 2026 Atlanta costs ($650 - $1,350), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-04-30",
     "readTime": "9 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3130,15 +3130,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Whole House Water Shutoff Automation with Moen Flo or Phyn Plus - Atlanta GA Plumbing"
   },
   {
     "id": "pex-pipe-chlorine-degradation-testing-oxidation-resistance",
     "slug": "pex-pipe-chlorine-degradation-testing-oxidation-resistance",
     "title": "PEX Pipe Chlorine Degradation: Testing Oxidation Resistance 2026",
-    "metaTitle": "PEX Pipe Chlorine Degradation: Testing Oxidation Res | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for pex pipe chlorine degradation: testing oxidation resistance . Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "PEX Pipe Chlorine Degradation: Testing | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for PEX Pipe Chlorine Degradation: Testing Oxidation. 2026 Atlanta costs ($220 - $550), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-01",
     "readTime": "10 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3184,15 +3184,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "PEX Pipe Chlorine Degradation: Testing Oxidation Resistance 2026 - Atlanta GA Plumbing"
   },
   {
     "id": "lead-service-line-replacement-program-city-of-atlanta-2026",
     "slug": "lead-service-line-replacement-program-city-of-atlanta-2026",
     "title": "Lead Service Line Replacement Program in City of Atlanta 2026",
-    "metaTitle": "Lead Service Line Replacement Program in City of Atl | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for lead service line replacement program in city of atlanta 202. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Lead Service Line Replacement Program in | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Lead Service Line Replacement Program in City. 2026 Atlanta costs ($2,400 - $5,800), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-02",
     "readTime": "11 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3238,15 +3238,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Lead Service Line Replacement Program in City of Atlanta 2026 - Atlanta GA Plumbing"
   },
   {
     "id": "replacing-underground-polyethylene-main-line-pex-a-expansion",
     "slug": "replacing-underground-polyethylene-main-line-pex-a-expansion",
     "title": "Replacing Underground Polyethylene Main Line With PEX-a Expansion",
-    "metaTitle": "Replacing Underground Polyethylene Main Line With PE | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for replacing underground polyethylene main line with pex-a expa. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Replacing Underground Polyethylene Main | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Replacing Underground Polyethylene Main Line. 2026 Atlanta costs ($1,950 - $4,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-03",
     "readTime": "7 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3292,15 +3292,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Replacing Underground Polyethylene Main Line With PEX-a Expansion - Atlanta GA Plumbing"
   },
   {
     "id": "thermal-expansion-tanks-sizing-based-on-static-psi-gallons",
     "slug": "thermal-expansion-tanks-sizing-based-on-static-psi-gallons",
     "title": "Thermal Expansion Tanks: Sizing Based on City Static PSI & Gallons",
-    "metaTitle": "Thermal Expansion Tanks: Sizing Based on City Static | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for thermal expansion tanks: sizing based on city static psi & g. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Thermal Expansion Tanks: Sizing Based on | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Thermal Expansion Tanks: Sizing Based on City. 2026 Atlanta costs ($220 - $480), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-03",
     "readTime": "8 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3346,15 +3346,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Thermal Expansion Tanks: Sizing Based on City Static PSI & Gallons - Atlanta GA Plumbing"
   },
   {
     "id": "how-pinhole-leaks-copper-ruin-hardwood-floors-atlanta",
     "slug": "how-pinhole-leaks-copper-ruin-hardwood-floors-atlanta",
     "title": "How Pinhole Leaks in Copper Ruin Hardwood Floors in Atlanta",
-    "metaTitle": "How Pinhole Leaks in Copper Ruin Hardwood Floors in  | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for how pinhole leaks in copper ruin hardwood floors in atlanta. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "How Pinhole Leaks in Copper Ruin Hardwood Floors in Atlanta",
+    "metaDescription": "Master plumber guide for How Pinhole Leaks in Copper Ruin Hardwood. 2026 Atlanta costs ($350 - $1,800), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-04",
     "readTime": "9 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3400,15 +3400,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "How Pinhole Leaks in Copper Ruin Hardwood Floors in Atlanta - Atlanta GA Plumbing"
   },
   {
     "id": "crawl-space-repiping-replacing-deteriorated-pipes-dirt-floors",
     "slug": "crawl-space-repiping-replacing-deteriorated-pipes-dirt-floors",
     "title": "Crawl Space Repiping: Replacing Deteriorated Pipes Above Dirt Floors",
-    "metaTitle": "Crawl Space Repiping: Replacing Deteriorated Pipes A | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for crawl space repiping: replacing deteriorated pipes above dir. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Crawl Space Repiping: Replacing | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Crawl Space Repiping: Replacing Deteriorated. 2026 Atlanta costs ($2,800 - $6,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-05",
     "readTime": "10 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3454,15 +3454,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Crawl Space Repiping: Replacing Deteriorated Pipes Above Dirt Floors - Atlanta GA Plumbing"
   },
   {
     "id": "gas-line-repiping-high-btu-outdoor-kitchens-fire-pits-atlanta",
     "slug": "gas-line-repiping-high-btu-outdoor-kitchens-fire-pits-atlanta",
     "title": "Gas Line Repiping for High-BTU Outdoor Kitchens & Fire Pits",
-    "metaTitle": "Gas Line Repiping for High-BTU Outdoor Kitchens & Fi | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for gas line repiping for high-btu outdoor kitchens & fire pits. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Gas Line Repiping for High-BTU Outdoor Kitchens & Fire Pits",
+    "metaDescription": "Master plumber guide for Gas Line Repiping for High-BTU Outdoor Kitchens. 2026 Atlanta costs ($850 - $2,400), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-05",
     "readTime": "11 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3508,15 +3508,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Gas Line Repiping for High-BTU Outdoor Kitchens & Fire Pits - Atlanta GA Plumbing"
   },
   {
     "id": "commercial-domestic-water-risers-schedule-40-vs-type-k",
     "slug": "commercial-domestic-water-risers-schedule-40-vs-type-k",
     "title": "Commercial Domestic Water Risers: Schedule 40 vs Type-K Copper",
-    "metaTitle": "Commercial Domestic Water Risers: Schedule 40 vs Typ | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for commercial domestic water risers: schedule 40 vs type-k copp. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Commercial Domestic Water Risers | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Commercial Domestic Water Risers: Schedule. 2026 Atlanta costs ($4,500 - $12,500), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-06",
     "readTime": "7 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3562,15 +3562,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "polybutylene replacement",
       "atlanta plumber"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Commercial Domestic Water Risers: Schedule 40 vs Type-K Copper - Atlanta GA Plumbing"
   },
   {
     "id": "preventing-water-pipe-vibration-rattle-stud-cavities-atlanta",
     "slug": "preventing-water-pipe-vibration-rattle-stud-cavities-atlanta",
     "title": "Preventing Water Pipe Vibration & Rattle Inside Stud Cavities",
-    "metaTitle": "Preventing Water Pipe Vibration & Rattle Inside Stud | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for preventing water pipe vibration & rattle inside stud cavitie. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Preventing Water Pipe Vibration & Rattle | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Preventing Water Pipe Vibration & Rattle Inside. 2026 Atlanta costs ($180 - $420), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-07",
     "readTime": "8 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3623,8 +3623,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "pex-manifold-plumbing-systems-homerun-vs-trunk-branch",
     "slug": "pex-manifold-plumbing-systems-homerun-vs-trunk-branch",
     "title": "PEX Manifold Plumbing Systems (Home-Run vs Trunk-and-Branch)",
-    "metaTitle": "PEX Manifold Plumbing Systems (Home-Run vs Trunk-and | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for pex manifold plumbing systems (home-run vs trunk-and-branch). Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "PEX Manifold Plumbing Systems (Home-Run vs Trunk-and-Branch)",
+    "metaDescription": "Master plumber guide for PEX Manifold Plumbing Systems (Home-Run vs. 2026 Atlanta costs ($3,500 - $7,800), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-07",
     "readTime": "9 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3677,8 +3677,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "replacing-corroded-galvanized-nipples-water-heaters-atlanta",
     "slug": "replacing-corroded-galvanized-nipples-water-heaters-atlanta",
     "title": "Replacing Corroded Galvanized Nipples on Atlanta Water Heaters",
-    "metaTitle": "Replacing Corroded Galvanized Nipples on Atlanta Wat | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for replacing corroded galvanized nipples on atlanta water heate. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Replacing Corroded Galvanized Nipples on | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Replacing Corroded Galvanized Nipples on Atlanta. 2026 Atlanta costs ($150 - $320), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-08",
     "readTime": "10 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3731,8 +3731,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "polybutylene-settlement-history-why-insurers-drop-homes",
     "slug": "polybutylene-settlement-history-why-insurers-drop-homes",
     "title": "Polybutylene Settlement History: Why Insurers Drop Homes with PB Pipes",
-    "metaTitle": "Polybutylene Settlement History: Why Insurers Drop H | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for polybutylene settlement history: why insurers drop homes wit. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Polybutylene Settlement History: Why | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Polybutylene Settlement History: Why Insurers. 2026 Atlanta costs ($3,200 - $7,500), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-09",
     "readTime": "11 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3785,8 +3785,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "pressure-testing-water-lines-air-vs-hydrostatic-gauge",
     "slug": "pressure-testing-water-lines-air-vs-hydrostatic-gauge",
     "title": "Pressure Testing Water Lines with Air vs Hydrostatic Gauge Testing",
-    "metaTitle": "Pressure Testing Water Lines with Air vs Hydrostatic | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for pressure testing water lines with air vs hydrostatic gauge t. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Pressure Testing Water Lines with Air vs | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Pressure Testing Water Lines with Air vs. 2026 Atlanta costs ($180 - $380), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-10",
     "readTime": "7 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3839,8 +3839,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "installing-full-port-quarter-turn-brass-shutoff-valves",
     "slug": "installing-full-port-quarter-turn-brass-shutoff-valves",
     "title": "Installing Full-Port Quarter-Turn Brass Shutoff Valves in Atlanta",
-    "metaTitle": "Installing Full-Port Quarter-Turn Brass Shutoff Valv | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for installing full-port quarter-turn brass shutoff valves in at. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Installing Full-Port Quarter-Turn Brass | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Installing Full-Port Quarter-Turn Brass Shutoff. 2026 Atlanta costs ($160 - $340), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-10",
     "readTime": "8 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3893,8 +3893,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "soundproofing-drain-pipes-cast-iron-vs-dampening-pvc",
     "slug": "soundproofing-drain-pipes-cast-iron-vs-dampening-pvc",
     "title": "Soundproofing Drain Pipes: Cast Iron vs Sound-Dampening PEX/PVC",
-    "metaTitle": "Soundproofing Drain Pipes: Cast Iron vs Sound-Dampen | Atlanta Plumber",
-    "metaDescription": "Comprehensive repiping guide for soundproofing drain pipes: cast iron vs sound-dampening pex/. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.",
+    "metaTitle": "Soundproofing Drain Pipes: Cast Iron vs | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Soundproofing Drain Pipes: Cast Iron vs. 2026 Atlanta costs ($850 - $2,400), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-11",
     "readTime": "9 min read",
     "category": "Whole-Home Piping & Repiping",
@@ -3947,8 +3947,8 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
     "id": "garbage-disposal-humming-jammed-quick-safe-diy-vs-pro-fix",
     "slug": "garbage-disposal-humming-jammed-quick-safe-diy-vs-pro-fix",
     "title": "Garbage Disposal Humming and Jammed: Quick Safe DIY vs Pro Fix",
-    "metaTitle": "Garbage Disposal Humming and Jammed: Quick Safe DIY  | Atlanta Plumber",
-    "metaDescription": "Expert guide for garbage disposal humming and jammed: quick safe diy vs pro f. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Garbage Disposal Humming and Jammed | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Garbage Disposal Humming and Jammed: Quick Safe. 2026 Atlanta costs ($110 - $240), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-12",
     "readTime": "10 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -3994,15 +3994,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Garbage Disposal Humming and Jammed: Quick Safe DIY vs Pro Fix - Atlanta GA Plumbing"
   },
   {
     "id": "how-to-fix-running-toilet-atlanta-flapper-fill-valve",
     "slug": "how-to-fix-running-toilet-atlanta-flapper-fill-valve",
     "title": "How to Fix a Continuously Running Toilet in Atlanta (Flapper vs Fill Valve)",
-    "metaTitle": "How to Fix a Continuously Running Toilet in Atlanta  | Atlanta Plumber",
-    "metaDescription": "Expert guide for how to fix a continuously running toilet in atlanta (flapper. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "How to Fix a Continuously Running Toilet | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for How to Fix a Continuously Running Toilet in. 2026 Atlanta costs ($95 - $220), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-12",
     "readTime": "11 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4048,15 +4048,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "How to Fix a Continuously Running Toilet in Atlanta (Flapper vs Fill Valve) - Atlanta GA Plumbing"
   },
   {
     "id": "kitchen-sink-faucet-installation-single-handle-pull-down-costs",
     "slug": "kitchen-sink-faucet-installation-single-handle-pull-down-costs",
     "title": "Kitchen Sink Faucet Installation: Single Handle Pull-Down 2026 Costs",
-    "metaTitle": "Kitchen Sink Faucet Installation: Single Handle Pull | Atlanta Plumber",
-    "metaDescription": "Expert guide for kitchen sink faucet installation: single handle pull-down 20. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Kitchen Sink Faucet Installation: Single | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Kitchen Sink Faucet Installation: Single Handle. 2026 Atlanta costs ($180 - $380), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-13",
     "readTime": "7 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4102,15 +4102,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Kitchen Sink Faucet Installation: Single Handle Pull-Down 2026 Costs - Atlanta GA Plumbing"
   },
   {
     "id": "toilet-rocking-on-tile-floor-broken-flange-repair",
     "slug": "toilet-rocking-on-tile-floor-broken-flange-repair",
     "title": "Toilet Rocking on Tile Floor: Broken Flange Repair & Grouting Guide",
-    "metaTitle": "Toilet Rocking on Tile Floor: Broken Flange Repair & | Atlanta Plumber",
-    "metaDescription": "Expert guide for toilet rocking on tile floor: broken flange repair & groutin. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Toilet Rocking on Tile Floor: Broken | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Toilet Rocking on Tile Floor: Broken Flange. 2026 Atlanta costs ($160 - $350), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-14",
     "readTime": "8 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4156,15 +4156,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Toilet Rocking on Tile Floor: Broken Flange Repair & Grouting Guide - Atlanta GA Plumbing"
   },
   {
     "id": "best-garbage-disposal-horsepower-atlanta-families",
     "slug": "best-garbage-disposal-horsepower-atlanta-families",
     "title": "Best Garbage Disposal Horsepower for Atlanta Families (1/2 HP vs 3/4 HP)",
-    "metaTitle": "Best Garbage Disposal Horsepower for Atlanta Familie | Atlanta Plumber",
-    "metaDescription": "Expert guide for best garbage disposal horsepower for atlanta families (1/2 h. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Best Garbage Disposal Horsepower for | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Best Garbage Disposal Horsepower for Atlanta. 2026 Atlanta costs ($180 - $420), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-14",
     "readTime": "9 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4210,15 +4210,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Best Garbage Disposal Horsepower for Atlanta Families (1/2 HP vs 3/4 HP) - Atlanta GA Plumbing"
   },
   {
     "id": "shower-valve-cartridge-replacement-moen-positemp-delta-monitor",
     "slug": "shower-valve-cartridge-replacement-moen-positemp-delta-monitor",
     "title": "Shower Valve Cartridge Replacement: Moen Positemp vs Delta Monitor",
-    "metaTitle": "Shower Valve Cartridge Replacement: Moen Positemp vs | Atlanta Plumber",
-    "metaDescription": "Expert guide for shower valve cartridge replacement: moen positemp vs delta m. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Shower Valve Cartridge Replacement: Moen | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Shower Valve Cartridge Replacement: Moen Positemp. 2026 Atlanta costs ($175 - $380), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-15",
     "readTime": "10 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4264,15 +4264,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Shower Valve Cartridge Replacement: Moen Positemp vs Delta Monitor - Atlanta GA Plumbing"
   },
   {
     "id": "unclogging-double-kitchen-sink-standing-disposal-water",
     "slug": "unclogging-double-kitchen-sink-standing-disposal-water",
     "title": "Unclogging a Double Kitchen Sink with Standing Garbage Disposal Water",
-    "metaTitle": "Unclogging a Double Kitchen Sink with Standing Garba | Atlanta Plumber",
-    "metaDescription": "Expert guide for unclogging a double kitchen sink with standing garbage dispo. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Unclogging a Double Kitchen Sink with | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Unclogging a Double Kitchen Sink with Standing. 2026 Atlanta costs ($140 - $290), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-16",
     "readTime": "11 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4318,15 +4318,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Unclogging a Double Kitchen Sink with Standing Garbage Disposal Water - Atlanta GA Plumbing"
   },
   {
     "id": "kohler-vs-toto-toilets-best-flush-performance-georgia",
     "slug": "kohler-vs-toto-toilets-best-flush-performance-georgia",
     "title": "Kohler vs Toto Toilets: Best Flush Performance for Georgia Red Clay Waters",
-    "metaTitle": "Kohler vs Toto Toilets: Best Flush Performance for G | Atlanta Plumber",
-    "metaDescription": "Expert guide for kohler vs toto toilets: best flush performance for georgia r. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Kohler vs Toto Toilets: Best Flush | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Kohler vs Toto Toilets: Best Flush Performance. 2026 Atlanta costs ($350 - $780), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-17",
     "readTime": "7 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4372,15 +4372,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Kohler vs Toto Toilets: Best Flush Performance for Georgia Red Clay Waters - Atlanta GA Plumbing"
   },
   {
     "id": "replacing-leaking-faucet-shutoff-valves-bathroom-vanity",
     "slug": "replacing-leaking-faucet-shutoff-valves-bathroom-vanity",
     "title": "Replacing Leaking Faucet Shutoff Valves Under Bathroom Vanity",
-    "metaTitle": "Replacing Leaking Faucet Shutoff Valves Under Bathro | Atlanta Plumber",
-    "metaDescription": "Expert guide for replacing leaking faucet shutoff valves under bathroom vanit. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Replacing Leaking Faucet Shutoff Valves | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Replacing Leaking Faucet Shutoff Valves Under. 2026 Atlanta costs ($140 - $280), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-17",
     "readTime": "8 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4426,15 +4426,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Replacing Leaking Faucet Shutoff Valves Under Bathroom Vanity - Atlanta GA Plumbing"
   },
   {
     "id": "why-garbage-disposal-smells-spoiled-food-cleaning-guide",
     "slug": "why-garbage-disposal-smells-spoiled-food-cleaning-guide",
     "title": "Why Does My Garbage Disposal Smell Like Spoiled Food? Cleaning Guide",
-    "metaTitle": "Why Does My Garbage Disposal Smell Like Spoiled Food | Atlanta Plumber",
-    "metaDescription": "Expert guide for why does my garbage disposal smell like spoiled food? cleani. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Why Does My Garbage Disposal Smell Like | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Why Does My Garbage Disposal Smell Like Spoiled. 2026 Atlanta costs ($95 - $190), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-18",
     "readTime": "9 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4480,15 +4480,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Why Does My Garbage Disposal Smell Like Spoiled Food? Cleaning Guide - Atlanta GA Plumbing"
   },
   {
     "id": "converting-two-handle-shower-to-single-handle-pressure-balanced",
     "slug": "converting-two-handle-shower-to-single-handle-pressure-balanced",
     "title": "Converting Two-Handle Shower to Modern Pressure-Balanced Single Handle",
-    "metaTitle": "Converting Two-Handle Shower to Modern Pressure-Bala | Atlanta Plumber",
-    "metaDescription": "Expert guide for converting two-handle shower to modern pressure-balanced sin. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Converting Two-Handle Shower to Modern | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Converting Two-Handle Shower to Modern. 2026 Atlanta costs ($350 - $750), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-19",
     "readTime": "10 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4534,15 +4534,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Converting Two-Handle Shower to Modern Pressure-Balanced Single Handle - Atlanta GA Plumbing"
   },
   {
     "id": "dishwasher-not-draining-clearing-clogged-hose-disposal-plug",
     "slug": "dishwasher-not-draining-clearing-clogged-hose-disposal-plug",
     "title": "Dishwasher Not Draining: Clearing Clogged Drain Hose & Garbage Disposal Plug",
-    "metaTitle": "Dishwasher Not Draining: Clearing Clogged Drain Hose | Atlanta Plumber",
-    "metaDescription": "Expert guide for dishwasher not draining: clearing clogged drain hose & garba. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Dishwasher Not Draining: Clearing Clogged | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Dishwasher Not Draining: Clearing Clogged Drain. 2026 Atlanta costs ($120 - $260), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-19",
     "readTime": "11 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4588,15 +4588,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Dishwasher Not Draining: Clearing Clogged Drain Hose & Garbage Disposal Plug - Atlanta GA Plumbing"
   },
   {
     "id": "how-to-replace-corroded-p-trap-bathroom-sink-pvc-brass",
     "slug": "how-to-replace-corroded-p-trap-bathroom-sink-pvc-brass",
     "title": "How to Replace a Corroded P-Trap Under Bathroom Sink: PVC vs Brass",
-    "metaTitle": "How to Replace a Corroded P-Trap Under Bathroom Sink | Atlanta Plumber",
-    "metaDescription": "Expert guide for how to replace a corroded p-trap under bathroom sink: pvc vs. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "How to Replace a Corroded P-Trap Under | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for How to Replace a Corroded P-Trap Under Bathroom. 2026 Atlanta costs ($110 - $240), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-20",
     "readTime": "7 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4642,15 +4642,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "How to Replace a Corroded P-Trap Under Bathroom Sink: PVC vs Brass - Atlanta GA Plumbing"
   },
   {
     "id": "low-flow-dual-flush-toilet-installation-atlanta-savings",
     "slug": "low-flow-dual-flush-toilet-installation-atlanta-savings",
     "title": "Low Flow Dual Flush Toilet Installation: 2026 Water Savings in Atlanta",
-    "metaTitle": "Low Flow Dual Flush Toilet Installation: 2026 Water  | Atlanta Plumber",
-    "metaDescription": "Expert guide for low flow dual flush toilet installation: 2026 water savings . 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Low Flow Dual Flush Toilet Installation | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Low Flow Dual Flush Toilet Installation: 2026. 2026 Atlanta costs ($250 - $550), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-21",
     "readTime": "8 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4696,15 +4696,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Low Flow Dual Flush Toilet Installation: 2026 Water Savings in Atlanta - Atlanta GA Plumbing"
   },
   {
     "id": "kitchen-island-air-admittance-valve-failure-symptoms",
     "slug": "kitchen-island-air-admittance-valve-failure-symptoms",
     "title": "Kitchen Island Air Admittance Valve (AAV) Failure Symptoms & Smell",
-    "metaTitle": "Kitchen Island Air Admittance Valve (AAV) Failure Sy | Atlanta Plumber",
-    "metaDescription": "Expert guide for kitchen island air admittance valve (aav) failure symptoms &. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Kitchen Island Air Admittance Valve (AAV) | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Kitchen Island Air Admittance Valve (AAV) Failure. 2026 Atlanta costs ($150 - $320), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-21",
     "readTime": "9 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4750,15 +4750,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Kitchen Island Air Admittance Valve (AAV) Failure Symptoms & Smell - Atlanta GA Plumbing"
   },
   {
     "id": "wobbly-bathroom-faucet-tightening-mounting-nuts-granite",
     "slug": "wobbly-bathroom-faucet-tightening-mounting-nuts-granite",
     "title": "Wobbly Bathroom Faucet: Tightening Mounting Nuts Under Granite Vanity",
-    "metaTitle": "Wobbly Bathroom Faucet: Tightening Mounting Nuts Und | Atlanta Plumber",
-    "metaDescription": "Expert guide for wobbly bathroom faucet: tightening mounting nuts under grani. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Wobbly Bathroom Faucet: Tightening | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Wobbly Bathroom Faucet: Tightening Mounting Nuts. 2026 Atlanta costs ($95 - $190), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-22",
     "readTime": "10 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4804,15 +4804,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Wobbly Bathroom Faucet: Tightening Mounting Nuts Under Granite Vanity - Atlanta GA Plumbing"
   },
   {
     "id": "bidet-seat-installation-hot-water-line-t-valves-gfci",
     "slug": "bidet-seat-installation-hot-water-line-t-valves-gfci",
     "title": "Bidet Seat Installation: Hot Water Line T-Valves & GFCI Outlets",
-    "metaTitle": "Bidet Seat Installation: Hot Water Line T-Valves & G | Atlanta Plumber",
-    "metaDescription": "Expert guide for bidet seat installation: hot water line t-valves & gfci outl. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Bidet Seat Installation: Hot Water Line | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Bidet Seat Installation: Hot Water Line T-Valves. 2026 Atlanta costs ($180 - $390), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-23",
     "readTime": "11 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4858,15 +4858,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Bidet Seat Installation: Hot Water Line T-Valves & GFCI Outlets - Atlanta GA Plumbing"
   },
   {
     "id": "clearing-hard-water-mineral-buildup-shower-head-nozzles",
     "slug": "clearing-hard-water-mineral-buildup-shower-head-nozzles",
     "title": "Clearing Hard Water Mineral Buildup from Shower Head Nozzles",
-    "metaTitle": "Clearing Hard Water Mineral Buildup from Shower Head | Atlanta Plumber",
-    "metaDescription": "Expert guide for clearing hard water mineral buildup from shower head nozzles. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Clearing Hard Water Mineral Buildup from Shower Head Nozzles",
+    "metaDescription": "Master plumber guide for Clearing Hard Water Mineral Buildup from Shower. 2026 Atlanta costs ($80 - $160), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-23",
     "readTime": "7 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4912,15 +4912,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Clearing Hard Water Mineral Buildup from Shower Head Nozzles - Atlanta GA Plumbing"
   },
   {
     "id": "water-leaking-under-garbage-disposal-motor-body-causes",
     "slug": "water-leaking-under-garbage-disposal-motor-body-causes",
     "title": "Why Is Water Leaking from Under the Garbage Disposal Motor Body?",
-    "metaTitle": "Why Is Water Leaking from Under the Garbage Disposal | Atlanta Plumber",
-    "metaDescription": "Expert guide for why is water leaking from under the garbage disposal motor b. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Why Is Water Leaking from Under the | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Why Is Water Leaking from Under the Garbage. 2026 Atlanta costs ($190 - $420), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-24",
     "readTime": "8 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -4966,15 +4966,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Why Is Water Leaking from Under the Garbage Disposal Motor Body? - Atlanta GA Plumbing"
   },
   {
     "id": "wall-hung-toilet-installation-costs-concealed-tank-in-wall",
     "slug": "wall-hung-toilet-installation-costs-concealed-tank-in-wall",
     "title": "Wall-Hung Toilet Installation Costs & Concealed Tank In-Wall Carrier",
-    "metaTitle": "Wall-Hung Toilet Installation Costs & Concealed Tank | Atlanta Plumber",
-    "metaDescription": "Expert guide for wall-hung toilet installation costs & concealed tank in-wall. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Wall-Hung Toilet Installation Costs | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Wall-Hung Toilet Installation Costs & Concealed. 2026 Atlanta costs ($850 - $2,200), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-25",
     "readTime": "9 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -5020,15 +5020,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Wall-Hung Toilet Installation Costs & Concealed Tank In-Wall Carrier - Atlanta GA Plumbing"
   },
   {
     "id": "kitchen-faucet-sprayer-hose-leaking-under-sink-diagnostic",
     "slug": "kitchen-faucet-sprayer-hose-leaking-under-sink-diagnostic",
     "title": "Kitchen Faucet Sprayer Hose Leaking Under Sink: Quick Diagnostic",
-    "metaTitle": "Kitchen Faucet Sprayer Hose Leaking Under Sink: Quic | Atlanta Plumber",
-    "metaDescription": "Expert guide for kitchen faucet sprayer hose leaking under sink: quick diagno. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Kitchen Faucet Sprayer Hose Leaking Under | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Kitchen Faucet Sprayer Hose Leaking Under Sink. 2026 Atlanta costs ($120 - $260), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-26",
     "readTime": "10 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -5074,15 +5074,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Kitchen Faucet Sprayer Hose Leaking Under Sink: Quick Diagnostic - Atlanta GA Plumbing"
   },
   {
     "id": "bathtub-spout-diverter-gate-not-working-replacement",
     "slug": "bathtub-spout-diverter-gate-not-working-replacement",
     "title": "Bathtub Spout Diverter Gate Not Working: Replacing Slip-On Spout",
-    "metaTitle": "Bathtub Spout Diverter Gate Not Working: Replacing S | Atlanta Plumber",
-    "metaDescription": "Expert guide for bathtub spout diverter gate not working: replacing slip-on s. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Bathtub Spout Diverter Gate Not Working | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Bathtub Spout Diverter Gate Not Working. 2026 Atlanta costs ($120 - $250), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-26",
     "readTime": "11 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -5128,15 +5128,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Bathtub Spout Diverter Gate Not Working: Replacing Slip-On Spout - Atlanta GA Plumbing"
   },
   {
     "id": "upgrading-insinkerator-evolution-excel-garbage-disposal-atlanta",
     "slug": "upgrading-insinkerator-evolution-excel-garbage-disposal-atlanta",
     "title": "Upgrading to Commercial-Grade InSinkErator Evolution Excel in Atlanta",
-    "metaTitle": "Upgrading to Commercial-Grade InSinkErator Evolution | Atlanta Plumber",
-    "metaDescription": "Expert guide for upgrading to commercial-grade insinkerator evolution excel i. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Upgrading to Commercial-Grade | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Upgrading to Commercial-Grade InSinkErator. 2026 Atlanta costs ($380 - $650), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-27",
     "readTime": "7 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -5182,15 +5182,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Upgrading to Commercial-Grade InSinkErator Evolution Excel in Atlanta - Atlanta GA Plumbing"
   },
   {
     "id": "bathroom-sink-slow-drain-clearing-soap-scum-pop-up",
     "slug": "bathroom-sink-slow-drain-clearing-soap-scum-pop-up",
     "title": "Bathroom Sink Slow Drain: Clearing Soap Scum & Hair from Pop-Up Stopper",
-    "metaTitle": "Bathroom Sink Slow Drain: Clearing Soap Scum & Hair  | Atlanta Plumber",
-    "metaDescription": "Expert guide for bathroom sink slow drain: clearing soap scum & hair from pop. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Bathroom Sink Slow Drain: Clearing Soap | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Bathroom Sink Slow Drain: Clearing Soap Scum. 2026 Atlanta costs ($95 - $220), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-28",
     "readTime": "8 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -5236,15 +5236,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Bathroom Sink Slow Drain: Clearing Soap Scum & Hair from Pop-Up Stopper - Atlanta GA Plumbing"
   },
   {
     "id": "how-to-prevent-scalding-showers-anti-scald-limit-stops",
     "slug": "how-to-prevent-scalding-showers-anti-scald-limit-stops",
     "title": "How to Prevent Scalding Showers: Anti-Scald Limit Stops on Mixing Valves",
-    "metaTitle": "How to Prevent Scalding Showers: Anti-Scald Limit St | Atlanta Plumber",
-    "metaDescription": "Expert guide for how to prevent scalding showers: anti-scald limit stops on m. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "How to Prevent Scalding Showers | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for How to Prevent Scalding Showers: Anti-Scald Limit. 2026 Atlanta costs ($140 - $320), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-28",
     "readTime": "9 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -5290,15 +5290,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "How to Prevent Scalding Showers: Anti-Scald Limit Stops on Mixing Valves - Atlanta GA Plumbing"
   },
   {
     "id": "cast-iron-farmhouse-apron-sink-plumbing-weight-support",
     "slug": "cast-iron-farmhouse-apron-sink-plumbing-weight-support",
     "title": "Cast Iron Farmhouse Apron Sink Plumbing & Weight Support in Atlanta",
-    "metaTitle": "Cast Iron Farmhouse Apron Sink Plumbing & Weight Sup | Atlanta Plumber",
-    "metaDescription": "Expert guide for cast iron farmhouse apron sink plumbing & weight support in . 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Cast Iron Farmhouse Apron Sink Plumbing | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Cast Iron Farmhouse Apron Sink Plumbing & Weight. 2026 Atlanta costs ($350 - $850), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-29",
     "readTime": "10 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -5344,15 +5344,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Cast Iron Farmhouse Apron Sink Plumbing & Weight Support in Atlanta - Atlanta GA Plumbing"
   },
   {
     "id": "toilet-tank-sweating-condensation-humid-georgia-summers",
     "slug": "toilet-tank-sweating-condensation-humid-georgia-summers",
     "title": "Toilet Tank Sweating Condensation in Humid Georgia Summers: Fixes",
-    "metaTitle": "Toilet Tank Sweating Condensation in Humid Georgia S | Atlanta Plumber",
-    "metaDescription": "Expert guide for toilet tank sweating condensation in humid georgia summers: . 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Toilet Tank Sweating Condensation in | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Toilet Tank Sweating Condensation in Humid. 2026 Atlanta costs ($120 - $280), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-30",
     "readTime": "11 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -5398,15 +5398,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Toilet Tank Sweating Condensation in Humid Georgia Summers: Fixes - Atlanta GA Plumbing"
   },
   {
     "id": "replacing-leaking-compression-angle-stops-quarter-turn",
     "slug": "replacing-leaking-compression-angle-stops-quarter-turn",
     "title": "Replacing Leaking Compression Angle Stops with Quarter-Turn Ball Valves",
-    "metaTitle": "Replacing Leaking Compression Angle Stops with Quart | Atlanta Plumber",
-    "metaDescription": "Expert guide for replacing leaking compression angle stops with quarter-turn . 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Replacing Leaking Compression Angle Stops | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Replacing Leaking Compression Angle Stops with. 2026 Atlanta costs ($140 - $290), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-31",
     "readTime": "7 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -5452,15 +5452,15 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Replacing Leaking Compression Angle Stops with Quarter-Turn Ball Valves - Atlanta GA Plumbing"
   },
   {
     "id": "outdoor-dog-washing-station-plumbing-frost-proof-bibbs",
     "slug": "outdoor-dog-washing-station-plumbing-frost-proof-bibbs",
     "title": "Outdoor Dog Washing Station Plumbing: Hot & Cold Frost-Proof Bibbs",
-    "metaTitle": "Outdoor Dog Washing Station Plumbing: Hot & Cold Fro | Atlanta Plumber",
-    "metaDescription": "Expert guide for outdoor dog washing station plumbing: hot & cold frost-proof. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.",
+    "metaTitle": "Outdoor Dog Washing Station Plumbing: Hot | Atlanta Plumber",
+    "metaDescription": "Master plumber guide for Outdoor Dog Washing Station Plumbing: Hot & Cold. 2026 Atlanta costs ($450 - $950), Georgia code & 24/7 dispatch: (877) 549-0728.",
     "publishDate": "2026-05-31",
     "readTime": "8 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -5506,7 +5506,7 @@ export const BLOG_POSTS_BATCH_2: BlogPost[] = [
       "faucet leak",
       "atlanta plumbing"
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Outdoor Dog Washing Station Plumbing: Hot & Cold Frost-Proof Bibbs - Atlanta GA Plumbing"
   }
 ];

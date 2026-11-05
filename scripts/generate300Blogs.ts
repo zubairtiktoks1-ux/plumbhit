@@ -27,8 +27,46 @@ const IMAGES = [
   { url: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80', alt: 'Professional plumber inspecting bathroom fixtures and drain lines' },
   { url: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80', alt: 'Master plumber installing new PEX-a water distribution system' },
   { url: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80', alt: 'Underground sewer camera diagnostic monitor showing tree root blockage' },
-  { url: 'https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80', alt: 'Emergency water shutoff valve and pressure reducing valve calibration' }
 ];
+
+// SERP-optimized title and description formatting helpers (Google Snippet Compliant)
+function formatSERPMetaTitle(rawTitle: string): string {
+  const brand = ' | Atlanta Plumber';
+  const trimmed = rawTitle.trim().replace(/\s+/g, ' ');
+  if ((trimmed + brand).length <= 60) {
+    return `${trimmed}${brand}`;
+  }
+  // If the title itself is between 45 and 60 chars, it's already a full Google SERP title!
+  if (trimmed.length >= 45 && trimmed.length <= 60) {
+    return trimmed;
+  }
+  // Otherwise shorten to fit brand
+  const maxLen = 60 - brand.length;
+  let slice = trimmed.slice(0, maxLen);
+  const lastSpace = slice.lastIndexOf(' ');
+  if (lastSpace > 18) {
+    slice = slice.slice(0, lastSpace);
+  }
+  slice = slice.replace(/[\s,:;&-]+$/, '');
+  return `${slice}${brand}`;
+}
+
+function formatSERPMetaDescription(rawTitle: string, costRange: string): string {
+  const cleanTitle = rawTitle.trim().replace(/\s+/g, ' ');
+  const sentence1 = `Master plumber guide for ${cleanTitle}.`;
+  const sentence2 = ` 2026 Atlanta costs (${costRange}), Georgia code & 24/7 dispatch: (877) 549-0728.`;
+  if ((sentence1 + sentence2).length <= 158) {
+    return `${sentence1}${sentence2}`;
+  }
+  const maxS1 = 155 - sentence2.length;
+  let s1 = sentence1.slice(0, Math.max(25, maxS1));
+  const lastSpace = s1.lastIndexOf(' ');
+  if (lastSpace > 20) {
+    s1 = s1.slice(0, lastSpace);
+  }
+  s1 = s1.replace(/[\s,:;&-]+$/, '') + '.';
+  return `${s1}${sentence2}`;
+}
 
 // Helper to construct 306 programmatic topic definitions
 function generateTopicDefinitions(): TopicDef[] {
@@ -87,8 +125,8 @@ function generateTopicDefinitions(): TopicDef[] {
     topics.push({
       slug: item.slug,
       title: item.title,
-      metaTitle: `${item.title.slice(0, 52)} | Atlanta Plumber`,
-      metaDescription: `Expert master plumber guide for ${item.title.toLowerCase().slice(0, 60)}. 2026 Atlanta repair costs, diagnostics & code rules. Call (877) 549-0728.`,
+      metaTitle: formatSERPMetaTitle(item.title),
+      metaDescription: formatSERPMetaDescription(item.title, item.cost),
       category: 'Water Heaters & Tanks',
       serviceSlug: item.srv,
       costRange: item.cost,
@@ -164,8 +202,8 @@ function generateTopicDefinitions(): TopicDef[] {
     topics.push({
       slug: item.slug,
       title: item.title,
-      metaTitle: `${item.title.slice(0, 52)} | Atlanta Plumber`,
-      metaDescription: `Emergency diagnostic guide for ${item.title.toLowerCase().slice(0, 60)}. Atlanta repair costs, safety protocol & licensed dispatch. Call (877) 549-0728.`,
+      metaTitle: formatSERPMetaTitle(item.title),
+      metaDescription: formatSERPMetaDescription(item.title, item.cost),
       category: 'Emergency Plumbing & Repairs',
       serviceSlug: item.srv,
       costRange: item.cost,
@@ -241,8 +279,8 @@ function generateTopicDefinitions(): TopicDef[] {
     topics.push({
       slug: item.slug,
       title: item.title,
-      metaTitle: `${item.title.slice(0, 52)} | Atlanta Plumber`,
-      metaDescription: `Master plumber guide for ${item.title.toLowerCase().slice(0, 60)}. 2026 Atlanta costs, camera inspections & trenchless fixes. Call (877) 549-0728.`,
+      metaTitle: formatSERPMetaTitle(item.title),
+      metaDescription: formatSERPMetaDescription(item.title, item.cost),
       category: 'Drains & Sewer Infrastructure',
       serviceSlug: item.srv,
       costRange: item.cost,
@@ -313,8 +351,8 @@ function generateTopicDefinitions(): TopicDef[] {
     topics.push({
       slug: item.slug,
       title: item.title,
-      metaTitle: `${item.title.slice(0, 52)} | Atlanta Plumber`,
-      metaDescription: `Comprehensive repiping guide for ${item.title.toLowerCase().slice(0, 60)}. Atlanta replacement costs, Uponor PEX-a & code rules. Call (877) 549-0728.`,
+      metaTitle: formatSERPMetaTitle(item.title),
+      metaDescription: formatSERPMetaDescription(item.title, item.cost),
       category: 'Whole-Home Piping & Repiping',
       serviceSlug: item.srv,
       costRange: item.cost,
@@ -390,8 +428,8 @@ function generateTopicDefinitions(): TopicDef[] {
     topics.push({
       slug: item.slug,
       title: item.title,
-      metaTitle: `${item.title.slice(0, 52)} | Atlanta Plumber`,
-      metaDescription: `Expert guide for ${item.title.toLowerCase().slice(0, 60)}. 2026 Atlanta repair costs, DIY vs Master Plumber fixes. Call (877) 549-0728.`,
+      metaTitle: formatSERPMetaTitle(item.title),
+      metaDescription: formatSERPMetaDescription(item.title, item.cost),
       category: 'Kitchen, Bath & Commercial',
       serviceSlug: item.srv,
       costRange: item.cost,
@@ -462,8 +500,8 @@ function generateTopicDefinitions(): TopicDef[] {
     topics.push({
       slug: item.slug,
       title: item.title,
-      metaTitle: `${item.title.slice(0, 52)} | Atlanta Plumber`,
-      metaDescription: `Commercial plumbing & Georgia code guide for ${item.title.toLowerCase().slice(0, 60)}. 2026 costs, permits & state rules. Call (877) 549-0728.`,
+      metaTitle: formatSERPMetaTitle(item.title),
+      metaDescription: formatSERPMetaDescription(item.title, item.cost),
       category: 'Commercial & Code Compliance',
       serviceSlug: item.srv,
       costRange: item.cost,
@@ -517,8 +555,8 @@ function generateTopicDefinitions(): TopicDef[] {
     topics.push({
       slug: `emergency-plumbing-guide-${zone.slug}-atlanta`,
       title: `Emergency Plumbing in ${zone.name} GA: 2026 Response Times & Costs`,
-      metaTitle: `Emergency Plumber in ${zone.name} GA (2026 Guide)`,
-      metaDescription: `Fast emergency plumbing in ${zone.name} GA. 25-minute response, upfront flat rates, water heaters & sewer repairs. Call (877) 549-0728.`,
+      metaTitle: `Emergency Plumber ${zone.name} GA | 24/7 Dispatch`,
+      metaDescription: `24/7 emergency plumber in ${zone.name} GA (${zone.county} County). Fast 25-min dispatch, upfront flat rates & Georgia code compliance. Call (877) 549-0728.`,
       category: 'Local Neighborhood Hubs',
       serviceSlug: 'emergency-plumbing',
       costRange: '$150 - $650',
@@ -543,8 +581,8 @@ function generateTopicDefinitions(): TopicDef[] {
     topics.push({
       slug: `water-heater-replacement-costs-${zone.slug}-ga`,
       title: `Water Heater Replacement Costs in ${zone.name} GA (2026 Price Guide)`,
-      metaTitle: `Water Heater Cost in ${zone.name} GA (2026)`,
-      metaDescription: `How much does water heater replacement cost in ${zone.name} GA? Discover 2026 flat-rate prices for gas, electric & tankless units. Call (877) 549-0728.`,
+      metaTitle: `Water Heater Cost ${zone.name} GA | 2026 Prices`,
+      metaDescription: `2026 water heater replacement costs in ${zone.name} GA. Tank vs tankless pricing, ${zone.county} County permits & master plumber labor. Call (877) 549-0728.`,
       category: 'Water Heaters & Tanks',
       serviceSlug: 'water-heater-installation',
       costRange: '$1,650 - $4,200',
