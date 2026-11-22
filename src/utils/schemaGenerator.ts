@@ -602,17 +602,34 @@ export const extractHowToFromMarkdown = (post: BlogPost): object | null => {
   return null;
 };
 
-export const generateFAQSchema = (faqs: { question: string; answer: string }[]) => {
+export const generateFAQSchema = (
+  faqs: { question: string; answer: string }[],
+  pageUrl?: string
+) => {
   if (!faqs || faqs.length === 0) return null;
+  const resolvedUrl = pageUrl || BASE_URL;
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
+    '@id': `${resolvedUrl}#faq`,
+    'url': resolvedUrl,
+    'inLanguage': 'en-US',
+    'isAccessibleForFree': true,
+    'publisher': {
+      '@id': `${BASE_URL}/#business`
+    },
+    'author': {
+      '@id': `${BASE_URL}/about#marcus-vance`
+    },
     'mainEntity': faqs.map((faq) => ({
       '@type': 'Question',
-      'name': faq.question,
+      'name': faq.question.trim(),
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': faq.answer
+        'text': faq.answer.trim(),
+        'author': {
+          '@id': `${BASE_URL}/about#marcus-vance`
+        }
       }
     }))
   };

@@ -385,6 +385,44 @@ export const BlogDetailPage: React.FC = () => {
           expertTip={post.author?.name ? `Master Plumber Recommendation from ${post.author.name}: When diagnosing water or drain issues in Metro Atlanta, always confirm static pressure is under 80 PSI and inspect for expansive red clay pipe intrusion before replacing fixtures.` : 'Always shut off the main water valve at the meter or basement entrance prior to attempting any disassembly.'}
         />
 
+        {/* High-CTR Instant Cost & Dispatch Conversion Strip */}
+        <section
+          aria-label="Instant Estimate and Dispatch Options"
+          className="bg-white border-2 border-emerald-500/30 rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4"
+        >
+          <div className="space-y-1">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700">
+              <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+              <span>2026 Metro Atlanta Flat-Rate Benchmark: {post.quickAnswer?.estimatedCost || '$175 - $450'}</span>
+            </div>
+            <p className="text-xs text-slate-600 font-medium">
+              Need a Master Plumber (#MP209418) on-site in 25–35 minutes with $0 overtime fees?
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2.5 w-full md:w-auto shrink-0">
+            <a
+              href={`tel:${BUSINESS_INFO.formattedPhone}`}
+              className="flex-1 sm:flex-none bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold px-4 py-2.5 rounded-xl shadow-sm transition-colors flex items-center justify-center gap-1.5"
+            >
+              <Phone className="w-3.5 h-3.5" />
+              <span>Call {BUSINESS_INFO.phone}</span>
+            </a>
+            <Link
+              href="/quote"
+              className="flex-1 sm:flex-none bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-sm transition-colors text-center"
+            >
+              Get Exact Flat-Rate Quote
+            </Link>
+            <Link
+              href="/diagnostics"
+              className="w-full sm:w-auto bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold px-3.5 py-2.5 rounded-xl transition-colors text-center"
+            >
+              30-Sec Diagnostic →
+            </Link>
+          </div>
+        </section>
+
         {/* Google SERP Snippet & Rich Result Simulation */}
         <GoogleSERPPreview
           title={post.metaTitle || `${post.title} | Atlanta Plumber`}

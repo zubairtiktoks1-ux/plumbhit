@@ -54,26 +54,36 @@ export const Hero: React.FC = () => {
             </div>
 
             {/* Action Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 mb-3">
+            <div className="flex flex-col sm:flex-row gap-3 mb-4">
               <a
                 href={`tel:${BUSINESS_INFO.formattedPhone}`}
-                className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-xl shadow-lg shadow-emerald-600/20 text-center transition-all flex items-center justify-center gap-2 text-lg"
+                className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-7 rounded-xl shadow-lg shadow-emerald-600/20 text-center transition-all flex items-center justify-center gap-2 text-lg"
               >
                 <Phone className="w-5 h-5 text-white animate-pulse" />
-                <span>Call Now: {BUSINESS_INFO.phone}</span>
+                <span>Call 24/7: {BUSINESS_INFO.phone}</span>
               </a>
 
               <Link
-                href="/services"
-                className="bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-4 px-6 rounded-xl text-center transition-all flex items-center justify-center gap-2 text-base border border-slate-200"
+                href="/quote"
+                className="bg-blue-900 hover:bg-blue-800 text-white font-bold py-4 px-6 rounded-xl text-center transition-all flex items-center justify-center gap-2 text-base shadow-md"
               >
-                <Wrench className="w-5 h-5 text-slate-600" />
-                <span>View Our Services</span>
+                <Wrench className="w-5 h-5 text-emerald-400" />
+                <span>Get Free Flat-Rate Quote</span>
+              </Link>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mb-4 text-xs font-semibold">
+              <Link href="/diagnostics" className="text-blue-900 hover:text-emerald-700 underline underline-offset-4 flex items-center gap-1">
+                <span>Run 30-Sec Plumbing Cost &amp; Symptom Diagnostic →</span>
+              </Link>
+              <span className="text-slate-300 hidden sm:inline">|</span>
+              <Link href="/services" className="text-slate-600 hover:text-blue-900">
+                Browse 19 Services &amp; 2026 Rates
               </Link>
             </div>
 
             <p className="text-[11px] text-slate-400 font-normal leading-normal">
-              * Georgia Master Plumber License #MP209418. 24-hour rapid dispatch across Atlanta, Fulton, DeKalb, Cobb & Gwinnett. By calling, you consent to call routing & agree to our <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> & <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
+              * Georgia Master Plumber License #MP209418. 24-hour rapid dispatch across Atlanta, Fulton, DeKalb, Cobb &amp; Gwinnett. By calling, you consent to call routing &amp; agree to our <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> &amp; <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
             </p>
           </div>
 

@@ -59,8 +59,8 @@ export const BlogIndexPage: React.FC = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
     updateSEOMetadata({
-      title: 'Atlanta Plumbing Blog & Technical Guides | 2026 Advice',
-      description: 'Explore 360+ Atlanta plumbing guides, 2026 local repair costs, drain cleaning tips, water heater troubleshooting, and code compliance advice.',
+      title: '365+ Atlanta Plumbing Guides & 2026 Cost Breakdowns',
+      description: 'Fix leaks, water heaters & clogged drains in Atlanta. Browse 365+ 2026 cost guides by Master Plumber #MP209418. Call 24/7 dispatch: (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/blog',
       ogType: 'website',
       ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -259,9 +259,9 @@ export const BlogIndexPage: React.FC = () => {
 
                   <Link
                     href={`/blog/${featuredPost.slug}`}
-                    className="inline-flex items-center gap-2 bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold px-5 py-2.5 rounded-xl transition-all shadow-sm group"
+                    className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-5 py-2.5 rounded-xl transition-all shadow-sm group"
                   >
-                    <span>Read Full Guide</span>
+                    <span>See 2026 Costs &amp; Fix Steps</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </Link>
                 </div>
@@ -370,14 +370,14 @@ export const BlogIndexPage: React.FC = () => {
 
                     {/* Card Footer */}
                     <div className="px-5 py-3.5 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs">
-                      <span className="text-slate-600 font-medium truncate max-w-[150px]">
-                        By {post.author.name.replace('Master Plumber ', '')}
+                      <span className="text-slate-600 font-medium truncate max-w-[140px]">
+                        #MP209418 Verified
                       </span>
                       <Link
                         href={`/blog/${post.slug}`}
-                        className="text-blue-900 font-bold hover:text-blue-700 flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
+                        className="text-blue-900 font-bold hover:text-emerald-700 flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
                       >
-                        <span>Read Guide</span>
+                        <span>2026 Costs &amp; Fix</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                     </div>

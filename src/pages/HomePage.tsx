@@ -11,45 +11,26 @@ import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 import { InteractiveDiagnosticTool } from '../components/InteractiveDiagnosticTool';
 import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 import { getPublishedBlogPosts, getCurrentDateString } from '../data/blogData';
+import { HOME_FAQS } from '../data/homeFaqs';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateFAQSchema, generateWebSiteSchema, generateAuthorSchema } from '../utils/schemaGenerator';
+import {
+  generateLocalBusinessSchema,
+  generateFAQSchema,
+  generateWebSiteSchema,
+  generateAuthorSchema,
+  generateBreadcrumbSchema
+} from '../utils/schemaGenerator';
 
 export const HomePage: React.FC = () => {
   const currentDate = getCurrentDateString();
   const recentBlogPosts = useMemo(() => getPublishedBlogPosts(currentDate).slice(0, 3), [currentDate]);
 
-  const homeFaqs = [
-    {
-      question: 'How fast can a 24-hour emergency plumber arrive at my Atlanta home?',
-      answer: 'Our average emergency response time across Metro Atlanta is 25 to 35 minutes. We maintain mobile plumbing service trucks stationed in Midtown, Buckhead, Decatur, Sandy Springs, Johns Creek, and Downtown for immediate dispatch.'
-    },
-    {
-      question: 'Do you charge extra for late-night, weekend, or 24/7 emergency calls?',
-      answer: 'No! Atlanta Plumbing provides 100% upfront flat-rate pricing with zero surprise overtime fees. Before any work begins, our master plumber evaluates your issue and gives you a guaranteed fixed quote.'
-    },
-    {
-      question: 'Do you provide free plumbing estimates in Atlanta?',
-      answer: 'Yes! We offer free estimates on major repairs, sewer replacements, trenchless CIPP pipe lining, and water heater installations. With any approved repair, our standard diagnostic dispatch fee is 100% waived.'
-    },
-    {
-      question: 'What is the difference between hydro-jetting and traditional sewer snaking?',
-      answer: 'Traditional drain snaking punches a small temporary hole through a clog, while 4,000 PSI hydro-jetting uses high-pressure water streams to blast away 100% of tree roots, cooking grease, and mineral scale, restoring the pipe to its original diameter.'
-    },
-    {
-      question: 'Are your plumbers licensed and insured in Georgia?',
-      answer: 'Yes! Atlanta Plumbing is led by Georgia Master Plumber License #MP209418 and carries $2,000,000 in active general liability insurance and full workers\' compensation.'
-    },
-    {
-      question: 'What areas of Metro Atlanta do you serve?',
-      answer: 'We serve the entire City of Atlanta and surrounding communities across Fulton, DeKalb, Cobb, and Gwinnett counties, including Buckhead, Midtown, Decatur, Sandy Springs, Johns Creek, Alpharetta, Roswell, Marietta, Dunwoody, and Virginia-Highland.'
-    }
-  ];
-
   useEffect(() => {
+    const BASE_URL = 'https://atlantaplumbings.com';
     updateSEOMetadata({
       title: '24 Hour Plumber Atlanta GA | 24/7 Emergency Plumbing',
       description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing provides 24/7 dispatch, drain cleaning, water heaters & sewer repairs. Call (877) 549-0728.',
-      canonicalUrl: 'https://atlantaplumbings.com',
+      canonicalUrl: BASE_URL,
       ogType: 'website',
       ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
       ogImageAlt: 'Atlanta Plumbing 24/7 Emergency Dispatch Truck and Master Plumber Team',
@@ -57,7 +38,10 @@ export const HomePage: React.FC = () => {
         generateWebSiteSchema(),
         generateLocalBusinessSchema(),
         generateAuthorSchema(),
-        generateFAQSchema(homeFaqs)
+        generateFAQSchema(HOME_FAQS, BASE_URL),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL }
+        ])
       ].filter(Boolean) as object[]
     });
   }, []);
@@ -190,7 +174,7 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      <FAQAccordion faqs={homeFaqs} />
+      <FAQAccordion faqs={HOME_FAQS} />
     </main>
   );
 };

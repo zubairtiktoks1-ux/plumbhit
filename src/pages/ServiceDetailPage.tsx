@@ -152,9 +152,15 @@ export const ServiceDetailPage: React.FC = () => {
                 <span className="text-emerald-400 font-semibold">{service.title.replace(' Atlanta GA', '')}</span>
               </nav>
 
-              <div className="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/30 rounded-full px-3.5 py-1 text-xs text-emerald-400 font-bold uppercase tracking-wider">
-                <Clock className="w-3.5 h-3.5" />
-                <span>Avg Response: {service.avgResponseTime}</span>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/30 rounded-full px-3.5 py-1 text-xs text-emerald-400 font-bold uppercase tracking-wider">
+                  <Clock className="w-3.5 h-3.5" />
+                  <span>Avg Response: {service.avgResponseTime}</span>
+                </div>
+                <div className="inline-flex items-center gap-1.5 bg-blue-500/15 border border-blue-400/30 rounded-full px-3.5 py-1 text-xs text-blue-200 font-bold">
+                  <DollarSign className="w-3.5 h-3.5 text-emerald-400" />
+                  <span>2026 Est: {service.estimatedPriceRange}</span>
+                </div>
               </div>
 
               <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
@@ -169,7 +175,7 @@ export const ServiceDetailPage: React.FC = () => {
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <div className="bg-slate-950 border border-slate-800 rounded-2xl px-4 py-2 text-xs flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                  <span>Certified & Insured Plumbers • 100% Guaranteed Workmanship</span>
+                  <span>GA Master Plumber #MP209418 • $0 Overtime • Guaranteed Workmanship</span>
                 </div>
               </div>
 

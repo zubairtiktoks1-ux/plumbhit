@@ -4,6 +4,7 @@ import fs from 'fs';
 import { createServer as createViteServer } from 'vite';
 import { SERVICES_DATA } from './src/data/servicesData';
 import { NEIGHBORHOODS_DATA } from './src/data/neighborhoodsData';
+import { HOME_FAQS } from './src/data/homeFaqs';
 import { getPublishedBlogPosts, getBlogPostBySlug, getCurrentDateString } from './src/data/blogData';
 import {
   generateLocalBusinessSchema,
@@ -43,25 +44,6 @@ interface PageSEO {
 
 const BASE_URL = 'https://atlantaplumbings.com';
 
-const HOME_FAQS = [
-  {
-    question: 'How fast can an emergency plumber arrive at my Atlanta home?',
-    answer: 'Our average emergency dispatch time across Metro Atlanta is 25 to 35 minutes. We maintain strategically positioned mobile service units throughout Fulton, DeKalb, Cobb, and Gwinnett counties ready 24/7/365.'
-  },
-  {
-    question: 'Do you charge extra for nights, weekends, or holidays in Atlanta?',
-    answer: 'No! We believe in transparent, upfront flat-rate pricing. We never inflate dispatch fees for emergencies, Sunday calls, or late-night sewer backups.'
-  },
-  {
-    question: 'Are your plumbers licensed and insured in Georgia?',
-    answer: 'Yes. All technicians operate under Georgia Master Plumbing License #MP209418 led by Marcus Vance. We carry full $2,000,000 commercial liability insurance and worker\'s compensation for your complete peace of mind.'
-  },
-  {
-    question: 'What areas of Metro Atlanta do you serve?',
-    answer: 'We serve the entire City of Atlanta and surrounding communities across Fulton, DeKalb, Cobb, and Gwinnett counties, including Buckhead, Midtown, Decatur, Sandy Springs, Johns Creek, Alpharetta, Roswell, Marietta, Dunwoody, and Virginia-Highland.'
-  }
-];
-
 const DIAGNOSTIC_FAQS = [
   {
     question: 'How accurate is this online plumbing diagnostic tool?',
@@ -98,7 +80,7 @@ function getRouteMetadata(pathname: string): PageSEO {
         generateWebSiteSchema(),
         generateLocalBusinessSchema(),
         generateAuthorSchema(),
-        generateFAQSchema(HOME_FAQS),
+        generateFAQSchema(HOME_FAQS, BASE_URL),
         generateBreadcrumbSchema([
           { name: 'Home', url: BASE_URL }
         ])
@@ -205,8 +187,8 @@ function getRouteMetadata(pathname: string): PageSEO {
 
   if (cleanPath === '/blog') {
     return {
-      title: 'Atlanta Plumbing Blog & Weekly Guides | 2026 Advice',
-      description: 'Atlanta plumbing guides, 2026 local repair costs, drain cleaning tips, water heater troubleshooting, and code compliance advice updated weekly.',
+      title: '365+ Atlanta Plumbing Guides & 2026 Cost Breakdowns',
+      description: 'Fix leaks, water heaters & clogged drains in Atlanta. Browse 365+ 2026 cost guides by Master Plumber #MP209418. Call 24/7 dispatch: (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/blog`,
       ogType: 'website',
       ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
