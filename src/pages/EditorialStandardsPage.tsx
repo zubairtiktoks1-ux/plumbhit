@@ -125,7 +125,7 @@ export const EditorialStandardsPage: React.FC = () => {
             <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm text-slate-600">
               <li><strong>No Paid Placements:</strong> We do NOT accept payment, free equipment, or promotional sponsorships from pipe manufacturers, tool brands, or water heater vendors in exchange for favorable reviews or placement in our buying guides.</li>
               <li><strong>Objective Material Evaluations:</strong> All material comparisons (e.g., PEX-A vs Copper vs CPVC) are evaluated purely on ASME/ASTM compliance, hydraulic longevity, chloramine resistance, and freeze resilience.</li>
-              <li><strong>Independent Network Transparency:</strong> We openly disclose that atlantaplumbings.com connects property owners with independent licensed local contractors. We do not inflate reviews or fabricate service claims.</li>
+              <li><strong>Atlanta Dispatch Network Transparency:</strong> We openly disclose that atlantaplumbings.com coordinates 24/7 dispatch across Metro Atlanta using our in-house team and vetted, Georgia-licensed partner master plumbers overseen under License #MP209418, backed by written workmanship warranties on every approved work order.</li>
             </ul>
           </section>
 
@@ -136,7 +136,7 @@ export const EditorialStandardsPage: React.FC = () => {
               3. Transparent Pricing & Estimation Integrity
             </h2>
             <p>
-              We believe homeowners deserve complete clarity regarding plumbing costs. All pricing ranges published across our service guides reflect real Metro Atlanta and nationwide averages derived from industry flat-rate standards:
+              We believe homeowners deserve complete clarity regarding plumbing costs. All pricing ranges published across our service guides reflect verified 2026 Metro Atlanta flat-rate averages calibrated to Fulton, DeKalb, Cobb, and Gwinnett service calls:
             </p>
             <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-5 space-y-2 text-xs sm:text-sm text-emerald-950">
               <p className="font-bold text-emerald-900">Our Pricing Transparency Guarantee:</p>

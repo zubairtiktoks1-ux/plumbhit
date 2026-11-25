@@ -1,11 +1,16 @@
 import React, { useEffect } from 'react';
 import { Link } from 'wouter';
-import { Wrench, ArrowRight, Phone, CheckCircle2, Clock, MapPin, BookOpen, Calculator, ShieldCheck } from 'lucide-react';
+import { Wrench, ArrowRight, Phone, CheckCircle2, Clock, MapPin, BookOpen, Calculator, DollarSign } from 'lucide-react';
 import { SERVICES_DATA } from '../data/servicesData';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateCollectionPageSchema } from '../utils/schemaGenerator';
+import {
+  generateLocalBusinessSchema,
+  generateServiceCatalogSchema,
+  generateBreadcrumbSchema,
+  generateCollectionPageSchema
+} from '../utils/schemaGenerator';
 import { getGroupedServices } from '../utils/internalLinking';
 import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 
@@ -14,17 +19,18 @@ export const ServicesIndexPage: React.FC = () => {
 
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Plumbing Services Atlanta GA | 18 Plumbing Solutions',
-      description: 'Explore 18 professional plumbing services in Atlanta GA. Emergency plumbing, drain cleaning, water heaters & trenchless sewers. Call (877) 549-0728.',
+      title: 'Atlanta Plumbing Services | 19 Plumbing Solutions',
+      description: 'Explore 19 professional plumbing services in Atlanta GA. Emergency plumbing, drain cleaning, water heaters & trenchless sewers. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/services',
       ogType: 'website',
       ogImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Atlanta Plumbing 18 Master Plumbing Solutions',
+      ogImageAlt: 'Atlanta Plumbing Services 19 Master Plumbing Solutions',
       schemas: [
         generateLocalBusinessSchema(),
+        generateServiceCatalogSchema(),
         generateCollectionPageSchema(
           'Atlanta Plumbing Services Directory',
-          'Complete directory of 18 professional residential and commercial plumbing services across Metro Atlanta.',
+          `Complete directory of ${SERVICES_DATA.length} professional residential and commercial plumbing services across Metro Atlanta.`,
           'https://atlantaplumbings.com/services',
           SERVICES_DATA.map((s) => ({
             name: s.title,
@@ -45,13 +51,13 @@ export const ServicesIndexPage: React.FC = () => {
         {/* Page Header */}
         <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-2xl space-y-4 text-center max-w-4xl mx-auto">
           <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3.5 py-1.5 rounded-full uppercase tracking-wider">
-            18 Master Plumbing Services
+            {SERVICES_DATA.length} Master Plumbing Services
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
             Comprehensive Plumbing Solutions in Atlanta GA
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            From midnight pipe burst emergencies to commercial backflow testing and whole-house PEX repiping, Atlanta Plumbing provides guaranteed 100% upfront flat-rate service.
+            From midnight pipe burst emergencies to commercial backflow testing and whole-house PEX repiping, Atlanta Plumbing Services provides guaranteed 100% upfront flat-rate service under Georgia License #MP209418.
           </p>
 
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -86,7 +92,7 @@ export const ServicesIndexPage: React.FC = () => {
 
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {group.services.map((srv) => (
-                  <div
+                  <article
                     key={srv.slug}
                     className="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between"
                   >
@@ -95,24 +101,41 @@ export const ServicesIndexPage: React.FC = () => {
                         <div className="p-3 bg-emerald-50 text-emerald-700 rounded-2xl border border-emerald-100">
                           <Wrench className="w-6 h-6" />
                         </div>
-                        <span className="text-xs font-bold text-slate-700 bg-slate-100 px-3 py-1 rounded-full border border-slate-200 flex items-center gap-1">
-                          <Clock className="w-3 h-3 text-emerald-600" />
-                          {srv.avgResponseTime}
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-600 bg-slate-100 px-3 py-1 rounded-full border border-slate-200">
+                          {srv.category}
                         </span>
                       </div>
 
                       <h3 className="text-xl font-bold text-slate-900 leading-snug">
                         <Link href={`/service/${srv.slug}`} className="hover:text-emerald-700 transition-colors">
-                          {srv.title.replace(' Atlanta GA', '')}
+                          {srv.title}
                         </Link>
                       </h3>
 
-                      <p className="text-slate-600 text-xs leading-relaxed line-clamp-3">
+                      <dl className="grid grid-cols-2 gap-2.5 bg-slate-50 border border-slate-200/80 rounded-2xl p-3 text-xs">
+                        <div>
+                          <dt className="text-[10px] font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1">
+                            <DollarSign className="w-3 h-3 text-emerald-600" />
+                            <span>2026 Atlanta Price</span>
+                          </dt>
+                          <dd className="font-extrabold text-emerald-800 mt-0.5">{srv.estimatedPriceRange}</dd>
+                        </div>
+                        <div>
+                          <dt className="text-[10px] font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1">
+                            <Clock className="w-3 h-3 text-blue-700" />
+                            <span>Arrival Window</span>
+                          </dt>
+                          <dd className="font-bold text-slate-800 mt-0.5">{srv.avgResponseTime}</dd>
+                        </div>
+                      </dl>
+
+                      <p className="text-slate-600 text-xs leading-relaxed">
+                        <strong className="text-slate-800">When to call: </strong>
                         {srv.shortDescription}
                       </p>
 
                       <div className="pt-2 text-[11px] text-slate-500 space-y-1">
-                        <p className="font-semibold text-slate-800">Key Features & Coverage:</p>
+                        <p className="font-semibold text-slate-800">Key Features &amp; Coverage:</p>
                         <ul className="space-y-1">
                           {(srv.features || srv.symptoms).slice(0, 3).map((feat, idx) => (
                             <li key={idx} className="flex items-center gap-1.5">
@@ -140,7 +163,7 @@ export const ServicesIndexPage: React.FC = () => {
                         <span>Call</span>
                       </a>
                     </div>
-                  </div>
+                  </article>
                 ))}
               </div>
             </section>
@@ -162,14 +185,14 @@ export const ServicesIndexPage: React.FC = () => {
                 <span>Geographic Coverage</span>
               </div>
               <h2 className="text-2xl font-black text-slate-900">
-                All 18 Services Delivered Across Metro Atlanta
+                All {SERVICES_DATA.length} Services Delivered Across Metro Atlanta
               </h2>
             </div>
             <Link
               href="/service-area"
               className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1 shrink-0"
             >
-              <span>Explore All 20 Locations</span>
+              <span>Explore All {NEIGHBORHOODS_DATA.length} Locations</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -189,7 +212,7 @@ export const ServicesIndexPage: React.FC = () => {
         </section>
 
         {/* Georgia Plumbing Code Compliance Box */}
-        <GeorgiaCodeStandardsBox topic="All 18 Residential & Commercial Plumbing Services" />
+        <GeorgiaCodeStandardsBox topic={`All ${SERVICES_DATA.length} Residential & Commercial Plumbing Services`} />
 
         {/* Cross-linking to Blog & Editorial Standards */}
         <section className="bg-slate-900 text-white rounded-3xl p-8 border border-slate-800 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">

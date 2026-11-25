@@ -19,7 +19,7 @@ export const SEOContentBlock: React.FC = () => {
             24-Hour Emergency Plumbing, Hydro-Jetting & CIPP Trenchless Sewer Repair in Atlanta GA
           </h2>
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-            From midnight pipe bursts and stubborn main line sewer clogs to water heater failures and slab leak detection, Atlanta Plumbing delivers rapid 25–35 minute emergency dispatch and same-day master plumbing repairs across Metro Atlanta.
+            From midnight pipe bursts and stubborn main line sewer clogs to water heater failures and slab leak detection, Atlanta Plumbing Services delivers rapid 25–35 minute emergency dispatch and same-day master plumbing repairs across Metro Atlanta.
           </p>
         </div>
 
@@ -83,7 +83,7 @@ export const SEOContentBlock: React.FC = () => {
               No hidden travel fees, no surprise overtime charges, and no guesswork. Before our certified Georgia master plumbers begin any repair or installation, we perform a thorough diagnosis and provide a guaranteed, itemized flat-rate quote.
             </p>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              All plumbing repairs adhere strictly to the Georgia State Minimum Standard Plumbing Code (IPC) and come with our 100% Workmanship & Satisfaction Guarantee.
+              All plumbing repairs adhere strictly to the 2024 Georgia State Minimum Standard Plumbing Code (IPC) under License #MP209418, carry $2,000,000 liability coverage, and include an itemized written workmanship warranty.
             </p>
             <div className="pt-2 border-t border-slate-200">
               <Link href="/quote" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
@@ -105,7 +105,7 @@ export const SEOContentBlock: React.FC = () => {
               Burst Pipe, Sewer Backup or Water Heater Emergency?
             </h3>
             <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-              Shut off your main water valve and call Atlanta Plumbing immediately. Our licensed master plumbers arrive in fully stocked mobile vans within 25–35 minutes across Fulton, DeKalb, Cobb & Gwinnett counties.
+              Shut off your main water valve and call Atlanta Plumbing Services immediately. Our licensed master plumbers arrive in fully stocked mobile vans within 25–35 minutes across Fulton, DeKalb, Cobb &amp; Gwinnett counties.
             </p>
           </div>
 

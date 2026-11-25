@@ -1,30 +1,15 @@
 import React from 'react';
 import { DollarSign, Clock, ShieldCheck, Award } from 'lucide-react';
+import { SERVICE_GUARANTEES } from '../data/businessInfo';
+
+const iconMap = {
+  DollarSign,
+  Clock,
+  ShieldCheck,
+  Award
+};
 
 export const TrustGuarantees: React.FC = () => {
-  const guarantees = [
-    {
-      icon: DollarSign,
-      title: 'Upfront Flat-Rate Pricing',
-      desc: 'No hourly rate surprises or hidden overtime fees. We inspect the job and give you a guaranteed fixed written quote before any work begins.'
-    },
-    {
-      icon: Clock,
-      title: '24/7 Emergency Dispatch',
-      desc: 'Plumbing disasters do not follow office hours. Our mobile Atlanta units are fully stocked and on duty 365 days a year with 30-minute average response.'
-    },
-    {
-      icon: ShieldCheck,
-      title: '100% Workmanship Warranty',
-      desc: 'All repairs and installations are backed by our 100% satisfaction guarantee. If something is not right, we return and fix it immediately at no cost.'
-    },
-    {
-      icon: Award,
-      title: 'Certified Plumbing Experts',
-      desc: 'Fully state certified with active liability insurance. Every technician is background-checked, drug-tested, and continuously trained.'
-    }
-  ];
-
   return (
     <section className="py-16 bg-white border-b border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -33,13 +18,13 @@ export const TrustGuarantees: React.FC = () => {
             Why Atlanta Trusts Us
           </span>
           <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">
-            The Atlanta Plumbing Guarantee
+            The Atlanta Plumbing Services Guarantee
           </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {guarantees.map((item, index) => {
-            const IconComponent = item.icon;
+          {SERVICE_GUARANTEES.map((item, index) => {
+            const IconComponent = iconMap[item.icon as keyof typeof iconMap] || ShieldCheck;
             return (
               <div
                 key={index}
@@ -49,7 +34,7 @@ export const TrustGuarantees: React.FC = () => {
                   <IconComponent className="w-5 h-5" />
                 </div>
                 <h3 className="text-base font-bold text-slate-900">{item.title}</h3>
-                <p className="text-slate-600 text-xs leading-relaxed">{item.desc}</p>
+                <p className="text-slate-600 text-xs leading-relaxed">{item.description}</p>
               </div>
             );
           })}

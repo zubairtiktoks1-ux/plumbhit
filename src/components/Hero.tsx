@@ -83,7 +83,7 @@ export const Hero: React.FC = () => {
             </div>
 
             <p className="text-[11px] text-slate-400 font-normal leading-normal">
-              * Georgia Master Plumber License #MP209418. 24-hour rapid dispatch across Atlanta, Fulton, DeKalb, Cobb &amp; Gwinnett. By calling, you consent to call routing &amp; agree to our <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> &amp; <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
+              * {BUSINESS_INFO.name} • Georgia Master Plumber License #MP209418 • {BUSINESS_INFO.address.streetAddress}, {BUSINESS_INFO.address.locality}, {BUSINESS_INFO.address.region} {BUSINESS_INFO.address.postalCode}. Local Atlanta dispatch network serving Fulton, DeKalb, Cobb &amp; Gwinnett with written workmanship warranties. <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> &amp; <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
             </p>
           </div>
 
@@ -119,7 +119,7 @@ export const Hero: React.FC = () => {
                   </div>
                   <div className="flex items-center gap-3 text-xs text-slate-300">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Serving Fulton, DeKalb & Cobb Counties</span>
+                    <span>Serving Fulton, DeKalb, Cobb &amp; Gwinnett Counties</span>
                   </div>
                 </div>
 

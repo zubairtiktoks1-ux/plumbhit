@@ -95,7 +95,7 @@ export const LocationDetailPage: React.FC = () => {
         schemas: [
           generateLocalBusinessSchema(),
           generateLocationSchema(neighborhood),
-          generateFAQSchema(neighborhood.faqs),
+          generateFAQSchema(neighborhood.faqs, `https://atlantaplumbings.com/locations/${neighborhood.slug}`),
           generateBreadcrumbSchema([
             { name: 'Home', url: 'https://atlantaplumbings.com' },
             { name: 'Service Areas', url: 'https://atlantaplumbings.com/service-area' },
@@ -242,7 +242,7 @@ export const LocationDetailPage: React.FC = () => {
               {/* Local AEO / GEO Direct Answer Box */}
               <AEOQuickAnswerBox
                 question={`How fast can an emergency plumber arrive in ${neighborhood.name} Atlanta GA?`}
-                directAnswer={`Atlanta Plumbing dispatches licensed master plumbers to ${neighborhood.name} and throughout ${neighborhood.county} with an average emergency arrival time of ${neighborhood.averageResponseTime}. Our local service trucks carry 4,000 PSI hydro-jetting equipment, digital fiber-optic pipe cameras, and full PEX-a and copper repiping inventory for immediate on-site restoration.`}
+                directAnswer={`Atlanta Plumbing Services dispatches licensed master plumbers to ${neighborhood.name} and throughout ${neighborhood.county} with an average emergency arrival time of ${neighborhood.averageResponseTime}. Our local service trucks carry 4,000 PSI hydro-jetting equipment, digital fiber-optic pipe cameras, and full PEX-a and copper repiping inventory for immediate on-site restoration.`}
                 costRange="$150 - $450 (Flat-Rate Diagnostic)"
                 responseTime={neighborhood.averageResponseTime}
                 codeReference={neighborhood.waterInfrastructure?.buildingCodeStandard || '2024 International Plumbing Code (IPC) & GA Rule 120-3-3'}
@@ -459,7 +459,7 @@ export const LocationDetailPage: React.FC = () => {
                 adjacentNeighborhoods={adjacentNeighborhoods} 
               />
 
-              {/* Internal Linking: Full 18 Services Catalog */}
+              {/* Internal Linking: Full 19 Services Catalog */}
               <LocationCategorizedServices neighborhoodName={neighborhood.name} />
 
               {/* Common Plumbing Malfunctions & Diagnostic Factors in this Zone */}

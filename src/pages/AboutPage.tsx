@@ -13,8 +13,8 @@ import { Link } from 'wouter';
 export const AboutPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'About Atlanta Plumbing | GA Master Plumber #MP209418',
-      description: 'Meet Master Plumber Marcus Vance and the Atlanta Plumbing team. 22+ years of licensed plumbing service across Metro Atlanta. Call (877) 549-0728.',
+      title: 'About Atlanta Plumbing Services | GA Master #MP209418',
+      description: 'Meet Master Plumber Marcus Vance and Atlanta Plumbing Services. 22+ years of licensed dispatch across Metro Atlanta. Call (877) 549-0728.',
       canonicalUrl: 'https://atlantaplumbings.com/about',
       ogImage: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80',
       ogImageAlt: 'Master Plumber Marcus Vance, Georgia License #MP209418',
@@ -62,10 +62,10 @@ export const AboutPage: React.FC = () => {
               Built on Honest Flat-Rate Plumbing for Atlanta Homeowners
             </h2>
             <p className="text-slate-600 text-sm leading-relaxed">
-              For over two decades, Atlanta homeowners faced a recurring challenge: unpredictable hourly billing, late emergency arrivals, and temporary fixes that failed months later. Atlanta Plumbing was established at 701 John Wesley Dobbs Ave NE in Atlanta's Old Fourth Ward to set an uncompromising standard.
+              For over two decades, Atlanta homeowners faced a recurring challenge: unpredictable hourly billing, late emergency arrivals, and temporary fixes that failed months later. Atlanta Plumbing Services ({BUSINESS_INFO.legalName}) was established at {BUSINESS_INFO.address.streetAddress}, {BUSINESS_INFO.address.locality}, {BUSINESS_INFO.address.region} {BUSINESS_INFO.address.postalCode} to set an uncompromising local standard.
             </p>
             <p className="text-slate-600 text-sm leading-relaxed">
-              We operate a mobile fleet of fully equipped diagnostic trucks stationed across Buckhead, Midtown, Decatur, Sandy Springs, Alpharetta, and Marietta. Every technician on our trucks is state-certified and trained under Georgia Master Plumber guidelines.
+              We operate an Atlanta-based dispatch network uniting in-house technicians and vetted Georgia-licensed partner master plumbers stationed across Buckhead, Midtown, Decatur, Sandy Springs, Alpharetta, and Marietta. Every service truck adheres to Georgia Master Plumber Class II License #MP209418 standards, carries $2,000,000 in liability coverage, and issues an itemized written workmanship warranty.
             </p>
 
             <ul className="space-y-2 text-xs font-semibold text-slate-800 pt-2">

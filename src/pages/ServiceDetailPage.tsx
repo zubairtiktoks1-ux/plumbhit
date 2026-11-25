@@ -121,7 +121,7 @@ export const ServiceDetailPage: React.FC = () => {
           generateLocalBusinessSchema(),
           generateServiceSchema(service),
           generateServiceHowToSchema(service),
-          generateFAQSchema(service.faqs),
+          generateFAQSchema(service.faqs, `https://atlantaplumbings.com/service/${service.slug}`),
           generateBreadcrumbSchema([
             { name: 'Home', url: 'https://atlantaplumbings.com' },
             { name: 'Services', url: 'https://atlantaplumbings.com/services' },
@@ -389,7 +389,7 @@ export const ServiceDetailPage: React.FC = () => {
                   </div>
 
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    At Atlanta Plumbing, we operate on 100% upfront flat-rate pricing. You receive an itemized, written quote before work starts. Here is what dictates repair and installation estimates in Metro Atlanta:
+                    At Atlanta Plumbing Services, we operate on 100% upfront flat-rate pricing. You receive an itemized, written quote before work starts. Here is what dictates repair and installation estimates in Metro Atlanta:
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -468,7 +468,7 @@ export const ServiceDetailPage: React.FC = () => {
                     <thead>
                       <tr className="border-b border-slate-200 text-slate-500 uppercase tracking-wider text-[11px]">
                         <th className="py-3 px-3">Evaluation Factor</th>
-                        <th className="py-3 px-3 text-emerald-800 bg-emerald-50 font-bold rounded-t-lg">Atlanta Plumbing (Licensed)</th>
+                        <th className="py-3 px-3 text-emerald-800 bg-emerald-50 font-bold rounded-t-lg">Atlanta Plumbing Services (Licensed)</th>
                         <th className="py-3 px-3 text-slate-600">DIY / Unlicensed Handyman</th>
                       </tr>
                     </thead>

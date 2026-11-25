@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
             </Link>
 
             <p className="text-xs text-slate-500 leading-relaxed max-w-sm">
-              Atlanta Plumbing Services provides 24/7 emergency plumbing dispatch across Metro Atlanta, Fulton, DeKalb, Cobb, and Gwinnett counties. Connecting residential and commercial property owners with certified, insured Georgia master plumbers for flat-rate drain cleaning, water heater replacement, hydro-jetting, sewer repair, and leak detection.
+              {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName}) operates a 24/7 Metro Atlanta plumbing dispatch network overseen under {BUSINESS_INFO.licenseNumber} across Fulton, DeKalb, Cobb, and Gwinnett counties for flat-rate drain cleaning, water heater replacement, hydro-jetting, sewer repair, and leak detection.
             </p>
 
             <div className="space-y-2 text-xs">
@@ -55,7 +55,7 @@ export const Footer: React.FC = () => {
               <div className="flex items-center gap-2.5 text-slate-700">
                 <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
                 <span>
-                  <strong>Service Standard:</strong> Certified & Insured
+                  <strong>Credentials:</strong> {BUSINESS_INFO.licenseNumber} • $2,000,000 Insured
                 </span>
               </div>
             </div>
@@ -92,7 +92,7 @@ export const Footer: React.FC = () => {
               ))}
               <li>
                 <Link href="/services" className="text-blue-900 hover:underline font-bold pt-1 inline-block">
-                  View All 18 Services →
+                  View All {SERVICES_DATA.length} Services →
                 </Link>
               </li>
             </ul>
@@ -124,16 +124,16 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Network Disclaimer */}
+        {/* Dispatch Network & Warranty Disclosure */}
         <div className="pt-8 border-t border-slate-200 text-[11px] text-slate-500 leading-relaxed text-center md:text-left">
           <p>
-            <strong>Service Disclaimer:</strong> atlantaplumbings.com connects Metro Atlanta homeowners and commercial property managers with top-rated licensed independent local plumbing contractors. All contractors are verified state-licensed plumbing professionals, and property owners are encouraged to confirm specific project licensing and insurance credentials directly with dispatched technicians.
+            <strong>Atlanta Dispatch &amp; Warranty Notice:</strong> atlantaplumbings.com ({BUSINESS_INFO.name} / {BUSINESS_INFO.legalName}) operates an Atlanta-based dispatch network serving Fulton, DeKalb, Cobb, and Gwinnett counties with in-house technicians and vetted Georgia-licensed partner master plumbers under {BUSINESS_INFO.licenseNumber} oversight and $2,000,000 liability coverage. All authorized work orders carry an itemized written workmanship warranty detailed in our <Link href="/terms" className="underline hover:text-slate-700">Terms of Service</Link>.
           </p>
         </div>
 
         {/* Bottom Bar Copyright */}
         <div className="pt-4 flex flex-col md:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-          <p>© {new Date().getFullYear()} Atlanta Plumbing. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName}). All rights reserved.</p>
           <div className="flex flex-wrap items-center justify-center gap-6">
             <Link href="/diagnostics" className="hover:text-blue-900 transition-colors font-bold text-emerald-700">Diagnostic Troubleshooter</Link>
             <Link href="/blog" className="hover:text-blue-900 transition-colors font-semibold text-blue-900">Blog & Weekly Guides</Link>

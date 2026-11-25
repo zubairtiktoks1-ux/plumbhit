@@ -1,6 +1,7 @@
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { REVIEWS_DATA } from '../data/reviewsData';
-import { ServiceItem, NeighborhoodItem, BlogPost, CustomerReview } from '../types';
+import { SERVICES_DATA } from '../data/servicesData';
+import { ServiceItem, NeighborhoodItem, BlogPost } from '../types';
 
 const BASE_URL = 'https://atlantaplumbings.com';
 
@@ -216,15 +217,20 @@ export const generateLocalBusinessSchema = () => {
       { '@type': 'City', 'name': 'Atlanta', 'sameAs': 'https://en.wikipedia.org/wiki/Atlanta' },
       { '@type': 'City', 'name': 'Buckhead' },
       { '@type': 'City', 'name': 'Midtown Atlanta' },
+      { '@type': 'City', 'name': 'Virginia-Highland' },
+      { '@type': 'City', 'name': 'Old Fourth Ward' },
+      { '@type': 'City', 'name': 'Inman Park' },
       { '@type': 'City', 'name': 'Decatur' },
       { '@type': 'City', 'name': 'Sandy Springs' },
       { '@type': 'City', 'name': 'Alpharetta' },
       { '@type': 'City', 'name': 'Roswell' },
       { '@type': 'City', 'name': 'Marietta' },
+      { '@type': 'City', 'name': 'East Cobb' },
       { '@type': 'City', 'name': 'Smyrna' },
       { '@type': 'City', 'name': 'Dunwoody' },
       { '@type': 'City', 'name': 'Brookhaven' },
       { '@type': 'City', 'name': 'Johns Creek' },
+      { '@type': 'City', 'name': 'Peachtree Corners' },
       { '@type': 'AdministrativeArea', 'name': 'Fulton County' },
       { '@type': 'AdministrativeArea', 'name': 'DeKalb County' },
       { '@type': 'AdministrativeArea', 'name': 'Cobb County' },
@@ -255,71 +261,93 @@ export const generateLocalBusinessSchema = () => {
     ],
     'hasOfferCatalog': {
       '@type': 'OfferCatalog',
-      'name': 'Atlanta Emergency & Master Plumbing Services',
-      'itemListElement': [
-        {
+      'name': 'Atlanta Plumbing Services — 19 Master Plumbing Solutions (2026 Rates)',
+      'itemListElement': SERVICES_DATA.map((srv) => {
+        const parsed = srv.estimatedPriceRange.replace(/[^0-9-]/g, '').split('-');
+        const minP = parsed[0] || '150';
+        const maxP = parsed[1] || minP;
+        return {
           '@type': 'Offer',
+          'priceCurrency': 'USD',
+          'price': minP,
+          'priceSpecification': {
+            '@type': 'PriceSpecification',
+            'minPrice': minP,
+            'maxPrice': maxP,
+            'priceCurrency': 'USD',
+            'description': `2026 Atlanta flat-rate estimate: ${srv.estimatedPriceRange} (Arrival: ${srv.avgResponseTime})`
+          },
           'itemOffered': {
             '@type': 'Service',
-            'name': '24/7 Emergency Plumbing Repair',
-            'description': 'Rapid 25-35 minute dispatch for burst pipes, sewer backups, and active flooding across Atlanta.'
+            '@id': `${BASE_URL}/service/${srv.slug}#service`,
+            'name': srv.title,
+            'url': `${BASE_URL}/service/${srv.slug}`,
+            'description': srv.shortDescription
           }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Drain Cleaning & Hydro-Jetting',
-            'description': '4,000 PSI high-pressure hydro-jetting and HD fiber-optic sewer video camera inspections.'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Tankless & Conventional Water Heater Repair & Replacement',
-            'description': 'Same-day water heater replacement with Rheem, Bradford White, and Rinnai units.'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Trenchless CIPP Sewer Line Replacement',
-            'description': 'Epoxy pipe lining and pipe bursting trenchless sewer rehabilitation with zero yard excavation.'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Non-Invasive Acoustic & Thermal Slab Leak Detection',
-            'description': 'Pinpoint sub-slab and foundation water leaks without destructive exploratory digging.'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Whole House PEX & Copper Repiping',
-            'description': 'Complete replacement of aging galvanized and defective polybutylene water lines.'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Certified Commercial Backflow Assembly Testing & Repair',
-            'description': 'Annual certified testing and certification for City of Atlanta Watershed compliance.'
-          }
-        }
-      ]
+        };
+      })
     },
     'sameAs': [
       BUSINESS_INFO.socials.googleBusiness,
       BUSINESS_INFO.socials.facebook,
       BUSINESS_INFO.socials.yelp
     ]
+  };
+};
+
+/**
+ * Standalone Service & OfferCatalog Schema covering all 19 Metro Atlanta plumbing services & 2026 price ranges
+ */
+export const generateServiceCatalogSchema = () => {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${BASE_URL}/services#service-catalog`,
+    'name': 'Atlanta Plumbing Services — Residential & Commercial Master Plumbing Catalog',
+    'serviceType': 'Plumbing Services',
+    'description': 'Complete 19-service residential and commercial plumbing catalog across Metro Atlanta (Fulton, DeKalb, Cobb, Gwinnett) with 2026 upfront flat-rate price ranges.',
+    'url': `${BASE_URL}/services`,
+    'provider': {
+      '@id': `${BASE_URL}/#business`
+    },
+    'areaServed': [
+      { '@type': 'City', 'name': 'Atlanta', 'sameAs': 'https://en.wikipedia.org/wiki/Atlanta' },
+      { '@type': 'AdministrativeArea', 'name': 'Fulton County' },
+      { '@type': 'AdministrativeArea', 'name': 'DeKalb County' },
+      { '@type': 'AdministrativeArea', 'name': 'Cobb County' },
+      { '@type': 'AdministrativeArea', 'name': 'Gwinnett County' }
+    ],
+    'hasOfferCatalog': {
+      '@type': 'OfferCatalog',
+      'name': '2026 Metro Atlanta Plumbing Services & Flat-Rate Price Benchmarks',
+      'numberOfItems': SERVICES_DATA.length,
+      'itemListElement': SERVICES_DATA.map((srv, idx) => {
+        const parsed = srv.estimatedPriceRange.replace(/[^0-9-]/g, '').split('-');
+        const minP = parsed[0] || '150';
+        const maxP = parsed[1] || minP;
+        return {
+          '@type': 'Offer',
+          'position': idx + 1,
+          'availability': 'https://schema.org/InStock',
+          'priceCurrency': 'USD',
+          'price': minP,
+          'priceSpecification': {
+            '@type': 'PriceSpecification',
+            'minPrice': minP,
+            'maxPrice': maxP,
+            'priceCurrency': 'USD',
+            'description': `${srv.estimatedPriceRange} | Arrival: ${srv.avgResponseTime}`
+          },
+          'itemOffered': {
+            '@type': 'Service',
+            '@id': `${BASE_URL}/service/${srv.slug}#service`,
+            'name': srv.title,
+            'url': `${BASE_URL}/service/${srv.slug}`,
+            'description': srv.shortDescription
+          }
+        };
+      })
+    }
   };
 };
 
@@ -672,7 +700,7 @@ export const generateBreadcrumbSchema = (crumbs: { name: string; url: string }[]
 export const generateArticleSchema = (post: BlogPost) => {
   return {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
+    '@type': ['Article', 'BlogPosting'],
     '@id': `${BASE_URL}/blog/${post.slug}#article`,
     'mainEntityOfPage': {
       '@type': 'WebPage',
@@ -700,6 +728,12 @@ export const generateArticleSchema = (post: BlogPost) => {
       'image': post.author.avatarUrl,
       'url': `${BASE_URL}/about#marcus-vance`,
       'description': 'Georgia Master Plumber License #MP209418 with 22+ years field experience in Metro Atlanta plumbing repairs.',
+      'hasCredential': {
+        '@type': 'EducationalOccupationalCredential',
+        'credentialCategory': 'State License',
+        'name': 'State of Georgia Master Plumber Class II (Unrestricted)',
+        'identifier': 'MP209418'
+      },
       'worksFor': {
         '@type': 'Organization',
         '@id': `${BASE_URL}/#business`,
@@ -709,9 +743,17 @@ export const generateArticleSchema = (post: BlogPost) => {
     },
     'reviewedBy': {
       '@type': 'Person',
+      '@id': `${BASE_URL}/editorial-standards#david-sterling`,
       'name': 'David Sterling',
       'jobTitle': 'Senior Plumbing Code Compliance Inspector',
-      'description': 'Georgia Certified Journeyman Plumber and Quality Assurance Inspector specializing in 2024 International Plumbing Code (IPC) and Georgia State Building Standards compliance.'
+      'url': `${BASE_URL}/editorial-standards`,
+      'description': 'Georgia Certified Journeyman Plumber and Quality Assurance Inspector specializing in 2024 International Plumbing Code (IPC) and Georgia State Building Standards compliance.',
+      'worksFor': {
+        '@type': 'Organization',
+        '@id': `${BASE_URL}/#business`,
+        'name': BUSINESS_INFO.name,
+        'url': BASE_URL
+      }
     },
     'publisher': {
       '@type': 'Organization',

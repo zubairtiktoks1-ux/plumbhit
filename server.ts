@@ -5,9 +5,11 @@ import { createServer as createViteServer } from 'vite';
 import { SERVICES_DATA } from './src/data/servicesData';
 import { NEIGHBORHOODS_DATA } from './src/data/neighborhoodsData';
 import { HOME_FAQS } from './src/data/homeFaqs';
+import { DIAGNOSTIC_FAQS } from './src/data/diagnosticFaqs';
 import { getPublishedBlogPosts, getBlogPostBySlug, getCurrentDateString } from './src/data/blogData';
 import {
   generateLocalBusinessSchema,
+  generateServiceCatalogSchema,
   generateWebSiteSchema,
   generateAuthorSchema,
   generateFAQSchema,
@@ -44,25 +46,6 @@ interface PageSEO {
 
 const BASE_URL = 'https://atlantaplumbings.com';
 
-const DIAGNOSTIC_FAQS = [
-  {
-    question: 'How accurate is this online plumbing diagnostic tool?',
-    answer: 'Our diagnostic tool is calibrated based on historical dispatch records from over 12,000 service calls in Metro Atlanta. It identifies probable root causes, Georgia Plumbing Code mandates, and accurate local cost ranges. However, a licensed master plumber should always conduct on-site acoustic or video camera confirmation before invasive work.'
-  },
-  {
-    question: 'What should I do first during an active plumbing emergency?',
-    answer: 'Immediately locate and close your home\'s main water shutoff valve. If the leak is isolated to an appliance or toilet, use the local chrome angle-stop valve behind the fixture. Next, shut off power to your water heater at your electrical breaker box if water is leaking near heating elements.'
-  },
-  {
-    question: 'Why is plumbing diagnosis in Atlanta different from other regions?',
-    answer: 'Metro Atlanta features dense, iron-rich red clay soil that expands and contracts drastically during seasonal rainfall shifts, causing foundation shear and bellied sewer lines. Additionally, municipal supply pressure frequently exceeds 85–100 PSI, requiring calibrated Pressure Reducing Valves (PRVs) to protect appliances.'
-  },
-  {
-    question: 'Is your in-person diagnostic inspection free?',
-    answer: 'Yes! When you authorize any recommended repair or replacement, our standard diagnostic dispatch fee is 100% credited toward your total bill with zero hidden truck charges.'
-  }
-];
-
 function getRouteMetadata(pathname: string): PageSEO {
   const cleanPath = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
   const currentDate = getCurrentDateString();
@@ -79,6 +62,7 @@ function getRouteMetadata(pathname: string): PageSEO {
       schemas: [
         generateWebSiteSchema(),
         generateLocalBusinessSchema(),
+        generateServiceCatalogSchema(),
         generateAuthorSchema(),
         generateFAQSchema(HOME_FAQS, BASE_URL),
         generateBreadcrumbSchema([
@@ -90,17 +74,18 @@ function getRouteMetadata(pathname: string): PageSEO {
 
   if (cleanPath === '/services') {
     return {
-      title: 'Plumbing Services Atlanta GA | 18 Plumbing Solutions',
-      description: 'Explore 18 professional plumbing services in Atlanta GA. Emergency plumbing, drain cleaning, water heaters & trenchless sewers. Call (877) 549-0728.',
+      title: 'Atlanta Plumbing Services | 19 Plumbing Solutions',
+      description: 'Explore 19 professional plumbing services in Atlanta GA. Emergency plumbing, drain cleaning, water heaters & trenchless sewers. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/services`,
       ogType: 'website',
       ogImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Atlanta Plumbing 18 Master Plumbing Solutions',
+      ogImageAlt: 'Atlanta Plumbing Services 19 Master Plumbing Solutions',
       schemas: [
         generateLocalBusinessSchema(),
+        generateServiceCatalogSchema(),
         generateCollectionPageSchema(
           'Atlanta Plumbing Services Directory',
-          'Complete directory of 18 professional residential and commercial plumbing services across Metro Atlanta.',
+          `Complete directory of ${SERVICES_DATA.length} professional residential and commercial plumbing services across Metro Atlanta.`,
           `${BASE_URL}/services`,
           SERVICES_DATA.map((s) => ({
             name: s.title,
@@ -127,7 +112,7 @@ function getRouteMetadata(pathname: string): PageSEO {
         generateLocalBusinessSchema(),
         generateCollectionPageSchema(
           'Metro Atlanta Plumbing Service Areas & Coverage Hubs',
-          'Complete directory of emergency plumbing dispatch hubs across 20+ Atlanta neighborhoods and counties.',
+          `Complete directory of emergency plumbing dispatch hubs across ${NEIGHBORHOODS_DATA.length} Atlanta neighborhoods and counties.`,
           `${BASE_URL}/service-area`,
           NEIGHBORHOODS_DATA.map((n) => ({
             name: `Plumber ${n.name}`,
@@ -167,8 +152,8 @@ function getRouteMetadata(pathname: string): PageSEO {
 
   if (cleanPath === '/about') {
     return {
-      title: 'About Atlanta Plumbing | GA Master Plumber #MP209418',
-      description: 'Meet Master Plumber Marcus Vance and the Atlanta Plumbing team. 22+ years of licensed plumbing service across Metro Atlanta. Call (877) 549-0728.',
+      title: 'About Atlanta Plumbing Services | GA Master #MP209418',
+      description: 'Meet Master Plumber Marcus Vance and Atlanta Plumbing Services. 22+ years of licensed dispatch across Metro Atlanta. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/about`,
       ogType: 'website',
       ogImage: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80',
@@ -192,7 +177,7 @@ function getRouteMetadata(pathname: string): PageSEO {
       canonicalUrl: `${BASE_URL}/blog`,
       ogType: 'website',
       ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Atlanta Plumbing Technical Knowledge Base & Guides',
+      ogImageAlt: 'Atlanta Plumbing Services Technical Knowledge Base & Guides',
       schemas: [
         generateLocalBusinessSchema(),
         generateAuthorSchema(),
@@ -207,12 +192,12 @@ function getRouteMetadata(pathname: string): PageSEO {
 
   if (cleanPath === '/contact') {
     return {
-      title: 'Contact Atlanta Plumbing | 24/7 Dispatch (877) 549-0728',
-      description: 'Contact Atlanta Plumbing 24/7 for emergency repairs, drain cleaning, and free estimates across Metro Atlanta. Call (877) 549-0728 or book online.',
+      title: 'Contact Atlanta Plumbing Services | (877) 549-0728',
+      description: 'Contact Atlanta Plumbing Services 24/7 for emergency repairs, drain cleaning, and upfront quotes across Metro Atlanta. Call (877) 549-0728.',
       canonicalUrl: `${BASE_URL}/contact`,
       ogType: 'website',
       ogImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Atlanta Plumbing Headquarters & 24/7 Dispatch Desk',
+      ogImageAlt: 'Atlanta Plumbing Services Headquarters & 24/7 Dispatch Desk',
       schemas: [
         generateContactPageSchema(),
         generateLocalBusinessSchema(),
@@ -226,8 +211,8 @@ function getRouteMetadata(pathname: string): PageSEO {
 
   if (cleanPath === '/privacy') {
     return {
-      title: 'Privacy Policy & Network Terms | Atlanta Plumbing GA',
-      description: 'Read the privacy policy and user data protections for Atlanta Plumbing. Learn how we secure your personal information. Call (877) 549-0728.',
+      title: 'Privacy Policy | Atlanta Plumbing Services',
+      description: 'Read the privacy policy and data protections for Atlanta Plumbing Services across Metro Atlanta dispatch calls and quote requests.',
       canonicalUrl: `${BASE_URL}/privacy`,
       ogType: 'website',
       schemas: [
@@ -242,8 +227,8 @@ function getRouteMetadata(pathname: string): PageSEO {
 
   if (cleanPath === '/terms') {
     return {
-      title: 'Terms of Service & Agreements | Atlanta Plumbing GA',
-      description: 'Review terms of service and network guidelines for Atlanta Plumbing. Transparent service policies and customer agreements. Call (877) 549-0728.',
+      title: 'Terms of Service | Atlanta Plumbing Services',
+      description: 'Review terms of service, licensing #MP209418, dispatch network structure, and written workmanship warranty policies for Atlanta Plumbing Services.',
       canonicalUrl: `${BASE_URL}/terms`,
       ogType: 'website',
       schemas: [
@@ -263,11 +248,11 @@ function getRouteMetadata(pathname: string): PageSEO {
       canonicalUrl: `${BASE_URL}/diagnostics`,
       ogType: 'website',
       ogImage: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Atlanta Plumbing Interactive Diagnostic Tool & Cost Estimator',
+      ogImageAlt: 'Atlanta Plumbing Services Interactive Diagnostic Tool & Cost Estimator',
       schemas: [
         generateLocalBusinessSchema(),
         generateWebApplicationSchema(),
-        generateFAQSchema(DIAGNOSTIC_FAQS),
+        generateFAQSchema(DIAGNOSTIC_FAQS, `${BASE_URL}/diagnostics`),
         generateBreadcrumbSchema([
           { name: 'Home', url: BASE_URL },
           { name: 'Plumbing Diagnostic Tool', url: `${BASE_URL}/diagnostics` }
@@ -316,7 +301,7 @@ function getRouteMetadata(pathname: string): PageSEO {
           generateLocalBusinessSchema(),
           generateServiceSchema(service),
           generateServiceHowToSchema(service),
-          generateFAQSchema(service.faqs),
+          generateFAQSchema(service.faqs, `${BASE_URL}/service/${service.slug}`),
           generateBreadcrumbSchema([
             { name: 'Home', url: BASE_URL },
             { name: 'Services', url: `${BASE_URL}/services` },
@@ -342,7 +327,7 @@ function getRouteMetadata(pathname: string): PageSEO {
         schemas: [
           generateLocalBusinessSchema(),
           generateLocationSchema(neighborhood),
-          generateFAQSchema(neighborhood.faqs),
+          generateFAQSchema(neighborhood.faqs, `${BASE_URL}/locations/${neighborhood.slug}`),
           generateBreadcrumbSchema([
             { name: 'Home', url: BASE_URL },
             { name: 'Service Areas', url: `${BASE_URL}/service-area` },
@@ -359,7 +344,7 @@ function getRouteMetadata(pathname: string): PageSEO {
     const post = getBlogPostBySlug(slug);
     if (post) {
       return {
-        title: post.metaTitle || `${post.title} | Atlanta Plumbing`,
+        title: post.metaTitle || `${post.title} | Atlanta Plumbing Services`,
         description: post.metaDescription,
         canonicalUrl: `${BASE_URL}/blog/${post.slug}`,
         ogType: 'article',
@@ -382,7 +367,7 @@ function getRouteMetadata(pathname: string): PageSEO {
             { name: post.title, url: `${BASE_URL}/blog/${post.slug}` }
           ]),
           extractHowToFromMarkdown(post),
-          generateFAQSchema(post.faqs || [])
+          generateFAQSchema(post.faqs || [], `${BASE_URL}/blog/${post.slug}`)
         ].filter(Boolean) as object[]
       };
     }
@@ -390,8 +375,8 @@ function getRouteMetadata(pathname: string): PageSEO {
 
   // Fallback 404
   return {
-    title: '404 Page Not Found | 24/7 Emergency Atlanta Plumbing',
-    description: 'The requested page could not be found. Return to the Atlanta Plumbing homepage or call our 24/7 emergency dispatch line at (877) 549-0728.',
+    title: '404 Page Not Found | Atlanta Plumbing Services',
+    description: 'The requested page could not be found. Return to the Atlanta Plumbing Services homepage or call our 24/7 dispatch line at (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/404`,
     noIndex: true
   };

@@ -110,9 +110,9 @@ export const ContactPage: React.FC<Props> = () => {
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-slate-900">State Certification & Insurance</h3>
-                    <p className="text-slate-600 text-xs mt-0.5">Certified Plumbers</p>
-                    <p className="text-slate-500 text-xs">$2,000,000 Active General Liability</p>
+                    <h3 className="font-bold text-slate-900">State Licensing &amp; Insurance</h3>
+                    <p className="text-slate-600 text-xs mt-0.5">{BUSINESS_INFO.licenseNumber} • Metro Atlanta Dispatch Network</p>
+                    <p className="text-slate-500 text-xs">$2,000,000 Active General Liability • Written Workmanship Warranty</p>
                   </div>
                 </div>
               </div>
@@ -122,10 +122,10 @@ export const ContactPage: React.FC<Props> = () => {
             <div className="bg-slate-900 text-white rounded-3xl p-6 border border-slate-800 shadow-xl space-y-3">
               <h2 className="font-bold text-base text-emerald-400 flex items-center gap-2">
                 <MapPin className="w-4 h-4" />
-                Atlanta Service Radius
+                Atlanta Dispatch Radius
               </h2>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Stationed near Old Fourth Ward & Downtown Atlanta. Servicing all zip codes in Fulton, DeKalb, and Cobb counties.
+                Headquartered at {BUSINESS_INFO.address.fullAddress}. Dispatching licensed local master plumbers across Fulton, DeKalb, Cobb, and Gwinnett counties 24/7.
               </p>
             </div>
           </div>

@@ -16,6 +16,7 @@ import { HOME_FAQS } from '../data/homeFaqs';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import {
   generateLocalBusinessSchema,
+  generateServiceCatalogSchema,
   generateFAQSchema,
   generateWebSiteSchema,
   generateAuthorSchema,
@@ -34,10 +35,11 @@ export const HomePage: React.FC = () => {
       canonicalUrl: BASE_URL,
       ogType: 'website',
       ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Atlanta Plumbing 24/7 Emergency Dispatch Truck and Master Plumber Team',
+      ogImageAlt: 'Atlanta Plumbing Services 24/7 Emergency Dispatch Truck and Master Plumber Team',
       schemas: [
         generateWebSiteSchema(),
         generateLocalBusinessSchema(),
+        generateServiceCatalogSchema(),
         generateAuthorSchema(),
         generateFAQSchema(HOME_FAQS, BASE_URL),
         generateBreadcrumbSchema([
@@ -176,7 +178,7 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      <FAQAccordion faqs={HOME_FAQS} />
+      <FAQAccordion faqs={HOME_FAQS} title="Atlanta Plumbing FAQs" />
     </main>
   );
 };

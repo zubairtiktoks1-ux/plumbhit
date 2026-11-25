@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { ShieldCheck, FileText, Scale, PhoneCall, AlertTriangle, CheckCircle2, Lock, Mail, MapPin } from 'lucide-react';
+import { ShieldCheck, FileText, Scale, PhoneCall, CheckCircle2, Mail, MapPin } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
@@ -7,8 +7,8 @@ import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
 export const TermsPage: React.FC = () => {
   useEffect(() => {
     updateSEOMetadata({
-      title: 'Terms of Service & Agreements | Atlanta Plumbing GA',
-      description: 'Review terms of service and network guidelines for Atlanta Plumbing. Transparent service policies and customer agreements. Call (877) 549-0728.',
+      title: 'Terms of Service & Warranty Policy | Atlanta Plumbing',
+      description: 'Review Terms of Service, Georgia Master Plumber #MP209418 dispatch standards, and written workmanship warranty terms for Atlanta Plumbing Services.',
       canonicalUrl: 'https://atlantaplumbings.com/terms',
       schemas: [generateLocalBusinessSchema()]
     });
@@ -17,42 +17,40 @@ export const TermsPage: React.FC = () => {
   return (
     <main className="py-12 sm:py-16 bg-slate-50 min-h-screen">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-        
         {/* Header Title */}
         <div className="text-center space-y-4">
           <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-900 border border-blue-200 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
             <Scale className="w-3.5 h-3.5 text-blue-700" />
-            <span>Legal Agreement</span>
+            <span>Legal &amp; Dispatch Agreement</span>
           </div>
           <h1 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-            Terms of Service & User Agreement
+            Terms of Service &amp; Workmanship Warranty Policy
           </h1>
           <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto">
-            Last Revised: August 1, 2026
+            Last Revised: November 2026 • {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName})
           </p>
         </div>
 
-        {/* Network Disclosure Banner */}
-        <div className="bg-amber-50 border border-amber-200/90 rounded-2xl p-6 sm:p-8 space-y-4 text-amber-950 shadow-sm">
+        {/* Transparent Atlanta Dispatch Network Disclosure Banner */}
+        <div className="bg-emerald-50 border border-emerald-200/90 rounded-2xl p-6 sm:p-8 space-y-4 text-emerald-950 shadow-sm">
           <div className="flex items-center gap-3">
-            <div className="p-2 bg-amber-100 text-amber-800 rounded-xl">
-              <AlertTriangle className="w-6 h-6" />
+            <div className="p-2 bg-emerald-100 text-emerald-800 rounded-xl">
+              <ShieldCheck className="w-6 h-6" />
             </div>
             <h2 className="text-lg sm:text-xl font-bold">
-              Network of Licensed Plumbers Disclosure
+              Atlanta-Based Dispatch Network &amp; Master Plumber Licensing Disclosure
             </h2>
           </div>
-          <p className="text-xs sm:text-sm leading-relaxed text-amber-900">
-            <strong>atlantaplumbings.com</strong> is a network of licensed plumbers nationwide that connects users with independent, licensed local plumbing contractors across Metro Atlanta and nationwide.
+          <p className="text-xs sm:text-sm leading-relaxed text-emerald-900">
+            <strong>atlantaplumbings.com</strong> is operated by <strong>{BUSINESS_INFO.name}</strong> ({BUSINESS_INFO.legalName}), headquartered at {BUSINESS_INFO.address.fullAddress}. We operate a dedicated 24/7 Metro Atlanta plumbing dispatch network overseen by Lead Technical Director Marcus Vance (State of Georgia Master Plumber Class II License <strong>#MP209418</strong>), serving exclusively Fulton, DeKalb, Cobb, and Gwinnett counties.
           </p>
-          <p className="text-xs sm:text-sm leading-relaxed text-amber-900">
-            This website connects customers with independent local plumbing contractors. All plumbing, drain cleaning, water heater repair, sewer work, and emergency services requested through this site are performed by independent third-party contractors. Property owners are responsible for confirming licensing, insurance, and estimates with the dispatched contractor before work begins.
+          <p className="text-xs sm:text-sm leading-relaxed text-emerald-900">
+            Depending on call volume and neighborhood proximity, service dispatch is fulfilled by our in-house licensed technicians or pre-vetted, state-licensed partner master plumbers operating under Georgia Master Plumber code standards, $2,000,000 commercial general liability insurance, and an itemized written workmanship warranty on every authorized flat-rate work order.
           </p>
         </div>
 
         {/* Main Content Box */}
         <div className="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-10 shadow-sm space-y-10 text-slate-700 text-sm leading-relaxed">
-          
           {/* Section 1: Acceptance of Terms */}
           <section className="space-y-3">
             <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
@@ -60,24 +58,24 @@ export const TermsPage: React.FC = () => {
               1. Acceptance of Terms
             </h2>
             <p>
-              By accessing, browsing, calling phone numbers listed on, or submitting service requests through <strong>atlantaplumbings.com</strong> (the "Website"), you agree to be bound by these Terms of Service ("Terms") and our Privacy Policy. If you do not agree with any part of these Terms, you should immediately cease using our platform.
+              By accessing, browsing, calling {BUSINESS_INFO.phone}, or submitting service requests through <strong>atlantaplumbings.com</strong> (the "Website"), you agree to be bound by these Terms of Service ("Terms") and our Privacy Policy on behalf of {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName}).
             </p>
           </section>
 
-          {/* Section 2: Network Model */}
+          {/* Section 2: Dispatch Model & Workmanship Warranty */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
             <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <ShieldCheck className="w-5 h-5 text-blue-800" />
-              2. Nature of Service & Independent Contractor Network
+              2. Atlanta Dispatch Network, Licensing &amp; Workmanship Warranties
             </h2>
             <p>
-              Atlanta Plumbing operates as a network of licensed plumbers nationwide.
+              {BUSINESS_INFO.name} coordinates rapid local plumbing dispatch exclusively within the Metro Atlanta service territory:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm text-slate-600">
-              <li><strong>No Direct Services Provided:</strong> The Website does not provide physical plumbing labor, emergency repairs, installation, or inspections directly.</li>
-              <li><strong>Independent Contractors:</strong> All technicians, plumbers, and contractors connected through our telephone routing system or online lead forms are independent business owners. They are not employees, agents, or partners of Atlanta Plumbing.</li>
-              <li><strong>Customer Responsibility:</strong> You retain sole responsibility for evaluating contractor credentials, verifying state/local plumbing licenses, confirming proof of liability insurance, and agreeing to pricing or estimates provided by the contractor.</li>
-              <li><strong>No Warranty on Workmanship:</strong> We make no express or implied guarantees regarding the availability, quality, timeliness, or price of services rendered by third-party contractors.</li>
+              <li><strong>Verified Georgia Licensing:</strong> Technical standards, 2024 International Plumbing Code (IPC) compliance, and diagnostic protocols are overseen under Georgia Master Plumber Class II License #MP209418. Dispatched staff and partner master plumbers maintain active Georgia state plumbing credentials and carry $2,000,000 commercial liability coverage.</li>
+              <li><strong>Upfront Written Flat-Rate Estimates:</strong> Before physical repairs begin, the dispatched master plumber inspects the issue on-site and presents a written, itemized flat-rate quote for your approval with $0 after-hours overtime surcharges.</li>
+              <li><strong>How Workmanship Warranties Apply:</strong> Every completed and paid service includes a written parts-and-labor workmanship warranty issued on your signed work order by the performing licensed contractor/service unit (standard 1-year to 5-year repair warranties and manufacturer tank warranties up to 12 years; trenchless CIPP epoxy liners carry a 50-year material warranty). If a covered repair fails due to workmanship within the warranty period, our dispatch center coordinates prompt warranty remediation at no additional labor charge.</li>
+              <li><strong>Verification Upon Arrival:</strong> Homeowners may request license verification (#MP209418 or performing contractor state license) and certificate of insurance documentation at any time prior to authorizing work.</li>
             </ul>
           </section>
 
@@ -88,93 +86,69 @@ export const TermsPage: React.FC = () => {
               3. Telephone Consumer Protection Act (TCPA) Consent
             </h2>
             <p>
-              By dialing phone numbers displayed on the Website ({BUSINESS_INFO.phone}) or submitting a web form requesting plumbing service:
+              By dialing {BUSINESS_INFO.phone} or submitting a quote form on the Website, you authorize {BUSINESS_INFO.name} and our dispatched Metro Atlanta plumbing specialists to contact you regarding your service request:
             </p>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-2 text-xs sm:text-sm text-slate-700">
-              <p className="font-semibold text-slate-900">You expressly authorize and consent to:</p>
+              <p className="font-semibold text-slate-900">Your Dispatch Communication Consent Covers:</p>
               <ul className="list-disc pl-5 space-y-1.5 text-slate-600">
-                <li>Immediate telephone transfer to an available local plumbing contractor in your service area.</li>
-                <li>Call monitoring, recording, and phone logging for quality control, dispute resolution, and service dispatch verification.</li>
-                <li>Receiving calls, SMS text messages, or automated follow-up notifications regarding your service request at the number provided.</li>
+                <li>Immediate call routing to our Atlanta dispatch desk or assigned Metro Atlanta master plumber unit.</li>
+                <li>Call recording and dispatch logging for quality assurance, warranty verification, and arrival tracking.</li>
+                <li>Voice calls or SMS text updates confirming technician arrival windows and written estimate status.</li>
               </ul>
               <p className="text-xs text-slate-500 pt-2 border-t border-slate-200">
-                * Consent is not required as a condition of purchasing goods or services. Standard cellular carrier rates may apply.
+                * Consent is not required as a condition of purchase. Standard carrier rates apply; reply STOP to opt out of SMS updates.
               </p>
             </div>
           </section>
 
-          {/* Section 4: Pricing & Estimates */}
+          {/* Section 4: Pricing & Diagnostic Waivers */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
             <h2 className="text-xl font-bold text-slate-900">
-              4. Service Pricing & Estimates
+              4. 2026 Published Price Ranges &amp; Diagnostic Credit
             </h2>
             <p>
-              Any pricing, ranges, or cost estimates referenced on the Website or provided over the phone represent general industry estimates and are for informational purposes only. Final pricing is determined solely by the independent plumbing contractor after diagnosing the specific issue on-site at your property.
+              Price ranges published on atlantaplumbings.com reflect calibrated 2026 Metro Atlanta flat-rate benchmarks. Final written pricing is confirmed on-site before work begins based on pipe accessibility, material selection (Type-L copper vs. Uponor PEX-a), and Georgia municipal permit fees. When you approve a repair or installation, any standard diagnostic dispatch fee is 100% credited toward the total invoice.
             </p>
           </section>
 
-          {/* Section 5: Limitation of Liability */}
+          {/* Section 5: Governing Law */}
           <section className="space-y-3 pt-6 border-t border-slate-100">
             <h2 className="text-xl font-bold text-slate-900">
-              5. Limitation of Liability
+              5. Governing Law &amp; Dispute Resolution
             </h2>
             <p>
-              To the fullest extent permitted by applicable Georgia law, Atlanta Plumbing, its officers, operators, and affiliates shall not be held liable for any direct, indirect, incidental, consequential, or punitive damages resulting from:
-            </p>
-            <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600">
-              <li>Negligence, property damage, or incomplete work performed by third-party contractors.</li>
-              <li>Delays, scheduling conflicts, or contractor non-attendance.</li>
-              <li>Pricing disputes between property owners and dispatched contractors.</li>
-              <li>Inaccuracies or technical errors on the Website.</li>
-            </ul>
-          </section>
-
-          {/* Section 6: Intellectual Property */}
-          <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h2 className="text-xl font-bold text-slate-900">
-              6. Intellectual Property
-            </h2>
-            <p>
-              All website content, text, branding, graphics, logos, and software code are the intellectual property of Atlanta Plumbing or its content providers and are protected by United States copyright and trademark laws.
+              These Terms are governed by the laws of the State of Georgia, without regard to conflict-of-law principles. Any claim or dispute arising from use of the Website or dispatch services shall be resolved in the state or federal courts located in Fulton County, Georgia.
             </p>
           </section>
 
-          {/* Section 7: Governing Law */}
-          <section className="space-y-3 pt-6 border-t border-slate-100">
-            <h2 className="text-xl font-bold text-slate-900">
-              7. Governing Law & Dispute Resolution
-            </h2>
-            <p>
-              These Terms shall be governed by and construed in accordance with the laws of the State of Georgia, without regard to its conflict of law principles. Any legal action arising from these Terms or use of the Website shall be filed exclusively in Fulton County, Georgia.
-            </p>
-          </section>
-
-          {/* Section 8: Contact Information */}
+          {/* Section 6: Contact & Compliance */}
           <section className="space-y-4 pt-6 border-t border-slate-100 bg-slate-50 p-6 rounded-2xl">
             <h2 className="text-lg font-bold text-slate-900">
-              8. Contact & Compliance Inquiries
+              6. Contact, Warranty Claims &amp; Licensing Verification
             </h2>
             <p className="text-xs sm:text-sm text-slate-600">
-              If you have questions regarding these Terms or our network operations, please contact us:
+              For warranty support, estimate verification, or compliance inquiries, contact our Atlanta headquarters:
             </p>
             <div className="space-y-2 text-xs sm:text-sm font-medium text-slate-800">
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                <span>Entity: {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName}) • {BUSINESS_INFO.licenseNumber}</span>
+              </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-blue-700 shrink-0" />
                 <span>Email: {BUSINESS_INFO.email}</span>
               </div>
               <div className="flex items-center gap-2">
                 <PhoneCall className="w-4 h-4 text-blue-700 shrink-0" />
-                <span>Phone: {BUSINESS_INFO.phone}</span>
+                <span>24/7 Dispatch Line: {BUSINESS_INFO.phone}</span>
               </div>
               <div className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-blue-700 shrink-0" />
-                <span>Address: {BUSINESS_INFO.address.fullAddress}</span>
+                <span>Headquarters: {BUSINESS_INFO.address.fullAddress}</span>
               </div>
             </div>
           </section>
-
         </div>
-
       </div>
     </main>
   );

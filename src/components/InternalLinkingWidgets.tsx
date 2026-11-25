@@ -53,7 +53,7 @@ export const ServiceLocationsCoverage: React.FC<{
           href="/service-area"
           className="text-xs font-bold text-blue-900 hover:text-blue-700 flex items-center gap-1 shrink-0"
         >
-          <span>All 20 Service Zones</span>
+          <span>All 33 Service Zones</span>
           <ArrowRight className="w-3.5 h-3.5" />
         </Link>
       </div>
@@ -352,7 +352,7 @@ export const LocationCategorizedServices: React.FC<{
           <span>Full Master Plumbing Catalog</span>
         </div>
         <h2 className="text-2xl sm:text-3xl font-black text-white">
-          All 18 Plumbing Services Available in {neighborhoodName}
+          All 19 Plumbing Services Available in {neighborhoodName}
         </h2>
         <p className="text-xs sm:text-sm text-slate-300">
           Every repair is executed by Georgia-licensed master plumbers with upfront flat-rate pricing and 100% code compliance.
@@ -541,7 +541,7 @@ export const BlogLocationHubs: React.FC = () => {
           <span>Metro Atlanta Emergency Dispatch Hubs</span>
         </span>
         <Link href="/service-area" className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1">
-          <span>View All 20 Zones</span>
+          <span>View All 33 Zones</span>
           <ArrowRight className="w-3 h-3" />
         </Link>
       </div>

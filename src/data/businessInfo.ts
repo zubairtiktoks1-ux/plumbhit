@@ -1,9 +1,9 @@
 import { BusinessInfo } from '../types';
 
 export const BUSINESS_INFO: BusinessInfo = {
-  name: 'Atlanta Plumbing',
+  name: 'Atlanta Plumbing Services',
   legalName: 'Atlanta Plumbing Company LLC',
-  tagline: "Metro Atlanta 24/7 Emergency Plumbing Services & Certified Local Dispatch",
+  tagline: 'Metro Atlanta 24/7 Emergency Plumbing Services & Licensed Local Dispatch',
   phone: '(877) 549-0728',
   formattedPhone: '8775490728',
   email: 'service@atlantaplumbings.com',
@@ -46,22 +46,22 @@ export const POPULAR_ZIP_CODES = [
 export const SERVICE_GUARANTEES = [
   {
     title: 'Upfront Flat-Rate Pricing',
-    description: 'No hidden fees or surprises. We quote the exact price before starting any work.',
+    description: 'No hidden fees or overtime surcharges. Every job begins with a guaranteed fixed written quote before work starts.',
     icon: 'DollarSign'
   },
   {
-    title: '24/7 Metro Atlanta Emergency Dispatch',
-    description: 'Our licensed local plumbers dispatch in fully stocked diagnostic vehicles across Fulton, DeKalb, Cobb & Gwinnett within 25-35 minutes.',
+    title: '24/7 Metro Atlanta Dispatch',
+    description: 'Our Atlanta-based dispatch network coordinates licensed local plumbers across Fulton, DeKalb, Cobb & Gwinnett within 25–35 minutes.',
     icon: 'Clock'
   },
   {
-    title: '100% Workmanship Guarantee',
-    description: 'If you are not satisfied with our repair or installation, our certified technicians will return and resolve it immediately.',
+    title: 'Written Workmanship Warranty',
+    description: 'All authorized repairs and installations carry an itemized written parts-and-labor warranty issued on your flat-rate work order.',
     icon: 'ShieldCheck'
   },
   {
-    title: 'Licensed & Fully Insured',
-    description: 'State-certified master plumbers with up to $2M comprehensive liability coverage in Georgia.',
+    title: 'GA License #MP209418 & Insured',
+    description: 'Overseen under Georgia Master Plumber Class II License #MP209418 with $2,000,000 comprehensive commercial liability coverage.',
     icon: 'Award'
   }
 ];

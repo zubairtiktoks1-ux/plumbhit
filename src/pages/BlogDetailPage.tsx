@@ -13,15 +13,11 @@ import {
   ArrowLeft, 
   ArrowRight, 
   HelpCircle, 
-  ChevronDown, 
   BookOpen, 
   List,
   CheckCircle2,
   FileCheck2,
-  AlertTriangle,
-  Flame,
   Wrench,
-  Sparkles,
   Printer,
   Activity,
   Hammer
@@ -77,7 +73,6 @@ export const BlogDetailPage: React.FC = () => {
   }, [post]);
 
   const [copiedLink, setCopiedLink] = useState(false);
-  const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const [scrollProgress, setScrollProgress] = useState(0);
 
   useEffect(() => {
@@ -147,12 +142,12 @@ export const BlogDetailPage: React.FC = () => {
     }
 
     if (post.faqs && post.faqs.length > 0) {
-      const faqSchema = generateFAQSchema(post.faqs);
+      const faqSchema = generateFAQSchema(post.faqs, `https://atlantaplumbings.com/blog/${post.slug}`);
       if (faqSchema) schemas.push(faqSchema);
     }
 
     updateSEOMetadata({
-      title: post.metaTitle || `${post.title} | Atlanta Plumbing`,
+      title: post.metaTitle || `${post.title} | Atlanta Plumbing Services`,
       description: post.metaDescription,
       canonicalUrl: `https://atlantaplumbings.com/blog/${post.slug}`,
       ogType: 'article',
@@ -561,63 +556,30 @@ export const BlogDetailPage: React.FC = () => {
 
         {/* Frequently Asked Questions Section */}
         {post.faqs && post.faqs.length > 0 && (
-          <section 
-            className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6"
-            itemScope
-            itemType="https://schema.org/FAQPage"
-          >
+          <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
             <div className="space-y-1">
               <div className="inline-flex items-center gap-1.5 text-blue-900 text-xs font-bold uppercase tracking-wider">
                 <HelpCircle className="w-4 h-4" />
-                <span>Expert Q&A • Google Rich Results</span>
+                <span>Expert Q&amp;A • 2026 Verified</span>
               </div>
               <h2 className="text-xl sm:text-2xl font-black text-slate-900">
                 Frequently Asked Questions
               </h2>
             </div>
 
-            <div className="space-y-3">
+            <div className="space-y-4">
               {post.faqs.map((faq, idx) => (
-                <div
+                <article
                   key={idx}
-                  className="border border-slate-200 rounded-2xl overflow-hidden transition-colors"
-                  itemScope
-                  itemProp="mainEntity"
-                  itemType="https://schema.org/Question"
+                  className="border border-slate-200 rounded-2xl overflow-hidden bg-white"
                 >
-                  <button
-                    onClick={() => setOpenFaqIndex(openFaqIndex === idx ? null : idx)}
-                    className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 bg-slate-50 hover:bg-slate-100 transition-colors"
-                  >
-                    <span className="text-sm font-bold text-slate-900" itemProp="name">{faq.question}</span>
-                    <ChevronDown
-                      className={`w-4 h-4 text-slate-500 transition-transform ${
-                        openFaqIndex === idx ? 'rotate-180 text-blue-900' : ''
-                      }`}
-                    />
-                  </button>
-                  {openFaqIndex === idx && (
-                    <div 
-                      className="px-5 py-4 text-xs sm:text-sm text-slate-600 bg-white leading-relaxed border-t border-slate-100"
-                      itemProp="acceptedAnswer"
-                      itemScope
-                      itemType="https://schema.org/Answer"
-                    >
-                      <div itemProp="text">{faq.answer}</div>
-                    </div>
-                  )}
-                  {/* Provide crawler accessible text when accordion is collapsed */}
-                  {openFaqIndex !== idx && (
-                    <div 
-                      className="sr-only"
-                      itemProp="acceptedAnswer"
-                      itemScope
-                      itemType="https://schema.org/Answer"
-                    >
-                      <div itemProp="text">{faq.answer}</div>
-                    </div>
-                  )}
-                </div>
+                  <h3 className="px-5 py-3.5 text-sm sm:text-base font-bold text-slate-900 bg-slate-50 border-b border-slate-200/80 leading-snug">
+                    {faq.question}
+                  </h3>
+                  <p className="px-5 py-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                    {faq.answer}
+                  </p>
+                </article>
               ))}
             </div>
           </section>

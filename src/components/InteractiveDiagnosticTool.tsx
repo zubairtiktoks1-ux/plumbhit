@@ -692,6 +692,95 @@ export const InteractiveDiagnosticTool: React.FC = () => {
         </div>
 
       </div>
+
+      {/* Complete 22-Scenario DOM Indexable Reference (Accessible <details>/<summary> for Crawlers & AI Parsers) */}
+      <div className="pt-6 border-t border-slate-200 space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h3 className="text-base sm:text-lg font-black text-slate-900">
+              Complete Atlanta Plumbing Diagnostic Index (All {DIAGNOSTIC_SCENARIOS.length} Scenarios)
+            </h3>
+            <p className="text-xs text-slate-500">
+              Expand any scenario below to review the immediate homeowner safety action, root cause, 2026 Atlanta flat-rate cost range, and Georgia / 2024 IPC code mandate.
+            </p>
+          </div>
+          <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full shrink-0 w-fit">
+            2026 Verified • #MP209418
+          </span>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+          {DIAGNOSTIC_SCENARIOS.map((scenario, idx) => (
+            <details
+              key={scenario.id}
+              className="group bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden open:bg-white open:border-emerald-300 open:shadow-sm transition-all"
+            >
+              <summary className="cursor-pointer list-none p-4 flex items-start justify-between gap-3 hover:bg-slate-100/70 transition-colors">
+                <div className="space-y-1 min-w-0">
+                  <div className="flex flex-wrap items-center gap-2 text-[10px] font-bold uppercase tracking-wider">
+                    <span className="text-emerald-700 bg-emerald-100/80 px-2 py-0.5 rounded">
+                      #{idx + 1} • {scenario.shortTag}
+                    </span>
+                    <span className="text-slate-600 font-semibold">
+                      {scenario.costRange2026.split('|')[0].trim()}
+                    </span>
+                  </div>
+                  <h4 className="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
+                    {scenario.symptomTitle}
+                  </h4>
+                </div>
+                <span className="text-[11px] font-bold text-blue-900 shrink-0 mt-1 group-open:hidden">
+                  Details +
+                </span>
+                <span className="text-[11px] font-bold text-emerald-700 shrink-0 mt-1 hidden group-open:inline">
+                  Hide −
+                </span>
+              </summary>
+
+              <dl className="px-4 pb-4 pt-2 border-t border-slate-200/80 space-y-2.5 text-xs text-slate-700 bg-white">
+                <div>
+                  <dt className="font-bold text-amber-800 uppercase text-[10px] tracking-wider">Immediate Safety Action ({scenario.urgencyLevel})</dt>
+                  <dd className="leading-relaxed mt-0.5">{scenario.immediateAction}</dd>
+                </div>
+                <div>
+                  <dt className="font-bold text-slate-900 uppercase text-[10px] tracking-wider">Probable Root Cause</dt>
+                  <dd className="leading-relaxed mt-0.5">{scenario.likelyDiagnosis}</dd>
+                </div>
+                <div>
+                  <dt className="font-bold text-blue-900 uppercase text-[10px] tracking-wider">Professional Solution</dt>
+                  <dd className="leading-relaxed mt-0.5">{scenario.professionalSolution}</dd>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+                  <div className="bg-emerald-50/70 border border-emerald-200/80 rounded-xl p-2.5">
+                    <dt className="font-bold text-emerald-900 uppercase text-[10px] tracking-wider">2026 Metro Atlanta Cost Range</dt>
+                    <dd className="font-extrabold text-emerald-800 mt-0.5">{scenario.costRange2026}</dd>
+                  </div>
+                  <div className="bg-slate-50 border border-slate-200 rounded-xl p-2.5">
+                    <dt className="font-bold text-slate-800 uppercase text-[10px] tracking-wider">Georgia / 2024 IPC Code Note</dt>
+                    <dd className="text-slate-600 mt-0.5">{scenario.codeStandard}</dd>
+                  </div>
+                </div>
+                <div className="pt-1 flex items-center justify-between gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setSelectedId(scenario.id)}
+                    className="text-[11px] font-bold text-blue-900 hover:underline"
+                  >
+                    Focus in Top Inspector ↑
+                  </button>
+                  <Link
+                    href={`/service/${scenario.targetServiceSlug}`}
+                    className="text-[11px] font-bold text-emerald-700 hover:underline flex items-center gap-1"
+                  >
+                    <span>View Service Page</span>
+                    <ArrowRight className="w-3 h-3" />
+                  </Link>
+                </div>
+              </dl>
+            </details>
+          ))}
+        </div>
+      </div>
     </section>
   );
 };

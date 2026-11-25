@@ -20,7 +20,7 @@ export const NeighborhoodSelector: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
           <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3.5 py-1.5 rounded-full uppercase tracking-wider">
-            Metro Atlanta Coverage • 20+ Service Hubs
+            Metro Atlanta Coverage • {NEIGHBORHOODS_DATA.length} Service Hubs
           </span>
           <h2 className="text-3xl sm:text-4xl font-black tracking-tight">
             Metro Atlanta Dispatch & Local Neighborhood Hubs

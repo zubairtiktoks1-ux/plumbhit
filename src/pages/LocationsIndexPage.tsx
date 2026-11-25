@@ -180,7 +180,7 @@ export const LocationsIndexPage: React.FC = () => {
               href="/services"
               className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1 shrink-0"
             >
-              <span>View All 18 Services</span>
+              <span>View All {SERVICES_DATA.length} Services</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>

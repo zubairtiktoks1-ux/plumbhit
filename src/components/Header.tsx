@@ -69,7 +69,7 @@ export const Header: React.FC = () => {
               <div className="absolute top-full left-0 w-80 bg-white border border-slate-200 rounded-2xl shadow-xl p-4 grid grid-cols-1 gap-1 animate-fade-in z-50">
                 <div className="text-[11px] uppercase tracking-wider text-slate-400 font-bold px-3 py-1 border-b border-slate-100 mb-1 flex items-center justify-between">
                   <span>Atlanta Plumbing Services</span>
-                  <span className="text-emerald-600">18 Services</span>
+                  <span className="text-emerald-600">{SERVICES_DATA.length} Services</span>
                 </div>
                 {SERVICES_DATA.slice(0, 8).map((service) => (
                   <Link
@@ -112,7 +112,7 @@ export const Header: React.FC = () => {
               <div className="absolute top-full left-0 w-80 bg-white border border-slate-200 rounded-2xl shadow-xl p-4 grid grid-cols-1 gap-1 animate-fade-in z-50">
                 <div className="text-[11px] uppercase tracking-wider text-slate-400 font-bold px-3 py-1 border-b border-slate-100 mb-1 flex items-center justify-between">
                   <span>Atlanta Neighborhoods</span>
-                  <span className="text-emerald-600">20 Locations</span>
+                  <span className="text-emerald-600">{NEIGHBORHOODS_DATA.length} Locations</span>
                 </div>
                 {NEIGHBORHOODS_DATA.slice(0, 8).map((nh) => (
                   <Link

@@ -7,8 +7,8 @@ interface FreeQuoteWidgetProps {
 }
 
 export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
-  title = "Get a Free Instant Plumbing Quote",
-  subtitle = "Fill out the quick form below to connect with top-rated licensed plumbers across Metro Atlanta, Georgia.",
+  title = 'Get a Free Instant Plumbing Quote',
+  subtitle = 'Complete the quick form below to schedule upfront flat-rate dispatch with Atlanta Plumbing Services across Fulton, DeKalb, Cobb & Gwinnett counties.',
   compact = false,
 }) => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -66,15 +66,15 @@ export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
       <div className="flex items-center justify-center gap-6 pt-2 text-[11px] text-slate-500 font-medium border-t border-slate-100 flex-wrap">
         <span className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
-          Nationwide Coverage
+          Metro Atlanta Coverage
         </span>
         <span className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
-          100% Free Service
+          Free Upfront Estimate
         </span>
         <span className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
-          Licensed Pros
+          GA Master License #MP209418
         </span>
       </div>
     </div>
