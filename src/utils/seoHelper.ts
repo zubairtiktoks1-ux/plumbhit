@@ -117,7 +117,7 @@ export const updateSEOMetadata = ({
     'og:image:alt': ogImageAlt,
     'og:image:width': '1200',
     'og:image:height': '630',
-    'og:site_name': 'Atlanta Plumbing',
+    'og:site_name': 'Atlanta Plumbing Services',
     'og:locale': 'en_US'
   };
 

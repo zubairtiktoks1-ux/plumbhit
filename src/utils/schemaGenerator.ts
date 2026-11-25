@@ -13,11 +13,19 @@ export const generateWebSiteSchema = () => {
     '@type': 'WebSite',
     '@id': `${BASE_URL}/#website`,
     'url': BASE_URL,
-    'name': 'Atlanta Plumbing',
-    'alternateName': ['Atlanta Plumbing GA', 'Atlanta Plumbing Company'],
+    'name': 'Atlanta Plumbing Services',
+    'alternateName': ['Atlanta Plumbing', 'Atlanta Plumbing GA', 'Atlanta Plumbing Company'],
     'description': '24/7 emergency local plumbing contractor in Atlanta GA. Upfront flat-rate water heater repair, hydro-jetting drain cleaning, trenchless CIPP sewer repair & slab leak detection.',
     'publisher': {
       '@id': `${BASE_URL}/#business`
+    },
+    'copyrightHolder': {
+      '@id': `${BASE_URL}/#business`
+    },
+    'publishingPrinciples': `${BASE_URL}/editorial-standards`,
+    'speakable': {
+      '@type': 'SpeakableSpecification',
+      'cssSelector': ['h1', '.aeo-direct-answer', '.aeo-citation-table']
     },
     'potentialAction': {
       '@type': 'SearchAction',
@@ -105,7 +113,7 @@ export const generateLocalBusinessSchema = () => {
     '@id': `${BASE_URL}/#business`,
     'name': BUSINESS_INFO.name,
     'legalName': BUSINESS_INFO.legalName,
-    'alternateName': ['Atlanta Plumbing GA', 'Atlanta Plumbing Company'],
+    'alternateName': ['Atlanta Plumbing Services', 'Atlanta Plumbing GA', 'Atlanta Plumbing Company'],
     'description': "24/7 licensed emergency plumbing contractor in Metro Atlanta GA providing upfront flat-rate water heater repair, hydro-jetting, drain clearing, trenchless sewer replacement, slab leak detection, and commercial plumbing across Fulton, DeKalb, Cobb, and Gwinnett counties.",
     'url': BASE_URL,
     'telephone': BUSINESS_INFO.phone,
@@ -406,6 +414,10 @@ export const generateServiceSchema = (service: ServiceItem) => {
         '.service-quick-facts'
       ]
     },
+    'citation': [
+      'International Plumbing Code (IPC) 2024 with Georgia State Amendments (GA Rule 120-3-3)',
+      'City of Atlanta Department of Watershed Management Technical Standards'
+    ],
     'termsOfService': `${BASE_URL}/terms`
   };
 };
@@ -514,9 +526,15 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
         'h1',
         '.location-intro',
         '.location-aeo-answer',
+        '.aeo-direct-answer',
         '.location-water-infrastructure'
       ]
-    }
+    },
+    'citation': [
+      'International Plumbing Code (IPC) 2024 with Georgia State Amendments (GA Rule 120-3-3)',
+      neighborhood.waterInfrastructure?.buildingCodeStandard ||
+        'City of Atlanta Department of Watershed Management Technical Standards'
+    ]
   };
 };
 

@@ -10,6 +10,7 @@ import { SEOContentBlock } from '../components/SEOContentBlock';
 import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 import { InteractiveDiagnosticTool } from '../components/InteractiveDiagnosticTool';
 import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
+import { AEOCitationMatrix } from '../components/AEOCitationMatrix';
 import { getPublishedBlogPosts, getCurrentDateString } from '../data/blogData';
 import { HOME_FAQS } from '../data/homeFaqs';
 import { updateSEOMetadata } from '../utils/seoHelper';
@@ -28,8 +29,8 @@ export const HomePage: React.FC = () => {
   useEffect(() => {
     const BASE_URL = 'https://atlantaplumbings.com';
     updateSEOMetadata({
-      title: '24 Hour Plumber Atlanta GA | 24/7 Emergency Plumbing',
-      description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing provides 24/7 dispatch, drain cleaning, water heaters & sewer repairs. Call (877) 549-0728.',
+      title: 'Atlanta Plumbing Services | 24/7 Emergency Plumber',
+      description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing Services provides 24/7 dispatch, drain cleaning, water heaters & sewer repairs. Call (877) 549-0728.',
       canonicalUrl: BASE_URL,
       ogType: 'website',
       ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -165,6 +166,7 @@ export const HomePage: React.FC = () => {
       </section>
 
       <NeighborhoodSelector />
+      <AEOCitationMatrix />
       <SEOContentBlock />
 
       {/* Georgia State Plumbing Code Compliance Box */}

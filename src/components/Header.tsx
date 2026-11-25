@@ -30,11 +30,11 @@ export const Header: React.FC = () => {
             AP
           </div>
           <div>
-            <span className="text-lg font-bold leading-none text-blue-900 uppercase tracking-tighter block">
-              Atlanta Plumbing
+            <span className="text-base sm:text-lg font-bold leading-none text-blue-900 uppercase tracking-tighter block">
+              Atlanta Plumbing Services
             </span>
             <p className="text-[10px] text-emerald-600 font-bold uppercase tracking-widest mt-0.5">
-              Professional Excellence
+              GA License #MP209418 • 24/7
             </p>
           </div>
         </Link>

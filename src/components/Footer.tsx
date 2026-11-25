@@ -18,16 +18,16 @@ export const Footer: React.FC = () => {
               </div>
               <div>
                 <span className="text-lg font-bold leading-none text-blue-900 uppercase tracking-tighter block">
-                  Atlanta Plumbing
+                  Atlanta Plumbing Services
                 </span>
                 <p className="text-[10px] text-emerald-600 font-bold uppercase tracking-widest mt-0.5">
-                  Professional Excellence
+                  GA Master Plumber #MP209418
                 </p>
               </div>
             </Link>
 
             <p className="text-xs text-slate-500 leading-relaxed max-w-sm">
-              Atlanta Plumbing provides 24/7 emergency plumbing dispatch across Metro Atlanta, Fulton, DeKalb, Cobb, and Gwinnett counties. Connecting residential and commercial property owners with certified, insured Georgia master plumbers for flat-rate drain cleaning, water heater replacement, hydro-jetting, sewer repair, and leak detection.
+              Atlanta Plumbing Services provides 24/7 emergency plumbing dispatch across Metro Atlanta, Fulton, DeKalb, Cobb, and Gwinnett counties. Connecting residential and commercial property owners with certified, insured Georgia master plumbers for flat-rate drain cleaning, water heater replacement, hydro-jetting, sewer repair, and leak detection.
             </p>
 
             <div className="space-y-2 text-xs">
