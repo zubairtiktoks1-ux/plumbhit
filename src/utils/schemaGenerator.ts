@@ -90,9 +90,6 @@ export const generateAuthorSchema = () => {
 export const generateLocalBusinessSchema = () => {
   const structuredReviews = REVIEWS_DATA.slice(0, 6).map((rev) => ({
     '@type': 'Review',
-    'itemReviewed': {
-      '@id': `${BASE_URL}/#business`
-    },
     'author': {
       '@type': 'Person',
       'name': rev.author
@@ -352,7 +349,7 @@ export const generateServiceCatalogSchema = () => {
 };
 
 /**
- * Enhanced Service Schema with Provider, Offer, AggregateRating, and Audience Details
+ * Enhanced Service Schema with Provider, Offer, and Audience Details
  */
 export const generateServiceSchema = (service: ServiceItem) => {
   const priceParsed = service.estimatedPriceRange.replace(/[^0-9-]/g, '').split('-');
@@ -421,16 +418,6 @@ export const generateServiceSchema = (service: ServiceItem) => {
       'description': 'Upfront flat-rate estimate guaranteed prior to work commencement. Diagnostic dispatch fee waived with repair.',
       'seller': {
         '@id': `${BASE_URL}/#business`
-      }
-    },
-    'aggregateRating': {
-      '@type': 'AggregateRating',
-      'ratingValue': BUSINESS_INFO.rating.value.toString(),
-      'reviewCount': BUSINESS_INFO.rating.count.toString(),
-      'bestRating': '5',
-      'worstRating': '1',
-      'itemReviewed': {
-        '@id': `${BASE_URL}/service/${service.slug}#service`
       }
     },
     'speakable': {
