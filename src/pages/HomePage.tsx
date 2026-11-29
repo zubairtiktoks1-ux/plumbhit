@@ -11,42 +11,17 @@ import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 import { InteractiveDiagnosticTool } from '../components/InteractiveDiagnosticTool';
 import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 import { AEOCitationMatrix } from '../components/AEOCitationMatrix';
-import { getPublishedBlogPosts, getCurrentDateString } from '../data/blogData';
+import { getPublishedBlogSummaries, getCurrentDateString } from '../data/blogSummaries';
 import { HOME_FAQS } from '../data/homeFaqs';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import {
-  generateLocalBusinessSchema,
-  generateServiceCatalogSchema,
-  generateFAQSchema,
-  generateWebSiteSchema,
-  generateAuthorSchema,
-  generateBreadcrumbSchema
-} from '../utils/schemaGenerator';
+import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
 
 export const HomePage: React.FC = () => {
   const currentDate = getCurrentDateString();
-  const recentBlogPosts = useMemo(() => getPublishedBlogPosts(currentDate).slice(0, 3), [currentDate]);
+  const recentBlogPosts = useMemo(() => getPublishedBlogSummaries(currentDate).slice(0, 3), [currentDate]);
 
   useEffect(() => {
-    const BASE_URL = 'https://atlantaplumbings.com';
-    updateSEOMetadata({
-      title: 'Atlanta Plumbing Services | 24/7 Emergency Plumber',
-      description: 'Need an emergency plumber in Atlanta GA? Atlanta Plumbing Services provides 24/7 dispatch, drain cleaning, water heaters & sewer repairs. Call (877) 549-0728.',
-      canonicalUrl: BASE_URL,
-      ogType: 'website',
-      ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Atlanta Plumbing Services 24/7 Emergency Dispatch Truck and Master Plumber Team',
-      schemas: [
-        generateWebSiteSchema(),
-        generateLocalBusinessSchema(),
-        generateServiceCatalogSchema(),
-        generateAuthorSchema(),
-        generateFAQSchema(HOME_FAQS, BASE_URL),
-        generateBreadcrumbSchema([
-          { name: 'Home', url: BASE_URL }
-        ])
-      ].filter(Boolean) as object[]
-    });
+    updateSEOMetadata(STATIC_ROUTE_SEO.home());
   }, []);
 
   return (
@@ -102,8 +77,11 @@ export const HomePage: React.FC = () => {
                       <img
                         src={post.imageUrl}
                         alt={post.imageAlt || post.title}
+                        width={640}
+                        height={400}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                         loading="lazy"
+                        decoding="async"
                       />
                     </Link>
 
@@ -133,7 +111,7 @@ export const HomePage: React.FC = () => {
 
                   <div className="px-5 py-3 bg-white border-t border-slate-200 flex items-center justify-between text-xs">
                     <span className="text-slate-400 text-[11px]">
-                      {new Date(post.publishDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
+                      {new Date(post.publishDate + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}
                     </span>
                     <Link
                       href={`/blog/${post.slug}`}

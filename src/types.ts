@@ -143,6 +143,8 @@ export interface BlogPost {
   imageAlt?: string;
 }
 
+export type BlogPostSummary = Omit<BlogPost, 'contentMarkdown' | 'faqs' | 'relatedPostSlugs' | 'relatedServiceSlugs'>;
+
 export interface CustomerReview {
   id: string;
   author: string;

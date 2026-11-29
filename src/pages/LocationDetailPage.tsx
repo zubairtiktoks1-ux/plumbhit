@@ -5,7 +5,7 @@ import { BUSINESS_INFO } from '../data/businessInfo';
 import { SERVICES_DATA } from '../data/servicesData';
 import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight, Calculator, BookOpen, FileText, AlertTriangle, Sparkles, Home, Activity, Wrench } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateLocationSchema, generateFAQSchema, generateBreadcrumbSchema } from '../utils/schemaGenerator';
+import { buildLocationSeo } from '../utils/routeSeo';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 import { NotFoundPage } from './NotFoundPage';
@@ -16,7 +16,7 @@ import {
   RelatedSolutionsBySymptom,
   GeorgiaCodeStandardsBox
 } from '../components/InternalLinkingWidgets';
-import { BLOG_POSTS_DATA } from '../data/blogData';
+import { BLOG_SUMMARIES } from '../data/blogSummaries';
 import { NeighborhoodItem } from '../types';
 
 export const findNeighborhoodBySlug = (rawSlug?: string): NeighborhoodItem | undefined => {
@@ -74,35 +74,28 @@ export const LocationDetailPage: React.FC = () => {
       'why-toilet-bubbles-when-shower-drains-atlanta',
       'water-heater-makes-popping-knocking-noise-atlanta',
       'how-much-does-a-plumber-cost-in-atlanta',
-      'polybutylene-pipes-in-atlanta-homes'
+      'polybutylene-pipe-replacement-guide-atlanta'
     ];
     return guideSlugs
-      .map((s) => BLOG_POSTS_DATA.find((p) => p.slug === s))
+      .map((s) => BLOG_SUMMARIES.find((p) => p.slug === s))
       .filter(Boolean)
       .slice(0, 6);
   }, []);
 
+  const cleanH1 = useMemo(() => {
+    if (!neighborhood) return '';
+    if (neighborhood.h1Header) return neighborhood.h1Header;
+    const name = neighborhood.name;
+    if (name.toLowerCase().includes('atlanta')) {
+      return `Emergency Plumber in ${name}, GA`;
+    }
+    return `Emergency Plumber in ${name}, Atlanta GA`;
+  }, [neighborhood]);
+
   useEffect(() => {
     if (neighborhood) {
-      updateSEOMetadata({
-        title: neighborhood.metaTitle,
-        description: neighborhood.metaDescription,
-        canonicalUrl: `https://atlantaplumbings.com/locations/${neighborhood.slug}`,
-        ogType: 'website',
-        ogImage: neighborhood.imageUrl,
-        ogImageAlt: `Emergency Plumber in ${neighborhood.name} GA`,
-        noIndex: false,
-        schemas: [
-          generateLocalBusinessSchema(),
-          generateLocationSchema(neighborhood),
-          generateFAQSchema(neighborhood.faqs, `https://atlantaplumbings.com/locations/${neighborhood.slug}`),
-          generateBreadcrumbSchema([
-            { name: 'Home', url: 'https://atlantaplumbings.com' },
-            { name: 'Service Areas', url: 'https://atlantaplumbings.com/service-area' },
-            { name: `Plumber ${neighborhood.name}`, url: `https://atlantaplumbings.com/locations/${neighborhood.slug}` }
-          ])
-        ].filter(Boolean) as object[]
-      });
+      const seo = buildLocationSeo(neighborhood.slug);
+      if (seo) updateSEOMetadata(seo);
     }
   }, [neighborhood]);
 
@@ -112,15 +105,6 @@ export const LocationDetailPage: React.FC = () => {
 
   const landmarks = neighborhood.keyLandmarks || [neighborhood.landmark];
   const challengesText = neighborhood.localPlumbingChallenges || neighborhood.intro;
-
-  const cleanH1 = useMemo(() => {
-    if (neighborhood.h1Header) return neighborhood.h1Header;
-    const name = neighborhood.name;
-    if (name.toLowerCase().includes('atlanta')) {
-      return `Emergency Plumber in ${name}, GA`;
-    }
-    return `Emergency Plumber in ${name}, Atlanta GA`;
-  }, [neighborhood]);
 
   return (
     <main className="min-h-screen bg-slate-50">
@@ -231,7 +215,10 @@ export const LocationDetailPage: React.FC = () => {
                   <img
                     src={neighborhood.imageUrl}
                     alt={neighborhood.imageAlt || `Emergency plumbing service van dispatched to ${neighborhood.name} Atlanta GA`}
-                    loading="lazy"
+                    width={1200}
+                    height={675}
+                    loading="eager"
+                    fetchPriority="high"
                     decoding="async"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover"

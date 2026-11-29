@@ -7,13 +7,8 @@ import { BUSINESS_INFO } from '../data/businessInfo';
 import { DIAGNOSTIC_FAQS } from '../data/diagnosticFaqs';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { 
-  generateBreadcrumbSchema, 
-  generateFAQSchema, 
-  generateLocalBusinessSchema,
-  generateWebApplicationSchema
-} from '../utils/schemaGenerator';
-import { BLOG_POSTS_DATA } from '../data/blogData';
+import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
+import { BLOG_SUMMARIES } from '../data/blogSummaries';
 import { GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 
 export const DiagnosticPage: React.FC = () => {
@@ -25,7 +20,7 @@ export const DiagnosticPage: React.FC = () => {
     'water-pressure-reducing-valve-prv-failure-signs',
     'how-much-does-a-plumber-cost-in-atlanta'
   ]
-    .map((s) => BLOG_POSTS_DATA.find((p) => p.slug === s))
+    .map((s) => BLOG_SUMMARIES.find((p) => p.slug === s))
     .filter(Boolean);
 
   const topDispatchHubs = [
@@ -40,23 +35,7 @@ export const DiagnosticPage: React.FC = () => {
   ];
 
   useEffect(() => {
-    updateSEOMetadata({
-      title: 'Plumbing Diagnostic Tool & Cost Estimator | Atlanta',
-      description: 'Troubleshoot Atlanta plumbing issues instantly. Diagnose low pressure, clogged drains, water heaters, and slab leaks with 2026 costs.',
-      canonicalUrl: 'https://atlantaplumbings.com/diagnostics',
-      ogImage: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Atlanta Plumbing Services Interactive Diagnostic Tool & Cost Estimator',
-      noIndex: false,
-      schemas: [
-        generateLocalBusinessSchema(),
-        generateWebApplicationSchema(),
-        generateFAQSchema(DIAGNOSTIC_FAQS, 'https://atlantaplumbings.com/diagnostics'),
-        generateBreadcrumbSchema([
-          { name: 'Home', url: 'https://atlantaplumbings.com' },
-          { name: 'Plumbing Diagnostic Tool', url: 'https://atlantaplumbings.com/diagnostics' }
-        ])
-      ].filter(Boolean) as object[]
-    });
+    updateSEOMetadata(STATIC_ROUTE_SEO.diagnostics());
   }, []);
 
   return (

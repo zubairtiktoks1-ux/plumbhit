@@ -1,7 +1,7 @@
 import { SERVICES_DATA } from '../data/servicesData';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
-import { BLOG_POSTS_DATA } from '../data/blogData';
-import { ServiceItem, NeighborhoodItem, BlogPost } from '../types';
+import { BLOG_SUMMARIES } from '../data/blogSummaries';
+import { ServiceItem, NeighborhoodItem, BlogPostSummary } from '../types';
 import { DIAGNOSTIC_SCENARIOS, DiagnosticScenario } from '../components/InteractiveDiagnosticTool';
 
 /**
@@ -39,6 +39,14 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
   'water-heater-installation': [
     'water-heater-repair-vs-replacement',
     'tankless-vs-tank-water-heaters-atlanta',
+    'water-heater-expansion-tank-guide',
+    'georgia-plumbing-permits-when-required'
+  ],
+  'tankless-water-heater-installation': [
+    'tankless-vs-tank-water-heaters-atlanta',
+    'how-to-descale-tankless-water-heater-atlanta',
+    'tankless-water-heater-descaling-flushing-guide',
+    'gas-tankless-vs-electric-hybrid-heat-pump-water-heater',
     'water-heater-expansion-tank-guide',
     'georgia-plumbing-permits-when-required'
   ],
@@ -133,8 +141,9 @@ const SERVICE_COMPLEMENTARY_MAPPING: Record<string, string[]> = {
   'emergency-plumbing': ['leak-detection', 'water-heater-repair', 'drain-cleaning', 'pipe-repair'],
   'plumbing-repair': ['emergency-plumbing', 'faucet-repair', 'toilet-repair', 'pipe-repair'],
   'drain-cleaning': ['sewer-repair', 'sewer-line-replacement', 'garbage-disposal-repair', 'emergency-plumbing'],
-  'water-heater-repair': ['water-heater-installation', 'gas-line-repair', 'pipe-repair', 'emergency-plumbing'],
-  'water-heater-installation': ['water-heater-repair', 'gas-line-repair', 'repiping', 'kitchen-plumbing'],
+  'water-heater-repair': ['water-heater-installation', 'tankless-water-heater-installation', 'gas-line-repair', 'emergency-plumbing'],
+  'water-heater-installation': ['water-heater-repair', 'tankless-water-heater-installation', 'gas-line-repair', 'repiping'],
+  'tankless-water-heater-installation': ['water-heater-installation', 'water-heater-repair', 'gas-line-repair', 'commercial-plumbing'],
   'sewer-repair': ['sewer-line-replacement', 'drain-cleaning', 'leak-detection', 'pipe-repair'],
   'sewer-line-replacement': ['sewer-repair', 'drain-cleaning', 'repiping', 'sump-pump-repair'],
   'leak-detection': ['pipe-repair', 'repiping', 'emergency-plumbing', 'faucet-repair'],
@@ -214,7 +223,7 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
 /**
  * Get related blog posts for a given service slug (up to 6 guides)
  */
-export function getRelatedBlogPostsForService(serviceSlug: string): BlogPost[] {
+export function getRelatedBlogPostsForService(serviceSlug: string): BlogPostSummary[] {
   const blogSlugs = SERVICE_BLOG_MAPPING[serviceSlug] || [
     'how-much-does-a-plumber-cost-in-atlanta',
     'signs-you-need-emergency-plumbing-repair',
@@ -222,12 +231,12 @@ export function getRelatedBlogPostsForService(serviceSlug: string): BlogPost[] {
   ];
 
   const matched = blogSlugs
-    .map((slug) => BLOG_POSTS_DATA.find((p) => p.slug === slug))
-    .filter((post): post is BlogPost => Boolean(post));
+    .map((slug) => BLOG_SUMMARIES.find((p) => p.slug === slug))
+    .filter((post): post is BlogPostSummary => Boolean(post));
 
   // If fewer than 6, fill with relevant published posts
   if (matched.length < 6) {
-    const extra = BLOG_POSTS_DATA.filter((p) => !matched.some((m) => m.slug === p.slug));
+    const extra = BLOG_SUMMARIES.filter((p) => !matched.some((m) => m.slug === p.slug));
     return [...matched, ...extra].slice(0, 6);
   }
 
@@ -399,7 +408,7 @@ export function getGroupedServices(): ServiceCategoryGroup[] {
       categoryName: 'Water Heating Solutions',
       categoryDescription: 'Tankless on-demand conversion, gas & electric tank repairs, and expansion tanks.',
       services: SERVICES_DATA.filter((s) =>
-        ['water-heater-repair', 'water-heater-installation'].includes(s.slug)
+        ['water-heater-repair', 'water-heater-installation', 'tankless-water-heater-installation'].includes(s.slug)
       )
     },
     {

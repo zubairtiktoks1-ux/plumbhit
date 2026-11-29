@@ -1,0 +1,365 @@
+import { HOME_FAQS } from '../data/homeFaqs';
+import { DIAGNOSTIC_FAQS } from '../data/diagnosticFaqs';
+
+const BASE_URL = 'https://atlantaplumbings.com';
+import { SERVICES_DATA } from '../data/servicesData';
+import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
+import {
+  generateWebSiteSchema,
+  generateLocalBusinessSchema,
+  generateServiceCatalogSchema,
+  generateFAQSchema,
+  generateBreadcrumbSchema,
+  generateAuthorSchema,
+  generateWebApplicationSchema,
+  generateContactPageSchema,
+  generateAboutPageSchema,
+  generateCollectionPageSchema,
+  generateWebPageSchema,
+  generateBlogCollectionSchema,
+  generateServiceSchema,
+  generateServiceHowToSchema,
+  generateLocationSchema,
+  generateArticleSchema,
+  extractHowToFromMarkdown
+} from './schemaGenerator';
+import { BlogPost, BlogPostSummary } from '../types';
+import { MetaTagProps } from './seoHelper';
+
+export const STATIC_ROUTE_SEO = {
+  home: (): MetaTagProps => ({
+    title: 'Atlanta Plumbing Services | 24/7 Plumber · $0 Overtime',
+    description:
+      'Need a 24/7 emergency plumber in Atlanta? 25–35 min arrival, $0 overtime fees, upfront flat-rate quotes & GA License #MP209418. Call (877) 549-0728 now.',
+    canonicalUrl: BASE_URL,
+    ogType: 'website',
+    ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+    ogImageAlt: 'Atlanta Plumbing Services 24/7 Emergency Dispatch Truck and Master Plumber Team',
+    schemas: [
+      generateWebSiteSchema(),
+      generateLocalBusinessSchema(),
+      generateServiceCatalogSchema(),
+      generateAuthorSchema(),
+      generateFAQSchema(HOME_FAQS, BASE_URL),
+      generateBreadcrumbSchema([{ name: 'Home', url: BASE_URL }])
+    ].filter(Boolean) as object[]
+  }),
+
+  services: (): MetaTagProps => ({
+    title: '19 Atlanta Plumbing Services & 2026 Flat-Rate Prices',
+    description:
+      'Compare 19 licensed plumbing services in Atlanta with 2026 flat-rate costs, $0 overtime dispatch, drains, tankless water heaters & sewers: (877) 549-0728.',
+    canonicalUrl: `${BASE_URL}/services`,
+    ogType: 'website',
+    ogImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
+    ogImageAlt: 'Atlanta Plumbing Services 19 Master Plumbing Solutions',
+    schemas: [
+      generateLocalBusinessSchema(),
+      generateServiceCatalogSchema(),
+      generateCollectionPageSchema(
+        'Atlanta Master Plumbing Services Directory',
+        '19 specialized emergency, residential, and commercial plumbing solutions across Metro Atlanta with upfront 2026 flat-rate pricing.',
+        `${BASE_URL}/services`,
+        SERVICES_DATA.map((s) => ({ name: s.title, url: `${BASE_URL}/service/${s.slug}` }))
+      ),
+      generateBreadcrumbSchema([
+        { name: 'Home', url: BASE_URL },
+        { name: 'Services', url: `${BASE_URL}/services` }
+      ])
+    ]
+  }),
+
+  serviceArea: (): MetaTagProps => ({
+    title: '33 Atlanta Plumber Service Areas | 25-Min Dispatch Hubs',
+    description:
+      '24/7 emergency plumbers across 33 Metro Atlanta neighborhoods in Fulton, DeKalb, Cobb & Gwinnett with 25–35 min arrival & $0 overtime: (877) 549-0728.',
+    canonicalUrl: `${BASE_URL}/service-area`,
+    ogType: 'website',
+    ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+    ogImageAlt: 'Metro Atlanta 33 Neighborhood Plumber Dispatch Zones',
+    schemas: [
+      generateLocalBusinessSchema(),
+      generateCollectionPageSchema(
+        'Metro Atlanta Plumbing Service Areas & Neighborhood Hubs',
+        '33 local dispatch hubs across Fulton, DeKalb, Cobb, and Gwinnett counties with 25-35 minute rapid arrival.',
+        `${BASE_URL}/service-area`,
+        NEIGHBORHOODS_DATA.map((n) => ({ name: `${n.name} Plumber`, url: `${BASE_URL}/locations/${n.slug}` }))
+      ),
+      generateBreadcrumbSchema([
+        { name: 'Home', url: BASE_URL },
+        { name: 'Service Areas', url: `${BASE_URL}/service-area` }
+      ])
+    ]
+  }),
+
+  diagnostics: (): MetaTagProps => ({
+    title: 'Atlanta Plumbing Diagnostic Tool & 2026 Cost Estimator',
+    description:
+      'Diagnose 22 Atlanta plumbing issues in 30 seconds: water heater leaks, low pressure, sewer backups & slab leaks with 2026 flat-rate costs & GA code notes.',
+    canonicalUrl: `${BASE_URL}/diagnostics`,
+    ogType: 'website',
+    ogImage: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+    ogImageAlt: 'Atlanta Plumbing Services Interactive Diagnostic Tool & Cost Estimator',
+    schemas: [
+      generateLocalBusinessSchema(),
+      generateWebApplicationSchema(),
+      generateFAQSchema(DIAGNOSTIC_FAQS, `${BASE_URL}/diagnostics`),
+      generateBreadcrumbSchema([
+        { name: 'Home', url: BASE_URL },
+        { name: 'Plumbing Diagnostic Tool', url: `${BASE_URL}/diagnostics` }
+      ])
+    ].filter(Boolean) as object[]
+  }),
+
+  quote: (): MetaTagProps => ({
+    title: 'Free Atlanta Plumbing Quote | Upfront Flat-Rate Pricing',
+    description:
+      'Request a free upfront flat-rate estimate from GA Master Plumber #MP209418. $0 overtime fees, 25–35 min dispatch & written warranty. Call (877) 549-0728.',
+    canonicalUrl: `${BASE_URL}/quote`,
+    ogType: 'website',
+    ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+    ogImageAlt: 'Request a Free Plumbing Estimate in Atlanta GA',
+    schemas: [
+      generateLocalBusinessSchema(),
+      generateWebPageSchema(
+        'Free Upfront Plumbing Quote & 2026 Estimate',
+        'Request an upfront flat-rate plumbing estimate for emergency repairs, drain cleaning, water heaters, and sewer replacement across Metro Atlanta.',
+        `${BASE_URL}/quote`
+      ),
+      generateBreadcrumbSchema([
+        { name: 'Home', url: BASE_URL },
+        { name: 'Free Quote', url: `${BASE_URL}/quote` }
+      ])
+    ]
+  }),
+
+  contact: (): MetaTagProps => ({
+    title: 'Contact Atlanta Plumbing Services | 24/7 (877) 549-0728',
+    description:
+      'Call Atlanta Plumbing Services 24/7 at (877) 549-0728 or visit 701 John Wesley Dobbs Ave NE. 25–35 min emergency dispatch & upfront flat-rate quotes.',
+    canonicalUrl: `${BASE_URL}/contact`,
+    ogType: 'website',
+    ogImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
+    ogImageAlt: 'Atlanta Plumbing Services Headquarters & 24/7 Dispatch Desk',
+    schemas: [
+      generateContactPageSchema(),
+      generateLocalBusinessSchema(),
+      generateBreadcrumbSchema([
+        { name: 'Home', url: BASE_URL },
+        { name: 'Contact', url: `${BASE_URL}/contact` }
+      ])
+    ]
+  }),
+
+  about: (): MetaTagProps => ({
+    title: 'About Atlanta Plumbing Services | GA Master #MP209418',
+    description:
+      'Meet Georgia Master Plumber Marcus Vance (#MP209418) and Atlanta Plumbing Services: 22+ years of licensed dispatch across Metro Atlanta. Call (877) 549-0728.',
+    canonicalUrl: `${BASE_URL}/about`,
+    ogType: 'website',
+    ogImage: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80',
+    ogImageAlt: 'Marcus Vance, Chief Master Plumber License #MP209418',
+    schemas: [
+      generateAboutPageSchema(),
+      generateLocalBusinessSchema(),
+      generateAuthorSchema(),
+      generateBreadcrumbSchema([
+        { name: 'Home', url: BASE_URL },
+        { name: 'About Us', url: `${BASE_URL}/about` }
+      ])
+    ]
+  }),
+
+  editorialStandards: (): MetaTagProps => ({
+    title: 'Editorial Standards & Code Review | #MP209418 Policy',
+    description:
+      'Read our technical editorial standards, GA Master Plumber #MP209418 peer-review workflow & 2024 IPC Georgia code verification policy. Call (877) 549-0728.',
+    canonicalUrl: `${BASE_URL}/editorial-standards`,
+    ogType: 'website',
+    ogImage: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80',
+    ogImageAlt: 'Atlanta Plumbing Services Technical Editorial Standards & Review Policy',
+    schemas: [
+      generateWebPageSchema(
+        'Editorial Standards, Fact-Checking & Technical Policy',
+        'Technical editorial guidelines, master plumber peer-review workflow, and Georgia code verification standards.',
+        `${BASE_URL}/editorial-standards`
+      ),
+      generateAuthorSchema(),
+      generateBreadcrumbSchema([
+        { name: 'Home', url: BASE_URL },
+        { name: 'Editorial Standards', url: `${BASE_URL}/editorial-standards` }
+      ])
+    ]
+  }),
+
+  privacy: (): MetaTagProps => ({
+    title: 'Privacy Policy & Dispatch Data | Atlanta Plumbing Services',
+    description:
+      'Read the Privacy Policy for Atlanta Plumbing Services (atlantaplumbings.com). Learn how dispatch, quote, and customer contact records are protected in GA.',
+    canonicalUrl: `${BASE_URL}/privacy`,
+    ogType: 'website',
+    schemas: [
+      generateLocalBusinessSchema(),
+      generateBreadcrumbSchema([
+        { name: 'Home', url: BASE_URL },
+        { name: 'Privacy Policy', url: `${BASE_URL}/privacy` }
+      ])
+    ]
+  }),
+
+  terms: (): MetaTagProps => ({
+    title: 'Terms of Service & Warranty | Atlanta Plumbing Services',
+    description:
+      'Review Terms of Service, Georgia Master Plumber #MP209418 dispatch standards, and written workmanship warranty terms for Atlanta Plumbing Services.',
+    canonicalUrl: `${BASE_URL}/terms`,
+    ogType: 'website',
+    schemas: [
+      generateLocalBusinessSchema(),
+      generateBreadcrumbSchema([
+        { name: 'Home', url: BASE_URL },
+        { name: 'Terms of Service', url: `${BASE_URL}/terms` }
+      ])
+    ]
+  }),
+
+  blogIndex: (
+    publishedPosts: Pick<BlogPost, 'slug' | 'title'>[],
+    page = 1,
+    totalPages = 1
+  ): MetaTagProps => {
+    const safePage = Math.max(1, Math.min(page, Math.max(1, totalPages)));
+    const canonicalUrl = safePage > 1 ? `${BASE_URL}/blog?page=${safePage}` : `${BASE_URL}/blog`;
+    const prevUrl =
+      safePage > 1 ? (safePage === 2 ? `${BASE_URL}/blog` : `${BASE_URL}/blog?page=${safePage - 1}`) : undefined;
+    const nextUrl = safePage < totalPages ? `${BASE_URL}/blog?page=${safePage + 1}` : undefined;
+
+    const title =
+      safePage > 1
+        ? `Atlanta Plumbing Guides — Page ${safePage} of ${totalPages} | 2026`
+        : '365 Atlanta Plumbing Cost Guides & Repair Manuals (2026)';
+
+    const description =
+      safePage > 1
+        ? `Page ${safePage} of ${totalPages}: Browse Metro Atlanta plumbing guides, 2026 flat-rate repair costs & Georgia code answers verified by #MP209418: (877) 549-0728.`
+        : 'Browse 365 Metro Atlanta plumbing guides, 2026 flat-rate repair costs & Georgia IPC code answers verified by Master Plumber #MP209418: (877) 549-0728.';
+
+    return {
+      title,
+      description,
+      canonicalUrl,
+      prevUrl,
+      nextUrl,
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing Services Technical Knowledge Base & Guides',
+      schemas: [
+        generateLocalBusinessSchema(),
+        generateAuthorSchema(),
+        generateBlogCollectionSchema(publishedPosts as BlogPostSummary[]),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: BASE_URL },
+          { name: 'Blog & Weekly Guides', url: `${BASE_URL}/blog` }
+        ])
+      ]
+    };
+  },
+
+  notFound: (pathUrl = `${BASE_URL}/404`): MetaTagProps => ({
+    title: '404 Page Not Found | Atlanta Plumbing Services',
+    description:
+      'The requested page could not be found. Return to Atlanta Plumbing Services or call our 24/7 emergency dispatch line at (877) 549-0728.',
+    canonicalUrl: pathUrl,
+    ogType: 'website',
+    noIndex: true
+  })
+};
+
+export function buildBlogPostSeo(post: BlogPost): MetaTagProps {
+  const schemas: object[] = [
+    generateLocalBusinessSchema(),
+    generateAuthorSchema(),
+    generateArticleSchema(post),
+    generateBreadcrumbSchema([
+      { name: 'Home', url: BASE_URL },
+      { name: 'Blog', url: `${BASE_URL}/blog` },
+      { name: post.title, url: `${BASE_URL}/blog/${post.slug}` }
+    ])
+  ];
+
+  const howToSchema = extractHowToFromMarkdown(post);
+  if (howToSchema) schemas.push(howToSchema);
+
+  if (post.faqs && post.faqs.length > 0) {
+    const faqSchema = generateFAQSchema(post.faqs, `${BASE_URL}/blog/${post.slug}`);
+    if (faqSchema) schemas.push(faqSchema);
+  }
+
+  return {
+    title: post.metaTitle || `${post.title} | Atlanta Plumbing Services`,
+    description: post.metaDescription,
+    canonicalUrl: `${BASE_URL}/blog/${post.slug}`,
+    ogType: 'article',
+    ogImage: post.imageUrl,
+    ogImageAlt: post.imageAlt || post.title,
+    article: {
+      publishedTime: `${post.publishDate}T08:00:00-05:00`,
+      modifiedTime: `${post.publishDate}T08:00:00-05:00`,
+      section: post.category,
+      author: post.author.name
+    },
+    schemas
+  };
+}
+
+export function buildServiceSeo(slug: string): MetaTagProps | null {
+  const service = SERVICES_DATA.find((s) => s.slug === slug);
+  if (!service) return null;
+  const schemas: object[] = [
+    generateLocalBusinessSchema(),
+    generateServiceSchema(service),
+    generateServiceHowToSchema(service),
+    generateFAQSchema(service.faqs, `${BASE_URL}/service/${service.slug}`),
+    generateBreadcrumbSchema([
+      { name: 'Home', url: BASE_URL },
+      { name: 'Services', url: `${BASE_URL}/services` },
+      { name: service.title, url: `${BASE_URL}/service/${service.slug}` }
+    ])
+  ].filter(Boolean) as object[];
+
+  return {
+    title: service.metaTitle,
+    description: service.metaDescription,
+    canonicalUrl: `${BASE_URL}/service/${service.slug}`,
+    ogType: 'website',
+    ogImage: service.imageUrl,
+    ogImageAlt: service.imageAlt || `${service.title} in Atlanta GA`,
+    noIndex: false,
+    schemas
+  };
+}
+
+export function buildLocationSeo(slug: string): MetaTagProps | null {
+  const nh = NEIGHBORHOODS_DATA.find((n) => n.slug === slug);
+  if (!nh) return null;
+  const schemas: object[] = [
+    generateLocalBusinessSchema(),
+    generateLocationSchema(nh),
+    generateFAQSchema(nh.faqs, `${BASE_URL}/locations/${nh.slug}`),
+    generateBreadcrumbSchema([
+      { name: 'Home', url: BASE_URL },
+      { name: 'Service Areas', url: `${BASE_URL}/service-area` },
+      { name: `Plumber ${nh.name}`, url: `${BASE_URL}/locations/${nh.slug}` }
+    ])
+  ].filter(Boolean) as object[];
+
+  return {
+    title: nh.metaTitle,
+    description: nh.metaDescription,
+    canonicalUrl: `${BASE_URL}/locations/${nh.slug}`,
+    ogType: 'website',
+    ogImage: nh.imageUrl,
+    ogImageAlt: nh.imageAlt || `Emergency Plumber in ${nh.name} GA`,
+    noIndex: false,
+    schemas
+  };
+}

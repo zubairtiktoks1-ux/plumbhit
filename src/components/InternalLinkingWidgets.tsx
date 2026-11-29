@@ -19,7 +19,7 @@ import {
   HelpCircle,
   Calculator
 } from 'lucide-react';
-import { ServiceItem, NeighborhoodItem, BlogPost } from '../types';
+import { ServiceItem, NeighborhoodItem, BlogPost, BlogPostSummary } from '../types';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { 
   getGroupedServices, 
@@ -94,7 +94,7 @@ export const ServiceLocationsCoverage: React.FC<{
  */
 export const ServiceGuidesWidget: React.FC<{
   service: ServiceItem;
-  guides: BlogPost[];
+  guides: (BlogPost | BlogPostSummary)[];
 }> = ({ service, guides }) => {
   if (!guides || guides.length === 0) return null;
 
@@ -578,7 +578,7 @@ export const RelatedSolutionsBySymptom: React.FC<{
       likelyCause: "Tank corrosion or failed temperature & pressure relief valve",
       serviceSlug: "water-heater-repair",
       serviceName: "Water Heater Repair",
-      guideSlug: "water-heater-leaking-from-bottom-causes-fixes",
+      guideSlug: "water-heater-leaking-from-bottom-urgent-causes-2026",
       costRange: "$180 - $450",
       urgency: "High"
     },
@@ -614,7 +614,7 @@ export const RelatedSolutionsBySymptom: React.FC<{
       likelyCause: "Blocked roof plumbing vent stack or main drain restriction",
       serviceSlug: "drain-cleaning",
       serviceName: "Hydro-Jetting Drain Cleaning",
-      guideSlug: "gurgling-drain-causes-and-solutions",
+      guideSlug: "why-toilet-bubbles-when-shower-drains-atlanta",
       costRange: "$225 - $495",
       urgency: "Medium"
     },

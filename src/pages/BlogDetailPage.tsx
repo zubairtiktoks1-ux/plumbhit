@@ -1,19 +1,19 @@
 import React, { useEffect, useState, useMemo } from 'react';
 import { useRoute, Link } from 'wouter';
 import Markdown from 'react-markdown';
-import { 
-  Calendar, 
-  Clock, 
-  ChevronRight, 
-  Share2, 
-  Check, 
-  Phone, 
-  ShieldCheck, 
-  Award, 
-  ArrowLeft, 
-  ArrowRight, 
-  HelpCircle, 
-  BookOpen, 
+import {
+  Calendar,
+  Clock,
+  ChevronRight,
+  Share2,
+  Check,
+  Phone,
+  ShieldCheck,
+  Award,
+  ArrowLeft,
+  ArrowRight,
+  HelpCircle,
+  BookOpen,
   List,
   CheckCircle2,
   FileCheck2,
@@ -22,45 +22,88 @@ import {
   Activity,
   Hammer
 } from 'lucide-react';
-import { 
-  getBlogPostBySlug, 
-  getRelatedPublishedPosts, 
-  getPublishedBlogPosts,
-  getCurrentDateString 
-} from '../data/blogData';
+import {
+  getPublishedBlogSummaries,
+  getRelatedBlogSummaries,
+  getCurrentDateString
+} from '../data/blogSummaries';
+import { BlogPost } from '../types';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { 
-  generateArticleSchema, 
-  generateBreadcrumbSchema, 
-  generateFAQSchema,
-  generateLocalBusinessSchema,
-  generateAuthorSchema,
-  extractHowToFromMarkdown
-} from '../utils/schemaGenerator';
+import { buildBlogPostSeo, STATIC_ROUTE_SEO } from '../utils/routeSeo';
 import { getServicesForBlogPost } from '../utils/internalLinking';
-import { 
-  BlogServiceCallout, 
-  BlogLocationHubs, 
+import { useSsrData } from '../utils/ssrDataContext';
+import {
+  BlogServiceCallout,
+  BlogLocationHubs,
   BlogRelatedDiagnosticWidget,
   GeorgiaCodeStandardsBox,
   RelatedSolutionsBySymptom
 } from '../components/InternalLinkingWidgets';
 import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
-import { GoogleSERPPreview } from '../components/GoogleSERPPreview';
+
+function extractTextFromChildren(node: React.ReactNode): string {
+  if (typeof node === 'string' || typeof node === 'number') return String(node);
+  if (Array.isArray(node)) return node.map(extractTextFromChildren).join('');
+  if (React.isValidElement<{ children?: React.ReactNode }>(node)) {
+    return extractTextFromChildren(node.props.children);
+  }
+  return '';
+}
+
+function slugifyHeading(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)/g, '');
+}
 
 export const BlogDetailPage: React.FC = () => {
   const [, params] = useRoute<{ slug: string }>('/blog/:slug');
   const slug = params ? params.slug : '';
   const currentDate = getCurrentDateString();
+  const { initialPost } = useSsrData();
 
-  const post = useMemo(() => getBlogPostBySlug(slug, currentDate), [slug, currentDate]);
-  const relatedPosts = useMemo(() => post ? getRelatedPublishedPosts(post, 6, currentDate) : [], [post, currentDate]);
-  const allPosts = useMemo(() => getPublishedBlogPosts(currentDate), [currentDate]);
+  const [loadedPost, setLoadedPost] = useState<BlogPost | null | undefined>(() =>
+    initialPost && initialPost.slug === slug ? initialPost : undefined
+  );
+
+  useEffect(() => {
+    if (initialPost && initialPost.slug === slug) {
+      setLoadedPost(initialPost);
+      return;
+    }
+
+    let cancelled = false;
+    setLoadedPost(undefined);
+    import('../data/blogData')
+      .then((mod) => {
+        if (!cancelled) {
+          setLoadedPost(mod.getBlogPostBySlug(slug, currentDate) || null);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setLoadedPost(null);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [slug, initialPost, currentDate]);
+
+  const post = loadedPost;
+
+  const relatedPosts = useMemo(
+    () => (post ? getRelatedBlogSummaries(post, 6) : []),
+    [post]
+  );
+  const allPosts = useMemo(() => getPublishedBlogSummaries(currentDate), [currentDate]);
 
   const { prevPost, nextPost } = useMemo(() => {
     if (!post || allPosts.length === 0) return { prevPost: null, nextPost: null };
-    const currentIndex = allPosts.findIndex(p => p.slug === post.slug);
+    const currentIndex = allPosts.findIndex((p) => p.slug === post.slug);
     if (currentIndex === -1) return { prevPost: null, nextPost: null };
 
     const prev = currentIndex > 0 ? allPosts[currentIndex - 1] : allPosts[allPosts.length - 1];
@@ -93,74 +136,42 @@ export const BlogDetailPage: React.FC = () => {
     }
   };
 
-  // Extract Table of Contents headers from Markdown
+  const cleanedMarkdown = useMemo(() => {
+    if (!post?.contentMarkdown) return '';
+    return post.contentMarkdown.replace(/^\s*#\s+[^\n]+\n+/, '').trimStart();
+  }, [post]);
+
   const tableOfContents = useMemo(() => {
-    if (!post?.contentMarkdown) return [];
-    const lines = post.contentMarkdown.split('\n');
+    if (!cleanedMarkdown) return [];
+    const lines = cleanedMarkdown.split('\n');
     const headers: { level: number; text: string; id: string }[] = [];
     lines.forEach((line) => {
       if (line.startsWith('## ')) {
         const text = line.replace('## ', '').trim();
-        const id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-        headers.push({ level: 2, text, id });
+        headers.push({ level: 2, text, id: slugifyHeading(text) });
       } else if (line.startsWith('### ')) {
         const text = line.replace('### ', '').trim();
-        const id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-        headers.push({ level: 3, text, id });
+        headers.push({ level: 3, text, id: slugifyHeading(text) });
       }
     });
     return headers;
-  }, [post]);
+  }, [cleanedMarkdown]);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
+    if (typeof window !== 'undefined') {
+      window.scrollTo(0, 0);
+    }
 
-    if (!post) {
-      updateSEOMetadata({
-        title: 'Article Not Found | Atlanta Plumbing Blog',
-        description: 'The requested plumbing guide does not exist or has not yet been published.',
-        canonicalUrl: 'https://atlantaplumbings.com/blog',
-        noIndex: true
-      });
+    if (post === undefined) {
       return;
     }
 
-    const schemas: object[] = [
-      generateLocalBusinessSchema(),
-      generateAuthorSchema(),
-      generateArticleSchema(post),
-      generateBreadcrumbSchema([
-        { name: 'Home', url: 'https://atlantaplumbings.com' },
-        { name: 'Blog', url: 'https://atlantaplumbings.com/blog' },
-        { name: post.title, url: `https://atlantaplumbings.com/blog/${post.slug}` }
-      ])
-    ];
-
-    const howToSchema = extractHowToFromMarkdown(post);
-    if (howToSchema) {
-      schemas.push(howToSchema);
+    if (post === null) {
+      updateSEOMetadata(STATIC_ROUTE_SEO.notFound('https://atlantaplumbings.com/blog'));
+      return;
     }
 
-    if (post.faqs && post.faqs.length > 0) {
-      const faqSchema = generateFAQSchema(post.faqs, `https://atlantaplumbings.com/blog/${post.slug}`);
-      if (faqSchema) schemas.push(faqSchema);
-    }
-
-    updateSEOMetadata({
-      title: post.metaTitle || `${post.title} | Atlanta Plumbing Services`,
-      description: post.metaDescription,
-      canonicalUrl: `https://atlantaplumbings.com/blog/${post.slug}`,
-      ogType: 'article',
-      ogImage: post.imageUrl,
-      ogImageAlt: post.imageAlt || post.title,
-      article: {
-        publishedTime: `${post.publishDate}T08:00:00-05:00`,
-        modifiedTime: `${post.publishDate}T08:00:00-05:00`,
-        section: post.category,
-        author: post.author.name
-      },
-      schemas
-    });
+    updateSEOMetadata(buildBlogPostSeo(post));
   }, [post]);
 
   const handleCopyLink = () => {
@@ -171,7 +182,25 @@ export const BlogDetailPage: React.FC = () => {
     }
   };
 
-  // 404 State for non-existent or unreleased future scheduled posts
+  // Brief async load state when navigating SPA-side without SSR payload
+  if (post === undefined) {
+    return (
+      <div className="bg-slate-50 min-h-screen py-16 px-4">
+        <div className="max-w-4xl mx-auto space-y-6 animate-pulse">
+          <div className="h-8 bg-slate-200 rounded-xl w-2/3" />
+          <div className="h-5 bg-slate-200 rounded-lg w-1/2" />
+          <div className="aspect-[16/9] bg-slate-200 rounded-3xl w-full" />
+          <div className="bg-white rounded-3xl p-8 space-y-4 border border-slate-200">
+            <div className="h-4 bg-slate-200 rounded w-full" />
+            <div className="h-4 bg-slate-200 rounded w-5/6" />
+            <div className="h-4 bg-slate-200 rounded w-4/6" />
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  // 404 State for non-existent guides
   if (!post) {
     return (
       <div className="bg-slate-50 min-h-screen py-20 px-4">
@@ -197,10 +226,17 @@ export const BlogDetailPage: React.FC = () => {
     );
   }
 
+  const formattedPublishDate = new Date(post.publishDate + 'T12:00:00Z').toLocaleDateString('en-US', {
+    month: 'long',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC'
+  });
+
   return (
     <div className="bg-slate-50 min-h-screen">
       {/* Dynamic Reading Progress Bar */}
-      <div 
+      <div
         className="fixed top-0 left-0 h-1 bg-gradient-to-r from-emerald-500 via-teal-500 to-blue-600 z-50 transition-all duration-150"
         style={{ width: `${scrollProgress}%` }}
         role="progressbar"
@@ -215,7 +251,7 @@ export const BlogDetailPage: React.FC = () => {
           <nav className="flex items-center gap-2 text-xs text-slate-500 font-medium overflow-x-auto whitespace-nowrap" aria-label="Breadcrumb">
             <Link href="/" className="hover:text-blue-900 transition-colors">Home</Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
-            <Link href="/blog" className="hover:text-blue-900 transition-colors">Blog & Guides</Link>
+            <Link href="/blog" className="hover:text-blue-900 transition-colors">Blog &amp; Guides</Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
             <span className="text-blue-900 font-semibold truncate max-w-[280px] sm:max-w-md">{post.title}</span>
           </nav>
@@ -231,7 +267,7 @@ export const BlogDetailPage: React.FC = () => {
             </span>
             <span className="text-xs text-slate-500 font-medium flex items-center gap-1">
               <Calendar className="w-3.5 h-3.5 text-slate-400" />
-              Published {new Date(post.publishDate).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
+              Published {formattedPublishDate}
             </span>
             <span className="text-xs text-slate-500 font-medium flex items-center gap-1">
               <Clock className="w-3.5 h-3.5 text-slate-400" />
@@ -258,6 +294,9 @@ export const BlogDetailPage: React.FC = () => {
                 <img
                   src={post.author.avatarUrl}
                   alt={post.author.name}
+                  width={48}
+                  height={48}
+                  decoding="async"
                   className="w-12 h-12 rounded-full object-cover border-2 border-emerald-500 shadow-sm"
                 />
                 <div>
@@ -279,7 +318,7 @@ export const BlogDetailPage: React.FC = () => {
                   <span>Reviewed by David Sterling, Senior Code Inspector</span>
                 </div>
                 <div className="text-[11px] text-slate-500 flex items-center gap-1.5 flex-wrap">
-                  <span>Compliant with 2024 IPC & GA Rule 120-3-3</span>
+                  <span>Compliant with 2024 IPC &amp; GA Rule 120-3-3</span>
                   <span>•</span>
                   <Link href="/editorial-standards" className="text-emerald-700 hover:underline font-medium">
                     Editorial Standards Policy
@@ -325,6 +364,11 @@ export const BlogDetailPage: React.FC = () => {
           <img
             src={post.imageUrl}
             alt={post.imageAlt || post.title}
+            width={1200}
+            height={675}
+            loading="eager"
+            fetchPriority="high"
+            decoding="async"
             className="w-full h-full object-cover"
           />
         </div>
@@ -335,7 +379,7 @@ export const BlogDetailPage: React.FC = () => {
             <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Difficulty Level</span>
             <span className="text-xs font-black text-slate-900 mt-0.5 flex items-center justify-center gap-1">
               <Hammer className="w-3.5 h-3.5 text-emerald-600" />
-              <span>{post.category === 'Emergency Plumbing' ? 'Pro Mandatory' : 'DIY Moderate'}</span>
+              <span>{post.category.includes('Emergency') ? 'Pro Mandatory' : 'DIY Moderate'}</span>
             </span>
           </div>
 
@@ -373,7 +417,7 @@ export const BlogDetailPage: React.FC = () => {
           question={post.quickAnswer?.question || `What is the professional solution for: ${post.title.replace(/[?]/g, '')}?`}
           directAnswer={post.quickAnswer?.answer || post.excerpt}
           costRange={post.quickAnswer?.estimatedCost || '$175 - $1,250 (Average Atlanta Repair)'}
-          responseTime="30 - 45 Minutes (Emergency Dispatch)"
+          responseTime="25 - 35 Minutes (Emergency Dispatch)"
           codeReference="2024 International Plumbing Code (IPC) & Georgia Rule 120-3-3"
           diyRating={post.title.toLowerCase().includes('diy') ? 'Moderate' : 'High (Emergency / Professional Required)'}
           permitRequired={post.title.toLowerCase().includes('heater') || post.title.toLowerCase().includes('sewer') ? 'Yes (City / County)' : 'Depends on Scope'}
@@ -418,21 +462,7 @@ export const BlogDetailPage: React.FC = () => {
           </div>
         </section>
 
-        {/* Google SERP Snippet & Rich Result Simulation */}
-        <GoogleSERPPreview
-          title={post.metaTitle || `${post.title} | Atlanta Plumber`}
-          description={post.metaDescription || post.excerpt}
-          url={`https://atlantaplumbings.com/blog/${post.slug}`}
-          publishedDate={new Date(post.publishDate + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
-          category={post.category}
-          rating={4.9}
-          reviewCount={420 + (post.slug.length % 50)}
-          priceRange={post.quickAnswer?.estimatedCost || '$150 - $450'}
-          faqs={post.faqs || []}
-          initialExpanded={false}
-        />
-
-        {/* E-E-A-T Key Takeaways / Executive Summary Box (Featured Snippet Optimized) */}
+        {/* E-E-A-T Key Takeaways / Executive Summary Box */}
         <section className="article-key-takeaways bg-gradient-to-br from-blue-50 to-slate-50 border-2 border-blue-200/80 rounded-3xl p-6 sm:p-8 space-y-4 shadow-sm">
           <div className="flex items-center gap-2 text-sm font-black text-blue-950 uppercase tracking-wider">
             <Award className="w-5 h-5 text-blue-900" />
@@ -493,10 +523,27 @@ export const BlogDetailPage: React.FC = () => {
           </nav>
         )}
 
-        {/* Rendered Article Body */}
+        {/* Rendered Article Body (Enforces single H1 on page + TOC anchor ids) */}
         <article className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-6">
           <div className="prose prose-slate max-w-none prose-headings:text-slate-900 prose-headings:font-black prose-p:text-slate-700 prose-p:leading-relaxed prose-li:text-slate-700 prose-strong:text-slate-900 prose-table:border-collapse prose-th:border prose-th:border-slate-200 prose-th:p-3 prose-th:bg-slate-50 prose-td:border prose-td:border-slate-200 prose-td:p-3 prose-blockquote:border-l-4 prose-blockquote:border-blue-900 prose-blockquote:bg-blue-50 prose-blockquote:p-4 prose-blockquote:rounded-r-xl prose-blockquote:text-slate-800">
-            <Markdown>{post.contentMarkdown}</Markdown>
+            <Markdown
+              components={{
+                h1: ({ children, ...props }) => {
+                  const id = slugifyHeading(extractTextFromChildren(children));
+                  return <h2 id={id} {...props}>{children}</h2>;
+                },
+                h2: ({ children, ...props }) => {
+                  const id = slugifyHeading(extractTextFromChildren(children));
+                  return <h2 id={id} {...props}>{children}</h2>;
+                },
+                h3: ({ children, ...props }) => {
+                  const id = slugifyHeading(extractTextFromChildren(children));
+                  return <h3 id={id} {...props}>{children}</h3>;
+                }
+              }}
+            >
+              {cleanedMarkdown}
+            </Markdown>
           </div>
         </article>
 
@@ -507,7 +554,7 @@ export const BlogDetailPage: React.FC = () => {
         <section className="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 space-y-4 shadow-md border border-slate-800">
           <div className="flex items-center gap-2 text-emerald-400 text-xs font-bold uppercase tracking-wider">
             <Wrench className="w-4 h-4" />
-            <span>Field Experience & Diagnostic Standards</span>
+            <span>Field Experience &amp; Diagnostic Standards</span>
           </div>
           <h2 className="text-xl font-bold text-white">
             How Atlanta Master Plumbers Diagnose and Repair This in the Field
@@ -518,7 +565,7 @@ export const BlogDetailPage: React.FC = () => {
           <div className="pt-2 flex flex-wrap gap-2 text-[11px] font-semibold text-emerald-300">
             <span className="bg-slate-800/80 px-3 py-1 rounded-lg border border-slate-700">Acoustic Leak Detection</span>
             <span className="bg-slate-800/80 px-3 py-1 rounded-lg border border-slate-700">HD Video Pipe Inspection</span>
-            <span className="bg-slate-800/80 px-3 py-1 rounded-lg border border-slate-700">Digital Flow & Pressure Testing</span>
+            <span className="bg-slate-800/80 px-3 py-1 rounded-lg border border-slate-700">Digital Flow &amp; Pressure Testing</span>
             <span className="bg-slate-800/80 px-3 py-1 rounded-lg border border-slate-700">CIPP Trenchless Certification</span>
           </div>
         </section>
@@ -532,6 +579,10 @@ export const BlogDetailPage: React.FC = () => {
             <img
               src={post.author.avatarUrl}
               alt={post.author.name}
+              width={80}
+              height={80}
+              loading="lazy"
+              decoding="async"
               className="w-20 h-20 rounded-full object-cover border-4 border-emerald-500 shrink-0 shadow-md"
             />
             <div className="space-y-2 text-center sm:text-left">
@@ -552,7 +603,7 @@ export const BlogDetailPage: React.FC = () => {
         </section>
 
         {/* Georgia Code Standards and Permitting Box */}
-        <GeorgiaCodeStandardsBox topic={post.category || "Georgia Plumbing Standards"} />
+        <GeorgiaCodeStandardsBox topic={post.category || 'Georgia Plumbing Standards'} />
 
         {/* Frequently Asked Questions Section */}
         {post.faqs && post.faqs.length > 0 && (
@@ -608,7 +659,7 @@ export const BlogDetailPage: React.FC = () => {
           </a>
         </section>
 
-        {/* Previous & Next Article Navigation Cards (High-CTR Retention) */}
+        {/* Previous & Next Article Navigation Cards */}
         {(prevPost || nextPost) && (
           <nav aria-label="Adjacent Articles" className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
             {prevPost && (
@@ -626,9 +677,9 @@ export const BlogDetailPage: React.FC = () => {
                       {prevPost.category}
                     </span>
                   </div>
-                  <h4 className="text-sm font-bold text-slate-900 group-hover:text-blue-900 line-clamp-2 leading-snug transition-colors">
+                  <p className="text-sm font-bold text-slate-900 group-hover:text-blue-900 line-clamp-2 leading-snug transition-colors">
                     {prevPost.title}
-                  </h4>
+                  </p>
                   <p className="text-[11px] text-slate-400 font-medium">{prevPost.readTime}</p>
                 </div>
               </Link>
@@ -646,9 +697,9 @@ export const BlogDetailPage: React.FC = () => {
                     </span>
                     <span className="text-[10px] uppercase tracking-wider font-bold text-slate-400">Next Guide</span>
                   </div>
-                  <h4 className="text-sm font-bold text-slate-900 group-hover:text-blue-900 line-clamp-2 leading-snug transition-colors">
+                  <p className="text-sm font-bold text-slate-900 group-hover:text-blue-900 line-clamp-2 leading-snug transition-colors">
                     {nextPost.title}
-                  </h4>
+                  </p>
                   <p className="text-[11px] text-slate-400 font-medium">{nextPost.readTime}</p>
                 </div>
                 <div className="w-10 h-10 rounded-xl bg-slate-100 text-slate-700 group-hover:bg-blue-50 group-hover:text-blue-900 flex items-center justify-center shrink-0 transition-colors md:order-2">
@@ -689,8 +740,11 @@ export const BlogDetailPage: React.FC = () => {
                       <img
                         src={relPost.imageUrl}
                         alt={relPost.imageAlt || relPost.title}
+                        width={640}
+                        height={400}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                         loading="lazy"
+                        decoding="async"
                       />
                     </Link>
                     <div className="p-5 space-y-2.5">
@@ -724,7 +778,7 @@ export const BlogDetailPage: React.FC = () => {
         )}
 
         {/* Related Solutions By Common Symptom */}
-        <RelatedSolutionsBySymptom 
+        <RelatedSolutionsBySymptom
           title="Related Atlanta Plumbing Symptoms & Diagnostic Cross-Links"
           subtitle="Explore frequently paired root causes and code-compliant repairs across Fulton, DeKalb, Cobb, and Gwinnett."
         />

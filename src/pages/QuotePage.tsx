@@ -3,26 +3,11 @@ import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { Phone, ShieldCheck, Clock, Award, CheckCircle } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateWebPageSchema } from '../utils/schemaGenerator';
+import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
 
 export const QuotePage: React.FC = () => {
   useEffect(() => {
-    updateSEOMetadata({
-      title: 'Get a Free Plumbing Quote in Atlanta GA | Fast Quotes',
-      description: 'Request a fast, 100% free upfront quote from licensed plumbers in Atlanta GA. Emergency repairs, drains, water heaters & sewers. Call (877) 549-0728.',
-      canonicalUrl: 'https://atlantaplumbings.com/quote',
-      ogType: 'website',
-      ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Free Atlanta Plumbing Estimate & Upfront Flat-Rate Quote',
-      schemas: [
-        generateWebPageSchema('Request a Free Atlanta Plumbing Estimate & Flat-Rate Quote', 'Request a fast, 100% free plumbing quote from licensed local plumbers in Atlanta GA. Emergency repairs, drain cleaning, water heaters & sewer services.', 'https://atlantaplumbings.com/quote'),
-        generateLocalBusinessSchema(),
-        generateBreadcrumbSchema([
-          { name: 'Home', url: 'https://atlantaplumbings.com' },
-          { name: 'Get a Free Estimate', url: 'https://atlantaplumbings.com/quote' }
-        ])
-      ]
-    });
+    updateSEOMetadata(STATIC_ROUTE_SEO.quote());
   }, []);
 
   return (

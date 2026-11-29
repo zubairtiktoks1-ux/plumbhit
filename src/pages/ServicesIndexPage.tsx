@@ -5,12 +5,7 @@ import { SERVICES_DATA } from '../data/servicesData';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import {
-  generateLocalBusinessSchema,
-  generateServiceCatalogSchema,
-  generateBreadcrumbSchema,
-  generateCollectionPageSchema
-} from '../utils/schemaGenerator';
+import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
 import { getGroupedServices } from '../utils/internalLinking';
 import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 
@@ -18,31 +13,7 @@ export const ServicesIndexPage: React.FC = () => {
   const categoryGroups = getGroupedServices();
 
   useEffect(() => {
-    updateSEOMetadata({
-      title: 'Atlanta Plumbing Services | 19 Plumbing Solutions',
-      description: 'Explore 19 professional plumbing services in Atlanta GA. Emergency plumbing, drain cleaning, water heaters & trenchless sewers. Call (877) 549-0728.',
-      canonicalUrl: 'https://atlantaplumbings.com/services',
-      ogType: 'website',
-      ogImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Atlanta Plumbing Services 19 Master Plumbing Solutions',
-      schemas: [
-        generateLocalBusinessSchema(),
-        generateServiceCatalogSchema(),
-        generateCollectionPageSchema(
-          'Atlanta Plumbing Services Directory',
-          `Complete directory of ${SERVICES_DATA.length} professional residential and commercial plumbing services across Metro Atlanta.`,
-          'https://atlantaplumbings.com/services',
-          SERVICES_DATA.map((s) => ({
-            name: s.title,
-            url: `https://atlantaplumbings.com/service/${s.slug}`
-          }))
-        ),
-        generateBreadcrumbSchema([
-          { name: 'Home', url: 'https://atlantaplumbings.com' },
-          { name: 'Services', url: 'https://atlantaplumbings.com/services' }
-        ])
-      ].filter(Boolean) as object[]
-    });
+    updateSEOMetadata(STATIC_ROUTE_SEO.services());
   }, []);
 
   return (

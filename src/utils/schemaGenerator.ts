@@ -777,7 +777,7 @@ export const generateArticleSchema = (post: BlogPost) => {
   };
 };
 
-export const generateBlogCollectionSchema = (posts: BlogPost[]) => {
+export const generateBlogCollectionSchema = (posts: Pick<BlogPost, 'slug' | 'title'>[]) => {
   return {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',

@@ -5,7 +5,7 @@ import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { SERVICES_DATA } from '../data/servicesData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateCollectionPageSchema } from '../utils/schemaGenerator';
+import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
 import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 
 export const LocationsIndexPage: React.FC = () => {
@@ -13,30 +13,7 @@ export const LocationsIndexPage: React.FC = () => {
   const [selectedCounty, setSelectedCounty] = useState<string>('All');
 
   useEffect(() => {
-    updateSEOMetadata({
-      title: 'Plumber Service Areas & Metro Atlanta Dispatch Hubs',
-      description: 'Find licensed emergency plumbers in Metro Atlanta. 24/7 rapid 25-minute dispatch across Fulton, DeKalb, Cobb, and Gwinnett. Call (877) 549-0728.',
-      canonicalUrl: 'https://atlantaplumbings.com/service-area',
-      ogType: 'website',
-      ogImage: 'https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Metro Atlanta Plumbing Dispatch Hubs & Service Areas',
-      schemas: [
-        generateLocalBusinessSchema(),
-        generateCollectionPageSchema(
-          'Metro Atlanta Plumbing Service Areas & Coverage Hubs',
-          'Complete directory of emergency plumbing dispatch hubs across 20+ Atlanta neighborhoods and counties.',
-          'https://atlantaplumbings.com/service-area',
-          NEIGHBORHOODS_DATA.map((n) => ({
-            name: `Plumber ${n.name}`,
-            url: `https://atlantaplumbings.com/locations/${n.slug}`
-          }))
-        ),
-        generateBreadcrumbSchema([
-          { name: 'Home', url: 'https://atlantaplumbings.com' },
-          { name: 'Service Areas', url: 'https://atlantaplumbings.com/service-area' }
-        ])
-      ].filter(Boolean) as object[]
-    });
+    updateSEOMetadata(STATIC_ROUTE_SEO.serviceArea());
   }, []);
 
   const counties = useMemo(() => {
@@ -186,7 +163,7 @@ export const LocationsIndexPage: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
-            {SERVICES_DATA.slice(0, 12).map((srv) => (
+            {SERVICES_DATA.map((srv) => (
               <Link
                 key={srv.slug}
                 href={`/service/${srv.slug}`}

@@ -2,11 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { MapPin, Phone, Mail, Clock, ShieldCheck, ExternalLink, Zap, CheckCircle } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { 
-  generateLocalBusinessSchema, 
-  generateBreadcrumbSchema, 
-  generateContactPageSchema 
-} from '../utils/schemaGenerator';
+import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
 import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 
 interface Props {}
@@ -15,21 +11,7 @@ export const ContactPage: React.FC<Props> = () => {
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
-    updateSEOMetadata({
-      title: 'Contact Atlanta Plumbing | 24/7 Dispatch (877) 549-0728',
-      description: 'Contact Atlanta Plumbing 24/7 for emergency repairs, drain cleaning, and free estimates across Metro Atlanta. Call (877) 549-0728 or book online.',
-      canonicalUrl: 'https://atlantaplumbings.com/contact',
-      ogImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Atlanta Plumbing Headquarters & 24/7 Dispatch Desk',
-      schemas: [
-        generateContactPageSchema(),
-        generateLocalBusinessSchema(),
-        generateBreadcrumbSchema([
-          { name: 'Home', url: 'https://atlantaplumbings.com' },
-          { name: 'Contact & 24/7 Dispatch', url: 'https://atlantaplumbings.com/contact' }
-        ])
-      ]
-    });
+    updateSEOMetadata(STATIC_ROUTE_SEO.contact());
   }, []);
 
   const handleSubmit = (e: React.FormEvent) => {

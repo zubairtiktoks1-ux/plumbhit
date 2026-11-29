@@ -2,16 +2,11 @@ import React, { useEffect } from 'react';
 import { ShieldCheck, Lock, FileText, PhoneCall, Mail, MapPin, CheckCircle2 } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
+import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
 
 export const PrivacyPage: React.FC = () => {
   useEffect(() => {
-    updateSEOMetadata({
-      title: 'Privacy Policy & Dispatch Disclosures | Atlanta Plumbing',
-      description: 'Read the Privacy Policy for Atlanta Plumbing Services (atlantaplumbings.com). Learn how we protect your contact data during 24/7 Metro Atlanta dispatch.',
-      canonicalUrl: 'https://atlantaplumbings.com/privacy',
-      schemas: [generateLocalBusinessSchema()]
-    });
+    updateSEOMetadata(STATIC_ROUTE_SEO.privacy());
   }, []);
 
   return (

@@ -2,16 +2,11 @@ import React, { useEffect } from 'react';
 import { ShieldCheck, FileText, Scale, PhoneCall, CheckCircle2, Mail, MapPin } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateLocalBusinessSchema } from '../utils/schemaGenerator';
+import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
 
 export const TermsPage: React.FC = () => {
   useEffect(() => {
-    updateSEOMetadata({
-      title: 'Terms of Service & Warranty Policy | Atlanta Plumbing',
-      description: 'Review Terms of Service, Georgia Master Plumber #MP209418 dispatch standards, and written workmanship warranty terms for Atlanta Plumbing Services.',
-      canonicalUrl: 'https://atlantaplumbings.com/terms',
-      schemas: [generateLocalBusinessSchema()]
-    });
+    updateSEOMetadata(STATIC_ROUTE_SEO.terms());
   }, []);
 
   return (

@@ -113,7 +113,7 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'Moderate Priority',
     codeStandard: '2024 IPC Section 604.8 (Mandatory PRV required whenever street main static pressure exceeds 80 PSI)',
     targetServiceSlug: 'plumbing-repair',
-    relatedBlogSlug: 'water-pressure-reducing-valve-guide',
+    relatedBlogSlug: 'water-pressure-reducing-valve-prv-failure-signs',
     relatedBlogTitle: 'Water Pressure Reducing Valve (PRV) Guide',
     keywords: ['water hammer loud banging pipes', 'prv valve replacement cost atlanta', 'high water pressure fix', 'pressure reducing valve leaking', 'toilet running high pressure']
   },
@@ -145,7 +145,7 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC & Georgia Class Action Insurance Mandates (PB pipes ineligible for many home policies)',
     targetServiceSlug: 'repiping',
-    relatedBlogSlug: 'polybutylene-pipes-in-atlanta-homes',
+    relatedBlogSlug: 'polybutylene-pipe-replacement-guide-atlanta',
     relatedBlogTitle: 'Polybutylene Pipes in Atlanta Homes: Replacement Guide',
     keywords: ['polybutylene pipe replacement atlanta cost', 'gray plumbing pipe leak', 'blue pipe water leak yard', 'repipe polybutylene home georgia', 'uponor pex repipe']
   },
@@ -241,7 +241,7 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC Table 702.1 & ASTM F1216 Standard for Inverted CIPP Epoxy Liners',
     targetServiceSlug: 'sewer-repair',
-    relatedBlogSlug: 'cast-iron-sewer-pipe-problems-atlanta',
+    relatedBlogSlug: 'cast-iron-sewer-pipe-deterioration-historic-homes',
     relatedBlogTitle: 'Cast Iron Sewer Pipe Problems in Atlanta Homes',
     keywords: ['cast iron sewer pipe replacement cost atlanta', 'rotted cast iron drain pipe', 'trenchless epoxy lining cast iron', 'sewer camera inspection historic home', 'cast iron to pvc conversion']
   },

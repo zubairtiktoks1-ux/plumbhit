@@ -4,7 +4,7 @@ import { SERVICES_DATA } from '../data/servicesData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { Phone, ShieldCheck, Clock, CheckCircle2, AlertTriangle, ArrowRight, Wrench, MapPin, Calculator, FileText, Sparkles, Activity, Check, X, HelpCircle, DollarSign } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { generateServiceSchema, generateFAQSchema, generateBreadcrumbSchema, generateServiceHowToSchema, generateLocalBusinessSchema } from '../utils/schemaGenerator';
+import { buildServiceSeo } from '../utils/routeSeo';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 import { NotFoundPage } from './NotFoundPage';
@@ -109,26 +109,8 @@ export const ServiceDetailPage: React.FC = () => {
 
   useEffect(() => {
     if (service) {
-      updateSEOMetadata({
-        title: service.metaTitle,
-        description: service.metaDescription,
-        canonicalUrl: `https://atlantaplumbings.com/service/${service.slug}`,
-        ogType: 'website',
-        ogImage: service.imageUrl,
-        ogImageAlt: `${service.title} in Atlanta GA`,
-        noIndex: false,
-        schemas: [
-          generateLocalBusinessSchema(),
-          generateServiceSchema(service),
-          generateServiceHowToSchema(service),
-          generateFAQSchema(service.faqs, `https://atlantaplumbings.com/service/${service.slug}`),
-          generateBreadcrumbSchema([
-            { name: 'Home', url: 'https://atlantaplumbings.com' },
-            { name: 'Services', url: 'https://atlantaplumbings.com/services' },
-            { name: service.title, url: `https://atlantaplumbings.com/service/${service.slug}` }
-          ])
-        ].filter(Boolean) as object[]
-      });
+      const seo = buildServiceSeo(service.slug);
+      if (seo) updateSEOMetadata(seo);
     }
   }, [service]);
 
@@ -263,7 +245,10 @@ export const ServiceDetailPage: React.FC = () => {
                   <img
                     src={service.imageUrl}
                     alt={service.imageAlt || `${service.title} in Atlanta GA`}
-                    loading="lazy"
+                    width={1200}
+                    height={675}
+                    loading="eager"
+                    fetchPriority="high"
                     decoding="async"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover"
