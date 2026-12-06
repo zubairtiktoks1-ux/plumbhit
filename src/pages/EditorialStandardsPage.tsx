@@ -43,7 +43,7 @@ export const EditorialStandardsPage: React.FC = () => {
               <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
                 <h2 className="text-xl font-bold text-white">Editorial Board & Chief Technical Reviewer</h2>
                 <span className="bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-[11px] font-bold px-2.5 py-0.5 rounded-full">
-                  GA Master License #MP209418
+                  GA Licensed Master Plumbers
                 </span>
               </div>
               <p className="text-xs text-slate-300 leading-relaxed">
@@ -109,25 +109,25 @@ export const EditorialStandardsPage: React.FC = () => {
             <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm text-slate-600">
               <li><strong>No Paid Placements:</strong> We do NOT accept payment, free equipment, or promotional sponsorships from pipe manufacturers, tool brands, or water heater vendors in exchange for favorable reviews or placement in our buying guides.</li>
               <li><strong>Objective Material Evaluations:</strong> All material comparisons (e.g., PEX-A vs Copper vs CPVC) are evaluated purely on ASME/ASTM compliance, hydraulic longevity, chloramine resistance, and freeze resilience.</li>
-              <li><strong>Atlanta Dispatch Network Transparency:</strong> We openly disclose that atlantaplumbings.com coordinates 24/7 dispatch across Metro Atlanta using our in-house team and vetted, Georgia-licensed partner master plumbers overseen under License #MP209418, backed by written workmanship warranties on every approved work order.</li>
+              <li><strong>Atlanta Dispatch Network Transparency:</strong> We openly disclose that atlantaplumbings.com coordinates 24/7 dispatch across Metro Atlanta using our in-house team and vetted, Georgia-licensed partner master plumbers, backed by written workmanship warranties on every approved work order.</li>
             </ul>
           </section>
 
-          {/* Section 3: Upfront Flat-Rate Pricing Integrity */}
+          {/* Section 3: Written Estimate & Scope Integrity */}
           <section className="space-y-4 pt-8 border-t border-slate-100">
             <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <CheckCircle2 className="w-5 h-5 text-emerald-600" />
-              3. Transparent Pricing & Estimation Integrity
+              3. Written Estimate &amp; Scope Integrity
             </h2>
             <p>
-              We believe homeowners deserve complete clarity regarding plumbing costs. All pricing ranges published across our service guides reflect verified 2026 Metro Atlanta flat-rate averages calibrated to Fulton, DeKalb, Cobb, and Gwinnett service calls:
+              We believe homeowners deserve complete clarity regarding plumbing diagnostics and repair scope. Every service call across Fulton, DeKalb, Cobb, and Gwinnett counties follows a clear written approval workflow:
             </p>
             <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-5 space-y-2 text-xs sm:text-sm text-emerald-950">
-              <p className="font-bold text-emerald-900">Our Pricing Transparency Guarantee:</p>
+              <p className="font-bold text-emerald-900">Our Written Estimate Standard:</p>
               <ul className="list-disc pl-5 space-y-1 text-emerald-800">
-                <li>Technicians provide a written, flat-rate estimate before commencing physical repairs or replacements.</li>
-                <li>No hidden dispatch surcharges or sudden fee escalations after work has started.</li>
-                <li>Clear itemization of parts, municipal permit costs, and labor warranties.</li>
+                <li>Technicians provide an itemized, written estimate before commencing physical repairs or replacements.</li>
+                <li>No unexpected scope escalations after work has been approved and started.</li>
+                <li>Clear itemization of materials, Georgia municipal permit requirements, and labor warranties.</li>
               </ul>
             </div>
           </section>
@@ -142,7 +142,7 @@ export const EditorialStandardsPage: React.FC = () => {
               Plumbing codes evolve every 3 years, and municipal watershed mandates adjust seasonally. We actively audit our guides and welcome reader feedback or corrections.
             </p>
             <p>
-              If you identify a code discrepancy, an outdated pricing reference, or a technical point needing clarification, please contact our Editorial Board immediately:
+              If you identify a code discrepancy, an outdated regulatory citation, or a technical point needing clarification, please contact our Editorial Board immediately:
             </p>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-2 text-xs">
               <div className="flex items-center gap-2 text-slate-800">
@@ -191,14 +191,14 @@ export const EditorialStandardsPage: React.FC = () => {
           {/* CTA Box */}
           <div className="pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
-              <p className="font-bold text-slate-900 text-sm">Need immediate plumbing assistance or a free quote?</p>
+              <p className="font-bold text-slate-900 text-sm">Need immediate plumbing assistance or a written quote?</p>
               <p className="text-xs text-slate-500">Connect with licensed master plumbers in your area 24/7.</p>
             </div>
             <Link
               href="/quote"
               className="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-6 py-3 rounded-xl transition-colors shadow-md shrink-0"
             >
-              Request Free Estimate
+              Request Written Estimate
             </Link>
           </div>
 

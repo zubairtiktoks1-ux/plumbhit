@@ -57,17 +57,17 @@ export const DiagnosticPage: React.FC = () => {
             </div>
 
             <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
-              Atlanta Home Plumbing Diagnostic Tool &amp; Cost Estimator
+              Atlanta Home Plumbing Diagnostic Tool
             </h1>
 
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed font-normal">
-              Select your symptom below to discover root causes, safety urgency, Georgia plumbing code requirements, and transparent 2026 Metro Atlanta repair costs in seconds.
+              Select your symptom below to discover root causes, safety urgency, Georgia plumbing code requirements, and recommended Metro Atlanta repair procedures in seconds.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <div className="bg-slate-950 border border-slate-800 rounded-2xl px-4 py-2 text-xs flex items-center gap-2 text-slate-300">
                 <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                <span>Verified by Georgia Master Plumber Class II #MP209418</span>
+                <span>Verified by {BUSINESS_INFO.licensingStatus}</span>
               </div>
             </div>
           </div>
@@ -93,7 +93,7 @@ export const DiagnosticPage: React.FC = () => {
               Metro Atlanta Plumbing Malfunction Index &amp; Repair Guide
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Explore common plumbing failures across Fulton, DeKalb, Cobb, and Gwinnett County homes. Click any issue to see technical diagnosis, verified 2026 price estimates, and Georgia State Plumbing Code compliance requirements.
+              Explore common plumbing failures across Fulton, DeKalb, Cobb, and Gwinnett County homes. Click any issue to see technical diagnosis, immediate safety actions, and Georgia State Plumbing Code compliance requirements.
             </p>
           </div>
 
@@ -152,8 +152,8 @@ export const DiagnosticPage: React.FC = () => {
 
                 <div className="pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
                   <div className="text-xs">
-                    <span className="text-[10px] uppercase font-bold text-slate-400 block">2026 Est. Cost</span>
-                    <span className="font-extrabold text-emerald-700 text-xs sm:text-sm">{item.costRange2026.split('|')[0].trim()}</span>
+                    <span className="text-[10px] uppercase font-bold text-slate-400 block">Estimates</span>
+                    <span className="font-extrabold text-emerald-700 text-xs sm:text-sm">Written On-Site Quote</span>
                   </div>
 
                   <Link

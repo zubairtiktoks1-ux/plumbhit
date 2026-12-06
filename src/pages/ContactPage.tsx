@@ -93,8 +93,8 @@ export const ContactPage: React.FC<Props> = () => {
                   </div>
                   <div>
                     <h3 className="font-bold text-slate-900">State Licensing &amp; Insurance</h3>
-                    <p className="text-slate-600 text-xs mt-0.5">{BUSINESS_INFO.licenseNumber} • Metro Atlanta Dispatch Network</p>
-                    <p className="text-slate-500 text-xs">$2,000,000 Active General Liability • Written Workmanship Warranty</p>
+                    <p className="text-slate-600 text-xs mt-0.5">{BUSINESS_INFO.licensingStatus} • Metro Atlanta Dispatch Network</p>
+                    <p className="text-slate-500 text-xs">Active Commercial General Liability • Written Workmanship Warranty</p>
                   </div>
                 </div>
               </div>
@@ -115,8 +115,8 @@ export const ContactPage: React.FC<Props> = () => {
           {/* Col 2: Free LeadSmart Quote Widget Form */}
           <div className="lg:col-span-7">
             <FreeQuoteWidget
-              title="Request a Free Plumbing Quote"
-              subtitle="Get connected with licensed Atlanta plumbers for fast response and transparent estimates."
+              title="Request a Plumbing Quote"
+              subtitle="Get connected with licensed Atlanta plumbers for fast response and clear written estimates."
             />
           </div>
         </div>

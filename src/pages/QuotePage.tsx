@@ -16,10 +16,10 @@ export const QuotePage: React.FC = () => {
         {/* Header */}
         <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-2xl text-center max-w-4xl mx-auto space-y-4">
           <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3.5 py-1.5 rounded-full uppercase tracking-wider">
-            Metro Atlanta Coverage • 100% Free • No Hidden Fees
+            Metro Atlanta Coverage • Fast Response • Written Estimates
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-            Request Your Free Atlanta Plumbing Estimate
+            Request Your Atlanta Plumbing Estimate
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
             Need plumbing repairs, water heater replacement, or drain clearing? Complete the quick form below for local dispatch across Fulton, DeKalb, Cobb &amp; Gwinnett counties, or call our 24/7 emergency dispatch desk directly.
@@ -40,8 +40,8 @@ export const QuotePage: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-8">
             <FreeQuoteWidget
-              title="Instant Atlanta Plumbing Quote Request"
-              subtitle="Get connected with top-rated licensed plumbers in Metro Atlanta for fast same-day service and guaranteed upfront pricing."
+              title="Atlanta Plumbing Quote Request"
+              subtitle="Get connected with licensed plumbers in Metro Atlanta for fast same-day service and clear written on-site estimates."
             />
           </div>
 
@@ -67,8 +67,8 @@ export const QuotePage: React.FC = () => {
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <div>
-                    <p className="font-bold text-slate-900 text-sm">Upfront Flat-Rate Pricing</p>
-                    <p className="text-slate-500 mt-0.5">No surprise hourly rates or hidden fees. Transparent fixed pricing before work starts.</p>
+                    <p className="font-bold text-slate-900 text-sm">Written On-Site Estimates</p>
+                    <p className="text-slate-500 mt-0.5">Clear, itemized scope and written estimate presented for your approval before work starts.</p>
                   </div>
                 </div>
 
@@ -78,7 +78,7 @@ export const QuotePage: React.FC = () => {
                   </div>
                   <div>
                     <p className="font-bold text-slate-900 text-sm">Licensed & Insured Plumbers</p>
-                    <p className="text-slate-500 mt-0.5">State-certified master plumbers with $2M liability coverage for complete peace of mind.</p>
+                    <p className="text-slate-500 mt-0.5">Georgia state-certified master plumbers with full commercial liability coverage for complete peace of mind.</p>
                   </div>
                 </div>
               </div>

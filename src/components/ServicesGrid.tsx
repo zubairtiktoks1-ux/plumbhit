@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'wouter';
-import { ArrowRight, Wrench, AlertTriangle, CheckCircle2, Phone, Clock, DollarSign } from 'lucide-react';
+import { ArrowRight, Wrench, AlertTriangle, CheckCircle2, Phone, Clock, FileText } from 'lucide-react';
 import { SERVICES_DATA } from '../data/servicesData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 
@@ -19,7 +19,7 @@ export const ServicesGrid: React.FC = () => {
             All {SERVICES_DATA.length} Residential &amp; Commercial Plumbing Services in Atlanta
           </h2>
           <p className="text-slate-600 text-base leading-relaxed">
-            From emergency 24/7 water heater replacements and hydro-jetting drain clearing to whole-house repiping and commercial backflow testing, our licensed Georgia master plumbers deliver upfront flat-rate repairs.
+            From emergency 24/7 water heater replacements and hydro-jetting drain clearing to whole-house repiping and commercial backflow testing, our licensed Georgia master plumbers deliver code-compliant repairs with clear written estimates.
           </p>
 
           {/* Filter Category Tabs */}
@@ -101,14 +101,14 @@ export const ServicesGrid: React.FC = () => {
                     </Link>
                   </h3>
 
-                  {/* Extractable Answer Block: 2026 Price Range & Typical Arrival Window */}
+                  {/* Extractable Answer Block: Estimate Policy & Typical Arrival Window */}
                   <dl className="grid grid-cols-2 gap-2.5 bg-slate-50 border border-slate-200/80 rounded-2xl p-3 text-xs">
                     <div>
                       <dt className="text-[10px] font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1">
-                        <DollarSign className="w-3 h-3 text-emerald-600" />
-                        <span>2026 Atlanta Price</span>
+                        <FileText className="w-3 h-3 text-emerald-600" />
+                        <span>Estimates</span>
                       </dt>
-                      <dd className="font-extrabold text-emerald-800 mt-0.5">{service.estimatedPriceRange}</dd>
+                      <dd className="font-extrabold text-emerald-800 mt-0.5">Written On-Site Quote</dd>
                     </div>
                     <div>
                       <dt className="text-[10px] font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1">
@@ -142,7 +142,7 @@ export const ServicesGrid: React.FC = () => {
                     href={`/service/${service.slug}`}
                     className="flex-1 bg-slate-100 hover:bg-blue-900 hover:text-white text-slate-800 text-xs font-bold py-2.5 px-3 rounded-xl transition-colors text-center flex items-center justify-center gap-1 group/btn"
                   >
-                    <span>2026 Costs &amp; Info</span>
+                    <span>Service Guide &amp; Details</span>
                     <ArrowRight className="w-3.5 h-3.5 text-slate-500 group-hover/btn:text-white group-hover/btn:translate-x-0.5 transition-all" />
                   </Link>
 

@@ -1,11 +1,11 @@
 import React from 'react';
-import { Sparkles, ShieldCheck, Clock, DollarSign, FileText, AlertTriangle, CheckCircle2, UserCheck } from 'lucide-react';
+import { Sparkles, ShieldCheck, Clock, FileText, AlertTriangle, CheckCircle2, UserCheck, ClipboardCheck } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 
 export interface AEOQuickAnswerProps {
   question: string;
   directAnswer: string;
-  costRange?: string;
+  estimateScope?: string;
   responseTime?: string;
   codeReference?: string;
   diyRating?: 'Low' | 'Moderate' | 'High (Emergency / Professional Required)';
@@ -17,13 +17,13 @@ export interface AEOQuickAnswerProps {
 export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
   question,
   directAnswer,
-  costRange = '$150 - $450',
+  estimateScope = 'Written On-Site Quote',
   responseTime = '25 - 35 Mins',
   codeReference = '2024 International Plumbing Code (IPC) with GA Rule 120-3-3',
   diyRating = 'High (Emergency / Professional Required)',
   permitRequired = 'Depends on Scope',
   expertTip,
-  sourceAuthority = 'Marcus Vance, State of Georgia Master Plumber Lic #MP209418'
+  sourceAuthority = 'Marcus Vance, Georgia State-Licensed Master Plumber'
 }) => {
   return (
     <section 
@@ -84,10 +84,10 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
       <div className="service-quick-facts grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1 relative z-10">
         <div className="bg-slate-900/80 border border-slate-800 rounded-xl p-3 space-y-1">
           <div className="flex items-center gap-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
-            <DollarSign className="w-3.5 h-3.5 text-emerald-400" />
-            <span>2026 Atlanta Cost</span>
+            <ClipboardCheck className="w-3.5 h-3.5 text-emerald-400" />
+            <span>Estimate Process</span>
           </div>
-          <p className="text-sm font-black text-white">{costRange}</p>
+          <p className="text-sm font-black text-white">{estimateScope}</p>
         </div>
 
         <div className="bg-slate-900/80 border border-slate-800 rounded-xl p-3 space-y-1">

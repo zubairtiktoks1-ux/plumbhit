@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Link } from 'wouter';
-import { Wrench, ArrowRight, Phone, CheckCircle2, Clock, MapPin, BookOpen, Calculator, DollarSign } from 'lucide-react';
+import { Wrench, ArrowRight, Phone, CheckCircle2, Clock, MapPin, BookOpen, FileText } from 'lucide-react';
 import { SERVICES_DATA } from '../data/servicesData';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { BUSINESS_INFO } from '../data/businessInfo';
@@ -28,7 +28,7 @@ export const ServicesIndexPage: React.FC = () => {
             Comprehensive Plumbing Solutions in Atlanta GA
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            From midnight pipe burst emergencies to commercial backflow testing and whole-house PEX repiping, Atlanta Plumbing Services provides guaranteed 100% upfront flat-rate service under Georgia License #MP209418.
+            From midnight pipe burst emergencies to commercial backflow testing and whole-house PEX repiping, Atlanta Plumbing Services provides code-compliant workmanship with written on-site estimates by {BUSINESS_INFO.licensingStatus}.
           </p>
 
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -43,8 +43,8 @@ export const ServicesIndexPage: React.FC = () => {
               href="/quote"
               className="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold py-3.5 px-6 rounded-xl transition-all text-sm flex items-center gap-2"
             >
-              <Calculator className="w-4 h-4 text-emerald-400" />
-              <span>Get Free Estimate</span>
+              <FileText className="w-4 h-4 text-emerald-400" />
+              <span>Request Estimate</span>
             </Link>
           </div>
         </div>
@@ -86,10 +86,10 @@ export const ServicesIndexPage: React.FC = () => {
                       <dl className="grid grid-cols-2 gap-2.5 bg-slate-50 border border-slate-200/80 rounded-2xl p-3 text-xs">
                         <div>
                           <dt className="text-[10px] font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1">
-                            <DollarSign className="w-3 h-3 text-emerald-600" />
-                            <span>2026 Atlanta Price</span>
+                            <FileText className="w-3 h-3 text-emerald-600" />
+                            <span>Estimates</span>
                           </dt>
-                          <dd className="font-extrabold text-emerald-800 mt-0.5">{srv.estimatedPriceRange}</dd>
+                          <dd className="font-extrabold text-emerald-800 mt-0.5">Written On-Site Quote</dd>
                         </div>
                         <div>
                           <dt className="text-[10px] font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1">
@@ -144,7 +144,7 @@ export const ServicesIndexPage: React.FC = () => {
         {/* Problem to Solution Diagnostic Cross-Linking */}
         <RelatedSolutionsBySymptom 
           title="Common Atlanta Plumbing Failures & Direct Repair Solutions"
-          subtitle="Match your home's symptoms directly to flat-rate solutions, Georgia building codes, and diagnostic guides."
+          subtitle="Match your home's symptoms directly to code-compliant solutions, Georgia building codes, and diagnostic guides."
         />
 
         {/* Cross-linking to Service Area Neighborhoods */}
@@ -193,10 +193,10 @@ export const ServicesIndexPage: React.FC = () => {
               <span>Plumbing Knowledge Base</span>
             </div>
             <h2 className="text-xl sm:text-2xl font-black">
-              Need Cost Estimates & Technical Diagnostic Guides?
+              Need Technical Diagnostic &amp; Repair Guides?
             </h2>
             <p className="text-xs sm:text-sm text-slate-300 max-w-xl">
-              Browse our peer-reviewed Atlanta plumbing guides covering pricing benchmarks, permit requirements, and DIY vs Pro diagnosis.
+              Browse our peer-reviewed Atlanta plumbing guides covering troubleshooting steps, permit requirements, and DIY vs Pro diagnosis.
             </p>
           </div>
 

@@ -20,7 +20,7 @@ export const BUSINESS_INFO: BusinessInfo = {
     latitude: 33.7570,
     longitude: -84.3725
   },
-  licenseNumber: 'GA Master Plumbing License #MP209418',
+  licensingStatus: 'Georgia State-Licensed Master Plumbers',
   hours: {
     regular: 'Monday - Sunday: 7:00 AM - 9:00 PM',
     emergency: '24 Hours / 7 Days a Week (365 Days)'
@@ -29,7 +29,6 @@ export const BUSINESS_INFO: BusinessInfo = {
     value: 4.9,
     count: 582
   },
-  priceRange: '$$',
   socials: {
     googleBusiness: 'https://maps.google.com/?cid=atlanta-plumbing-official',
     facebook: 'https://facebook.com/AtlantaPlumbingGA',
@@ -45,9 +44,9 @@ export const POPULAR_ZIP_CODES = [
 
 export const SERVICE_GUARANTEES = [
   {
-    title: 'Upfront Flat-Rate Pricing',
-    description: 'No hidden fees or overtime surcharges. Every job begins with a guaranteed fixed written quote before work starts.',
-    icon: 'DollarSign'
+    title: 'Clear Written Estimates',
+    description: 'Every job begins with an on-site diagnostic evaluation and a clear, itemized written scope of work before repairs start.',
+    icon: 'FileText'
   },
   {
     title: '24/7 Metro Atlanta Dispatch',
@@ -56,12 +55,12 @@ export const SERVICE_GUARANTEES = [
   },
   {
     title: 'Written Workmanship Warranty',
-    description: 'All authorized repairs and installations carry an itemized written parts-and-labor warranty issued on your flat-rate work order.',
+    description: 'All authorized repairs and installations carry an itemized written parts-and-labor warranty issued on your work order.',
     icon: 'ShieldCheck'
   },
   {
-    title: 'GA License #MP209418 & Insured',
-    description: 'Overseen under Georgia Master Plumber Class II License #MP209418 with $2,000,000 comprehensive commercial liability coverage.',
+    title: 'State-Licensed & Insured',
+    description: 'Overseen by Georgia State-Licensed Master Plumbers with full commercial liability coverage and municipal code compliance.',
     icon: 'Award'
   }
 ];

@@ -149,7 +149,7 @@ export const BlogIndexPage: React.FC = () => {
             </h1>
 
             <p className="text-base sm:text-lg text-slate-200 leading-relaxed">
-              Transparent 2026 pricing breakdowns, emergency troubleshooting steps, and expert preventative maintenance written by licensed Georgia Master Plumbers.
+              In-depth troubleshooting guides, Georgia plumbing code breakdowns, and expert preventative maintenance written by licensed Georgia Master Plumbers.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs text-emerald-300 font-medium">
@@ -165,7 +165,7 @@ export const BlogIndexPage: React.FC = () => {
               )}
               <div className="flex items-center gap-1.5 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-lg border border-white/15">
                 <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                <span>GA Master Plumber #MP209418 Certified</span>
+                <span>{BUSINESS_INFO.licensingStatus}</span>
               </div>
             </div>
           </div>
@@ -183,7 +183,7 @@ export const BlogIndexPage: React.FC = () => {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search plumbing costs, water heaters, clogs..."
+                placeholder="Search plumbing issues, water heaters, clogs..."
                 className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-900/20 focus:border-blue-900 transition-all"
               />
               {searchQuery && (
@@ -293,7 +293,7 @@ export const BlogIndexPage: React.FC = () => {
                     href={`/blog/${featuredPost.slug}`}
                     className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-5 py-2.5 rounded-xl transition-all shadow-sm group"
                   >
-                    <span>See 2026 Costs &amp; Fix Steps</span>
+                    <span>Read Guide &amp; Fix Steps</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </Link>
                 </div>
@@ -374,11 +374,6 @@ export const BlogIndexPage: React.FC = () => {
                         <div className="absolute top-3 left-3 bg-blue-900/90 backdrop-blur-sm text-white text-[10px] font-bold px-2.5 py-1 rounded-lg uppercase tracking-wider">
                           {post.category}
                         </div>
-                        {post.quickAnswer?.estimatedCost && (
-                          <div className="absolute top-3 right-3 bg-emerald-700/90 backdrop-blur-sm text-white text-[10px] font-bold px-2 py-0.5 rounded-lg shadow-sm">
-                            Est: {post.quickAnswer.estimatedCost.split('|')[0].trim()}
-                          </div>
-                        )}
                       </Link>
 
                       <div className="p-5 space-y-3">
@@ -408,13 +403,13 @@ export const BlogIndexPage: React.FC = () => {
 
                     <div className="px-5 py-3.5 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs">
                       <span className="text-slate-600 font-medium truncate max-w-[140px]">
-                        #MP209418 Verified
+                        GA Licensed Verified
                       </span>
                       <Link
                         href={`/blog/${post.slug}`}
                         className="text-blue-900 font-bold hover:text-emerald-700 flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
                       >
-                        <span>2026 Costs &amp; Fix</span>
+                        <span>Read Full Guide</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                     </div>
@@ -553,7 +548,7 @@ export const BlogIndexPage: React.FC = () => {
               href="/quote"
               className="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white border border-white/20 text-sm font-bold px-6 py-3.5 rounded-2xl transition-all text-center"
             >
-              Request Free Estimate
+              Request Written Estimate
             </Link>
           </div>
         </section>

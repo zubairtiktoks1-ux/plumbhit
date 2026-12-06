@@ -71,23 +71,23 @@ export const SEOContentBlock: React.FC = () => {
             </div>
           </div>
 
-          {/* Card 3: Upfront Flat-Rate Guarantees */}
+          {/* Card 3: Written Estimate & Code Guarantees */}
           <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-6 sm:p-8 space-y-4 shadow-sm hover:shadow-md transition-shadow">
             <div className="w-12 h-12 bg-emerald-100 text-emerald-700 rounded-xl flex items-center justify-center">
               <ShieldCheck className="w-6 h-6" />
             </div>
             <h3 className="text-xl font-bold text-slate-900">
-              Free Estimates & Upfront Flat-Rate Pricing
+              Clear Written Estimates &amp; Code Compliance
             </h3>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              No hidden travel fees, no surprise overtime charges, and no guesswork. Before our certified Georgia master plumbers begin any repair or installation, we perform a thorough diagnosis and provide a guaranteed, itemized flat-rate quote.
+              Before our Georgia-licensed master plumbers begin any repair or installation, we perform a thorough on-site diagnosis and provide a clear, itemized written estimate for your approval.
             </p>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              All plumbing repairs adhere strictly to the 2024 Georgia State Minimum Standard Plumbing Code (IPC) under License #MP209418, carry $2,000,000 liability coverage, and include an itemized written workmanship warranty.
+              All plumbing repairs adhere strictly to the 2024 Georgia State Minimum Standard Plumbing Code (IPC) by Georgia State-Licensed Master Plumbers, carry full commercial liability coverage, and include an itemized written workmanship warranty.
             </p>
             <div className="pt-2 border-t border-slate-200">
               <Link href="/quote" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
-                Get a Free Online Plumbing Quote →
+                Request an Online Plumbing Quote →
               </Link>
             </div>
           </div>

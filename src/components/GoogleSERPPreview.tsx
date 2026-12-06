@@ -23,7 +23,7 @@ export interface GoogleSERPPreviewProps {
   category?: string;
   rating?: number;
   reviewCount?: number;
-  priceRange?: string;
+  serviceBadge?: string;
   faqs?: Array<{ question: string; answer: string }>;
   initialExpanded?: boolean;
 }
@@ -36,7 +36,7 @@ export const GoogleSERPPreview: React.FC<GoogleSERPPreviewProps> = ({
   category = 'Water Heater',
   rating = 4.9,
   reviewCount = 428,
-  priceRange = '$150 - $450',
+  serviceBadge = 'Licensed Master Plumbers',
   faqs = [],
   initialExpanded = false
 }) => {
@@ -60,7 +60,7 @@ export const GoogleSERPPreview: React.FC<GoogleSERPPreviewProps> = ({
   const hasYear = title.includes('2026') || description.includes('2026');
   const hasLocal = /Atlanta|Buckhead|Midtown|Fulton|Decatur/i.test(title + ' ' + description);
   const hasBrand = title.includes('Atlanta Plumber') || title.includes('Atlanta Plumbing');
-  const hasLicense = /Master Plumber|MP209418|Licensed/i.test(description);
+  const hasLicense = /Master Plumber|Licensed/i.test(description);
 
   let ctrScore = 60;
   if (isTitleIdeal) ctrScore += 10;
@@ -150,7 +150,7 @@ export const GoogleSERPPreview: React.FC<GoogleSERPPreviewProps> = ({
             {title}
           </h4>
 
-          {/* Google Rich Snippet Metadata (Rating + Price Range) */}
+          {/* Google Rich Snippet Metadata (Rating + Service Status) */}
           <div className="flex flex-wrap items-center gap-2 text-xs text-[#4d5156] mb-2 font-medium">
             <div className="flex items-center gap-1 text-amber-500">
               <span className="font-bold text-[#202124]">{rating.toFixed(1)}</span>
@@ -162,7 +162,7 @@ export const GoogleSERPPreview: React.FC<GoogleSERPPreviewProps> = ({
               <span className="text-[#5f6368]">({reviewCount})</span>
             </div>
             <span className="text-slate-300">•</span>
-            <span className="text-[#3c4043] font-semibold">{priceRange}</span>
+            <span className="text-[#3c4043] font-semibold">{serviceBadge}</span>
             <span className="text-slate-300">•</span>
             <span className="text-emerald-700 font-semibold bg-emerald-50 px-1.5 py-0.5 rounded">Atlanta GA</span>
           </div>
@@ -256,7 +256,7 @@ export const GoogleSERPPreview: React.FC<GoogleSERPPreviewProps> = ({
                 />
               </div>
               <p className="text-[11px] text-slate-500">
-                Contains 2026 local pricing, Master Plumber license authority, and direct phone CTA (877) 549-0728.
+                Contains local service details, Master Plumber authority, and direct phone CTA (877) 549-0728.
               </p>
             </div>
           </div>

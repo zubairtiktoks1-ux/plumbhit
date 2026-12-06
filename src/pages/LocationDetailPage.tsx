@@ -3,7 +3,7 @@ import { useRoute, Link } from 'wouter';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { SERVICES_DATA } from '../data/servicesData';
-import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight, Calculator, BookOpen, FileText, AlertTriangle, Sparkles, Home, Activity, Wrench } from 'lucide-react';
+import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight, BookOpen, FileText, AlertTriangle, Sparkles, Home, Activity, Wrench } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { buildLocationSeo } from '../utils/routeSeo';
 import { FAQAccordion } from '../components/FAQAccordion';
@@ -151,8 +151,8 @@ export const LocationDetailPage: React.FC = () => {
                   href="/quote"
                   className="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold py-4 px-6 rounded-2xl transition-all text-center text-sm flex items-center justify-center gap-2"
                 >
-                  <Calculator className="w-4 h-4 text-emerald-400" />
-                  <span>Free Estimate</span>
+                  <FileText className="w-4 h-4 text-emerald-400" />
+                  <span>Request Estimate</span>
                 </Link>
               </div>
             </div>
@@ -230,7 +230,7 @@ export const LocationDetailPage: React.FC = () => {
               <AEOQuickAnswerBox
                 question={`How fast can an emergency plumber arrive in ${neighborhood.name} Atlanta GA?`}
                 directAnswer={`Atlanta Plumbing Services dispatches licensed master plumbers to ${neighborhood.name} and throughout ${neighborhood.county} with an average emergency arrival time of ${neighborhood.averageResponseTime}. Our local service trucks carry 4,000 PSI hydro-jetting equipment, digital fiber-optic pipe cameras, and full PEX-a and copper repiping inventory for immediate on-site restoration.`}
-                costRange="$150 - $450 (Flat-Rate Diagnostic)"
+                estimateScope="Written On-Site Quote"
                 responseTime={neighborhood.averageResponseTime}
                 codeReference={neighborhood.waterInfrastructure?.buildingCodeStandard || '2024 International Plumbing Code (IPC) & GA Rule 120-3-3'}
                 diyRating="High (Emergency / Professional Required)"
@@ -330,7 +330,7 @@ export const LocationDetailPage: React.FC = () => {
                           <div className="flex flex-wrap items-center justify-between gap-2">
                             <h4 className="font-bold text-slate-900 text-sm">{sc.issue}</h4>
                             <span className="bg-emerald-100 text-emerald-800 font-bold px-2.5 py-0.5 rounded-full text-[11px]">
-                              {sc.typicalCost2026}
+                              {neighborhood.name} Verified
                             </span>
                           </div>
                           <p className="text-slate-600 leading-relaxed">
@@ -385,12 +385,12 @@ export const LocationDetailPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* 2026 Local Plumbing Cost & Response Benchmark Table */}
+              {/* Local Plumbing Dispatch & Code Benchmark Table */}
               <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-5">
                 <div className="space-y-1 border-b border-slate-100 pb-3">
-                  <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Local Rate Transparency</span>
+                  <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Local Service Standards</span>
                   <h2 className="text-2xl font-black text-slate-900">
-                    2026 Plumbing Service &amp; Cost Guide for {neighborhood.name}
+                    Plumbing Dispatch &amp; Service Guide for {neighborhood.name}
                   </h2>
                 </div>
 
@@ -400,7 +400,7 @@ export const LocationDetailPage: React.FC = () => {
                       <tr className="border-b border-slate-200 text-slate-500 uppercase tracking-wider text-[11px]">
                         <th className="py-3 px-3">Service Category</th>
                         <th className="py-3 px-3">Average Arrival</th>
-                        <th className="py-3 px-3">2026 Metro Cost Range</th>
+                        <th className="py-3 px-3">Estimate Policy</th>
                         <th className="py-3 px-3">Warranty &amp; Code Guarantee</th>
                       </tr>
                     </thead>
@@ -408,31 +408,31 @@ export const LocationDetailPage: React.FC = () => {
                       <tr>
                         <td className="py-3 px-3 font-bold text-slate-900">24/7 Emergency Dispatch</td>
                         <td className="py-3 px-3 text-emerald-700 font-semibold">{neighborhood.averageResponseTime}</td>
-                        <td className="py-3 px-3 font-semibold text-slate-900">$150 - $650+</td>
-                        <td className="py-3 px-3">Flat-Rate • Zero After-Hours Overtime Surcharge</td>
+                        <td className="py-3 px-3 font-semibold text-slate-900">Written On-Site Quote</td>
+                        <td className="py-3 px-3">24/7 Rapid Response • Workmanship Warranty</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-3 font-bold text-slate-900">Hydro-Jetting Drain Cleaning</td>
                         <td className="py-3 px-3 text-slate-600">Same Day</td>
-                        <td className="py-3 px-3 font-semibold text-slate-900">$350 - $750</td>
+                        <td className="py-3 px-3 font-semibold text-slate-900">Written On-Site Quote</td>
                         <td className="py-3 px-3">Includes High-Definition Video Camera Inspection</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-3 font-bold text-slate-900">Water Heater Replacement</td>
                         <td className="py-3 px-3 text-slate-600">Same Day</td>
-                        <td className="py-3 px-3 font-semibold text-slate-900">$1,650 - $4,200</td>
+                        <td className="py-3 px-3 font-semibold text-slate-900">Written On-Site Quote</td>
                         <td className="py-3 px-3">Permit Filed + Georgia Energy Code Compliant</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-3 font-bold text-slate-900">Trenchless CIPP Sewer Lining</td>
                         <td className="py-3 px-3 text-slate-600">Scheduled (1-2 Days)</td>
-                        <td className="py-3 px-3 font-semibold text-slate-900">$2,200 - $6,500</td>
+                        <td className="py-3 px-3 font-semibold text-slate-900">Written On-Site Quote</td>
                         <td className="py-3 px-3">50-Year Material Lifespan • No Lawn Excavation</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-3 font-bold text-slate-900">PRV Valve Installation</td>
                         <td className="py-3 px-3 text-slate-600">Same Day</td>
-                        <td className="py-3 px-3 font-semibold text-slate-900">$380 - $680</td>
+                        <td className="py-3 px-3 font-semibold text-slate-900">Written On-Site Quote</td>
                         <td className="py-3 px-3">Guaranteed PSI Calibration below 80 PSI</td>
                       </tr>
                     </tbody>
@@ -592,19 +592,19 @@ export const LocationDetailPage: React.FC = () => {
                     href="/quote"
                     className="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-4 rounded-xl text-xs flex items-center justify-center gap-2 transition-all"
                   >
-                    <Calculator className="w-3.5 h-3.5 text-slate-600" />
-                    <span>Request Free Estimate</span>
+                    <FileText className="w-3.5 h-3.5 text-slate-600" />
+                    <span>Request Written Estimate</span>
                   </Link>
                 </div>
 
                 <div className="pt-4 border-t border-slate-100 space-y-2 text-xs text-slate-500">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>GA Master Plumber #MP209418</span>
+                    <span>{BUSINESS_INFO.licensingStatus}</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>Upfront Flat-Rate Pricing</span>
+                    <span>Clear Written On-Site Estimates</span>
                   </div>
                 </div>
               </div>

@@ -28,11 +28,11 @@ export const HomePage: React.FC = () => {
     <main className="min-h-screen space-y-12 pb-12">
       <Hero />
 
-      {/* Embedded Free Quote Form Section */}
+      {/* Embedded Quote Form Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <FreeQuoteWidget
-          title="Get Your Free Local Plumbing Quote"
-          subtitle="Fast, upfront estimates from Atlanta's top master plumbers. No hidden costs or commitment required."
+          title="Request Your Local Plumbing Estimate"
+          subtitle="Fast, clear written estimates from Atlanta's licensed master plumbers. No commitment required."
         />
       </section>
 
@@ -50,10 +50,10 @@ export const HomePage: React.FC = () => {
                   <span>Weekly Drip Feed</span>
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-black text-slate-900">
-                  Latest Weekly Plumbing Guides & Costs
+                  Latest Weekly Plumbing Guides
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-500 max-w-xl">
-                  One deep-dive guide released every week by Master Plumber Marcus Vance covering Atlanta plumbing costs, code standards, and DIY preventative care.
+                  One deep-dive guide released every week by Master Plumber Marcus Vance covering Atlanta plumbing troubleshooting, code standards, and DIY preventative care.
                 </p>
               </div>
 
@@ -133,12 +133,12 @@ export const HomePage: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <RelatedSolutionsBySymptom 
             title="Common Atlanta Home Plumbing Symptoms & Solutions"
-            subtitle="Match sudden leaks, backups, and pressure drops directly to flat-rate solutions and master plumber guides."
+            subtitle="Match sudden leaks, backups, and pressure drops directly to code-compliant solutions and master plumber guides."
           />
         </div>
       </section>
 
-      {/* Interactive Plumbing Diagnostic & Cost Estimator (GEO/AEO Engagement Hub) */}
+      {/* Interactive Plumbing Diagnostic Tool (GEO/AEO Engagement Hub) */}
       <section id="diagnostics" className="py-16 bg-slate-100/70 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <InteractiveDiagnosticTool />

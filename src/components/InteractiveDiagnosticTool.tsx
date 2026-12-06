@@ -4,7 +4,7 @@ import {
   AlertTriangle, 
   Wrench, 
   Clock, 
-  DollarSign, 
+  FileText, 
   CheckCircle2, 
   Phone, 
   ArrowRight, 
@@ -26,7 +26,6 @@ export interface DiagnosticScenario {
   likelyDiagnosis: string;
   immediateAction: string;
   professionalSolution: string;
-  costRange2026: string;
   urgencyLevel: 'Immediate Emergency (Shut Water Off)' | 'Immediate Hazard (Evacuate / Shut Gas)' | 'High Urgency (24-48 Hrs)' | 'Moderate Priority';
   codeStandard: string;
   targetServiceSlug: string;
@@ -45,7 +44,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Frozen or ruptured copper pipe, failing galvanized threaded fitting, or blown PEX crimp ring due to pressure spikes.',
     immediateAction: 'Immediately shut off the main water valve (turn clockwise 90° for quarter-turn ball valve or multiple turns for gate valve) at street curb meter or interior basement shutoff. Open lowest faucet to relieve trapped pressure.',
     professionalSolution: 'Acoustic leak pinpointing, surgical wall access, replacement with Type-L copper or expansion PEX-a, and whole-house hydrostatic pressure testing.',
-    costRange2026: '$250 - $850 (Spot repair) | $3,500 - $8,500 (Whole-home repiping)',
     urgencyLevel: 'Immediate Emergency (Shut Water Off)',
     codeStandard: '2024 IPC Chapter 6 & Georgia Rule 120-3-3 (Water Supply & Distribution)',
     targetServiceSlug: 'emergency-plumbing',
@@ -62,7 +60,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Complete blockage in main 4-inch sewer lateral caused by oak/pine tree root intrusion, heavy grease belly, or collapsed clay pipe.',
     immediateAction: 'STOP using all water, washing machines, and dishwashers immediately. Any water used on upper floors will gravity-drain down and overflow through the lowest fixtures.',
     professionalSolution: 'High-definition digital color camera inspection, 4,000 PSI high-pressure hydro-jetting with root-cutting warthog nozzle, or trenchless CIPP epoxy lining.',
-    costRange2026: '$350 - $750 (Hydro-jetting) | $2,200 - $6,500 (Trenchless CIPP lining)',
     urgencyLevel: 'Immediate Emergency (Shut Water Off)',
     codeStandard: '2024 IPC Chapter 7 & City of Atlanta Department of Watershed Management Sanitary Standards',
     targetServiceSlug: 'drain-cleaning',
@@ -77,7 +74,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Internal glass lining failure with galvanic tank corrosion, burned lower heating element, or blown temperature-and-pressure (T&P) relief valve.',
     immediateAction: 'Turn off the electric breaker or switch gas thermostat to "OFF". Shut off the cold water shutoff valve directly above the tank to prevent basement flooding.',
     professionalSolution: 'Replacement with high-efficiency 50-gal Rheem/Bradford White tank, new thermal expansion tank, brass ball shutoff, and Georgia code compliant sediment trap.',
-    costRange2026: '$190 - $480 (Relief valve/thermostat) | $1,650 - $3,400 (Complete 50-gal replacement)',
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC Chapter 5 & Georgia Energy Code (Mandatory Thermal Expansion Tank)',
     targetServiceSlug: 'water-heater-repair',
@@ -92,7 +88,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Pinhole friction leak in underslab Type-M copper pipe caused by long-term electrolysis and abrasive contact with acidic Georgia red clay.',
     immediateAction: 'Inspect your street water meter dial. If the red or blue low-flow indicator triangle is spinning while all indoor fixtures are off, you have a pressurized supply leak.',
     professionalSolution: 'Non-invasive electromagnetic acoustic & thermal imaging detection, followed by an overhead PEX-a ceiling reroute bypassing the concrete slab completely.',
-    costRange2026: '$350 - $550 (Electronic acoustic detection) | $1,200 - $3,200 (Overhead PEX reroute)',
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC Section 603 & Georgia State Residential Foundation Protection Standards',
     targetServiceSlug: 'leak-detection',
@@ -109,7 +104,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Failing municipal Pressure Reducing Valve (PRV). Metro Atlanta street mains regularly exceed 95–130 PSI, blowing out appliance solenoids and toilet fill valves.',
     immediateAction: 'Attach an inexpensive pressure gauge to your outdoor hose spigot. If static pressure exceeds 80 PSI, limit appliance usage and schedule immediate PRV replacement.',
     professionalSolution: 'Installation of commercial-grade Watts or Zurn Wilkins brass PRV valve with calibrated dual-gauge pressure dial tuned to safe 55–65 PSI.',
-    costRange2026: '$380 - $680 (Complete PRV valve replacement, calibration & testing)',
     urgencyLevel: 'Moderate Priority',
     codeStandard: '2024 IPC Section 604.8 (Mandatory PRV required whenever street main static pressure exceeds 80 PSI)',
     targetServiceSlug: 'plumbing-repair',
@@ -126,7 +120,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Solidified cooking grease accumulation, soap scum binding hair in P-traps, or partial biofilm obstruction in horizontal branch drains.',
     immediateAction: 'Avoid pouring corrosive chemical store-bought drain cleaners (Drano/Liquid-Plumr), which corrode vintage brass, cast iron, and pipe glue while creating toxic fumes. Use boiling water or manual plunging.',
     professionalSolution: 'Motorized mechanical snake auger with drop-head cutters or bio-enzymatic drain conditioning to completely restore 100% pipe lumen diameter.',
-    costRange2026: '$140 - $280 (Standard sink/shower drain snaking & flow testing)',
     urgencyLevel: 'Moderate Priority',
     codeStandard: '2024 IPC Chapter 10 (Traps, Interceptors & Cleanouts)',
     targetServiceSlug: 'drain-cleaning',
@@ -141,7 +134,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Polybutylene ("Quest" or blue poly) plumbing installed between 1978 and 1995 across Metro Atlanta. Municipal chlorine degrades acetal fittings and pipe walls from the inside out.',
     immediateAction: 'Inspect pipe stampings in your basement, crawlspace, or water heater inlet. If marked "PB2110" or made of blue/gray plastic, avoid high water pressure and prepare for replacement before spontaneous rupture.',
     professionalSolution: 'Complete whole-home repiping with Uponor PEX-a expansion system or Type-L copper, minimal drywall incisions, and full municipal permit certification.',
-    costRange2026: '$3,800 - $8,200 (Complete residential whole-home repiping)',
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC & Georgia Class Action Insurance Mandates (PB pipes ineligible for many home policies)',
     targetServiceSlug: 'repiping',
@@ -158,7 +150,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Leaking threaded black iron gas fitting, cracked corrugated stainless steel tubing (CSST), or deteriorated gas appliance shutoff cock.',
     immediateAction: 'EVACUATE IMMEDIATELY. Do not turn on light switches, use phones, or ignite open flames. Call Atlanta Gas Light (877-427-4321) from outside, then call our licensed master plumbers.',
     professionalSolution: 'Digital gas detector sniffing, electronic manometer pressure decay testing, fitting rebuilding with gas-rated thread sealant, and municipal mechanical permit signoff.',
-    costRange2026: '$220 - $650 (Gas leak pinpointing & section repair) | $1,200 - $2,800 (New gas line run)',
     urgencyLevel: 'Immediate Hazard (Evacuate / Shut Gas)',
     codeStandard: '2024 International Fuel Gas Code (IFGC) & NFPA 54 National Fuel Gas Code',
     targetServiceSlug: 'gas-line-repair',
@@ -173,7 +164,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Negative pressure created by a clogged rooftop plumbing vent stack (leaves, bird nests) or a partial main sewer obstruction siphoning toilet P-traps dry.',
     immediateAction: 'Do not flush repeatedly if water rises high in the bowl. Check if other toilets or ground-floor tubs are also gurgling, which confirms a main lateral restriction.',
     professionalSolution: 'Rooftop vent stack mechanical augering, cleanout camera verification, and clearing branch sewer lines to equalize atmospheric drainage pressure.',
-    costRange2026: '$175 - $380 (Vent stack clearing & trap pressure balancing)',
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC Chapter 9 (Vents & Venting Systems)',
     targetServiceSlug: 'toilet-repair',
@@ -190,7 +180,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'The internal brass tube of a frost-free sillcock ruptured during winter because a garden hose was left attached, trapping water inside the valve body.',
     immediateAction: 'Turn off the outdoor spigot immediately. Check the interior basement rim joist or crawl space wall behind the spigot for active water spraying or damp insulation.',
     professionalSolution: 'Removal of ruptured sillcock, sweating or ProPress installation of a 10-to-12-inch anti-siphon frost-proof Woodford Model 19 valve with interior isolation ball valve.',
-    costRange2026: '$240 - $480 (Frost-free hose bibb replacement & interior isolation valve)',
     urgencyLevel: 'Moderate Priority',
     codeStandard: '2024 IPC Section 608.16.4.2 (Frost-Proof Outdoor Faucets & Backflow Prevention)',
     targetServiceSlug: 'pipe-repair',
@@ -205,7 +194,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Foreign object (fibrous celery, bones, bottle cap) wedging the impeller flywheel, tripped thermal overload switch, or internal motor shaft seal decay.',
     immediateAction: 'Switch off the wall switch immediately (prolonged humming burns out the electric motor windings). Do not stick your hand into the grind chamber.',
     professionalSolution: 'Bottom-socket hex key manual flywheel de-jamming, foreign object extraction, or replacement with a heavy-duty 3/4 HP InSinkErator Evolution quiet-grind unit.',
-    costRange2026: '$110 - $185 (De-jamming & clearing) | $320 - $550 (New InSinkErator replacement & plumbing hookup)',
     urgencyLevel: 'Moderate Priority',
     codeStandard: '2024 IPC Section 413 (Food Waste Disposer Units & Electrical Disconnects)',
     targetServiceSlug: 'garbage-disposal-repair',
@@ -222,7 +210,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Mechanical float switch hung up on pit wall, failing check valve allowing pumped water to backflow, or dead motor during heavy Georgia thunderstorms.',
     immediateAction: 'If sewage ejector is overflowing, immediately stop running any basement bathroom fixtures or laundry machines. Unplug pump briefly to check if float drops freely.',
     professionalSolution: 'Installation of cast-iron 1/2 HP Zoeller M53 submersible pump, silent dual-check valve, and auxiliary battery-backup pump system for power outages.',
-    costRange2026: '$450 - $950 (Standard sump pump replacement) | $1,250 - $2,600 (Battery backup dual-pump system)',
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC Chapter 11 (Storm Drainage & Sump Pump Effluent Lift)',
     targetServiceSlug: 'sump-pump-repair',
@@ -237,7 +224,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Bottom-channel erosion and tuberculation in 50+ year old cast iron drain pipes beneath Atlanta historic homes (pre-1975 build dates).',
     immediateAction: 'Schedule a high-definition fiber-optic camera inspection before snaking aggressively, as heavy mechanical blades can punch through paper-thin rusted pipe walls.',
     professionalSolution: 'High-definition digital video recording, mechanical descaling, and trenchless CIPP structural epoxy sleeve relining or sectional excavation replacement with Schedule 40 PVC.',
-    costRange2026: '$295 (Camera inspection with video report) | $160 - $240 per linear ft (Trenchless CIPP relining)',
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC Table 702.1 & ASTM F1216 Standard for Inverted CIPP Epoxy Liners',
     targetServiceSlug: 'sewer-repair',
@@ -254,7 +240,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Ruptured main underground water service line (often older blue polybutylene, thin-wall galvanized steel, or PVC joint failure) from meter to foundation.',
     immediateAction: 'Turn off the water meter valve with a curb key to verify if the leak stops bubbling. Contact Georgia 811 before any digging is attempted.',
     professionalSolution: 'Trenchless horizontal directional boring or pipe pulling of continuous, seamless 1-inch 200 PSI CTS polyethylene pipe, minimizing lawn and driveway destruction.',
-    costRange2026: '$1,800 - $4,200 (Complete trenchless main water service line replacement)',
     urgencyLevel: 'Immediate Emergency (Shut Water Off)',
     codeStandard: '2024 IPC Section 603 & Georgia Municipal Water Authority Regulations (Property owner responsibility from meter outlet to house)',
     targetServiceSlug: 'emergency-plumbing',
@@ -271,7 +256,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Severe mineral scale and calcium carbonate accumulation inside the copper heat exchanger coils restricting water flow and overheating combustion sensors.',
     immediateAction: 'Check the front digital controller screen for error codes. If displaying an ignition or heat exchanger error, do not continuously reset as this damages flame sensors.',
     professionalSolution: 'Professional recirculating pump descaling flush using food-grade virgin descaler solution, intake screen cleansing, flame sensor polishing, and manifold gas pressure tuning.',
-    costRange2026: '$195 - $320 (Comprehensive tankless flush, descaling & diagnostic maintenance)',
     urgencyLevel: 'Moderate Priority',
     codeStandard: 'Manufacturer Certified Maintenance Protocols (Rinnai, Navien, Noritz) & Georgia Energy Code',
     targetServiceSlug: 'tankless-water-heater-installation',
@@ -288,7 +272,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Debris lodged in check valve disc, fatigued internal spring, or torn rubber diaphragm causing reduced pressure zone (RPZ) valve spitting.',
     immediateAction: 'Do not plug or cap the relief valve opening (this defeats the backflow protection and creates cross-connection contamination risk). Turn isolation valves if catastrophic flooding.',
     professionalSolution: 'Certified Georgia Backflow Tester testing with 5-valve differential pressure gauge, internal check kit rebuild with genuine Watts/Apollo rubber kits, and municipal compliance submission.',
-    costRange2026: '$150 - $275 (Annual certification test) | $350 - $780 (Internal check kit rebuild & retest)',
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: 'Georgia Environmental Protection Division (EPD) Rule 391-3-5 & City of Atlanta Cross-Connection Control Mandate',
     targetServiceSlug: 'commercial-plumbing',
@@ -303,7 +286,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Pressurized pinhole leak on overhead copper/PEX water supply line, disconnected cast-iron drain stack, or heavy subsurface red clay hydrostatic runoff.',
     immediateAction: 'Use a municipal chlorine test strip on the puddle. If chlorine is detected, water is from pressurized city drinking water lines. Inspect water meter low-flow dial.',
     professionalSolution: 'Acoustic pipe leak pinpointing, surgical PEX/copper line coupling, damaged sewer stack replacement with Schedule 40 PVC, and crawl space sump pump installation if groundwater.',
-    costRange2026: '$250 - $650 (Supply/drain line spot repair) | $1,800 - $3,500 (Submersible sump pump & drainage)',
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC Section 305.4 (Physical & Freezing Protection for Piping in Crawl Spaces)',
     targetServiceSlug: 'leak-detection',
@@ -320,7 +302,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Fixture requires solid brass 7/8-inch T-adapter on toilet fill line, static pressure calibration under 80 PSI, backflow vacuum breaker, and dedicated 120V GFCI outlet.',
     immediateAction: 'Do not cross-thread or over-torque metal T-valves onto plastic toilet fill valve shanks. Avoid plastic T-adapters that crack and flood bathrooms.',
     professionalSolution: 'Solid lead-free brass T-valve install, braided stainless steel supply line, integral ASSE 1006 backflow vacuum breaker verification, and pressure gauge testing.',
-    costRange2026: '$175 - $320 (Plumbing rough-in & metal T-valve install) | $450 - $950 (Smart integrated toilet suite)',
     urgencyLevel: 'Moderate Priority',
     codeStandard: '2024 IPC Section 424.1 & ASSE 1006 (Backflow Prevention for Bidet Fixtures)',
     targetServiceSlug: 'toilet-repair',
@@ -337,7 +318,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Heavy carbon soot buildup on thermocouple tip, weakened millivolt DC output (<20 mV), clogged pilot burner orifice, or negative chimney flue downdrafts.',
     immediateAction: 'Do not repeatedly hold down the pilot ignition knob if you smell raw natural gas. Turn gas control knob to OFF and let combustion chamber ventilate for 10 minutes.',
     professionalSolution: 'Digital multimeter DC millivolt testing, pilot tube burner vacuuming, replacement of 24-inch snap-action thermocouple or thermopile, and combustion draft hood air testing.',
-    costRange2026: '$160 - $280 (Thermocouple & pilot assembly rebuild) | $380 - $650 (Gas control valve replacement)',
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 International Fuel Gas Code (IFGC) Section 503 & ANSI Z21.10.1 Gas Safety Standards',
     targetServiceSlug: 'water-heater-repair',
@@ -354,7 +334,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Sudden freeze rupture, pressure surge burst, or copper joint shear causing active drywall and subfloor flooding covered under Georgia HO-3 / HO-5 homeowner policies.',
     immediateAction: 'Shut off main water valve immediately. Photograph and video all active leaks and damaged personal property before clean up. Save the ruptured pipe section for insurance adjuster inspection.',
     professionalSolution: 'Emergency pipe isolation and containment, master plumber technical failure documentation report for insurance adjuster, and complete IPC-compliant piping replacement.',
-    costRange2026: '$250 - $680 (Emergency containment) | Full documentation packet provided for insurance adjuster',
     urgencyLevel: 'Immediate Emergency (Shut Water Off)',
     codeStandard: '2024 IPC Chapter 6 & Georgia Insurance Commissioner Policy Claims Documentation Guidelines',
     targetServiceSlug: 'emergency-plumbing',
@@ -371,7 +350,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Hard water calcium and magnesium mineral sediment accumulation at tank bottom creating steam bubble cavitation (kettling), insulating heating elements and overheating tank steel.',
     immediateAction: 'Avoid turning thermostat to maximum high heat (accelerates sediment baking). Schedule an immediate tank flush before internal glass lining cracks or lower element burns out.',
     professionalSolution: 'High-volume agitator flush using non-toxic descaling solution, removal of brittle plastic factory drain valve, installation of full-port brass ball drain valve, and element testing.',
-    costRange2026: '$175 - $295 (Professional deep descaling flush & brass drain valve upgrade)',
     urgencyLevel: 'Moderate Priority',
     codeStandard: '2024 IPC Section 504.7 (Water Heater Relief Valves & Pan Drainage Compliance)',
     targetServiceSlug: 'water-heater-repair',
@@ -388,7 +366,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     likelyDiagnosis: 'Evaporated dry water barrier in rarely used P-trap, deteriorated wax ring seal beneath wobbling toilet, cracked cast-iron vent pipe inside wall cavity, or failed Air Admittance Valve (AAV).',
     immediateAction: 'Pour 1 quart of warm water into every floor drain, guest shower, and laundry box P-trap to restore water barrier. Gently push on toilet base with your foot to check for rocking.',
     professionalSolution: 'Non-toxic pressurized peppermint or artificial smoke testing through roof vent stack to illuminate invisible wall leaks, toilet removal and extra-thick wax ring replacement with brass closet bolts.',
-    costRange2026: '$175 - $320 (Wax ring replacement & flange repair) | $350 - $550 (Digital smoke test leak isolation)',
     urgencyLevel: 'High Urgency (24-48 Hrs)',
     codeStandard: '2024 IPC Section 1002 (Trap Seals & Sewer Gas Barrier Compliance)',
     targetServiceSlug: 'drain-cleaning',
@@ -449,7 +426,7 @@ export const InteractiveDiagnosticTool: React.FC = () => {
 
   return (
     <section 
-      aria-label="Interactive Atlanta Plumbing Diagnostic and Cost Estimator"
+      aria-label="Interactive Atlanta Plumbing Diagnostic Tool"
       className="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-10 space-y-8"
       id="diagnostic-tool"
     >
@@ -458,13 +435,13 @@ export const InteractiveDiagnosticTool: React.FC = () => {
         <div className="space-y-2 max-w-2xl">
           <div className="inline-flex items-center gap-2 text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider border border-emerald-200">
             <Activity className="w-3.5 h-3.5 text-emerald-600" />
-            <span>Interactive Diagnostic & Cost Estimator • {DIAGNOSTIC_SCENARIOS.length} Problem Scenarios</span>
+            <span>Interactive Diagnostic Tool • {DIAGNOSTIC_SCENARIOS.length} Problem Scenarios</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
             Diagnose Your Atlanta Plumbing Issue in 30 Seconds
           </h2>
           <p className="text-sm text-slate-600 leading-relaxed">
-            Search or select what you are experiencing in your home below to view verified root causes, immediate safety actions, 2026 Metro Atlanta cost benchmarks, and Georgia code requirements.
+            Search or select what you are experiencing in your home below to view verified root causes, immediate safety actions, professional repair procedures, and Georgia code requirements.
           </p>
         </div>
 
@@ -637,16 +614,16 @@ export const InteractiveDiagnosticTool: React.FC = () => {
 
         </div>
 
-        {/* Cost, Code & Action Bar */}
+        {/* Estimate Process, Code & Action Bar */}
         <div className="pt-2 border-t border-slate-800 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-6">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
             <div className="bg-slate-800/60 rounded-xl p-3 border border-slate-700/60">
               <div className="flex items-center gap-1.5 text-emerald-400 font-bold uppercase text-[11px]">
-                <DollarSign className="w-4 h-4" />
-                <span>2026 Metro Atlanta Cost Range</span>
+                <FileText className="w-4 h-4" />
+                <span>Estimate Process</span>
               </div>
-              <p className="text-base font-black text-white mt-0.5">
-                {currentScenario.costRange2026}
+              <p className="text-sm font-bold text-white mt-0.5">
+                Itemized written on-site estimate provided before work begins
               </p>
             </div>
 
@@ -701,11 +678,11 @@ export const InteractiveDiagnosticTool: React.FC = () => {
               Complete Atlanta Plumbing Diagnostic Index (All {DIAGNOSTIC_SCENARIOS.length} Scenarios)
             </h3>
             <p className="text-xs text-slate-500">
-              Expand any scenario below to review the immediate homeowner safety action, root cause, 2026 Atlanta flat-rate cost range, and Georgia / 2024 IPC code mandate.
+              Expand any scenario below to review the immediate homeowner safety action, root cause, professional solution, and Georgia / 2024 IPC code mandate.
             </p>
           </div>
           <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full shrink-0 w-fit">
-            2026 Verified • #MP209418
+            2026 Verified • GA Licensed
           </span>
         </div>
 
@@ -722,7 +699,7 @@ export const InteractiveDiagnosticTool: React.FC = () => {
                       #{idx + 1} • {scenario.shortTag}
                     </span>
                     <span className="text-slate-600 font-semibold">
-                      {scenario.costRange2026.split('|')[0].trim()}
+                      {scenario.urgencyLevel.split('(')[0].trim()}
                     </span>
                   </div>
                   <h4 className="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
@@ -752,8 +729,8 @@ export const InteractiveDiagnosticTool: React.FC = () => {
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
                   <div className="bg-emerald-50/70 border border-emerald-200/80 rounded-xl p-2.5">
-                    <dt className="font-bold text-emerald-900 uppercase text-[10px] tracking-wider">2026 Metro Atlanta Cost Range</dt>
-                    <dd className="font-extrabold text-emerald-800 mt-0.5">{scenario.costRange2026}</dd>
+                    <dt className="font-bold text-emerald-900 uppercase text-[10px] tracking-wider">Estimate Process</dt>
+                    <dd className="font-extrabold text-emerald-800 mt-0.5">Itemized written on-site quote before work begins</dd>
                   </div>
                   <div className="bg-slate-50 border border-slate-200 rounded-xl p-2.5">
                     <dt className="font-bold text-slate-800 uppercase text-[10px] tracking-wider">Georgia / 2024 IPC Code Note</dt>

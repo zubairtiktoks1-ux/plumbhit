@@ -34,7 +34,7 @@ export const Header: React.FC = () => {
               Atlanta Plumbing Services
             </span>
             <p className="text-[10px] text-emerald-600 font-bold uppercase tracking-widest mt-0.5">
-              GA License #MP209418 • 24/7
+              Georgia Licensed • 24/7
             </p>
           </div>
         </Link>
@@ -167,7 +167,7 @@ export const Header: React.FC = () => {
               location === '/quote' ? 'text-blue-900 border-b-2 border-blue-900 font-bold' : 'hover:text-blue-900'
             }`}
           >
-            Free Quote
+            Request Quote
           </Link>
 
           <Link
@@ -186,7 +186,7 @@ export const Header: React.FC = () => {
             href="/quote"
             className="bg-blue-900 hover:bg-blue-800 text-white px-5 py-2.5 rounded-full text-xs font-bold transition-all active:scale-95"
           >
-            Get Free Quote
+            Request Quote
           </Link>
           <a
             href={`tel:${BUSINESS_INFO.formattedPhone}`}
@@ -260,7 +260,7 @@ export const Header: React.FC = () => {
               onClick={() => setIsMobileMenuOpen(false)}
               className="block px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700 hover:text-blue-900"
             >
-              Diagnostic Tool &amp; Cost Estimator
+              Interactive Diagnostic Tool
             </Link>
             <Link
               href="/contact"

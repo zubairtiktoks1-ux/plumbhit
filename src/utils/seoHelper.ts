@@ -192,7 +192,7 @@ export const updateSEOMetadata = ({
     'geo.placename': 'Atlanta',
     'geo.position': '33.7570;-84.3725',
     'ICBM': '33.7570, -84.3725',
-    'author': 'Marcus Vance, Georgia Master Plumber #MP209418'
+    'author': 'Marcus Vance, Georgia State-Licensed Master Plumber'
   };
 
   Object.entries(namedMetaTags).forEach(([name, content]) => {

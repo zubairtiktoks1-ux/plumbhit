@@ -21,13 +21,13 @@ export const Footer: React.FC = () => {
                   Atlanta Plumbing Services
                 </span>
                 <p className="text-[10px] text-emerald-600 font-bold uppercase tracking-widest mt-0.5">
-                  GA Master Plumber #MP209418
+                  Georgia-Licensed Master Plumbers
                 </p>
               </div>
             </Link>
 
             <p className="text-xs text-slate-500 leading-relaxed max-w-sm">
-              {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName}) operates a 24/7 Metro Atlanta plumbing dispatch network overseen under {BUSINESS_INFO.licenseNumber} across Fulton, DeKalb, Cobb, and Gwinnett counties for flat-rate drain cleaning, water heater replacement, hydro-jetting, sewer repair, and leak detection.
+              {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName}) operates a 24/7 Metro Atlanta plumbing dispatch network backed by {BUSINESS_INFO.licensingStatus} across Fulton, DeKalb, Cobb, and Gwinnett counties for drain cleaning, water heater replacement, hydro-jetting, sewer repair, and leak detection.
             </p>
 
             <div className="space-y-2 text-xs">
@@ -55,7 +55,7 @@ export const Footer: React.FC = () => {
               <div className="flex items-center gap-2.5 text-slate-700">
                 <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
                 <span>
-                  <strong>Credentials:</strong> {BUSINESS_INFO.licenseNumber} • $2,000,000 Insured
+                  <strong>Credentials:</strong> {BUSINESS_INFO.licensingStatus} • Fully Insured
                 </span>
               </div>
             </div>
@@ -127,7 +127,7 @@ export const Footer: React.FC = () => {
         {/* Dispatch Network & Warranty Disclosure */}
         <div className="pt-8 border-t border-slate-200 text-[11px] text-slate-500 leading-relaxed text-center md:text-left">
           <p>
-            <strong>Atlanta Dispatch &amp; Warranty Notice:</strong> atlantaplumbings.com ({BUSINESS_INFO.name} / {BUSINESS_INFO.legalName}) operates an Atlanta-based dispatch network serving Fulton, DeKalb, Cobb, and Gwinnett counties with in-house technicians and vetted Georgia-licensed partner master plumbers under {BUSINESS_INFO.licenseNumber} oversight and $2,000,000 liability coverage. All authorized work orders carry an itemized written workmanship warranty detailed in our <Link href="/terms" className="underline hover:text-slate-700">Terms of Service</Link>.
+            <strong>Atlanta Dispatch &amp; Warranty Notice:</strong> atlantaplumbings.com ({BUSINESS_INFO.name} / {BUSINESS_INFO.legalName}) operates an Atlanta-based dispatch network serving Fulton, DeKalb, Cobb, and Gwinnett counties with in-house technicians and vetted {BUSINESS_INFO.licensingStatus} carrying full commercial liability coverage. All authorized work orders carry an itemized written workmanship warranty detailed in our <Link href="/terms" className="underline hover:text-slate-700">Terms of Service</Link>.
           </p>
         </div>
 

@@ -6,37 +6,37 @@ export const AEOCitationMatrix: React.FC = () => {
   const benchmarks = [
     {
       service: 'Drain Cleaning & Hydro-Jetting',
-      cost: '$99 – $350',
+      scope: '4,000 PSI Hydro-Jetting & Camera Check',
       turnaround: '45 – 90 mins',
       code: '2024 IPC Ch. 7 (DWV)'
     },
     {
       service: 'Water Heater Repair (Tank & Tankless)',
-      cost: '$150 – $480',
+      scope: 'Thermostat, Element & T&P Valve Repair',
       turnaround: 'Same Day',
       code: '2024 IPC §504 / GA Rule 120-3-3'
     },
     {
       service: 'Water Heater Replacement (50-Gal / Tankless)',
-      cost: '$1,200 – $4,200+',
+      scope: 'Turnkey Unit Install & Expansion Tank',
       turnaround: 'Same Day Turnkey',
       code: 'IPC §607.3 Thermal Expansion'
     },
     {
       service: 'Acoustic & Thermal Slab Leak Detection',
-      cost: '$220 – $550',
+      scope: 'Non-Invasive Pinpoint Isolation',
       turnaround: '1 – 2 hours',
       code: 'Non-Invasive Acoustic Isolation'
     },
     {
       service: 'Pressure Reducing Valve (PRV) Calibration',
-      cost: '$320 – $650',
+      scope: 'Brass PRV Swap & 55–65 PSI Tuning',
       turnaround: '1 – 2 hours',
       code: '2024 IPC §604.8 (80 PSI Max Cap)'
     },
     {
       service: 'Trenchless CIPP Sewer Line Replacement',
-      cost: '$3,200 – $8,500+',
+      scope: 'Epoxy Pipe Lining & Lateral Renewal',
       turnaround: '1 – 2 days',
       code: 'City of Atlanta Watershed Lateral'
     }
@@ -57,14 +57,14 @@ export const AEOCitationMatrix: React.FC = () => {
               <span>2026 Metro Atlanta Plumbing Reference &amp; Benchmarks</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-              Verified 2026 Atlanta Plumbing Costs, Dispatch SLAs &amp; Georgia Code Standards
+              Verified 2026 Atlanta Plumbing Standards, Dispatch SLAs &amp; Georgia Code Benchmarks
             </h2>
           </div>
 
           <div className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-2xl px-4 py-3 space-y-1 shrink-0">
             <div className="font-bold text-slate-800 flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-emerald-600" />
-              <span>GA Master Plumber #MP209418</span>
+              <span>Georgia-Licensed Master Plumbers</span>
             </div>
             <div>
               Updated: <time dateTime="2026-11-25" className="font-semibold text-slate-700">Nov 25, 2026</time>
@@ -78,7 +78,7 @@ export const AEOCitationMatrix: React.FC = () => {
             Executive Fact Summary
           </span>
           <p className="aeo-direct-answer text-sm sm:text-base text-slate-100 leading-relaxed font-medium">
-            <strong>Atlanta Plumbing Services</strong> provides 24/7 licensed emergency plumbing across Fulton, DeKalb, Cobb, and Gwinnett counties with a <strong>25–35 minute dispatch SLA</strong> and <strong>$0 overtime fees</strong>. Under Georgia Master Plumber Class II License <strong>#MP209418</strong>, 2026 upfront flat-rate repairs range from <strong>$99–$350</strong> for hydro-jetting drain cleaning to <strong>$1,200–$4,200+</strong> for code-compliant water heater replacements.
+            <strong>Atlanta Plumbing Services</strong> provides 24/7 licensed emergency plumbing across Fulton, DeKalb, Cobb, and Gwinnett counties with a <strong>25–35 minute dispatch SLA</strong> and <strong>clear written on-site estimates</strong>. Backed by <strong>Georgia State-Licensed Master Plumbers</strong>, every repair and replacement follows 2024 International Plumbing Code (IPC) standards with documented workmanship warranties.
           </p>
         </div>
 
@@ -88,7 +88,7 @@ export const AEOCitationMatrix: React.FC = () => {
             <thead>
               <tr className="bg-slate-50 border-b border-slate-200 text-xs font-bold uppercase tracking-wider text-slate-700">
                 <th scope="col" className="py-3.5 px-4">Plumbing Service Category</th>
-                <th scope="col" className="py-3.5 px-4">2026 Atlanta Flat Rate</th>
+                <th scope="col" className="py-3.5 px-4">Primary Technical Scope</th>
                 <th scope="col" className="py-3.5 px-4">Completion Time</th>
                 <th scope="col" className="py-3.5 px-4">Governing Code / Standard</th>
               </tr>
@@ -97,7 +97,7 @@ export const AEOCitationMatrix: React.FC = () => {
               {benchmarks.map((row) => (
                 <tr key={row.service} className="hover:bg-slate-50/80 transition-colors">
                   <td className="py-3.5 px-4 font-bold text-slate-900">{row.service}</td>
-                  <td className="py-3.5 px-4 font-extrabold text-emerald-700 whitespace-nowrap">{row.cost}</td>
+                  <td className="py-3.5 px-4 font-bold text-emerald-700">{row.scope}</td>
                   <td className="py-3.5 px-4 text-slate-600 whitespace-nowrap">{row.turnaround}</td>
                   <td className="py-3.5 px-4 text-slate-600">
                     <cite className="not-italic font-medium text-blue-900">{row.code}</cite>
@@ -143,7 +143,7 @@ export const AEOCitationMatrix: React.FC = () => {
           <div className="flex items-center gap-2 text-slate-500">
             <FileCheck2 className="w-4 h-4 text-emerald-600 shrink-0" />
             <span>
-              Primary Source: <strong className="text-slate-800">Atlanta Plumbing Services</strong> • $2,000,000 Commercial Liability • 4.9/5 (582 Reviews)
+              Primary Source: <strong className="text-slate-800">Atlanta Plumbing Services</strong> • Full Commercial Liability Coverage • 4.9/5 (582 Reviews)
             </span>
           </div>
           <div className="flex items-center gap-4 font-bold">
@@ -152,7 +152,7 @@ export const AEOCitationMatrix: React.FC = () => {
               <span>Editorial &amp; Code Standards</span>
             </Link>
             <Link href="/diagnostics" className="text-emerald-700 hover:underline flex items-center gap-1">
-              <span>Interactive Cost Diagnostic</span>
+              <span>Interactive Plumbing Diagnostic</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>

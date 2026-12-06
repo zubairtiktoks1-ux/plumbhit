@@ -302,11 +302,11 @@ export const BlogDetailPage: React.FC = () => {
                 <div>
                   <div className="text-sm font-bold text-slate-900 flex items-center gap-1.5">
                     <span>{post.author.name}</span>
-                    <span title="State of Georgia Master Plumber Class II License #MP209418">
+                    <span title="Georgia State-Licensed Master Plumber">
                       <ShieldCheck className="w-4 h-4 text-emerald-600" />
                     </span>
                   </div>
-                  <div className="text-xs text-slate-500">GA Master Plumber #MP209418</div>
+                  <div className="text-xs text-slate-500">Georgia-Licensed Master Plumber</div>
                 </div>
               </div>
 
@@ -400,10 +400,10 @@ export const BlogDetailPage: React.FC = () => {
           </div>
 
           <div className="bg-white border border-slate-200 rounded-2xl p-3 text-center shadow-xs">
-            <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Est. Atlanta Cost</span>
+            <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Estimate Policy</span>
             <span className="text-xs font-black text-emerald-700 mt-0.5 flex items-center justify-center gap-1">
               <Activity className="w-3.5 h-3.5 text-emerald-600" />
-              <span>{post.quickAnswer?.estimatedCost ? post.quickAnswer.estimatedCost.split('|')[0].trim() : '$175 - $750'}</span>
+              <span>Written On-Site Quote</span>
             </span>
           </div>
         </div>
@@ -416,7 +416,7 @@ export const BlogDetailPage: React.FC = () => {
         <AEOQuickAnswerBox
           question={post.quickAnswer?.question || `What is the professional solution for: ${post.title.replace(/[?]/g, '')}?`}
           directAnswer={post.quickAnswer?.answer || post.excerpt}
-          costRange={post.quickAnswer?.estimatedCost || '$175 - $1,250 (Average Atlanta Repair)'}
+          estimateScope="Written On-Site Quote"
           responseTime="25 - 35 Minutes (Emergency Dispatch)"
           codeReference="2024 International Plumbing Code (IPC) & Georgia Rule 120-3-3"
           diyRating={post.title.toLowerCase().includes('diy') ? 'Moderate' : 'High (Emergency / Professional Required)'}
@@ -424,18 +424,18 @@ export const BlogDetailPage: React.FC = () => {
           expertTip={post.author?.name ? `Master Plumber Recommendation from ${post.author.name}: When diagnosing water or drain issues in Metro Atlanta, always confirm static pressure is under 80 PSI and inspect for expansive red clay pipe intrusion before replacing fixtures.` : 'Always shut off the main water valve at the meter or basement entrance prior to attempting any disassembly.'}
         />
 
-        {/* High-CTR Instant Cost & Dispatch Conversion Strip */}
+        {/* High-CTR Dispatch & Estimate Conversion Strip */}
         <section
-          aria-label="Instant Estimate and Dispatch Options"
+          aria-label="Estimate and Dispatch Options"
           className="bg-white border-2 border-emerald-500/30 rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4"
         >
           <div className="space-y-1">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700">
               <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-              <span>2026 Metro Atlanta Flat-Rate Benchmark: {post.quickAnswer?.estimatedCost || '$175 - $450'}</span>
+              <span>24/7 Metro Atlanta Master Plumber Dispatch</span>
             </div>
             <p className="text-xs text-slate-600 font-medium">
-              Need a Master Plumber (#MP209418) on-site in 25–35 minutes with $0 overtime fees?
+              Need a Georgia-Licensed Master Plumber on-site in 25–35 minutes with a clear written estimate?
             </p>
           </div>
 
@@ -451,7 +451,7 @@ export const BlogDetailPage: React.FC = () => {
               href="/quote"
               className="flex-1 sm:flex-none bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-sm transition-colors text-center"
             >
-              Get Exact Flat-Rate Quote
+              Request Written Quote
             </Link>
             <Link
               href="/diagnostics"
@@ -479,8 +479,8 @@ export const BlogDetailPage: React.FC = () => {
             <div className="flex items-start gap-2.5 bg-white p-3.5 rounded-2xl border border-blue-100 shadow-xs">
               <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
               <div>
-                <strong className="text-slate-900 block font-bold">Upfront Flat-Rate Estimates</strong>
-                Always require a written flat-rate quote before authorizing tear-outs or pipe replacements.
+                <strong className="text-slate-900 block font-bold">Written On-Site Estimates</strong>
+                Always require an itemized written quote before authorizing tear-outs or pipe replacements.
               </div>
             </div>
             <div className="flex items-start gap-2.5 bg-white p-3.5 rounded-2xl border border-blue-100 shadow-xs">
@@ -589,7 +589,7 @@ export const BlogDetailPage: React.FC = () => {
               <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
                 <p className="text-lg font-black text-slate-900">{post.author.name}</p>
                 <span className="bg-emerald-50 text-emerald-800 border border-emerald-300 text-[11px] font-bold px-2.5 py-0.5 rounded-full">
-                  GA Master Plumber #MP209418
+                  Georgia-Licensed Master Plumber
                 </span>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
@@ -646,7 +646,7 @@ export const BlogDetailPage: React.FC = () => {
               Call Our 24/7 Master Plumbers Now
             </h2>
             <p className="text-xs text-emerald-100">
-              No overtime charges for after-hours emergency calls. Upfront flat-rate pricing guaranteed.
+              24/7 emergency dispatch across Metro Atlanta with clear written on-site estimates before work begins.
             </p>
           </div>
 

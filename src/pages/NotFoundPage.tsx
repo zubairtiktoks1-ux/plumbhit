@@ -47,7 +47,7 @@ export const NotFoundPage: React.FC = () => {
               className="w-full sm:w-auto bg-blue-900 hover:bg-blue-800 text-white font-bold py-3.5 px-6 rounded-xl text-sm flex items-center justify-center gap-2 transition-all active:scale-95 shadow-md"
             >
               <FileText className="w-4 h-4" />
-              <span>Get Free Quote</span>
+              <span>Request Quote</span>
             </Link>
           </div>
 

@@ -15,7 +15,7 @@ interface Props {
 export const FAQAccordion: React.FC<Props> = ({
   faqs,
   title = 'Atlanta Plumbing FAQs',
-  subtitle = 'Direct answers from our Georgia Master Plumbers (#MP209418) covering 2026 Metro Atlanta pricing, arrival times, and building code requirements.'
+  subtitle = 'Direct answers from our Georgia-licensed Master Plumbers covering Metro Atlanta plumbing diagnostics, arrival times, and building code requirements.'
 }) => {
   return (
     <section

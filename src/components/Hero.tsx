@@ -28,7 +28,7 @@ export const Hero: React.FC = () => {
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-slate-600 max-w-xl mb-8 leading-relaxed">
-              Fast, licensed, and trusted 24-hour emergency plumbing and same-day repairs across Fulton, DeKalb, Cobb & Gwinnett counties. Free upfront estimates, zero overtime surcharges, and guaranteed master plumber workmanship.
+              Fast, licensed, and trusted 24-hour emergency plumbing and same-day repairs across Fulton, DeKalb, Cobb & Gwinnett counties. Clear written on-site estimates, rapid dispatch, and guaranteed master plumber workmanship.
             </p>
 
             {/* Trust Metrics Cards */}
@@ -48,7 +48,7 @@ export const Hero: React.FC = () => {
               <div className="p-4 border border-slate-100 rounded-2xl bg-slate-50">
                 <p className="text-[11px] text-slate-400 font-bold uppercase tracking-wider mb-1">Estimates</p>
                 <p className="text-lg sm:text-xl font-bold text-slate-800 underline decoration-emerald-500 decoration-2 underline-offset-4">
-                  Upfront Free
+                  Written Upfront
                 </p>
               </div>
             </div>
@@ -68,22 +68,22 @@ export const Hero: React.FC = () => {
                 className="bg-blue-900 hover:bg-blue-800 text-white font-bold py-4 px-6 rounded-xl text-center transition-all flex items-center justify-center gap-2 text-base shadow-md"
               >
                 <Wrench className="w-5 h-5 text-emerald-400" />
-                <span>Get Free Flat-Rate Quote</span>
+                <span>Request Service Quote</span>
               </Link>
             </div>
 
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mb-4 text-xs font-semibold">
               <Link href="/diagnostics" className="text-blue-900 hover:text-emerald-700 underline underline-offset-4 flex items-center gap-1">
-                <span>Run 30-Sec Plumbing Cost &amp; Symptom Diagnostic →</span>
+                <span>Run 30-Sec Plumbing Symptom Diagnostic →</span>
               </Link>
               <span className="text-slate-300 hidden sm:inline">|</span>
               <Link href="/services" className="text-slate-600 hover:text-blue-900">
-                Browse 19 Services &amp; 2026 Rates
+                Browse 19 Atlanta Plumbing Services
               </Link>
             </div>
 
             <p className="text-[11px] text-slate-400 font-normal leading-normal">
-              * {BUSINESS_INFO.name} • Georgia Master Plumber License #MP209418 • {BUSINESS_INFO.address.streetAddress}, {BUSINESS_INFO.address.locality}, {BUSINESS_INFO.address.region} {BUSINESS_INFO.address.postalCode}. Local Atlanta dispatch network serving Fulton, DeKalb, Cobb &amp; Gwinnett with written workmanship warranties. <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> &amp; <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
+              * {BUSINESS_INFO.name} • {BUSINESS_INFO.licensingStatus} • {BUSINESS_INFO.address.streetAddress}, {BUSINESS_INFO.address.locality}, {BUSINESS_INFO.address.region} {BUSINESS_INFO.address.postalCode}. Local Atlanta dispatch network serving Fulton, DeKalb, Cobb &amp; Gwinnett with written workmanship warranties. <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> &amp; <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
             </p>
           </div>
 
@@ -104,7 +104,7 @@ export const Hero: React.FC = () => {
                 <div>
                   <h2 className="text-2xl font-bold mb-2">Need an Emergency Plumber in Atlanta?</h2>
                   <p className="text-slate-400 text-xs leading-relaxed">
-                    Direct local dispatch for burst pipes, sewer backups, leaking water heaters, and clogged drains. Master plumbers on-site in 25–35 minutes with free upfront quotes.
+                    Direct local dispatch for burst pipes, sewer backups, leaking water heaters, and clogged drains. Master plumbers on-site in 25–35 minutes with clear written estimates.
                   </p>
                 </div>
 

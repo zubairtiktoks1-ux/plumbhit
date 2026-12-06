@@ -14,10 +14,8 @@ import {
   Award,
   Activity,
   AlertTriangle,
-  DollarSign,
   FileText,
-  HelpCircle,
-  Calculator
+  HelpCircle
 } from 'lucide-react';
 import { ServiceItem, NeighborhoodItem, BlogPost, BlogPostSummary } from '../types';
 import { BUSINESS_INFO } from '../data/businessInfo';
@@ -109,7 +107,7 @@ export const ServiceGuidesWidget: React.FC<{
             <span>Master Plumber Knowledge Base</span>
           </div>
           <h2 className="text-xl sm:text-2xl font-black text-white">
-            Related Guides, Costs &amp; Code Standards
+            Related Guides, Diagnostics &amp; Code Standards
           </h2>
         </div>
         <Link
@@ -219,8 +217,8 @@ export const ServiceDiagnosticCheckWidget: React.FC<{
 
             <div className="pt-3 border-t border-slate-200 flex items-center justify-between text-xs">
               <div>
-                <span className="text-[10px] uppercase font-bold text-slate-400 block">Est. Repair</span>
-                <span className="font-bold text-emerald-700">{scen.costRange2026.split('|')[0].trim()}</span>
+                <span className="text-[10px] uppercase font-bold text-slate-400 block">Estimates</span>
+                <span className="font-bold text-emerald-700">Written On-Site Quote</span>
               </div>
               <Link
                 href="/diagnostics"
@@ -355,7 +353,7 @@ export const LocationCategorizedServices: React.FC<{
           All 19 Plumbing Services Available in {neighborhoodName}
         </h2>
         <p className="text-xs sm:text-sm text-slate-300">
-          Every repair is executed by Georgia-licensed master plumbers with upfront flat-rate pricing and 100% code compliance.
+          Every repair is executed by Georgia-licensed master plumbers with clear written on-site estimates and 100% code compliance.
         </p>
       </div>
 
@@ -415,7 +413,7 @@ export const BlogServiceCallout: React.FC<{
             Need Expert Help with {primaryService.title.replace(' Atlanta GA', '')}?
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            {primaryService.shortDescription} Our licensed master plumbers provide same-day dispatch across Fulton, DeKalb, and Cobb counties with guaranteed upfront flat rates.
+            {primaryService.shortDescription} Our licensed master plumbers provide same-day dispatch across Fulton, DeKalb, and Cobb counties with clear written estimates before work begins.
           </p>
           {secondaryService && (
             <div className="text-xs text-slate-500 pt-1">
@@ -484,7 +482,7 @@ export const BlogRelatedDiagnosticWidget: React.FC<{
             Symptom: {scenario.shortTag}
           </span>
           <span className="text-xs font-bold text-slate-500">
-            Est. 2026 Cost: <strong className="text-slate-900 font-extrabold">{scenario.costRange2026.split('|')[0].trim()}</strong>
+            Urgency: <strong className="text-slate-900 font-extrabold">{scenario.urgencyLevel}</strong>
           </span>
         </div>
 
@@ -505,7 +503,7 @@ export const BlogRelatedDiagnosticWidget: React.FC<{
             href="/diagnostics"
             className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1 hover:underline"
           >
-            <span>Test all symptoms &amp; calculate exact repair cost</span>
+            <span>Test all symptoms &amp; review repair scope</span>
             <ArrowRight className="w-3 h-3" />
           </Link>
         </div>
@@ -570,7 +568,7 @@ export const RelatedSolutionsBySymptom: React.FC<{
   subtitle?: string;
 }> = ({
   title = "Related Atlanta Plumbing Solutions by Problem Type",
-  subtitle = "Direct emergency solutions diagnosed and repaired by Georgia Master Plumber Class II #MP209418."
+  subtitle = "Direct emergency solutions diagnosed and repaired by Georgia State-Licensed Master Plumbers."
 }) => {
   const commonSymptoms = [
     {
@@ -579,7 +577,6 @@ export const RelatedSolutionsBySymptom: React.FC<{
       serviceSlug: "water-heater-repair",
       serviceName: "Water Heater Repair",
       guideSlug: "water-heater-leaking-from-bottom-urgent-causes-2026",
-      costRange: "$180 - $450",
       urgency: "High"
     },
     {
@@ -588,7 +585,6 @@ export const RelatedSolutionsBySymptom: React.FC<{
       serviceSlug: "sewer-repair",
       serviceName: "Emergency Sewer Repair",
       guideSlug: "what-to-do-when-sewer-backs-up-into-basement",
-      costRange: "$350 - $850",
       urgency: "Emergency"
     },
     {
@@ -597,7 +593,6 @@ export const RelatedSolutionsBySymptom: React.FC<{
       serviceSlug: "leak-detection",
       serviceName: "Acoustic Leak Detection",
       guideSlug: "high-water-bill-no-visible-leak-causes-diagnosis",
-      costRange: "$275 - $650",
       urgency: "Medium"
     },
     {
@@ -606,7 +601,6 @@ export const RelatedSolutionsBySymptom: React.FC<{
       serviceSlug: "pipe-repair",
       serviceName: "PRV Valve & Pipe Repair",
       guideSlug: "water-pressure-reducing-valve-prv-failure-signs",
-      costRange: "$380 - $680",
       urgency: "Medium"
     },
     {
@@ -615,7 +609,6 @@ export const RelatedSolutionsBySymptom: React.FC<{
       serviceSlug: "drain-cleaning",
       serviceName: "Hydro-Jetting Drain Cleaning",
       guideSlug: "why-toilet-bubbles-when-shower-drains-atlanta",
-      costRange: "$225 - $495",
       urgency: "Medium"
     },
     {
@@ -624,7 +617,6 @@ export const RelatedSolutionsBySymptom: React.FC<{
       serviceSlug: "gas-line-repair",
       serviceName: "Gas Line & Sewer Gas Repair",
       guideSlug: "gas-line-leak-safety-and-repair-guide",
-      costRange: "$250 - $750",
       urgency: "Emergency"
     }
   ];
@@ -671,7 +663,7 @@ export const RelatedSolutionsBySymptom: React.FC<{
                   {item.urgency} Urgency
                 </span>
                 <span className="text-[11px] font-bold text-emerald-700">
-                  Est: {item.costRange}
+                  Written On-Site Quote
                 </span>
               </div>
               <h3 className="text-sm font-bold text-slate-900 leading-snug group-hover:text-emerald-900">
@@ -725,8 +717,8 @@ export const GeorgiaCodeStandardsBox: React.FC<{
       </p>
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-xs">
         <div className="p-3 bg-slate-950 rounded-xl border border-slate-800">
-          <strong className="text-emerald-400 block font-bold text-[11px] uppercase">State License:</strong>
-          <span className="text-slate-300">Georgia Master Plumber #MP209418</span>
+          <strong className="text-emerald-400 block font-bold text-[11px] uppercase">State Licensing:</strong>
+          <span className="text-slate-300">Georgia State-Licensed Master Plumbers</span>
         </div>
         <div className="p-3 bg-slate-950 rounded-xl border border-slate-800">
           <strong className="text-emerald-400 block font-bold text-[11px] uppercase">Building Code:</strong>
@@ -734,7 +726,7 @@ export const GeorgiaCodeStandardsBox: React.FC<{
         </div>
         <div className="p-3 bg-slate-950 rounded-xl border border-slate-800">
           <strong className="text-emerald-400 block font-bold text-[11px] uppercase">Liability Insurance:</strong>
-          <span className="text-slate-300">$2,000,000 Commercial Coverage</span>
+          <span className="text-slate-300">Full Commercial Liability Coverage</span>
         </div>
       </div>
     </section>

@@ -16,7 +16,7 @@ export const generateWebSiteSchema = () => {
     'url': BASE_URL,
     'name': 'Atlanta Plumbing Services',
     'alternateName': ['Atlanta Plumbing', 'Atlanta Plumbing GA', 'Atlanta Plumbing Company'],
-    'description': '24/7 emergency local plumbing contractor in Atlanta GA. Upfront flat-rate water heater repair, hydro-jetting drain cleaning, trenchless CIPP sewer repair & slab leak detection.',
+    'description': '24/7 emergency local plumbing contractor in Atlanta GA. Water heater repair, hydro-jetting drain cleaning, trenchless CIPP sewer repair & slab leak detection.',
     'publisher': {
       '@id': `${BASE_URL}/#business`
     },
@@ -50,7 +50,7 @@ export const generateAuthorSchema = () => {
     '@id': `${BASE_URL}/about#marcus-vance`,
     'name': 'Marcus Vance',
     'jobTitle': 'Master Plumber & Technical Field Director',
-    'description': 'Georgia Master Plumber (#MP209418) with over 22 years of commercial and residential plumbing engineering experience across Fulton, Cobb, DeKalb, and Gwinnett counties.',
+    'description': 'Georgia State-Licensed Master Plumber with over 22 years of commercial and residential plumbing engineering experience across Fulton, Cobb, DeKalb, and Gwinnett counties.',
     'image': 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80',
     'sameAs': [
       `${BASE_URL}/about`
@@ -60,7 +60,6 @@ export const generateAuthorSchema = () => {
         '@type': 'EducationalOccupationalCredential',
         'credentialCategory': 'State License',
         'name': 'State of Georgia Master Plumber Class II (Unrestricted)',
-        'identifier': 'MP209418',
         'recognizedBy': {
           '@type': 'Organization',
           'name': 'Georgia State Licensing Board for Master Plumbers'
@@ -112,12 +111,10 @@ export const generateLocalBusinessSchema = () => {
     'name': BUSINESS_INFO.name,
     'legalName': BUSINESS_INFO.legalName,
     'alternateName': ['Atlanta Plumbing Services', 'Atlanta Plumbing GA', 'Atlanta Plumbing Company'],
-    'description': "24/7 licensed emergency plumbing contractor in Metro Atlanta GA providing upfront flat-rate water heater repair, hydro-jetting, drain clearing, trenchless sewer replacement, slab leak detection, and commercial plumbing across Fulton, DeKalb, Cobb, and Gwinnett counties.",
+    'description': "24/7 licensed emergency plumbing contractor in Metro Atlanta GA providing water heater repair, hydro-jetting, drain clearing, trenchless sewer replacement, slab leak detection, and commercial plumbing across Fulton, DeKalb, Cobb, and Gwinnett counties.",
     'url': BASE_URL,
     'telephone': BUSINESS_INFO.phone,
     'email': BUSINESS_INFO.email,
-    'priceRange': '$$',
-    'currenciesAccepted': 'USD',
     'paymentAccepted': 'Cash, Credit Card, Debit Card, Check, Financing',
     'publishingPrinciples': `${BASE_URL}/editorial-standards`,
     'correctionsPolicy': `${BASE_URL}/editorial-standards#corrections`,
@@ -184,8 +181,7 @@ export const generateLocalBusinessSchema = () => {
         'recognizedBy': {
           '@type': 'Organization',
           'name': 'State of Georgia Construction Industry Licensing Board'
-        },
-        'identifier': 'MP209418'
+        }
       }
     ],
     'founder': {
@@ -247,7 +243,7 @@ export const generateLocalBusinessSchema = () => {
         },
         'result': {
           '@type': 'Reservation',
-          'name': 'Plumbing Service Appointment / Free Estimate'
+          'name': 'Plumbing Service Appointment / On-Site Estimate'
         }
       },
       {
@@ -258,31 +254,17 @@ export const generateLocalBusinessSchema = () => {
     ],
     'hasOfferCatalog': {
       '@type': 'OfferCatalog',
-      'name': 'Atlanta Plumbing Services — 19 Master Plumbing Solutions (2026 Rates)',
-      'itemListElement': SERVICES_DATA.map((srv) => {
-        const parsed = srv.estimatedPriceRange.replace(/[^0-9-]/g, '').split('-');
-        const minP = parsed[0] || '150';
-        const maxP = parsed[1] || minP;
-        return {
-          '@type': 'Offer',
-          'priceCurrency': 'USD',
-          'price': minP,
-          'priceSpecification': {
-            '@type': 'PriceSpecification',
-            'minPrice': minP,
-            'maxPrice': maxP,
-            'priceCurrency': 'USD',
-            'description': `2026 Atlanta flat-rate estimate: ${srv.estimatedPriceRange} (Arrival: ${srv.avgResponseTime})`
-          },
-          'itemOffered': {
-            '@type': 'Service',
-            '@id': `${BASE_URL}/service/${srv.slug}#service`,
-            'name': srv.title,
-            'url': `${BASE_URL}/service/${srv.slug}`,
-            'description': srv.shortDescription
-          }
-        };
-      })
+      'name': 'Atlanta Plumbing Services — 19 Master Plumbing Solutions',
+      'itemListElement': SERVICES_DATA.map((srv) => ({
+        '@type': 'Offer',
+        'itemOffered': {
+          '@type': 'Service',
+          '@id': `${BASE_URL}/service/${srv.slug}#service`,
+          'name': srv.title,
+          'url': `${BASE_URL}/service/${srv.slug}`,
+          'description': srv.shortDescription
+        }
+      }))
     },
     'sameAs': [
       BUSINESS_INFO.socials.googleBusiness,
@@ -293,7 +275,7 @@ export const generateLocalBusinessSchema = () => {
 };
 
 /**
- * Standalone Service & OfferCatalog Schema covering all 19 Metro Atlanta plumbing services & 2026 price ranges
+ * Standalone Service & OfferCatalog Schema covering all 19 Metro Atlanta plumbing services
  */
 export const generateServiceCatalogSchema = () => {
   return {
@@ -302,7 +284,7 @@ export const generateServiceCatalogSchema = () => {
     '@id': `${BASE_URL}/services#service-catalog`,
     'name': 'Atlanta Plumbing Services — Residential & Commercial Master Plumbing Catalog',
     'serviceType': 'Plumbing Services',
-    'description': 'Complete 19-service residential and commercial plumbing catalog across Metro Atlanta (Fulton, DeKalb, Cobb, Gwinnett) with 2026 upfront flat-rate price ranges.',
+    'description': 'Complete 19-service residential and commercial plumbing catalog across Metro Atlanta (Fulton, DeKalb, Cobb, Gwinnett) with 24/7 licensed local dispatch.',
     'url': `${BASE_URL}/services`,
     'provider': {
       '@id': `${BASE_URL}/#business`
@@ -316,34 +298,20 @@ export const generateServiceCatalogSchema = () => {
     ],
     'hasOfferCatalog': {
       '@type': 'OfferCatalog',
-      'name': '2026 Metro Atlanta Plumbing Services & Flat-Rate Price Benchmarks',
+      'name': 'Metro Atlanta Plumbing Services Directory',
       'numberOfItems': SERVICES_DATA.length,
-      'itemListElement': SERVICES_DATA.map((srv, idx) => {
-        const parsed = srv.estimatedPriceRange.replace(/[^0-9-]/g, '').split('-');
-        const minP = parsed[0] || '150';
-        const maxP = parsed[1] || minP;
-        return {
-          '@type': 'Offer',
-          'position': idx + 1,
-          'availability': 'https://schema.org/InStock',
-          'priceCurrency': 'USD',
-          'price': minP,
-          'priceSpecification': {
-            '@type': 'PriceSpecification',
-            'minPrice': minP,
-            'maxPrice': maxP,
-            'priceCurrency': 'USD',
-            'description': `${srv.estimatedPriceRange} | Arrival: ${srv.avgResponseTime}`
-          },
-          'itemOffered': {
-            '@type': 'Service',
-            '@id': `${BASE_URL}/service/${srv.slug}#service`,
-            'name': srv.title,
-            'url': `${BASE_URL}/service/${srv.slug}`,
-            'description': srv.shortDescription
-          }
-        };
-      })
+      'itemListElement': SERVICES_DATA.map((srv, idx) => ({
+        '@type': 'Offer',
+        'position': idx + 1,
+        'availability': 'https://schema.org/InStock',
+        'itemOffered': {
+          '@type': 'Service',
+          '@id': `${BASE_URL}/service/${srv.slug}#service`,
+          'name': srv.title,
+          'url': `${BASE_URL}/service/${srv.slug}`,
+          'description': srv.shortDescription
+        }
+      }))
     }
   };
 };
@@ -352,10 +320,6 @@ export const generateServiceCatalogSchema = () => {
  * Enhanced Service Schema with Provider, Offer, and Audience Details
  */
 export const generateServiceSchema = (service: ServiceItem) => {
-  const priceParsed = service.estimatedPriceRange.replace(/[^0-9-]/g, '').split('-');
-  const minPrice = priceParsed[0] || '150';
-  const maxPrice = priceParsed[1] || minPrice;
-
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -372,7 +336,6 @@ export const generateServiceSchema = (service: ServiceItem) => {
       'name': BUSINESS_INFO.name,
       'telephone': BUSINESS_INFO.phone,
       'url': BASE_URL,
-      'priceRange': '$$',
       'address': {
         '@type': 'PostalAddress',
         'streetAddress': BUSINESS_INFO.address.streetAddress,
@@ -403,22 +366,6 @@ export const generateServiceSchema = (service: ServiceItem) => {
           'name': prob
         }
       }))
-    },
-    'offers': {
-      '@type': 'Offer',
-      'availability': 'https://schema.org/InStock',
-      'priceCurrency': 'USD',
-      'price': minPrice,
-      'priceSpecification': {
-        '@type': 'PriceSpecification',
-        'minPrice': minPrice,
-        'maxPrice': maxPrice,
-        'priceCurrency': 'USD'
-      },
-      'description': 'Upfront flat-rate estimate guaranteed prior to work commencement. Diagnostic dispatch fee waived with repair.',
-      'seller': {
-        '@id': `${BASE_URL}/#business`
-      }
     },
     'speakable': {
       '@type': 'SpeakableSpecification',
@@ -479,11 +426,10 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
     '@type': ['Plumber', 'LocalBusiness', 'PlumbingContractor'],
     '@id': `${BASE_URL}/locations/${neighborhood.slug}#local-service`,
     'name': `${BUSINESS_INFO.name} - ${neighborhood.name}`,
-    'description': neighborhood.metaDescription || `Local emergency plumber servicing ${neighborhood.name}, GA in ${neighborhood.county}. Fast ${neighborhood.averageResponseTime} response with upfront flat-rate pricing.`,
+    'description': neighborhood.metaDescription || `Local emergency plumber servicing ${neighborhood.name}, GA in ${neighborhood.county}. Fast ${neighborhood.averageResponseTime} dispatch by Georgia State-Licensed Master Plumbers.`,
     'url': `${BASE_URL}/locations/${neighborhood.slug}`,
     'telephone': BUSINESS_INFO.phone,
     'email': BUSINESS_INFO.email,
-    'priceRange': '$$',
     'image': [
       neighborhood.imageUrl || 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
     ],
@@ -714,12 +660,11 @@ export const generateArticleSchema = (post: BlogPost) => {
       'jobTitle': post.author.role,
       'image': post.author.avatarUrl,
       'url': `${BASE_URL}/about#marcus-vance`,
-      'description': 'Georgia Master Plumber License #MP209418 with 22+ years field experience in Metro Atlanta plumbing repairs.',
+      'description': 'Georgia State-Licensed Master Plumber with 22+ years field experience in Metro Atlanta plumbing repairs.',
       'hasCredential': {
         '@type': 'EducationalOccupationalCredential',
         'credentialCategory': 'State License',
-        'name': 'State of Georgia Master Plumber Class II (Unrestricted)',
-        'identifier': 'MP209418'
+        'name': 'State of Georgia Master Plumber Class II (Unrestricted)'
       },
       'worksFor': {
         '@type': 'Organization',
@@ -783,7 +728,7 @@ export const generateBlogCollectionSchema = (posts: Pick<BlogPost, 'slug' | 'tit
     '@type': 'CollectionPage',
     '@id': `${BASE_URL}/blog#collection`,
     'name': 'Atlanta Plumbing Authority Blog & Master Plumber Guides',
-    'description': 'Expert plumbing guides, 2026 local cost breakdowns, maintenance tips, and emergency troubleshooting for Atlanta GA homeowners.',
+    'description': 'Expert plumbing guides, Georgia plumbing code references, maintenance tips, and emergency troubleshooting for Atlanta GA homeowners.',
     'url': `${BASE_URL}/blog`,
     'publisher': {
       '@type': 'Organization',
@@ -854,31 +799,24 @@ export const generateWebPageSchema = (name: string, description: string, url: st
 };
 
 /**
- * WebApplication Schema for Interactive Diagnostics & Cost Calculator
+ * WebApplication Schema for Interactive Diagnostics Tool
  */
 export const generateWebApplicationSchema = () => {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
     '@id': `${BASE_URL}/diagnostics#app`,
-    'name': 'Atlanta Plumbing Interactive Diagnostic Tool & Cost Estimator',
+    'name': 'Atlanta Plumbing Interactive Diagnostic Tool',
     'url': `${BASE_URL}/diagnostics`,
     'applicationCategory': 'UtilitiesApplication',
     'operatingSystem': 'All',
     'browserRequirements': 'Requires JavaScript. Requires HTML5.',
-    'description': 'Interactive diagnostic software tool for identifying plumbing malfunctions, root causes, Georgia Plumbing Code rules, and upfront repair costs in Atlanta GA.',
+    'description': 'Interactive diagnostic software tool for identifying plumbing malfunctions, root causes, and Georgia Plumbing Code rules in Atlanta GA.',
     'inLanguage': 'en-US',
-    'isAccessibleForFree': true,
-    'offers': {
-      '@type': 'Offer',
-      'price': '0',
-      'priceCurrency': 'USD',
-      'availability': 'https://schema.org/InStock'
-    },
     'featureList': [
       'Instant symptom diagnosis for water heaters, PRV valves, drains, and slab leaks',
       'Georgia Plumbing Code (IPC) compliance requirement identification',
-      'Real-time 2026 upfront flat-rate repair cost estimates',
+      '2026 repair scope and safety shutoff action breakdown',
       'Immediate 24/7 Atlanta emergency plumber dispatch connection'
     ],
     'creator': {
@@ -917,7 +855,7 @@ export const generateAboutPageSchema = () => {
     '@type': 'AboutPage',
     '@id': `${BASE_URL}/about#aboutpage`,
     'name': 'About Atlanta Plumbing & Master Plumber Leadership',
-    'description': 'Learn about Atlanta Plumbing, Master Plumber Marcus Vance (License #MP209418), and our 22+ years of licensed emergency plumbing service across Metro Atlanta.',
+    'description': 'Learn about Atlanta Plumbing Services, Georgia State-Licensed Master Plumber Marcus Vance, and our 22+ years of licensed emergency plumbing service across Metro Atlanta.',
     'url': `${BASE_URL}/about`,
     'mainEntity': {
       '@id': `${BASE_URL}/#business`

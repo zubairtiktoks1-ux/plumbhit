@@ -8,11 +8,10 @@ const RAW_SERVICES_DATA: ServiceItem[] = [
     title: 'Emergency Plumbing Service Atlanta GA',
     h1Header: '24/7 Emergency Plumber in Atlanta, GA',
     metaTitle: '24/7 Emergency Plumber Atlanta GA | 25-Min Arrival',
-    metaDescription: 'Burst pipe or sewer backup in Atlanta? Master Plumber #MP209418 arrives in 25 mins, 24/7 ($150+). $0 overtime & upfront flat rates: (877) 549-0728.',
+    metaDescription: 'Burst pipe or sewer backup in Atlanta? Georgia State-Licensed Master Plumbers arrive in 25 mins, 24/7 with written on-site estimates: (877) 549-0728.',
     shortDescription: 'Rapid 24/7 emergency plumbing dispatch across Metro Atlanta. On-site in 30-45 minutes for burst pipes, sewage backups, and major leaks.',
     category: 'emergency',
     iconName: 'AlertTriangle',
-    estimatedPriceRange: '$150 - $650+',
     avgResponseTime: '30-45 mins',
     overview: `When a plumbing disaster strikes in your Atlanta home or business, every minute counts. Water from a burst pipe or sewage backing up into your bathroom can cause thousands of dollars in structural damage and health hazards in less than an hour. Atlanta Plumbing provides 24-hour emergency plumbing service across Fulton, DeKalb, and surrounding Metro Atlanta counties.
 
@@ -41,7 +40,7 @@ Our fleet of mobile service vans is stationed throughout Atlanta—from Buckhead
     repairProcess: [
       { step: 1, title: 'Immediate Phone Triage & Main Water Shutoff', description: 'Our emergency dispatcher guides you step-by-step to shut off your main water valve or gas line while our mobile plumber speeds to your location.' },
       { step: 2, title: 'On-Site Diagnostic & Safety Isolation', description: 'Upon arrival within 30-45 minutes, we perform immediate pressure checks, containment, and camera inspection to identify the exact origin of the disaster.' },
-      { step: 3, title: 'Upfront Flat-Rate Estimate', description: 'We present a clear, flat-rate written quote before starting any emergency work. No hidden night, weekend, or holiday surcharges.' },
+      { step: 3, title: 'Clear Written Estimate', description: 'We present a clear, itemized written scope of work before starting any emergency repair.' },
       { step: 4, title: 'Precision Emergency Repair', description: 'Our licensed technicians perform complete repair, pipe replacement, or line clearing using commercial grade equipment.' },
       { step: 5, title: 'Cleanup, Testing & Prevention Guidance', description: 'We pressure-test the entire system, ensure zero leaks, sanitize affected areas, and provide insurance claims documentation.' }
     ],
@@ -54,8 +53,8 @@ Our fleet of mobile service vans is stationed throughout Atlanta—from Buckhead
     whyChooseUs: [
       'True 24/7/365 live dispatcher line answered by local Atlanta staff',
       'Average arrival time under 30-45 minutes throughout Metro Atlanta',
-      'Georgia Master Plumber License #MP209418 with $2 Million insurance',
-      'Fully transparent flat-rate quotes before work begins'
+      'Georgia State-Licensed Master Plumbers with full commercial liability insurance',
+      'Clear itemized written estimates provided before work begins'
     ],
     faqs: [
       {
@@ -68,7 +67,7 @@ Our fleet of mobile service vans is stationed throughout Atlanta—from Buckhead
       },
       {
         question: 'Do you charge extra for late-night or weekend emergency calls?',
-        answer: 'At Atlanta Plumbing, we maintain transparent upfront flat-rate pricing. We provide a full quote before touching a tool so you know the exact cost with no surprise surcharges.'
+        answer: 'At Atlanta Plumbing Services, every visit starts with an on-site diagnostic assessment and a clear, itemized written scope of work before any repair begins.'
       }
     ],
     relatedServiceSlugs: ['leak-detection', 'pipe-repair', 'sewer-repair', 'water-heater-repair'],
@@ -81,11 +80,10 @@ Our fleet of mobile service vans is stationed throughout Atlanta—from Buckhead
     title: 'General Plumbing Repair Atlanta GA',
     h1Header: 'Licensed General Plumbing Repair in Atlanta, GA',
     metaTitle: 'Plumbing Repair Atlanta GA | Same-Day Master Plumbers',
-    metaDescription: 'Need reliable plumbing repair in Atlanta? Same-day leak, valve & pipe fixes ($120–$450) by Master Plumber #MP209418. Upfront quotes—call (877) 549-0728.',
+    metaDescription: 'Need reliable plumbing repair in Atlanta? Same-day leak, valve & pipe fixes by Georgia State-Licensed Master Plumbers. Call (877) 549-0728.',
     shortDescription: 'Comprehensive residential and commercial plumbing repairs in Atlanta. Experienced master plumbers for fixture leaks, pipe noise, pressure issues, and upgrades.',
     category: 'residential',
     iconName: 'Wrench',
-    estimatedPriceRange: '$120 - $450',
     avgResponseTime: 'Same Day Service',
     overview: `Atlanta Plumbing is your trusted local source for high-quality residential and commercial plumbing repairs. Whether you are dealing with low water pressure in Buckhead, a noisy pipe in Virginia-Highland, or leaking valves in a Downtown commercial space, our Georgia licensed master plumbers deliver permanent solutions.
 
@@ -112,7 +110,7 @@ We don't do temporary patches. We diagnose root causes using advanced acoustic l
     ],
     repairProcess: [
       { step: 1, title: 'Comprehensive Inspection', description: 'We inspect the affected plumbing fixture, test line pressure, and trace leaks back to their exact point of origin.' },
-      { step: 2, title: 'Diagnosis & Option Review', description: 'We explain the issue and present repair vs. replacement options with clear, upfront flat-rate pricing.' },
+      { step: 2, title: 'Diagnosis & Option Review', description: 'We explain the issue and present repair vs. replacement options with an itemized written estimate.' },
       { step: 3, title: 'Precision Workmanship', description: 'Our certified plumbers perform repairs using premium commercial materials including lead-free brass and high-density PEX.' },
       { step: 4, title: 'System Validation & Clean Up', description: 'We test for leaks under full operational pressure, inspect surrounding fixtures, and leave your home spotless.' }
     ],
@@ -147,12 +145,11 @@ We don't do temporary patches. We diagnose root causes using advanced acoustic l
     slug: 'drain-cleaning',
     title: 'Professional Drain Cleaning Atlanta GA',
     h1Header: 'Professional Drain Cleaning & Rooter Service in Atlanta, GA',
-    metaTitle: 'Drain Cleaning Atlanta GA | $99–$350 Hydro-Jetting',
-    metaDescription: 'Slow or clogged drain in Atlanta GA? Clear tree roots & grease fast with 4,000 PSI hydro-jetting & camera checks ($99–$350 flat rate). Call (877) 549-0728.',
+    metaTitle: 'Drain Cleaning Atlanta GA | Hydro-Jetting & Clog Removal',
+    metaDescription: 'Slow or clogged drain in Atlanta GA? Clear tree roots & grease fast with 4,000 PSI hydro-jetting & HD camera inspections. Call (877) 549-0728.',
     shortDescription: 'High-pressure hydro-jetting and motorized auger drain clearing in Atlanta. We clear stubborn grease, hair, scale, and root blockages fast.',
     category: 'residential',
     iconName: 'Droplet',
-    estimatedPriceRange: '$99 - $350',
     avgResponseTime: 'Same Day Service',
     overview: `Slow drains, recurring backups, and gurgling sinks are more than just an inconvenience—they indicate grease buildup, mineral scale, or root intrusion deep within your drainage system. Chemical store-bought drain cleaners often contain harsh acids that etch and weaken pipes without removing the actual clog core.
 
@@ -190,7 +187,7 @@ Atlanta Plumbing utilizes heavy-duty professional drain cleaning equipment, incl
       'Accessibility of drain cleanout access port'
     ],
     whyChooseUs: [
-      'Special $99 Drain Clearing Special for accessible cleanouts',
+      'Direct ground-level cleanout access for fast mechanical clearing',
       'Camera video proof before and after cleaning',
       'Safe, eco-friendly method with zero chemical pipe damage',
       'Written 1-year clear drain warranty on select services'
@@ -215,11 +212,10 @@ Atlanta Plumbing utilizes heavy-duty professional drain cleaning equipment, incl
     title: 'Water Heater Repair Atlanta GA',
     h1Header: 'Water Heater Repair & Troubleshooting in Atlanta, GA',
     metaTitle: 'Water Heater Repair Atlanta GA | Same-Day Hot Water',
-    metaDescription: 'No hot water or leaking tank in Atlanta? Same-day gas, electric & tankless water heater repair ($150–$480) by Master #MP209418. Call (877) 549-0728.',
+    metaDescription: 'No hot water or leaking tank in Atlanta? Same-day gas, electric & tankless water heater repair by state-licensed plumbers. Call (877) 549-0728.',
     shortDescription: 'Expert repair for gas, electric, and tankless water heaters in Atlanta. Fast diagnostic and repair for heating elements, thermocouples, thermostats, and leaks.',
     category: 'residential',
     iconName: 'Flame',
-    estimatedPriceRange: '$150 - $480',
     avgResponseTime: 'Same Day Service',
     overview: `Waking up to an ice-cold shower is a frustrating experience. Whether your gas water heater pilot light won't ignite, your electric heating element burned out, or your tankless unit displays an error code, Atlanta Plumbing provides fast, same-day water heater repair across Metro Atlanta.
 
@@ -270,7 +266,7 @@ Our technicians service all major brands including Rheem, Rinnai, Bradford White
       },
       {
         question: 'Should I repair or replace my water heater in Atlanta?',
-        answer: 'If your unit is under 8-10 years old and the repair cost is less than half the price of a new unit, repair is recommended. However, if the tank itself is leaking from corrosion, replacement is mandatory.'
+        answer: 'If your unit is under 8-10 years old and needs a standard component replacement such as a thermostat, element, or thermocouple, repair is usually recommended. If the tank itself is leaking from internal corrosion, replacement is required.'
       }
     ],
     relatedServiceSlugs: ['water-heater-installation', 'emergency-plumbing', 'leak-detection'],
@@ -282,12 +278,11 @@ Our technicians service all major brands including Rheem, Rinnai, Bradford White
     slug: 'water-heater-installation',
     title: 'Water Heater Installation Atlanta GA',
     h1Header: 'Water Heater Installation & Replacement in Atlanta, GA',
-    metaTitle: 'Water Heater Replacement Atlanta GA | 2026 Flat Rates',
-    metaDescription: 'Install a new Rheem or Navien water heater in Atlanta today ($1,200+). Includes GA permits, expansion tank & 12-yr warranty. Free quote: (877) 549-0728.',
+    metaTitle: 'Water Heater Replacement Atlanta GA | Turnkey Installation',
+    metaDescription: 'Install a new Rheem or Navien water heater in Atlanta today. Includes Georgia permits, thermal expansion tank & warranty. Call (877) 549-0728.',
     shortDescription: 'Professional replacement & installation of high-efficiency gas, electric, and tankless water heaters in Atlanta. Fully permitted with code compliance guaranteed.',
     category: 'residential',
     iconName: 'Zap',
-    estimatedPriceRange: '$1,200 - $3,800+',
     avgResponseTime: 'Next Day / Emergency Same-Day',
     overview: `Is your water heater past its 10-year lifespan, leaking from the tank, or failing to meet your family's hot water demands? Upgrading to a modern high-efficiency tank water heater or an endless-supply tankless water heater significantly lowers monthly energy bills and eliminates cold shower worries.
 
@@ -324,7 +319,7 @@ Atlanta Plumbing provides complete water heater replacement and installation ser
     whyChooseUs: [
       'Authorized dealer for Rheem, Rinnai, Navien, and AO Smith',
       'Up to 12-year manufacturer warranty + 2-year labor guarantee',
-      'Includes expansion tank, drain pan, and permit fee in upfront quote',
+      'Includes thermal expansion tank, drain pan, and municipal permit coordination',
       'Clean installation with zero mess left behind'
     ],
     faqs: [
@@ -347,11 +342,10 @@ Atlanta Plumbing provides complete water heater replacement and installation ser
     title: 'Tankless Water Heater Installation Atlanta GA',
     h1Header: 'Tankless Water Heater Installation & Repair in Atlanta, GA',
     metaTitle: 'Tankless Water Heater Install Atlanta GA | Save 40%',
-    metaDescription: 'Get endless hot water with Rinnai & Navien tankless water heater installation in Atlanta ($1,800+). Certified sizing & gas upgrades—call (877) 549-0728.',
+    metaDescription: 'Get endless hot water with Rinnai & Navien tankless water heater installation in Atlanta. Certified sizing & gas upgrades—call (877) 549-0728.',
     shortDescription: 'Expert installation and conversion of high-efficiency Navien, Rinnai, Rheem, and Noritz gas/electric tankless water heaters in Atlanta. Endless hot water and up to 40% energy savings.',
     category: 'residential',
     iconName: 'Flame',
-    estimatedPriceRange: '$1,800 - $4,200',
     avgResponseTime: 'Same-Day / Next-Day',
     overview: `Tired of running out of hot water halfway through morning showers? Upgrading to a modern, high-efficiency tankless water heater delivers an endless, uninterrupted supply of on-demand hot water while slashing your household energy consumption by up to 34–40%.
 
@@ -397,7 +391,7 @@ Atlanta Plumbing is Metro Atlanta's premier certified tankless installation team
     faqs: [
       {
         question: 'How much does tankless water heater installation cost in Atlanta?',
-        answer: 'A turnkey tankless water heater installation in Metro Atlanta typically ranges from $2,200 to $4,200 depending on the unit capacity (GPM/BTU), gas line distance, and venting routing. This includes the high-efficiency unit, isolation valves, expansion tank, permits, and old tank disposal.'
+        answer: 'A turnkey tankless water heater installation scope depends on unit capacity (GPM/BTU), gas line sizing, and concentric venting routing. Turnkey installations include the high-efficiency unit, brass isolation valves, thermal expansion protection, municipal permits, and old tank removal.'
       },
       {
         question: 'Will a tankless water heater keep up with cold Atlanta winters?',
@@ -409,7 +403,7 @@ Atlanta Plumbing is Metro Atlanta's premier certified tankless installation team
       },
       {
         question: 'Do tankless water heaters qualify for energy tax credits in Georgia?',
-        answer: 'Yes! High-efficiency condensing tankless models with a Uniform Energy Factor (UEF) of 0.95 or higher qualify for the Federal Section 25C Energy Efficient Home Improvement Credit (up to $600 or 30% of project cost) and local utility rebates from Atlanta Gas Light.'
+        answer: 'Yes. High-efficiency condensing tankless models with a Uniform Energy Factor (UEF) of 0.95 or higher may qualify for federal energy-efficiency tax incentives and local utility rebates from Atlanta Gas Light.'
       }
     ],
     relatedServiceSlugs: ['water-heater-installation', 'water-heater-repair', 'gas-line-repair', 'repiping'],
@@ -422,11 +416,10 @@ Atlanta Plumbing is Metro Atlanta's premier certified tankless installation team
     title: 'Sewer Repair Atlanta GA',
     h1Header: 'Trenchless Sewer Line Repair in Atlanta, GA',
     metaTitle: 'Sewer Repair Atlanta GA | Trenchless & Camera Pros',
-    metaDescription: 'Main sewer backup in Atlanta? HD sewer camera diagnosis & no-dig trenchless pipe repairs ($450+) by Master Plumber #MP209418. Call (877) 549-0728.',
+    metaDescription: 'Main sewer backup in Atlanta? HD sewer camera diagnosis & no-dig trenchless pipe repairs by state-licensed plumbers. Call (877) 549-0728.',
     shortDescription: 'Advanced sewer main line diagnosis, trenchless pipe lining, and spot repair in Atlanta. Fix tree root damage, sagging pipes, and cracked clay lines.',
     category: 'residential',
     iconName: 'Activity',
-    estimatedPriceRange: '$450 - $2,500+',
     avgResponseTime: 'Same Day Emergency Dispatch',
     overview: `Your main sewer line carries all wastewater away from your toilets, sinks, and showers to the City of Atlanta municipal sewer main. When this line cracks, collapses, or fills with invasive tree roots, sewage backs up into your home's lowest drains, creating serious health hazards and property damage.
 
@@ -486,11 +479,10 @@ Atlanta Plumbing specializes in modern sewer repair throughout Fulton and DeKalb
     title: 'Sewer Line Replacement Atlanta GA',
     h1Header: 'Main Sewer Line Replacement in Atlanta, GA',
     metaTitle: 'Sewer Line Replacement Atlanta GA | Save Your Yard',
-    metaDescription: 'Need full sewer line replacement in Atlanta? Trenchless CIPP lining & pipe bursting protects driveways & trees ($3,200+). Free estimates: (877) 549-0728.',
+    metaDescription: 'Need full sewer line replacement in Atlanta? Trenchless CIPP lining & pipe bursting protects driveways & mature trees. Call (877) 549-0728.',
     shortDescription: 'Complete sewer main line replacement across Metro Atlanta. Trenchless pipe bursting and open-trench excavation with lifetime durability SDR PVC.',
     category: 'residential',
     iconName: 'Disc',
-    estimatedPriceRange: '$3,200 - $8,500+',
     avgResponseTime: 'Same Day Inspection / Scheduled',
     overview: `When an old sewer line is severely collapsed, crushed, or riddled with tree roots from end to end, simple spot repairs are no longer cost-effective. Replacing the entire main sewer lateral ensures seamless, worry-free drainage for the next 50 to 100 years.
 
@@ -550,11 +542,10 @@ Atlanta Plumbing provides state-of-the-art sewer line replacement services in At
     title: 'Water Leak Detection Atlanta GA',
     h1Header: 'Non-Invasive Water Leak Detection in Atlanta, GA',
     metaTitle: 'Leak Detection Atlanta GA | Pinpoint Slab Leak Pros',
-    metaDescription: 'High water bill or warm floor in Atlanta? Non-invasive acoustic & thermal slab leak detection ($220–$550) without tearing up walls. Call (877) 549-0728.',
+    metaDescription: 'High water bill or warm floor in Atlanta? Non-invasive acoustic & thermal slab leak detection without tearing up walls. Call (877) 549-0728.',
     shortDescription: 'Non-invasive acoustic and thermal imaging water leak detection in Atlanta. Pinpoint hidden wall, subterranean, and concrete slab leaks without destruction.',
     category: 'residential',
     iconName: 'Search',
-    estimatedPriceRange: '$220 - $550',
     avgResponseTime: 'Same Day Service',
     overview: `Water leaks aren't always obvious. A pinhole leak inside drywall, underneath a concrete slab foundation, or underground between your water meter and house can silently waste thousands of gallons of water while causing massive structural wood rot, mold growth, and foundation damage.
 
@@ -615,11 +606,10 @@ Atlanta Plumbing uses non-invasive electronic leak detection technology across M
     title: 'Pipe Repair Services Atlanta GA',
     h1Header: 'Burst & Leaking Pipe Repair in Atlanta, GA',
     metaTitle: 'Burst Pipe Repair Atlanta GA | Copper, PEX & Cast Iron',
-    metaDescription: 'Leaking or burst water pipe in Atlanta GA? 24/7 copper, Uponor PEX-a & iron pipe repair ($180–$600) backed by warranty. Fast arrival: (877) 549-0728.',
+    metaDescription: 'Leaking or burst water pipe in Atlanta GA? 24/7 copper, Uponor PEX-a & cast-iron pipe repair backed by warranty. Fast arrival: (877) 549-0728.',
     shortDescription: 'Fast, durable pipe repair for water supply, drain, and gas lines in Atlanta. Skilled soldering, crimping, and replacement of leaking or damaged pipe sections.',
     category: 'residential',
     iconName: 'Shield',
-    estimatedPriceRange: '$180 - $600',
     avgResponseTime: 'Same Day Service',
     overview: `Pipes in Metro Atlanta homes face harsh conditions—from freezing winter temperature drops that freeze exposed pipes in crawlspaces to aggressive mineral corrosion inside older copper and galvanized steel lines. A pinhole leak or fractured joint left unchecked can lead to catastrophic structural wood rot, electrical short circuits, and dangerous mold infestation.
 
@@ -678,12 +668,11 @@ Atlanta Plumbing provides reliable pipe repair services for all materials, inclu
     title: 'Whole House Repiping Atlanta GA',
     h1Header: 'Whole-Home Repiping Specialists in Atlanta, GA',
     metaTitle: 'Whole House Repiping Atlanta GA | 25-Yr PEX Warranty',
-    metaDescription: 'Replace failing polybutylene or rusty galvanized pipes in Atlanta ($3,500+). Clean 2-day Uponor PEX-a & copper repipes—free estimate: (877) 549-0728.',
+    metaDescription: 'Replace failing polybutylene or rusty galvanized pipes in Atlanta. Clean 2-day Uponor PEX-a & Type L copper repipes—call (877) 549-0728.',
     shortDescription: 'Complete whole-home water line repiping in Atlanta. Replace defective polybutylene or rusty galvanized pipes with premium PEX-a or Type L copper.',
     category: 'residential',
     iconName: 'RefreshCw',
-    estimatedPriceRange: '$3,500 - $9,000+',
-    avgResponseTime: 'Scheduled / Free Consultation',
+    avgResponseTime: 'Scheduled On-Site Assessment',
     overview: `Many homes built in Metro Atlanta between 1970 and 1995 still contain defective Polybutylene ("Quest") piping or heavily corroded galvanized iron pipes. Polybutylene is notorious for sudden flaking and catastrophic burst leaks, while galvanized steel rusts from the inside out, restricting water flow to a trickle and discoloring tap water.
 
 Atlanta Plumbing provides complete whole-house repiping services using modern PEX-a expansion piping or Type L copper. Our specialized repipe crews complete most single-family home repipes in just 2 to 3 days with minimal wall cuts, drywall patching included, and clean daily operations.`,
@@ -740,12 +729,11 @@ Atlanta Plumbing provides complete whole-house repiping services using modern PE
     slug: 'faucet-repair',
     title: 'Faucet Repair & Replacement Atlanta GA',
     h1Header: 'Faucet Repair & Fixture Installation in Atlanta, GA',
-    metaTitle: 'Faucet Repair & Install Atlanta GA | $95–$280 Flat',
-    metaDescription: 'Stop dripping kitchen, bath & shower faucets in Atlanta today ($95–$280 flat rate). Moen, Delta & Kohler warranty installs—call (877) 549-0728.',
+    metaTitle: 'Faucet Repair & Install Atlanta GA | Moen, Delta & Kohler',
+    metaDescription: 'Stop dripping kitchen, bath & shower faucets in Atlanta today. Moen, Delta & Kohler warranty repairs & installs—call (877) 549-0728.',
     shortDescription: 'Expert repair and installation of dripping kitchen, bathroom, shower, and outdoor hose bib faucets in Atlanta. All major brands serviced.',
     category: 'residential',
     iconName: 'Tool',
-    estimatedPriceRange: '$95 - $280',
     avgResponseTime: 'Same Day Service',
     overview: `A single dripping faucet can waste over 3,000 gallons of water per year, adding unnecessary dollars to your monthly City of Atlanta water bill. Beyond wasting water, leaking faucet bases cause unsightly hard water staining, wood rot underneath vanity cabinets, and mold growth.
 
@@ -803,11 +791,10 @@ Atlanta Plumbing repairs and installs all kitchen, bathroom, tub, and outdoor ho
     title: 'Toilet Repair & Replacement Atlanta GA',
     h1Header: 'Toilet Repair, Unclogging & Installation in Atlanta, GA',
     metaTitle: 'Toilet Repair & Install Atlanta GA | Fix Leaks Fast',
-    metaDescription: 'Running, clogged, or wobbling toilet in Atlanta? Same-day wax ring, flange & Toto/Kohler toilet installs ($85–$290 flat rate). Call (877) 549-0728.',
+    metaDescription: 'Running, clogged, or wobbling toilet in Atlanta? Same-day wax ring, flange & Toto/Kohler toilet installs. Call (877) 549-0728.',
     shortDescription: 'Fast repair for running, phantom-flushing, leaking, or backed-up toilets in Atlanta. High-efficiency toilet installations and flange reconstruction.',
     category: 'residential',
     iconName: 'CheckCircle',
-    estimatedPriceRange: '$85 - $290',
     avgResponseTime: 'Same Day Service',
     overview: `A toilet that runs continuously or leaks around its base can waste over 200 gallons of water a day, while a broken wax ring can rot your bathroom subfloor, causing expensive structural damage.
 
@@ -866,11 +853,10 @@ Atlanta Plumbing handles all toilet repairs and replacements throughout Atlanta.
     title: 'Garbage Disposal Repair Atlanta GA',
     h1Header: 'Garbage Disposal Repair & Installation in Atlanta, GA',
     metaTitle: 'Garbage Disposal Repair Atlanta GA | Same-Day Swap',
-    metaDescription: 'Jammed or leaking garbage disposal in Atlanta GA? Fast InSinkErator repair & quiet 1HP replacement ($95–$290) by licensed pros. Call (877) 549-0728.',
+    metaDescription: 'Jammed or leaking garbage disposal in Atlanta GA? Fast InSinkErator repair & quiet 1HP replacement by licensed pros. Call (877) 549-0728.',
     shortDescription: 'Quick unjamming, repair, and replacement of kitchen garbage disposals in Atlanta. Quiet, powerful InSinkErator units installed with leak-free plumbing.',
     category: 'residential',
     iconName: 'Settings',
-    estimatedPriceRange: '$95 - $290',
     avgResponseTime: 'Same Day Service',
     overview: `A broken garbage disposal causes kitchen chaos—leading to clogged sinks, foul odors, and standing dirty water. Whether your unit is making a humming sound without spinning, leaking under the sink cabinet, or completely unresponsive, Atlanta Plumbing delivers fast, affordable garbage disposal repair and installation across Atlanta.
 
@@ -927,11 +913,10 @@ We carry 1/2 HP, 3/4 HP, and 1 HP heavy-duty stainless steel InSinkErator and Mo
     title: 'Sump Pump Repair & Installation Atlanta GA',
     h1Header: 'Sump Pump Repair & Installation in Atlanta, GA',
     metaTitle: 'Sump Pump Repair Atlanta GA | Basement Flood Guard',
-    metaDescription: 'Keep your Atlanta basement dry in storms. Primary & battery-backup sump pump repair & installation ($250+) by Master #MP209418. Call (877) 549-0728.',
+    metaDescription: 'Keep your Atlanta basement dry in storms. Primary & battery-backup sump pump repair & installation by state-licensed plumbers. Call (877) 549-0728.',
     shortDescription: 'Heavy-duty submersible sump pump and battery backup system installation in Atlanta. Prevent basement flooding and crawlspace moisture damage.',
     category: 'residential',
     iconName: 'ShieldAlert',
-    estimatedPriceRange: '$250 - $950+',
     avgResponseTime: 'Same Day / Emergency Dispatch',
     overview: `Heavy rainstorms in Metro Atlanta can quickly flood basements and crawlspaces if your sump pump fails or loses power. Standing water in basements ruins foundation structures, destroys belongings, and breeds dangerous toxic black mold in under 24 hours.
 
@@ -989,11 +974,10 @@ Atlanta Plumbing installs, repairs, and tests submersible sump pumps, dual-pump 
     title: 'Commercial Plumbing Atlanta GA',
     h1Header: 'Commercial Plumbing Contractor Services in Atlanta, GA',
     metaTitle: 'Commercial Plumber Atlanta GA | 24/7 Priority Techs',
-    metaDescription: 'Licensed commercial plumbing in Atlanta for restaurants, offices & retail. Backflow testing, grease traps & 24/7 dispatch (#MP209418): (877) 549-0728.',
+    metaDescription: 'State-licensed commercial plumbing in Atlanta for restaurants, offices & retail. Backflow testing, grease traps & 24/7 dispatch: (877) 549-0728.',
     shortDescription: 'Full-service commercial plumbing for Atlanta restaurants, office parks, retail spaces, and multi-family properties. Grease traps, commercial water heaters, and code maintenance.',
     category: 'commercial',
     iconName: 'Building',
-    estimatedPriceRange: '$250 - $5,000+',
     avgResponseTime: 'Priority 30-Min Dispatch',
     overview: `A commercial plumbing breakdown can force your business to shut its doors, resulting in lost revenue, health department violations, and damaged customer trust. Atlanta Plumbing provides dedicated 24/7 commercial plumbing services for restaurants, hotels, corporate office towers, medical facilities, and retail centers throughout Metro Atlanta.
 
@@ -1029,7 +1013,7 @@ Our commercial master plumbers understand complex municipal commercial plumbing 
     whyChooseUs: [
       'Certified Georgia Backflow Prevention Testers on staff',
       'Priority emergency response for commercial account clients',
-      'Fully licensed, bonded, and $2M commercial liability insured',
+      'State-licensed, bonded, and covered by full commercial liability insurance',
       'Discreet service during off-peak or night hours'
     ],
     faqs: [
@@ -1052,11 +1036,10 @@ Our commercial master plumbers understand complex municipal commercial plumbing 
     title: 'Gas Line Repair & Installation Atlanta GA',
     h1Header: 'Licensed Gas Line Repair & Installation in Atlanta, GA',
     metaTitle: 'Gas Line Repair & Install Atlanta GA | Certified Pros',
-    metaDescription: 'Smell gas or adding an outdoor grill line in Atlanta? GA-certified Master Plumber #MP209418 pressure testing & gas piping ($220+): (877) 549-0728.',
+    metaDescription: 'Smell gas or adding an outdoor grill line in Atlanta? Georgia-certified master plumber pressure testing & gas piping: (877) 549-0728.',
     shortDescription: 'Licensed gas line repair, leak detection, and new line installation for gas stoves, water heaters, outdoor fireplaces, and pool heaters in Atlanta.',
     category: 'residential',
     iconName: 'Flame',
-    estimatedPriceRange: '$220 - $1,200+',
     avgResponseTime: 'Immediate Emergency Dispatch',
     overview: `Natural gas is an efficient energy source for heating Atlanta homes, powering water heaters, gas ranges, and outdoor fire pits. However, a gas leak is an extreme fire and explosion hazard that demands immediate professional attention from a licensed master plumber certified in fuel gas piping.
 
@@ -1114,11 +1097,10 @@ Atlanta Plumbing provides 24/7 emergency gas line leak detection, gas line repai
     title: 'Bathroom Plumbing Services Atlanta GA',
     h1Header: 'Bathroom Plumbing & Remodeling in Atlanta, GA',
     metaTitle: 'Bathroom Plumbing Atlanta GA | Shower, Tub & Drain',
-    metaDescription: 'Upgrade or fix bathroom plumbing in Atlanta GA. Shower valves, clawfoot tubs, vanity drains & wet-room rough-ins ($150+ flat rate): (877) 549-0728.',
+    metaDescription: 'Upgrade or fix bathroom plumbing in Atlanta GA. Shower valves, clawfoot tubs, vanity drains & wet-room rough-ins: (877) 549-0728.',
     shortDescription: 'Comprehensive bathroom plumbing repair, remodel rough-in, tub/shower valve replacement, vanity installation, and tile shower pan leak fixes in Atlanta.',
     category: 'residential',
     iconName: 'Home',
-    estimatedPriceRange: '$150 - $1,800+',
     avgResponseTime: 'Same Day Service',
     overview: `Your bathroom is the most plumbed room in your house. From morning showers to evening baths, any leak, drain backup, or temperature valve failure disrupts your family's daily routine.
 
@@ -1176,11 +1158,10 @@ Atlanta Plumbing provides full-service bathroom plumbing repairs and remodeling 
     title: 'Kitchen Plumbing Services Atlanta GA',
     h1Header: 'Kitchen Plumbing & Fixture Services in Atlanta, GA',
     metaTitle: 'Kitchen Plumbing Atlanta GA | Sinks, Lines & Valves',
-    metaDescription: 'Kitchen plumbing repair & remodels in Atlanta GA. Island sink venting, pot fillers, disposals & gas range lines ($120+ flat rate): (877) 549-0728.',
+    metaDescription: 'Kitchen plumbing repair & remodels in Atlanta GA. Island sink venting, pot fillers, disposals & gas range lines: (877) 549-0728.',
     shortDescription: 'Full kitchen plumbing repair and installation in Atlanta. Ice maker water lines, kitchen sink installation, garbage disposals, and gas range hookups.',
     category: 'residential',
     iconName: 'Coffee',
-    estimatedPriceRange: '$120 - $850+',
     avgResponseTime: 'Same Day Service',
     overview: `The kitchen is the heart of your Atlanta home, relying heavily on seamless plumbing for cooking, cleaning, and drinking water. A leaking kitchen sink shutoff, clogged disposal, or broken dishwasher supply line can cause severe water damage to expensive kitchen cabinets and hardwood flooring.
 

@@ -1,9 +1,9 @@
 import React from 'react';
-import { DollarSign, Clock, ShieldCheck, Award } from 'lucide-react';
+import { FileText, Clock, ShieldCheck, Award } from 'lucide-react';
 import { SERVICE_GUARANTEES } from '../data/businessInfo';
 
 const iconMap = {
-  DollarSign,
+  FileText,
   Clock,
   ShieldCheck,
   Award

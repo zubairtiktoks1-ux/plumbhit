@@ -7,8 +7,8 @@ interface FreeQuoteWidgetProps {
 }
 
 export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
-  title = 'Get a Free Instant Plumbing Quote',
-  subtitle = 'Complete the quick form below to schedule upfront flat-rate dispatch with Atlanta Plumbing Services across Fulton, DeKalb, Cobb & Gwinnett counties.',
+  title = 'Request a Plumbing Service Quote',
+  subtitle = 'Complete the quick form below to schedule service dispatch with Atlanta Plumbing Services across Fulton, DeKalb, Cobb & Gwinnett counties.',
   compact = false,
 }) => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -55,7 +55,7 @@ export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
       <div className="relative w-full overflow-hidden rounded-2xl bg-slate-50 border border-slate-200 shadow-inner" style={{ minHeight: compact ? '420px' : '520px' }}>
         <iframe
           src={leadsmartIframeUrl}
-          title="Free Plumbing Quote Form"
+          title="Plumbing Service Quote Form"
           className="w-full h-full min-h-[500px] sm:min-h-[540px] border-0 rounded-2xl"
           style={{ width: '100%', border: 'none' }}
           allow="geolocation"
@@ -70,11 +70,11 @@ export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
         </span>
         <span className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
-          Free Upfront Estimate
+          Written On-Site Estimate
         </span>
         <span className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
-          GA Master License #MP209418
+          GA Licensed Master Plumbers
         </span>
       </div>
     </div>

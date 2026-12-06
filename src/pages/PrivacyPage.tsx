@@ -37,10 +37,10 @@ export const PrivacyPage: React.FC = () => {
             </h2>
           </div>
           <p className="text-xs sm:text-sm leading-relaxed text-emerald-900">
-            <strong>atlantaplumbings.com</strong> is operated by <strong>{BUSINESS_INFO.name}</strong> ({BUSINESS_INFO.legalName}), headquartered at {BUSINESS_INFO.address.fullAddress}, with technical operations overseen under Georgia Master Plumber Class II License <strong>#MP209418</strong>.
+            <strong>atlantaplumbings.com</strong> is operated by <strong>{BUSINESS_INFO.name}</strong> ({BUSINESS_INFO.legalName}), headquartered at {BUSINESS_INFO.address.fullAddress}, with technical operations overseen by <strong>{BUSINESS_INFO.licensingStatus}</strong>.
           </p>
           <p className="text-xs sm:text-sm leading-relaxed text-emerald-900">
-            Information you submit is used exclusively to dispatch our local staff technicians and vetted, Georgia-licensed partner master plumbers across Fulton, DeKalb, Cobb, and Gwinnett counties, and to administer upfront flat-rate estimates and written workmanship warranties. We do not sell personal homeowner data to unrelated third-party telemarketers.
+            Information you submit is used exclusively to dispatch our local staff technicians and vetted, Georgia-licensed partner master plumbers across Fulton, DeKalb, Cobb, and Gwinnett counties, and to administer written on-site estimates and written workmanship warranties. We do not sell personal homeowner data to unrelated third-party telemarketers.
           </p>
         </div>
 
@@ -64,7 +64,7 @@ export const PrivacyPage: React.FC = () => {
               2. Information We Collect
             </h2>
             <p>
-              When you call our 24/7 dispatch line or request a flat-rate plumbing quote, we collect only the details necessary to diagnose your issue and dispatch a licensed Georgia plumber:
+              When you call our 24/7 dispatch line or request a plumbing service quote, we collect only the details necessary to diagnose your issue and dispatch a licensed Georgia plumber:
             </p>
             <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600">
               <li><strong>Contact &amp; Property Information:</strong> Name, phone number, email address, and Metro Atlanta street address or ZIP code.</li>
@@ -81,13 +81,13 @@ export const PrivacyPage: React.FC = () => {
               3. Metro Atlanta Dispatch &amp; Licensed Partner Sharing
             </h2>
             <p>
-              To achieve 25–35 minute emergency arrival times across Metro Atlanta, your service request is routed to our nearest available in-house unit or vetted, state-licensed partner master plumber operating under our dispatch quality standards and $2,000,000 liability insurance requirements.
+              To achieve 25–35 minute emergency arrival times across Metro Atlanta, your service request is routed to our nearest available in-house unit or vetted, state-licensed partner master plumber operating under our dispatch quality standards and active commercial liability insurance requirements.
             </p>
             <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-2 text-xs sm:text-sm text-slate-600">
               <p className="font-semibold text-slate-900">Your Data Is Used Strictly To:</p>
               <ul className="list-disc pl-5 space-y-1">
                 <li>Dispatch a licensed master plumber to your home in Fulton, DeKalb, Cobb, or Gwinnett County.</li>
-                <li>Deliver upfront flat-rate written estimates and emergency arrival notifications.</li>
+                <li>Deliver written on-site estimates and emergency arrival notifications.</li>
                 <li>Maintain itemized parts-and-labor workmanship warranty records.</li>
               </ul>
             </div>
@@ -125,7 +125,7 @@ export const PrivacyPage: React.FC = () => {
             <div className="space-y-2 text-xs sm:text-sm font-medium text-slate-800">
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span>Operator: <strong>{BUSINESS_INFO.name} ({BUSINESS_INFO.legalName})</strong> • {BUSINESS_INFO.licenseNumber}</span>
+                <span>Operator: <strong>{BUSINESS_INFO.name} ({BUSINESS_INFO.legalName})</strong> • {BUSINESS_INFO.licensingStatus}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-emerald-600 shrink-0" />

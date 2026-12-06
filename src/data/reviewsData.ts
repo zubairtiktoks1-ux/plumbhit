@@ -10,7 +10,7 @@ export const REVIEWS_DATA: CustomerReview[] = [
     rating: 5,
     date: '2026-01-18',
     title: '30-Minute Emergency Response in Buckhead!',
-    comment: 'Our water heater burst in the basement on a Sunday morning. Water was filling up fast. I called Atlanta Plumbing at (877) 549-0728 and Marcus arrived in 28 minutes flat! He shut off the water, drained the basement, and had a new Rheem 50-gallon installed by 2 PM. Outstanding service and transparent flat-rate quote.',
+    comment: 'Our water heater burst in the basement on a Sunday morning. Water was filling up fast. I called Atlanta Plumbing at (877) 549-0728 and Marcus arrived in 28 minutes flat! He shut off the water, drained the basement, and had a new Rheem 50-gallon installed by 2 PM. Outstanding service and clear written quote.',
     verified: true,
     source: 'Google'
   },
@@ -100,8 +100,8 @@ export const REVIEWS_DATA: CustomerReview[] = [
     serviceCategory: 'Emergency Drain Unclogging',
     rating: 5,
     date: '2025-11-25',
-    title: 'Quick $99 Drain Clearing Near Krog Street Market',
-    comment: 'Kitchen sink was backed up right before hosting dinner guests. They cleared the blockage with a video camera inspection in under 45 minutes. Upfront flat price as advertised!',
+    title: 'Quick Kitchen Drain Clearing Near Krog Street Market',
+    comment: 'Kitchen sink was backed up right before hosting dinner guests. They cleared the blockage with a video camera inspection in under 45 minutes. Written estimate provided before work began!',
     verified: true,
     source: 'Yelp'
   }

@@ -28,9 +28,9 @@ import { MetaTagProps } from './seoHelper';
 
 export const STATIC_ROUTE_SEO = {
   home: (): MetaTagProps => ({
-    title: 'Atlanta Plumbing Services | 24/7 Plumber · $0 Overtime',
+    title: 'Atlanta Plumbing Services | 24/7 Licensed Master Plumbers',
     description:
-      'Need a 24/7 emergency plumber in Atlanta? 25–35 min arrival, $0 overtime fees, upfront flat-rate quotes & GA License #MP209418. Call (877) 549-0728 now.',
+      'Need a 24/7 emergency plumber in Atlanta? 25–35 min local dispatch across Fulton, DeKalb, Cobb & Gwinnett by Georgia State-Licensed Master Plumbers. Call (877) 549-0728.',
     canonicalUrl: BASE_URL,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -46,9 +46,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   services: (): MetaTagProps => ({
-    title: '19 Atlanta Plumbing Services & 2026 Flat-Rate Prices',
+    title: '19 Atlanta Plumbing Services | 24/7 Master Plumbers',
     description:
-      'Compare 19 licensed plumbing services in Atlanta with 2026 flat-rate costs, $0 overtime dispatch, drains, tankless water heaters & sewers: (877) 549-0728.',
+      'Compare 19 licensed plumbing services in Atlanta with 24/7 emergency dispatch, drain cleaning, tankless water heaters & trenchless sewer repair: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/services`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
@@ -58,7 +58,7 @@ export const STATIC_ROUTE_SEO = {
       generateServiceCatalogSchema(),
       generateCollectionPageSchema(
         'Atlanta Master Plumbing Services Directory',
-        '19 specialized emergency, residential, and commercial plumbing solutions across Metro Atlanta with upfront 2026 flat-rate pricing.',
+        '19 specialized emergency, residential, and commercial plumbing solutions across Metro Atlanta with itemized written on-site estimates.',
         `${BASE_URL}/services`,
         SERVICES_DATA.map((s) => ({ name: s.title, url: `${BASE_URL}/service/${s.slug}` }))
       ),
@@ -72,7 +72,7 @@ export const STATIC_ROUTE_SEO = {
   serviceArea: (): MetaTagProps => ({
     title: '33 Atlanta Plumber Service Areas | 25-Min Dispatch Hubs',
     description:
-      '24/7 emergency plumbers across 33 Metro Atlanta neighborhoods in Fulton, DeKalb, Cobb & Gwinnett with 25–35 min arrival & $0 overtime: (877) 549-0728.',
+      '24/7 emergency plumbers across 33 Metro Atlanta neighborhoods in Fulton, DeKalb, Cobb & Gwinnett with 25–35 min local arrival: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/service-area`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -93,13 +93,13 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   diagnostics: (): MetaTagProps => ({
-    title: 'Atlanta Plumbing Diagnostic Tool & 2026 Cost Estimator',
+    title: 'Atlanta Plumbing Diagnostic Tool | Symptom & Code Checker',
     description:
-      'Diagnose 22 Atlanta plumbing issues in 30 seconds: water heater leaks, low pressure, sewer backups & slab leaks with 2026 flat-rate costs & GA code notes.',
+      'Diagnose 22 Atlanta plumbing issues in 30 seconds: water heater leaks, low pressure, sewer backups & slab leaks with immediate safety steps & GA code notes.',
     canonicalUrl: `${BASE_URL}/diagnostics`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
-    ogImageAlt: 'Atlanta Plumbing Services Interactive Diagnostic Tool & Cost Estimator',
+    ogImageAlt: 'Atlanta Plumbing Services Interactive Diagnostic Tool & Code Checker',
     schemas: [
       generateLocalBusinessSchema(),
       generateWebApplicationSchema(),
@@ -112,23 +112,23 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   quote: (): MetaTagProps => ({
-    title: 'Free Atlanta Plumbing Quote | Upfront Flat-Rate Pricing',
+    title: 'Request an Atlanta Plumbing Estimate | 24/7 Dispatch',
     description:
-      'Request a free upfront flat-rate estimate from GA Master Plumber #MP209418. $0 overtime fees, 25–35 min dispatch & written warranty. Call (877) 549-0728.',
+      'Request an itemized written on-site estimate from Georgia State-Licensed Master Plumbers. 25–35 min dispatch & written warranty. Call (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/quote`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-    ogImageAlt: 'Request a Free Plumbing Estimate in Atlanta GA',
+    ogImageAlt: 'Request a Plumbing Service Estimate in Atlanta GA',
     schemas: [
       generateLocalBusinessSchema(),
       generateWebPageSchema(
-        'Free Upfront Plumbing Quote & 2026 Estimate',
-        'Request an upfront flat-rate plumbing estimate for emergency repairs, drain cleaning, water heaters, and sewer replacement across Metro Atlanta.',
+        'Request an Itemized Plumbing Estimate & Service Dispatch',
+        'Request an on-site plumbing estimate for emergency repairs, drain cleaning, water heaters, and sewer replacement across Metro Atlanta.',
         `${BASE_URL}/quote`
       ),
       generateBreadcrumbSchema([
         { name: 'Home', url: BASE_URL },
-        { name: 'Free Quote', url: `${BASE_URL}/quote` }
+        { name: 'Request Estimate', url: `${BASE_URL}/quote` }
       ])
     ]
   }),
@@ -136,7 +136,7 @@ export const STATIC_ROUTE_SEO = {
   contact: (): MetaTagProps => ({
     title: 'Contact Atlanta Plumbing Services | 24/7 (877) 549-0728',
     description:
-      'Call Atlanta Plumbing Services 24/7 at (877) 549-0728 or visit 701 John Wesley Dobbs Ave NE. 25–35 min emergency dispatch & upfront flat-rate quotes.',
+      'Call Atlanta Plumbing Services 24/7 at (877) 549-0728 or visit 701 John Wesley Dobbs Ave NE. 25–35 min emergency dispatch & itemized written estimates.',
     canonicalUrl: `${BASE_URL}/contact`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
@@ -152,13 +152,13 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   about: (): MetaTagProps => ({
-    title: 'About Atlanta Plumbing Services | GA Master #MP209418',
+    title: 'About Atlanta Plumbing Services | Licensed Master Plumbers',
     description:
-      'Meet Georgia Master Plumber Marcus Vance (#MP209418) and Atlanta Plumbing Services: 22+ years of licensed dispatch across Metro Atlanta. Call (877) 549-0728.',
+      'Meet Georgia State-Licensed Master Plumber Marcus Vance and Atlanta Plumbing Services: 22+ years of licensed dispatch across Metro Atlanta. Call (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/about`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80',
-    ogImageAlt: 'Marcus Vance, Chief Master Plumber License #MP209418',
+    ogImageAlt: 'Marcus Vance, Chief Master Plumber, Atlanta Plumbing Services',
     schemas: [
       generateAboutPageSchema(),
       generateLocalBusinessSchema(),
@@ -171,9 +171,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   editorialStandards: (): MetaTagProps => ({
-    title: 'Editorial Standards & Code Review | #MP209418 Policy',
+    title: 'Editorial Standards & Code Review | Technical Policy',
     description:
-      'Read our technical editorial standards, GA Master Plumber #MP209418 peer-review workflow & 2024 IPC Georgia code verification policy. Call (877) 549-0728.',
+      'Read our technical editorial standards, Georgia State-Licensed Master Plumber peer-review workflow & 2024 IPC Georgia code verification policy. Call (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/editorial-standards`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80',
@@ -210,7 +210,7 @@ export const STATIC_ROUTE_SEO = {
   terms: (): MetaTagProps => ({
     title: 'Terms of Service & Warranty | Atlanta Plumbing Services',
     description:
-      'Review Terms of Service, Georgia Master Plumber #MP209418 dispatch standards, and written workmanship warranty terms for Atlanta Plumbing Services.',
+      'Review Terms of Service, Georgia State-Licensed Master Plumber dispatch standards, and written workmanship warranty terms for Atlanta Plumbing Services.',
     canonicalUrl: `${BASE_URL}/terms`,
     ogType: 'website',
     schemas: [
@@ -236,12 +236,12 @@ export const STATIC_ROUTE_SEO = {
     const title =
       safePage > 1
         ? `Atlanta Plumbing Guides — Page ${safePage} of ${totalPages} | 2026`
-        : '365 Atlanta Plumbing Cost Guides & Repair Manuals (2026)';
+        : '365 Atlanta Plumbing Guides & Code Manuals (2026)';
 
     const description =
       safePage > 1
-        ? `Page ${safePage} of ${totalPages}: Browse Metro Atlanta plumbing guides, 2026 flat-rate repair costs & Georgia code answers verified by #MP209418: (877) 549-0728.`
-        : 'Browse 365 Metro Atlanta plumbing guides, 2026 flat-rate repair costs & Georgia IPC code answers verified by Master Plumber #MP209418: (877) 549-0728.';
+        ? `Page ${safePage} of ${totalPages}: Browse Metro Atlanta plumbing guides, repair protocols & Georgia IPC code answers verified by State-Licensed Master Plumbers: (877) 549-0728.`
+        : 'Browse 365 Metro Atlanta plumbing guides, repair protocols & Georgia IPC code answers verified by State-Licensed Master Plumbers: (877) 549-0728.';
 
     return {
       title,
