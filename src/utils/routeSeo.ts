@@ -28,9 +28,9 @@ import { MetaTagProps } from './seoHelper';
 
 export const STATIC_ROUTE_SEO = {
   home: (): MetaTagProps => ({
-    title: 'Hire 24/7 Atlanta Plumber | Same-Day Plumbing Solutions',
+    title: '24/7 Emergency Plumber in Atlanta, GA | Same-Day Repair',
     description:
-      'Book a 24/7 Atlanta plumber for 25–35 min emergency dispatch. Fix burst pipes, drains & water heaters with written quotes. Call (877) 549-0728.',
+      'Need a licensed plumber in Atlanta today? Fast 24/7 help for burst pipes, clogged drains, water heaters & sewer lines across Metro Atlanta: (877) 549-0728.',
     canonicalUrl: BASE_URL,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -152,9 +152,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   about: (): MetaTagProps => ({
-    title: 'Hire Licensed Atlanta Master Plumbers | Trusted Since 2004',
+    title: 'About Atlanta Plumbing Services | Licensed Local Plumbers',
     description:
-      'Work with GA State-Licensed Master Plumber Marcus Vance and Atlanta Plumbing Services for same-day repairs & written warranties. Call (877) 549-0728.',
+      'Meet our Atlanta plumbing team led by GA State-Licensed Master Plumber Marcus Vance. Clear written quotes & reliable repairs: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/about`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80',

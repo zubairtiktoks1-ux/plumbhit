@@ -45,22 +45,22 @@ export const POPULAR_ZIP_CODES = [
 export const SERVICE_GUARANTEES = [
   {
     title: 'Clear Written Estimates',
-    description: 'Every job begins with an on-site diagnostic evaluation and a clear, itemized written scope of work before repairs start.',
+    description: 'Your plumber inspects the problem first and hands you an itemized written scope to approve before any repair starts.',
     icon: 'FileText'
   },
   {
-    title: '24/7 Metro Atlanta Dispatch',
-    description: 'Our Atlanta-based dispatch network coordinates licensed local plumbers across Fulton, DeKalb, Cobb & Gwinnett within 25–35 minutes.',
+    title: 'Day & Night Dispatch',
+    description: 'Local technicians cover Fulton, DeKalb, Cobb, and Gwinnett 24 hours a day—nights, weekends, and holidays included.',
     icon: 'Clock'
   },
   {
-    title: 'Written Workmanship Warranty',
-    description: 'All authorized repairs and installations carry an itemized written parts-and-labor warranty issued on your work order.',
+    title: 'Written Workmanship Coverage',
+    description: 'Completed repairs and replacements include written parts-and-labor warranty terms right on your work order.',
     icon: 'ShieldCheck'
   },
   {
-    title: 'State-Licensed & Insured',
-    description: 'Overseen by Georgia State-Licensed Master Plumbers with full commercial liability coverage and municipal code compliance.',
+    title: 'Georgia-Licensed Plumbers',
+    description: 'Work is handled under State-Licensed Master Plumber oversight with full commercial liability coverage and permitting when required.',
     icon: 'Award'
   }
 ];

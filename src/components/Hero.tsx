@@ -11,41 +11,41 @@ export const Hero: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Hero Content Pane */}
           <div className="lg:col-span-7 flex flex-col justify-center">
-            {/* Live Dispatch Kicker */}
+            {/* Dispatch Kicker */}
             <div className="inline-flex items-center gap-2 bg-emerald-50 text-emerald-800 px-3.5 py-1.5 rounded-full text-xs font-bold mb-6 w-max border border-emerald-200">
               <Clock className="w-3.5 h-3.5 text-emerald-600" />
-              <span>24/7 Atlanta Dispatch • 25–35 Min Arrival • State-Licensed Master Plumbers</span>
+              <span>24/7 Local Dispatch Across Metro Atlanta</span>
             </div>
 
             {/* Headline */}
             <h1 className="text-4xl sm:text-6xl font-bold text-slate-900 leading-[1.05] tracking-tight mb-6">
-              24/7 Emergency Plumber &amp; <br />
-              <span className="text-blue-900">Fast Repair Solutions in Atlanta.</span>
+              24/7 Emergency Plumber <br />
+              <span className="text-blue-900">in Atlanta, GA.</span>
             </h1>
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-slate-600 max-w-xl mb-8 leading-relaxed">
-              Stop burst pipes, backed-up sewers, cold water heaters, and slab leaks today. Georgia State-Licensed Master Plumbers deliver same-day solutions across Fulton, DeKalb, Cobb &amp; Gwinnett with clear written on-site estimates and guaranteed workmanship.
+              When a pipe bursts, a sewer backs up, or your water heater quits, you need a licensed plumber at your door fast. We dispatch experienced local technicians across Atlanta and nearby suburbs with stocked trucks and clear written estimates before work begins.
             </p>
 
             {/* Trust Metrics Cards */}
             <div className="grid grid-cols-3 gap-3 sm:gap-4 mb-8">
               <div className="p-4 border border-slate-100 rounded-2xl bg-slate-50">
-                <p className="text-[11px] text-slate-500 font-bold uppercase tracking-wider mb-1">Arrival Time</p>
+                <p className="text-[11px] text-slate-500 font-bold uppercase tracking-wider mb-1">Typical Arrival</p>
                 <p className="text-lg sm:text-xl font-bold text-slate-800 underline decoration-emerald-500 decoration-2 underline-offset-4">
                   25–35 Mins
                 </p>
               </div>
               <div className="p-4 border border-slate-100 rounded-2xl bg-slate-50">
-                <p className="text-[11px] text-slate-500 font-bold uppercase tracking-wider mb-1">Same-Day Fix</p>
+                <p className="text-[11px] text-slate-500 font-bold uppercase tracking-wider mb-1">Hours</p>
                 <p className="text-lg sm:text-xl font-bold text-slate-800 underline decoration-emerald-500 decoration-2 underline-offset-4">
-                  24 / 7 / 365
+                  Open 24/7
                 </p>
               </div>
               <div className="p-4 border border-slate-100 rounded-2xl bg-slate-50">
-                <p className="text-[11px] text-slate-500 font-bold uppercase tracking-wider mb-1">Quotes</p>
+                <p className="text-[11px] text-slate-500 font-bold uppercase tracking-wider mb-1">Estimates</p>
                 <p className="text-lg sm:text-xl font-bold text-slate-800 underline decoration-emerald-500 decoration-2 underline-offset-4">
-                  Written On-Site
+                  Written First
                 </p>
               </div>
             </div>
@@ -57,7 +57,7 @@ export const Hero: React.FC = () => {
                 className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-7 rounded-xl shadow-lg shadow-emerald-600/20 text-center transition-all flex items-center justify-center gap-2 text-lg whitespace-nowrap"
               >
                 <Phone className="w-5 h-5 text-white" />
-                <span>Call Now: {BUSINESS_INFO.phone}</span>
+                <span>Call {BUSINESS_INFO.phone}</span>
               </a>
 
               <Link
@@ -65,22 +65,22 @@ export const Hero: React.FC = () => {
                 className="bg-blue-900 hover:bg-blue-800 text-white font-bold py-4 px-6 rounded-xl text-center transition-all flex items-center justify-center gap-2 text-base shadow-md whitespace-nowrap"
               >
                 <Wrench className="w-5 h-5 text-emerald-400" />
-                <span>Book Same-Day Quote</span>
+                <span>Request a Quote</span>
               </Link>
             </div>
 
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mb-4 text-xs font-semibold">
               <Link href="/diagnostics" className="text-blue-900 hover:text-emerald-700 underline underline-offset-4 flex items-center gap-1">
-                <span>Diagnose &amp; Fix Your Plumbing Issue in 30 Seconds →</span>
+                <span>Check What Is Wrong in 30 Seconds →</span>
               </Link>
               <span className="text-slate-300 hidden sm:inline">|</span>
               <Link href="/services" className="text-slate-600 hover:text-blue-900">
-                Browse 19 Repair &amp; Install Services
+                View All 19 Services
               </Link>
             </div>
 
             <p className="text-[11px] text-slate-400 font-normal leading-normal">
-              * {BUSINESS_INFO.name} • {BUSINESS_INFO.licensingStatus} • {BUSINESS_INFO.address.streetAddress}, {BUSINESS_INFO.address.locality}, {BUSINESS_INFO.address.region} {BUSINESS_INFO.address.postalCode}. Local Atlanta dispatch network serving Fulton, DeKalb, Cobb &amp; Gwinnett with written workmanship warranties. <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> &amp; <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
+              * {BUSINESS_INFO.name} • {BUSINESS_INFO.licensingStatus} • {BUSINESS_INFO.address.streetAddress}, {BUSINESS_INFO.address.locality}, {BUSINESS_INFO.address.region} {BUSINESS_INFO.address.postalCode}. Local dispatch serving Fulton, DeKalb, Cobb &amp; Gwinnett counties. <Link href="/terms" className="underline hover:text-slate-600">Terms</Link> &amp; <Link href="/privacy" className="underline hover:text-slate-600">Privacy Policy</Link>.
             </p>
           </div>
 
@@ -92,31 +92,31 @@ export const Hero: React.FC = () => {
 
               <div className="relative z-10 space-y-6">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">Priority Atlanta Dispatch</span>
+                  <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">Atlanta Dispatch Desk</span>
                   <span className="text-[10px] bg-emerald-500/20 text-emerald-400 px-2.5 py-0.5 rounded-full border border-emerald-500/30 font-bold">
-                    24/7 Rapid Dispatch
+                    24/7 Help
                   </span>
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold mb-2">Get a Licensed Plumber Dispatched Now</h2>
+                  <h2 className="text-2xl font-bold mb-2">Need a Plumber Right Now?</h2>
                   <p className="text-slate-300 text-xs leading-relaxed">
-                    Immediate shutoff guidance and stocked service trucks for burst pipes, main sewer backups, leaking water heaters, and slab leaks—with itemized written estimates before repairs begin.
+                    Call our dispatch desk day or night. If water is actively leaking, we will walk you through shutting off your main valve while we send the closest truck out.
                   </p>
                 </div>
 
                 <div className="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-4 space-y-3">
                   <div className="flex items-center gap-3 text-xs text-slate-200">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Direct dispatch desk answered live 24/7</span>
+                    <span>Live answer day, night, and weekends</span>
                   </div>
                   <div className="flex items-center gap-3 text-xs text-slate-200">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>25–35 minute emergency arrival across Metro Atlanta</span>
+                    <span>Clear written estimate before repair starts</span>
                   </div>
                   <div className="flex items-center gap-3 text-xs text-slate-200">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Written workmanship warranty on all repairs</span>
+                    <span>Workmanship warranty noted on every work order</span>
                   </div>
                 </div>
 
@@ -125,7 +125,7 @@ export const Hero: React.FC = () => {
                   className="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-extrabold py-4 rounded-xl shadow-xl shadow-emerald-500/20 text-base transition-colors flex items-center justify-center gap-2"
                 >
                   <Phone className="w-5 h-5 text-slate-900" />
-                  <span>Book Immediate Dispatch: ({BUSINESS_INFO.formattedPhone.slice(0,3)}) {BUSINESS_INFO.formattedPhone.slice(3,6)}-{BUSINESS_INFO.formattedPhone.slice(6)}</span>
+                  <span>Call Dispatch: ({BUSINESS_INFO.formattedPhone.slice(0,3)}) {BUSINESS_INFO.formattedPhone.slice(3,6)}-{BUSINESS_INFO.formattedPhone.slice(6)}</span>
                 </a>
 
                 {/* Quick Neighborhood Tags */}
