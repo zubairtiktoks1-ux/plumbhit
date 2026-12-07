@@ -28,18 +28,52 @@ export const HomePage: React.FC = () => {
     <main className="min-h-screen space-y-12 pb-12">
       <Hero />
 
-      {/* Embedded Quote Form Section */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* 1. Problem-to-Solution Symptom Triage Bar */}
+      <section className="py-12 bg-white border-y border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <RelatedSolutionsBySymptom
+            title="Match Your Plumbing Problem to an Immediate Atlanta Solution"
+            subtitle="Select an active symptom—burst pipes, no hot water, gurgling drains, or high water bills—to jump straight to the licensed repair service and 2024 IPC fix."
+          />
+        </div>
+      </section>
+
+      {/* 2. All 19 Transactional Plumbing Services */}
+      <ServicesGrid />
+
+      {/* 3. Trust Proof Immediately Supporting Service Claims */}
+      <TrustGuarantees />
+
+      {/* 4. Interactive 30-Second Symptom Diagnostic & Action Plan */}
+      <section id="diagnostics" className="py-16 bg-slate-100/70 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <InteractiveDiagnosticTool />
+        </div>
+      </section>
+
+      {/* 5. High-Intent Estimate & Dispatch Request Form */}
+      <section id="get-quote" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <FreeQuoteWidget
-          title="Request Your Local Plumbing Estimate"
-          subtitle="Fast, clear written estimates from Atlanta's licensed master plumbers. No commitment required."
+          title="Schedule Same-Day Plumbing Dispatch or Request a Written Quote"
+          subtitle="Lock in your written on-site estimate from Georgia State-Licensed Master Plumbers across Fulton, DeKalb, Cobb & Gwinnett."
         />
       </section>
 
-      <TrustGuarantees />
-      <ServicesGrid />
+      {/* 6. 33 Metro Atlanta Local Dispatch Neighborhoods */}
+      <NeighborhoodSelector />
 
-      {/* Latest Weekly Plumbing Guides Section */}
+      {/* 7. Regional Solutions & Code Reference Matrix */}
+      <SEOContentBlock />
+      <AEOCitationMatrix />
+
+      {/* 8. Georgia State Plumbing Code Compliance Box */}
+      <section className="py-10 bg-slate-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <GeorgiaCodeStandardsBox topic="Atlanta Residential & Commercial Plumbing" />
+        </div>
+      </section>
+
+      {/* 9. Latest Weekly Plumbing Guides Section */}
       {recentBlogPosts.length > 0 && (
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-3xl border border-slate-200 p-8 sm:p-10 space-y-8 shadow-sm">
@@ -47,13 +81,13 @@ export const HomePage: React.FC = () => {
               <div className="space-y-2">
                 <div className="inline-flex items-center gap-1.5 text-blue-900 text-xs font-bold uppercase tracking-wider">
                   <Sparkles className="w-4 h-4 text-emerald-600" />
-                  <span>Weekly Drip Feed</span>
+                  <span>Weekly Technical Briefings</span>
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-black text-slate-900">
-                  Latest Weekly Plumbing Guides
+                  Latest Atlanta Plumbing Troubleshooting Guides
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-500 max-w-xl">
-                  One deep-dive guide released every week by Master Plumber Marcus Vance covering Atlanta plumbing troubleshooting, code standards, and DIY preventative care.
+                  Code-verified diagnostic guides authored by Master Plumber Marcus Vance covering emergency shutoffs, 2024 IPC standards, and preventative repairs.
                 </p>
               </div>
 
@@ -61,7 +95,7 @@ export const HomePage: React.FC = () => {
                 href="/blog"
                 className="inline-flex items-center gap-2 text-xs font-bold text-blue-900 hover:text-blue-700 bg-blue-50 hover:bg-blue-100 px-4 py-2.5 rounded-xl transition-colors shrink-0"
               >
-                <span>View All Weekly Guides</span>
+                <span>View All Technical Guides</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
@@ -117,7 +151,7 @@ export const HomePage: React.FC = () => {
                       href={`/blog/${post.slug}`}
                       className="text-blue-900 font-bold hover:underline flex items-center gap-1"
                     >
-                      <span>Read Guide</span>
+                      <span>Read Solution Guide</span>
                       <ArrowRight className="w-3 h-3" />
                     </Link>
                   </div>
@@ -128,34 +162,7 @@ export const HomePage: React.FC = () => {
         </section>
       )}
 
-      {/* Problem to Solution Diagnostic Cross-Linking */}
-      <section className="py-12 bg-white border-t border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <RelatedSolutionsBySymptom 
-            title="Common Atlanta Home Plumbing Symptoms & Solutions"
-            subtitle="Match sudden leaks, backups, and pressure drops directly to code-compliant solutions and master plumber guides."
-          />
-        </div>
-      </section>
-
-      {/* Interactive Plumbing Diagnostic Tool (GEO/AEO Engagement Hub) */}
-      <section id="diagnostics" className="py-16 bg-slate-100/70 border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <InteractiveDiagnosticTool />
-        </div>
-      </section>
-
-      <NeighborhoodSelector />
-      <AEOCitationMatrix />
-      <SEOContentBlock />
-
-      {/* Georgia State Plumbing Code Compliance Box */}
-      <section className="py-10 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <GeorgiaCodeStandardsBox topic="Atlanta Residential & Commercial Plumbing" />
-        </div>
-      </section>
-
+      {/* 10. Atlanta Plumbing FAQs */}
       <FAQAccordion faqs={HOME_FAQS} title="Atlanta Plumbing FAQs" />
     </main>
   );

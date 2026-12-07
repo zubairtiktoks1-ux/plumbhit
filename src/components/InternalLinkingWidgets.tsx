@@ -22,7 +22,8 @@ import { BUSINESS_INFO } from '../data/businessInfo';
 import { 
   getGroupedServices, 
   getDiagnosticScenariosForService, 
-  getDiagnosticScenarioForBlog 
+  getDiagnosticScenarioForBlog,
+  getMatchedNeighborhoodForBlog
 } from '../utils/internalLinking';
 import { DiagnosticScenario } from './InteractiveDiagnosticTool';
 
@@ -515,8 +516,11 @@ export const BlogRelatedDiagnosticWidget: React.FC<{
 /**
  * Blog Local Service Areas Quick Links Box
  */
-export const BlogLocationHubs: React.FC = () => {
-  const premierHubs = [
+export const BlogLocationHubs: React.FC<{
+  blogSlug?: string;
+  blogTitle?: string;
+}> = ({ blogSlug, blogTitle }) => {
+  const baseHubs = [
     { name: 'Buckhead', slug: 'buckhead', time: '25 mins' },
     { name: 'Midtown', slug: 'midtown-atlanta', time: '20 mins' },
     { name: 'Decatur', slug: 'decatur', time: '25 mins' },
@@ -531,12 +535,24 @@ export const BlogLocationHubs: React.FC = () => {
     { name: 'Smyrna', slug: 'smyrna', time: '25 mins' }
   ];
 
+  const matchedHub = blogSlug ? getMatchedNeighborhoodForBlog(blogSlug, blogTitle) : undefined;
+  const premierHubs = matchedHub
+    ? [
+        { name: matchedHub.name, slug: matchedHub.slug, time: matchedHub.averageResponseTime },
+        ...baseHubs.filter((h) => h.slug !== matchedHub.slug)
+      ].slice(0, 12)
+    : baseHubs;
+
   return (
     <div className="bg-slate-50 rounded-2xl border border-slate-200 p-6 space-y-4">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200/70 pb-3">
         <span className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
           <MapPin className="w-4 h-4 text-emerald-600" />
-          <span>Metro Atlanta Emergency Dispatch Hubs</span>
+          <span>
+            {matchedHub
+              ? `${matchedHub.name} & Metro Atlanta Emergency Dispatch Hubs`
+              : 'Metro Atlanta Emergency Dispatch Hubs'}
+          </span>
         </span>
         <Link href="/service-area" className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1">
           <span>View All 33 Zones</span>
@@ -549,7 +565,11 @@ export const BlogLocationHubs: React.FC = () => {
           <Link
             key={hub.slug}
             href={`/locations/${hub.slug}`}
-            className="bg-white hover:bg-emerald-50 border border-slate-200 text-slate-700 hover:text-emerald-900 px-3 py-2 rounded-xl font-medium transition-colors flex items-center justify-between group"
+            className={`px-3 py-2 rounded-xl font-medium transition-colors flex items-center justify-between group border ${
+              matchedHub && hub.slug === matchedHub.slug
+                ? 'bg-emerald-50 border-emerald-300 text-emerald-950'
+                : 'bg-white hover:bg-emerald-50 border-slate-200 text-slate-700 hover:text-emerald-900'
+            }`}
           >
             <span className="font-bold text-slate-800 group-hover:text-emerald-900 truncate">{hub.name}</span>
             <span className="text-[10px] text-emerald-700 font-semibold shrink-0 ml-1">{hub.time}</span>

@@ -25,10 +25,10 @@ export const ServicesIndexPage: React.FC = () => {
             {SERVICES_DATA.length} Master Plumbing Services
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-            Comprehensive Plumbing Solutions in Atlanta GA
+            Book Same-Day Plumbing Solutions in Atlanta, GA
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            From midnight pipe burst emergencies to commercial backflow testing and whole-house PEX repiping, Atlanta Plumbing Services provides code-compliant workmanship with written on-site estimates by {BUSINESS_INFO.licensingStatus}.
+            Fix burst pipes, sewer backups, failing water heaters, and slab leaks today. Every service is completed by {BUSINESS_INFO.licensingStatus} with itemized written on-site estimates.
           </p>
 
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -36,15 +36,15 @@ export const ServicesIndexPage: React.FC = () => {
               href={`tel:${BUSINESS_INFO.formattedPhone}`}
               className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-8 rounded-xl shadow-lg flex items-center gap-2 text-base transition-all active:scale-95"
             >
-              <Phone className="w-5 h-5 text-white animate-pulse" />
-              <span>Call Dispatch Now: {BUSINESS_INFO.phone}</span>
+              <Phone className="w-5 h-5 text-white" />
+              <span>Book Dispatch Now: {BUSINESS_INFO.phone}</span>
             </a>
             <Link
               href="/quote"
               className="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold py-3.5 px-6 rounded-xl transition-all text-sm flex items-center gap-2"
             >
               <FileText className="w-4 h-4 text-emerald-400" />
-              <span>Request Estimate</span>
+              <span>Schedule Written Quote</span>
             </Link>
           </div>
         </div>
@@ -101,12 +101,12 @@ export const ServicesIndexPage: React.FC = () => {
                       </dl>
 
                       <p className="text-slate-600 text-xs leading-relaxed">
-                        <strong className="text-slate-800">When to call: </strong>
+                        <strong className="text-slate-800">How we fix it: </strong>
                         {srv.shortDescription}
                       </p>
 
                       <div className="pt-2 text-[11px] text-slate-500 space-y-1">
-                        <p className="font-semibold text-slate-800">Key Features &amp; Coverage:</p>
+                        <p className="font-semibold text-slate-800">Problems Fixed &amp; Scope:</p>
                         <ul className="space-y-1">
                           {(srv.features || srv.symptoms).slice(0, 3).map((feat, idx) => (
                             <li key={idx} className="flex items-center gap-1.5">
@@ -121,9 +121,9 @@ export const ServicesIndexPage: React.FC = () => {
                     <div className="pt-6 mt-4 border-t border-slate-100 flex items-center gap-2">
                       <Link
                         href={`/service/${srv.slug}`}
-                        className="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2.5 px-3 rounded-xl text-center flex items-center justify-center gap-1 transition-colors"
+                        className="flex-1 bg-slate-100 hover:bg-blue-900 hover:text-white text-slate-800 text-xs font-bold py-2.5 px-3 rounded-xl text-center flex items-center justify-center gap-1 transition-colors"
                       >
-                        <span>View Details</span>
+                        <span>Book Service &amp; Fix</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                       <a
@@ -131,7 +131,7 @@ export const ServicesIndexPage: React.FC = () => {
                         className="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl text-center shadow-md flex items-center gap-1 shrink-0 transition-colors"
                       >
                         <Phone className="w-3.5 h-3.5 text-white" />
-                        <span>Call</span>
+                        <span>Call Now</span>
                       </a>
                     </div>
                   </article>

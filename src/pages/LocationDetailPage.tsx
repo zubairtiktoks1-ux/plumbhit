@@ -9,14 +9,13 @@ import { buildLocationSeo } from '../utils/routeSeo';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 import { NotFoundPage } from './NotFoundPage';
-import { resolveNeighborhoods } from '../utils/internalLinking';
+import { resolveNeighborhoods, getLocalGuidesForNeighborhood } from '../utils/internalLinking';
 import { 
   LocationAdjacentNeighborhoods, 
   LocationCategorizedServices,
   RelatedSolutionsBySymptom,
   GeorgiaCodeStandardsBox
 } from '../components/InternalLinkingWidgets';
-import { BLOG_SUMMARIES } from '../data/blogSummaries';
 import { NeighborhoodItem } from '../types';
 
 export const findNeighborhoodBySlug = (rawSlug?: string): NeighborhoodItem | undefined => {
@@ -65,22 +64,9 @@ export const LocationDetailPage: React.FC = () => {
   }, [neighborhood]);
 
   const localGuides = useMemo(() => {
-    // Dynamic matching based on neighborhood context + high intent guides
-    const guideSlugs = [
-      'burst-pipe-insurance-claim-georgia-homeowners',
-      'crawlspace-standing-water-plumbing-leak-atlanta',
-      'sewer-odor-in-house-causes-atlanta',
-      'signs-of-slab-leak-atlanta-homes',
-      'why-toilet-bubbles-when-shower-drains-atlanta',
-      'water-heater-makes-popping-knocking-noise-atlanta',
-      'how-much-does-a-plumber-cost-in-atlanta',
-      'polybutylene-pipe-replacement-guide-atlanta'
-    ];
-    return guideSlugs
-      .map((s) => BLOG_SUMMARIES.find((p) => p.slug === s))
-      .filter(Boolean)
-      .slice(0, 6);
-  }, []);
+    if (!neighborhood) return [];
+    return getLocalGuidesForNeighborhood(neighborhood.slug, neighborhood.name);
+  }, [neighborhood]);
 
   const cleanH1 = useMemo(() => {
     if (!neighborhood) return '';
@@ -144,15 +130,15 @@ export const LocationDetailPage: React.FC = () => {
                   href={`tel:${BUSINESS_INFO.formattedPhone}`}
                   className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-2xl shadow-xl flex items-center justify-center gap-2 text-base sm:text-lg transition-all active:scale-95"
                 >
-                  <Phone className="w-5 h-5 text-white animate-pulse" />
-                  <span>Call {neighborhood.name} Dispatch: {BUSINESS_INFO.phone}</span>
+                  <Phone className="w-5 h-5 text-white" />
+                  <span>Book {neighborhood.name} Plumber: {BUSINESS_INFO.phone}</span>
                 </a>
                 <Link
                   href="/quote"
                   className="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold py-4 px-6 rounded-2xl transition-all text-center text-sm flex items-center justify-center gap-2"
                 >
                   <FileText className="w-4 h-4 text-emerald-400" />
-                  <span>Request Estimate</span>
+                  <span>Schedule Written Quote</span>
                 </Link>
               </div>
             </div>
@@ -209,41 +195,24 @@ export const LocationDetailPage: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             <div className="lg:col-span-8 space-y-10">
-              {/* Local Service Hub Image */}
-              {neighborhood.imageUrl && (
-                <div className="rounded-3xl overflow-hidden shadow-md border border-slate-200 aspect-[16/9] bg-slate-100">
-                  <img
-                    src={neighborhood.imageUrl}
-                    alt={neighborhood.imageAlt || `Emergency plumbing service van dispatched to ${neighborhood.name} Atlanta GA`}
-                    width={1200}
-                    height={675}
-                    loading="eager"
-                    fetchPriority="high"
-                    decoding="async"
-                    referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              )}
-
-              {/* Local AEO / GEO Direct Answer Box */}
+              {/* 1. Local Transactional AEO / GEO Direct Answer Box Above the Fold */}
               <AEOQuickAnswerBox
-                question={`How fast can an emergency plumber arrive in ${neighborhood.name} Atlanta GA?`}
-                directAnswer={`Atlanta Plumbing Services dispatches licensed master plumbers to ${neighborhood.name} and throughout ${neighborhood.county} with an average emergency arrival time of ${neighborhood.averageResponseTime}. Our local service trucks carry 4,000 PSI hydro-jetting equipment, digital fiber-optic pipe cameras, and full PEX-a and copper repiping inventory for immediate on-site restoration.`}
+                question={`Need a licensed plumber in ${neighborhood.name}, GA today? Fast dispatch & same-day solutions`}
+                directAnswer={`Hire Georgia State-Licensed Master Plumbers in ${neighborhood.name} and ${neighborhood.county} with an average arrival of ${neighborhood.averageResponseTime}. Every service truck brings 4,000 PSI hydro-jetters, digital pipe cameras, and PEX-a/copper stock to solve leaks, clogs, water heaters, and sewer backups on the first visit.`}
                 estimateScope="Written On-Site Quote"
                 responseTime={neighborhood.averageResponseTime}
                 codeReference={neighborhood.waterInfrastructure?.buildingCodeStandard || '2024 International Plumbing Code (IPC) & GA Rule 120-3-3'}
                 diyRating="High (Emergency / Professional Required)"
                 permitRequired="Depends on Scope"
-                expertTip={`In ${neighborhood.name}, static water pressure frequently reads between ${neighborhood.waterInfrastructure?.typicalWaterPressure || '70-95 PSI'}. Metro Atlanta municipal spikes above 80 PSI damage water heater expansion tanks and rupture dishwasher solenoid valves if a calibrated Pressure Reducing Valve (PRV) is not maintained.`}
+                expertTip={`In ${neighborhood.name}, static water pressure frequently reads between ${neighborhood.waterInfrastructure?.typicalWaterPressure || '70-95 PSI'}. Spikes above 80 PSI damage water heaters and burst supply lines unless a calibrated Pressure Reducing Valve (PRV) is installed.`}
               />
 
-              {/* Local Challenges */}
+              {/* 2. Local Plumbing Challenges & Hyper-Local Solutions */}
               <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-5">
                 <div className="space-y-1 border-b border-slate-100 pb-3">
-                  <span className="text-xs font-bold text-emerald-700 uppercase tracking-wider">Local Geological & Plumbing Profile</span>
+                  <span className="text-xs font-bold text-emerald-700 uppercase tracking-wider">Hyper-Local Solutions &amp; Dispatch</span>
                   <h2 className="text-2xl font-black text-slate-900">
-                    Local Plumbing Challenges & Soil Dynamics in {neighborhood.name}
+                    How We Solve {neighborhood.name} Plumbing &amp; Soil Challenges
                   </h2>
                 </div>
                 
@@ -346,6 +315,25 @@ export const LocationDetailPage: React.FC = () => {
                 )}
               </div>
 
+              {/* 3. Bookable 19 Plumbing Services in this Neighborhood (Placed High for Transactional Discovery) */}
+              <LocationCategorizedServices neighborhoodName={neighborhood.name} />
+
+              {/* Local Dispatch Photo (Placed After Core Solutions & Bookable Services) */}
+              {neighborhood.imageUrl && (
+                <div className="rounded-3xl overflow-hidden shadow-md border border-slate-200 aspect-[16/9] bg-slate-100">
+                  <img
+                    src={neighborhood.imageUrl}
+                    alt={neighborhood.imageAlt || `Emergency plumbing service van dispatched to ${neighborhood.name} Atlanta GA`}
+                    width={1200}
+                    height={675}
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              )}
+
               {/* Emergency Main Water Shutoff Guide by Housing Architecture (High-Value Search & Voice Intent) */}
               <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-5">
                 <div className="space-y-1 border-b border-slate-100 pb-3">
@@ -445,9 +433,6 @@ export const LocationDetailPage: React.FC = () => {
                 currentNeighborhood={neighborhood} 
                 adjacentNeighborhoods={adjacentNeighborhoods} 
               />
-
-              {/* Internal Linking: Full 19 Services Catalog */}
-              <LocationCategorizedServices neighborhoodName={neighborhood.name} />
 
               {/* Common Plumbing Malfunctions & Diagnostic Factors in this Zone */}
               <section className="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-xl space-y-6">
@@ -567,16 +552,16 @@ export const LocationDetailPage: React.FC = () => {
             <div className="lg:col-span-4 space-y-6">
               <div className="sticky top-28 bg-white border border-slate-200 rounded-3xl p-6 shadow-xl space-y-5">
                 <div className="p-3 bg-emerald-50 text-emerald-700 rounded-2xl font-bold text-xs flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-emerald-600 animate-pulse" />
-                  <span>{neighborhood.name} Plumber On Duty</span>
+                  <Clock className="w-4 h-4 text-emerald-600" />
+                  <span>{neighborhood.name} Dispatch • {neighborhood.averageResponseTime}</span>
                 </div>
 
                 <h2 className="text-xl font-black text-slate-900">
-                  Fast Dispatch in {neighborhood.name}
+                  Hire a {neighborhood.name} Plumber Today
                 </h2>
 
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Our mobile plumbers are stationed near {landmarks[0] || neighborhood.name} for {neighborhood.averageResponseTime} emergency response.
+                  Local trucks stationed near {landmarks[0] || neighborhood.name} deliver same-day solutions and clear written on-site estimates.
                 </p>
 
                 <div className="space-y-2.5 pt-2">
@@ -585,7 +570,7 @@ export const LocationDetailPage: React.FC = () => {
                     className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-4 rounded-xl shadow-lg text-sm flex items-center justify-center gap-2 transition-all active:scale-95"
                   >
                     <Phone className="w-4 h-4 text-white" />
-                    <span>Call {BUSINESS_INFO.phone}</span>
+                    <span>Book Now: {BUSINESS_INFO.phone}</span>
                   </a>
 
                   <Link
@@ -593,7 +578,7 @@ export const LocationDetailPage: React.FC = () => {
                     className="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-4 rounded-xl text-xs flex items-center justify-center gap-2 transition-all"
                   >
                     <FileText className="w-3.5 h-3.5 text-slate-600" />
-                    <span>Request Written Estimate</span>
+                    <span>Schedule Written On-Site Quote</span>
                   </Link>
                 </div>
 

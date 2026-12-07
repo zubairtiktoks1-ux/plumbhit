@@ -13,13 +13,13 @@ export const ServicesGrid: React.FC = () => {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
           <span className="text-xs font-bold text-emerald-700 bg-emerald-100 border border-emerald-200 px-3.5 py-1.5 rounded-full uppercase tracking-wider">
-            Atlanta Plumbing Services
+            Book Same-Day Plumbing Solutions
           </span>
           <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-            All {SERVICES_DATA.length} Residential &amp; Commercial Plumbing Services in Atlanta
+            {SERVICES_DATA.length} Proven Plumbing Solutions in Atlanta, GA
           </h2>
           <p className="text-slate-600 text-base leading-relaxed">
-            From emergency 24/7 water heater replacements and hydro-jetting drain clearing to whole-house repiping and commercial backflow testing, our licensed Georgia master plumbers deliver code-compliant repairs with clear written estimates.
+            Hire Georgia State-Licensed Master Plumbers to fix emergency leaks, clear main sewer backups, restore hot water, or repipe your home—with clear written on-site estimates and same-day dispatch.
           </p>
 
           {/* Filter Category Tabs */}
@@ -33,7 +33,7 @@ export const ServicesGrid: React.FC = () => {
                   : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-100'
               }`}
             >
-              All Services ({SERVICES_DATA.length})
+              All Solutions ({SERVICES_DATA.length})
             </button>
             <button
               type="button"
@@ -45,7 +45,7 @@ export const ServicesGrid: React.FC = () => {
               }`}
             >
               <AlertTriangle className="w-3.5 h-3.5" />
-              24/7 Emergency
+              24/7 Emergency Fixes
             </button>
             <button
               type="button"
@@ -56,7 +56,7 @@ export const ServicesGrid: React.FC = () => {
                   : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-100'
               }`}
             >
-              Residential Plumbing
+              Home Repairs &amp; Installs
             </button>
             <button
               type="button"
@@ -67,7 +67,7 @@ export const ServicesGrid: React.FC = () => {
                   : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-100'
               }`}
             >
-              Commercial Plumbing
+              Commercial Services
             </button>
           </div>
         </div>
@@ -106,43 +106,46 @@ export const ServicesGrid: React.FC = () => {
                     <div>
                       <dt className="text-[10px] font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1">
                         <FileText className="w-3 h-3 text-emerald-600" />
-                        <span>Estimates</span>
+                        <span>Quote Policy</span>
                       </dt>
                       <dd className="font-extrabold text-emerald-800 mt-0.5">Written On-Site Quote</dd>
                     </div>
                     <div>
                       <dt className="text-[10px] font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1">
                         <Clock className="w-3 h-3 text-blue-700" />
-                        <span>Arrival Window</span>
+                        <span>Dispatch Window</span>
                       </dt>
                       <dd className="font-bold text-slate-800 mt-0.5">{service.avgResponseTime}</dd>
                     </div>
                   </dl>
 
-                  {/* Concise 1-2 Sentence When-To-Call Summary */}
+                  {/* Solution Summary */}
                   <p className="text-slate-600 text-xs leading-relaxed">
-                    <strong className="text-slate-800">When to call: </strong>
+                    <strong className="text-slate-800">How we fix it: </strong>
                     {service.shortDescription}
                   </p>
 
-                  {/* Top Covered Issues */}
-                  <ul className="space-y-1.5 pt-2 border-t border-slate-100">
-                    {service.commonProblems.slice(0, 2).map((prob, idx) => (
-                      <li key={idx} className="text-[11px] text-slate-500 flex items-start gap-1.5">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
-                        <span>{prob}</span>
-                      </li>
-                    ))}
-                  </ul>
+                  {/* Top Problems Fixed */}
+                  <div className="pt-2 border-t border-slate-100 space-y-1.5">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">Problems Fixed Immediately:</p>
+                    <ul className="space-y-1.5">
+                      {service.commonProblems.slice(0, 2).map((prob, idx) => (
+                        <li key={idx} className="text-[11px] text-slate-600 flex items-start gap-1.5">
+                          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
+                          <span>{prob}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
 
-                {/* Action Buttons */}
+                {/* Transactional Action Buttons */}
                 <div className="pt-4 mt-4 border-t border-slate-100 flex items-center gap-2">
                   <Link
                     href={`/service/${service.slug}`}
                     className="flex-1 bg-slate-100 hover:bg-blue-900 hover:text-white text-slate-800 text-xs font-bold py-2.5 px-3 rounded-xl transition-colors text-center flex items-center justify-center gap-1 group/btn"
                   >
-                    <span>Service Guide &amp; Details</span>
+                    <span>Book Service &amp; Fix</span>
                     <ArrowRight className="w-3.5 h-3.5 text-slate-500 group-hover/btn:text-white group-hover/btn:translate-x-0.5 transition-all" />
                   </Link>
 
@@ -151,7 +154,7 @@ export const ServicesGrid: React.FC = () => {
                     className="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-2.5 px-3 rounded-xl transition-colors text-center shadow-md flex items-center justify-center gap-1"
                   >
                     <Phone className="w-3.5 h-3.5 text-white" />
-                    <span>Call 24/7</span>
+                    <span>Call Now</span>
                   </a>
                 </div>
               </article>

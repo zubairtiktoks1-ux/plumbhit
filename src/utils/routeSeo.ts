@@ -28,9 +28,9 @@ import { MetaTagProps } from './seoHelper';
 
 export const STATIC_ROUTE_SEO = {
   home: (): MetaTagProps => ({
-    title: 'Atlanta Plumbing Services | 24/7 Licensed Master Plumbers',
+    title: 'Hire 24/7 Atlanta Plumber | Same-Day Plumbing Solutions',
     description:
-      'Need a 24/7 emergency plumber in Atlanta? 25–35 min local dispatch across Fulton, DeKalb, Cobb & Gwinnett by Georgia State-Licensed Master Plumbers. Call (877) 549-0728.',
+      'Book a 24/7 Atlanta plumber for 25–35 min emergency dispatch. Fix burst pipes, drains & water heaters with written quotes. Call (877) 549-0728.',
     canonicalUrl: BASE_URL,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -46,9 +46,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   services: (): MetaTagProps => ({
-    title: '19 Atlanta Plumbing Services | 24/7 Master Plumbers',
+    title: 'Book 19 Plumbing Services Atlanta GA | Same-Day Repairs',
     description:
-      'Compare 19 licensed plumbing services in Atlanta with 24/7 emergency dispatch, drain cleaning, tankless water heaters & trenchless sewer repair: (877) 549-0728.',
+      'Schedule licensed Atlanta plumbers for emergency leaks, drain cleaning, water heaters & sewer repair. Written on-site quotes. Call (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/services`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
@@ -70,9 +70,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   serviceArea: (): MetaTagProps => ({
-    title: '33 Atlanta Plumber Service Areas | 25-Min Dispatch Hubs',
+    title: 'Hire Local Plumbers Across 33 Atlanta Zones | 25-Min Fix',
     description:
-      '24/7 emergency plumbers across 33 Metro Atlanta neighborhoods in Fulton, DeKalb, Cobb & Gwinnett with 25–35 min local arrival: (877) 549-0728.',
+      'Book 24/7 plumbers in Buckhead, Midtown, Decatur, Sandy Springs & 29 Metro Atlanta cities. Same-day leak, drain & sewer fixes: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/service-area`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -93,9 +93,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   diagnostics: (): MetaTagProps => ({
-    title: 'Atlanta Plumbing Diagnostic Tool | Symptom & Code Checker',
+    title: 'Diagnose & Fix Atlanta Plumbing Issues in 30 Sec (2026)',
     description:
-      'Diagnose 22 Atlanta plumbing issues in 30 seconds: water heater leaks, low pressure, sewer backups & slab leaks with immediate safety steps & GA code notes.',
+      'Troubleshoot 22 Atlanta plumbing problems fast: get emergency shutoff steps, Georgia code fixes & same-day licensed dispatch. Call (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/diagnostics`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
@@ -112,9 +112,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   quote: (): MetaTagProps => ({
-    title: 'Request an Atlanta Plumbing Estimate | 24/7 Dispatch',
+    title: 'Book Plumbing Service & Written Quote Atlanta | 24/7 Pros',
     description:
-      'Request an itemized written on-site estimate from Georgia State-Licensed Master Plumbers. 25–35 min dispatch & written warranty. Call (877) 549-0728.',
+      'Schedule same-day Atlanta plumbing dispatch and get an itemized written on-site quote for leaks, drains, sewers & water heaters: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/quote`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -134,9 +134,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   contact: (): MetaTagProps => ({
-    title: 'Contact Atlanta Plumbing Services | 24/7 (877) 549-0728',
+    title: 'Call 24/7 Atlanta Plumber Dispatch | (877) 549-0728 Now',
     description:
-      'Call Atlanta Plumbing Services 24/7 at (877) 549-0728 or visit 701 John Wesley Dobbs Ave NE. 25–35 min emergency dispatch & itemized written estimates.',
+      'Book immediate plumbing dispatch in Atlanta at (877) 549-0728 or 701 John Wesley Dobbs Ave NE. Same-day repairs & written quotes 24/7.',
     canonicalUrl: `${BASE_URL}/contact`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
@@ -152,9 +152,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   about: (): MetaTagProps => ({
-    title: 'About Atlanta Plumbing Services | Licensed Master Plumbers',
+    title: 'Hire Licensed Atlanta Master Plumbers | Trusted Since 2004',
     description:
-      'Meet Georgia State-Licensed Master Plumber Marcus Vance and Atlanta Plumbing Services: 22+ years of licensed dispatch across Metro Atlanta. Call (877) 549-0728.',
+      'Work with GA State-Licensed Master Plumber Marcus Vance and Atlanta Plumbing Services for same-day repairs & written warranties. Call (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/about`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80',
@@ -173,7 +173,7 @@ export const STATIC_ROUTE_SEO = {
   editorialStandards: (): MetaTagProps => ({
     title: 'Editorial Standards & Code Review | Technical Policy',
     description:
-      'Read our technical editorial standards, Georgia State-Licensed Master Plumber peer-review workflow & 2024 IPC Georgia code verification policy. Call (877) 549-0728.',
+      'Review our technical editorial standards, Master Plumber peer-review workflow, and 2024 IPC Georgia code verification policy. Call (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/editorial-standards`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80',
@@ -233,15 +233,20 @@ export const STATIC_ROUTE_SEO = {
       safePage > 1 ? (safePage === 2 ? `${BASE_URL}/blog` : `${BASE_URL}/blog?page=${safePage - 1}`) : undefined;
     const nextUrl = safePage < totalPages ? `${BASE_URL}/blog?page=${safePage + 1}` : undefined;
 
+    const perPage = 18;
+    const startIdx = safePage === 1 ? 0 : 1 + (safePage - 1) * perPage;
+    const endIdx = safePage === 1 ? 19 : startIdx + perPage;
+    const visiblePosts = publishedPosts.slice(startIdx, endIdx);
+
     const title =
       safePage > 1
-        ? `Atlanta Plumbing Guides — Page ${safePage} of ${totalPages} | 2026`
-        : '365 Atlanta Plumbing Guides & Code Manuals (2026)';
+        ? `Atlanta Plumbing Solutions Guides — Page ${safePage}/${totalPages}`
+        : 'Atlanta Plumbing Troubleshooting & Repair Guides (2026)';
 
     const description =
       safePage > 1
-        ? `Page ${safePage} of ${totalPages}: Browse Metro Atlanta plumbing guides, repair protocols & Georgia IPC code answers verified by State-Licensed Master Plumbers: (877) 549-0728.`
-        : 'Browse 365 Metro Atlanta plumbing guides, repair protocols & Georgia IPC code answers verified by State-Licensed Master Plumbers: (877) 549-0728.';
+        ? `Page ${safePage} of ${totalPages}: Solve Atlanta leaks, drains, water heaters & sewer issues with 2024 IPC code guides or call 24/7: (877) 549-0728.`
+        : 'Solve leaks, clogged drains, water heater faults & sewer backups with 365 Georgia code repair guides or book 24/7 dispatch at (877) 549-0728.';
 
     return {
       title,
@@ -255,7 +260,7 @@ export const STATIC_ROUTE_SEO = {
       schemas: [
         generateLocalBusinessSchema(),
         generateAuthorSchema(),
-        generateBlogCollectionSchema(publishedPosts as BlogPostSummary[]),
+        generateBlogCollectionSchema(visiblePosts as BlogPostSummary[], canonicalUrl, safePage),
         generateBreadcrumbSchema([
           { name: 'Home', url: BASE_URL },
           { name: 'Blog & Weekly Guides', url: `${BASE_URL}/blog` }

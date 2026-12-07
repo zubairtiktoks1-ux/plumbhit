@@ -253,18 +253,7 @@ export const generateLocalBusinessSchema = () => {
       }
     ],
     'hasOfferCatalog': {
-      '@type': 'OfferCatalog',
-      'name': 'Atlanta Plumbing Services — 19 Master Plumbing Solutions',
-      'itemListElement': SERVICES_DATA.map((srv) => ({
-        '@type': 'Offer',
-        'itemOffered': {
-          '@type': 'Service',
-          '@id': `${BASE_URL}/service/${srv.slug}#service`,
-          'name': srv.title,
-          'url': `${BASE_URL}/service/${srv.slug}`,
-          'description': srv.shortDescription
-        }
-      }))
+      '@id': `${BASE_URL}/services#service-catalog`
     },
     'sameAs': [
       BUSINESS_INFO.socials.googleBusiness,
@@ -439,10 +428,10 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
     'address': {
       '@type': 'PostalAddress',
       'streetAddress': BUSINESS_INFO.address.streetAddress,
-      'addressLocality': neighborhood.name,
-      'addressRegion': 'GA',
-      'postalCode': neighborhood.zipCodes[0] || '30309',
-      'addressCountry': 'US'
+      'addressLocality': BUSINESS_INFO.address.locality,
+      'addressRegion': BUSINESS_INFO.address.region,
+      'postalCode': BUSINESS_INFO.address.postalCode,
+      'addressCountry': BUSINESS_INFO.address.country
     },
     'geo': {
       '@type': 'GeoCoordinates',
@@ -451,19 +440,19 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
     },
     'areaServed': [
       {
-        '@type': 'AdministrativeArea',
+        '@type': 'City',
         'name': `${neighborhood.name}, GA`
       },
+      {
+        '@type': 'AdministrativeArea',
+        'name': neighborhood.county
+      },
       ...(neighborhood.zipCodes || []).map((zip) => ({
-        '@type': 'Place',
-        'name': `ZIP Code ${zip}`,
-        'address': {
-          '@type': 'PostalAddress',
-          'postalCode': zip,
-          'addressLocality': neighborhood.name,
-          'addressRegion': 'GA',
-          'addressCountry': 'US'
-        }
+        '@type': 'PostalAddress',
+        'postalCode': zip,
+        'addressLocality': neighborhood.name,
+        'addressRegion': 'GA',
+        'addressCountry': 'US'
       }))
     ],
     'openingHoursSpecification': [
@@ -722,14 +711,19 @@ export const generateArticleSchema = (post: BlogPost) => {
   };
 };
 
-export const generateBlogCollectionSchema = (posts: Pick<BlogPost, 'slug' | 'title'>[]) => {
+export const generateBlogCollectionSchema = (
+  posts: Pick<BlogPost, 'slug' | 'title'>[],
+  pageUrl = `${BASE_URL}/blog`,
+  page = 1
+) => {
+  const scopedPosts = posts.slice(0, 24);
   return {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    '@id': `${BASE_URL}/blog#collection`,
-    'name': 'Atlanta Plumbing Authority Blog & Master Plumber Guides',
+    '@id': `${pageUrl}#collection`,
+    'name': page > 1 ? `Atlanta Plumbing Guides & Code Manuals — Page ${page}` : 'Atlanta Plumbing Authority Blog & Master Plumber Guides',
     'description': 'Expert plumbing guides, Georgia plumbing code references, maintenance tips, and emergency troubleshooting for Atlanta GA homeowners.',
-    'url': `${BASE_URL}/blog`,
+    'url': pageUrl,
     'publisher': {
       '@type': 'Organization',
       '@id': `${BASE_URL}/#business`,
@@ -741,7 +735,8 @@ export const generateBlogCollectionSchema = (posts: Pick<BlogPost, 'slug' | 'tit
     },
     'mainEntity': {
       '@type': 'ItemList',
-      'itemListElement': posts.map((post, idx) => ({
+      'numberOfItems': scopedPosts.length,
+      'itemListElement': scopedPosts.map((post, idx) => ({
         '@type': 'ListItem',
         'position': idx + 1,
         'url': `${BASE_URL}/blog/${post.slug}`,

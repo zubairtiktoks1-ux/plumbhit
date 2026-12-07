@@ -11,44 +11,41 @@ export const Hero: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Hero Content Pane */}
           <div className="lg:col-span-7 flex flex-col justify-center">
-            {/* Live Status Badge */}
-            <div className="inline-flex items-center gap-2 bg-emerald-50 text-emerald-700 px-3.5 py-1.5 rounded-full text-xs font-bold mb-6 w-max border border-emerald-100">
-              <span className="flex h-2 w-2 relative">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-              </span>
-              <span>Available 24/7 in Metro Atlanta • 25–35 Min Emergency Dispatch</span>
+            {/* Live Dispatch Kicker */}
+            <div className="inline-flex items-center gap-2 bg-emerald-50 text-emerald-800 px-3.5 py-1.5 rounded-full text-xs font-bold mb-6 w-max border border-emerald-200">
+              <Clock className="w-3.5 h-3.5 text-emerald-600" />
+              <span>24/7 Atlanta Dispatch • 25–35 Min Arrival • State-Licensed Master Plumbers</span>
             </div>
 
             {/* Headline */}
             <h1 className="text-4xl sm:text-6xl font-bold text-slate-900 leading-[1.05] tracking-tight mb-6">
-              24/7 Emergency Plumber <br />
-              <span className="text-blue-900">in Atlanta, GA.</span>
+              24/7 Emergency Plumber &amp; <br />
+              <span className="text-blue-900">Fast Repair Solutions in Atlanta.</span>
             </h1>
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-slate-600 max-w-xl mb-8 leading-relaxed">
-              Fast, licensed, and trusted 24-hour emergency plumbing and same-day repairs across Fulton, DeKalb, Cobb & Gwinnett counties. Clear written on-site estimates, rapid dispatch, and guaranteed master plumber workmanship.
+              Stop burst pipes, backed-up sewers, cold water heaters, and slab leaks today. Georgia State-Licensed Master Plumbers deliver same-day solutions across Fulton, DeKalb, Cobb &amp; Gwinnett with clear written on-site estimates and guaranteed workmanship.
             </p>
 
             {/* Trust Metrics Cards */}
             <div className="grid grid-cols-3 gap-3 sm:gap-4 mb-8">
               <div className="p-4 border border-slate-100 rounded-2xl bg-slate-50">
-                <p className="text-[11px] text-slate-400 font-bold uppercase tracking-wider mb-1">Response</p>
+                <p className="text-[11px] text-slate-500 font-bold uppercase tracking-wider mb-1">Arrival Time</p>
                 <p className="text-lg sm:text-xl font-bold text-slate-800 underline decoration-emerald-500 decoration-2 underline-offset-4">
-                  25-35m
+                  25–35 Mins
                 </p>
               </div>
               <div className="p-4 border border-slate-100 rounded-2xl bg-slate-50">
-                <p className="text-[11px] text-slate-400 font-bold uppercase tracking-wider mb-1">Availability</p>
+                <p className="text-[11px] text-slate-500 font-bold uppercase tracking-wider mb-1">Same-Day Fix</p>
                 <p className="text-lg sm:text-xl font-bold text-slate-800 underline decoration-emerald-500 decoration-2 underline-offset-4">
                   24 / 7 / 365
                 </p>
               </div>
               <div className="p-4 border border-slate-100 rounded-2xl bg-slate-50">
-                <p className="text-[11px] text-slate-400 font-bold uppercase tracking-wider mb-1">Estimates</p>
+                <p className="text-[11px] text-slate-500 font-bold uppercase tracking-wider mb-1">Quotes</p>
                 <p className="text-lg sm:text-xl font-bold text-slate-800 underline decoration-emerald-500 decoration-2 underline-offset-4">
-                  Written Upfront
+                  Written On-Site
                 </p>
               </div>
             </div>
@@ -57,28 +54,28 @@ export const Hero: React.FC = () => {
             <div className="flex flex-col sm:flex-row gap-3 mb-4">
               <a
                 href={`tel:${BUSINESS_INFO.formattedPhone}`}
-                className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-7 rounded-xl shadow-lg shadow-emerald-600/20 text-center transition-all flex items-center justify-center gap-2 text-lg"
+                className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-7 rounded-xl shadow-lg shadow-emerald-600/20 text-center transition-all flex items-center justify-center gap-2 text-lg whitespace-nowrap"
               >
-                <Phone className="w-5 h-5 text-white animate-pulse" />
-                <span>Call 24/7: {BUSINESS_INFO.phone}</span>
+                <Phone className="w-5 h-5 text-white" />
+                <span>Call Now: {BUSINESS_INFO.phone}</span>
               </a>
 
               <Link
                 href="/quote"
-                className="bg-blue-900 hover:bg-blue-800 text-white font-bold py-4 px-6 rounded-xl text-center transition-all flex items-center justify-center gap-2 text-base shadow-md"
+                className="bg-blue-900 hover:bg-blue-800 text-white font-bold py-4 px-6 rounded-xl text-center transition-all flex items-center justify-center gap-2 text-base shadow-md whitespace-nowrap"
               >
                 <Wrench className="w-5 h-5 text-emerald-400" />
-                <span>Request Service Quote</span>
+                <span>Book Same-Day Quote</span>
               </Link>
             </div>
 
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mb-4 text-xs font-semibold">
               <Link href="/diagnostics" className="text-blue-900 hover:text-emerald-700 underline underline-offset-4 flex items-center gap-1">
-                <span>Run 30-Sec Plumbing Symptom Diagnostic →</span>
+                <span>Diagnose &amp; Fix Your Plumbing Issue in 30 Seconds →</span>
               </Link>
               <span className="text-slate-300 hidden sm:inline">|</span>
               <Link href="/services" className="text-slate-600 hover:text-blue-900">
-                Browse 19 Atlanta Plumbing Services
+                Browse 19 Repair &amp; Install Services
               </Link>
             </div>
 
@@ -95,31 +92,31 @@ export const Hero: React.FC = () => {
 
               <div className="relative z-10 space-y-6">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">24/7 Atlanta Emergency Line</span>
+                  <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">Priority Atlanta Dispatch</span>
                   <span className="text-[10px] bg-emerald-500/20 text-emerald-400 px-2.5 py-0.5 rounded-full border border-emerald-500/30 font-bold">
-                    Plumbers On Call
+                    24/7 Rapid Dispatch
                   </span>
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold mb-2">Need an Emergency Plumber in Atlanta?</h2>
-                  <p className="text-slate-400 text-xs leading-relaxed">
-                    Direct local dispatch for burst pipes, sewer backups, leaking water heaters, and clogged drains. Master plumbers on-site in 25–35 minutes with clear written estimates.
+                  <h2 className="text-2xl font-bold mb-2">Get a Licensed Plumber Dispatched Now</h2>
+                  <p className="text-slate-300 text-xs leading-relaxed">
+                    Immediate shutoff guidance and stocked service trucks for burst pipes, main sewer backups, leaking water heaters, and slab leaks—with itemized written estimates before repairs begin.
                   </p>
                 </div>
 
                 <div className="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-4 space-y-3">
-                  <div className="flex items-center gap-3 text-xs text-slate-300">
+                  <div className="flex items-center gap-3 text-xs text-slate-200">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Direct phone line with zero hold time</span>
+                    <span>Direct dispatch desk answered live 24/7</span>
                   </div>
-                  <div className="flex items-center gap-3 text-xs text-slate-300">
+                  <div className="flex items-center gap-3 text-xs text-slate-200">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Average arrival in 25-35 minutes</span>
+                    <span>25–35 minute emergency arrival across Metro Atlanta</span>
                   </div>
-                  <div className="flex items-center gap-3 text-xs text-slate-300">
+                  <div className="flex items-center gap-3 text-xs text-slate-200">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Serving Fulton, DeKalb, Cobb &amp; Gwinnett Counties</span>
+                    <span>Written workmanship warranty on all repairs</span>
                   </div>
                 </div>
 
@@ -128,13 +125,13 @@ export const Hero: React.FC = () => {
                   className="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-extrabold py-4 rounded-xl shadow-xl shadow-emerald-500/20 text-base transition-colors flex items-center justify-center gap-2"
                 >
                   <Phone className="w-5 h-5 text-slate-900" />
-                  <span>Call ({BUSINESS_INFO.formattedPhone.slice(0,3)}) {BUSINESS_INFO.formattedPhone.slice(3,6)}-{BUSINESS_INFO.formattedPhone.slice(6)}</span>
+                  <span>Book Immediate Dispatch: ({BUSINESS_INFO.formattedPhone.slice(0,3)}) {BUSINESS_INFO.formattedPhone.slice(3,6)}-{BUSINESS_INFO.formattedPhone.slice(6)}</span>
                 </a>
 
                 {/* Quick Neighborhood Tags */}
                 <div className="pt-2 text-center">
-                  <p className="text-[10px] text-slate-500 uppercase font-bold tracking-wider mb-2">
-                    Active Atlanta Dispatch Zones:
+                  <p className="text-[10px] text-slate-400 uppercase font-bold tracking-wider mb-2">
+                    Select Your Local Dispatch Hub:
                   </p>
                   <div className="flex flex-wrap justify-center gap-1.5">
                     {[
@@ -148,7 +145,7 @@ export const Hero: React.FC = () => {
                       <Link
                         key={loc.slug}
                         href={`/locations/${loc.slug}`}
-                        className="text-[11px] bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white px-2.5 py-1 rounded-md transition-colors"
+                        className="text-[11px] bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white px-2.5 py-1 rounded-md transition-colors"
                       >
                         {loc.name}
                       </Link>
@@ -161,39 +158,51 @@ export const Hero: React.FC = () => {
         </div>
       </div>
 
-      {/* Bottom Grid Services Section */}
+      {/* Bottom Interactive Problem-to-Solution Strip */}
       <div className="bg-slate-100 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 max-w-7xl mx-auto">
-        <div className="p-6 border-r border-b sm:border-b-0 border-slate-200 group hover:bg-white transition-colors">
-          <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-900 mb-3 group-hover:scale-110 transition-transform">
+        <Link
+          href="/service/emergency-plumbing"
+          className="p-6 border-r border-b sm:border-b-0 border-slate-200 group hover:bg-white transition-colors block"
+        >
+          <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-900 mb-3 group-hover:scale-105 transition-transform">
             <Zap className="w-5 h-5" />
           </div>
-          <h3 className="font-bold text-slate-800 text-sm">24/7 Emergency Plumber</h3>
-          <p className="text-xs text-slate-500 leading-tight mt-1">Rapid 30-min dispatch for burst pipes, backups & leaks.</p>
-        </div>
+          <h3 className="font-bold text-slate-900 text-sm group-hover:text-emerald-700">Stop Burst Pipes &amp; Flooding</h3>
+          <p className="text-xs text-slate-600 leading-tight mt-1">24/7 emergency shutoff, pipe repair &amp; flood containment in 25–35 mins →</p>
+        </Link>
 
-        <div className="p-6 border-r border-b sm:border-b-0 border-slate-200 group hover:bg-white transition-colors">
-          <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 mb-3 group-hover:scale-110 transition-transform">
+        <Link
+          href="/service/water-heater-repair"
+          className="p-6 border-r border-b sm:border-b-0 border-slate-200 group hover:bg-white transition-colors block"
+        >
+          <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 mb-3 group-hover:scale-105 transition-transform">
             <Flame className="w-5 h-5" />
           </div>
-          <h3 className="font-bold text-slate-800 text-sm">Water Heater Repair</h3>
-          <p className="text-xs text-slate-500 leading-tight mt-1">Tankless & traditional water heater installs & repair.</p>
-        </div>
+          <h3 className="font-bold text-slate-900 text-sm group-hover:text-emerald-700">Restore Hot Water Today</h3>
+          <p className="text-xs text-slate-600 leading-tight mt-1">Same-day gas, electric &amp; tankless water heater repair and replacement →</p>
+        </Link>
 
-        <div className="p-6 border-r border-b sm:border-b-0 border-slate-200 group hover:bg-white transition-colors">
-          <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-900 mb-3 group-hover:scale-110 transition-transform">
+        <Link
+          href="/service/drain-cleaning"
+          className="p-6 border-r border-b sm:border-b-0 border-slate-200 group hover:bg-white transition-colors block"
+        >
+          <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-900 mb-3 group-hover:scale-105 transition-transform">
             <Droplet className="w-5 h-5" />
           </div>
-          <h3 className="font-bold text-slate-800 text-sm">Drain Hydro-Jetting</h3>
-          <p className="text-xs text-slate-500 leading-tight mt-1">Camera inspection & high-pressure drain clearing.</p>
-        </div>
+          <h3 className="font-bold text-slate-900 text-sm group-hover:text-emerald-700">Clear Tough Drain Clogs</h3>
+          <p className="text-xs text-slate-600 leading-tight mt-1">4,000 PSI hydro-jetting &amp; HD camera diagnostics for sinks and mains →</p>
+        </Link>
 
-        <div className="p-6 border-b sm:border-b-0 border-slate-200 group hover:bg-white transition-colors">
-          <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 mb-3 group-hover:scale-110 transition-transform">
+        <Link
+          href="/service/sewer-repair"
+          className="p-6 border-b sm:border-b-0 border-slate-200 group hover:bg-white transition-colors block"
+        >
+          <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-700 mb-3 group-hover:scale-105 transition-transform">
             <ShieldCheck className="w-5 h-5" />
           </div>
-          <h3 className="font-bold text-slate-800 text-sm">Sewer & Leak Repair</h3>
-          <p className="text-xs text-slate-500 leading-tight mt-1">Trenchless sewer line replacement & slab leak detection.</p>
-        </div>
+          <h3 className="font-bold text-slate-900 text-sm group-hover:text-emerald-700">Fix Sewer &amp; Slab Leaks No-Dig</h3>
+          <p className="text-xs text-slate-600 leading-tight mt-1">Trenchless CIPP sewer restoration &amp; non-invasive acoustic leak isolation →</p>
+        </Link>
       </div>
     </section>
   );

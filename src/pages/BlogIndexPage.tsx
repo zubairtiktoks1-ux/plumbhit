@@ -117,14 +117,16 @@ export const BlogIndexPage: React.FC = () => {
   };
 
   const pageNumbers = useMemo(() => {
-    const count = Math.min(5, totalPages);
-    return Array.from({ length: count }, (_, i) => {
-      let pageNum = i + 1;
-      if (totalPages > 5 && currentPage > 3) {
-        pageNum = Math.min(currentPage - 2 + i, totalPages - 4 + i);
-      }
-      return pageNum;
+    if (totalPages <= 7) {
+      return Array.from({ length: totalPages }, (_, i) => i + 1);
+    }
+    const pages = new Set<number>([1, 2, currentPage - 1, currentPage, currentPage + 1, totalPages - 1, totalPages]);
+    [5, 10, 15].forEach((m) => {
+      if (m < totalPages) pages.add(m);
     });
+    return Array.from(pages)
+      .filter((p) => p >= 1 && p <= totalPages)
+      .sort((a, b) => a - b);
   }, [totalPages, currentPage]);
 
   return (
@@ -511,6 +513,45 @@ export const BlogIndexPage: React.FC = () => {
               )}
             </div>
           )}
+        </section>
+
+        {/* Core Service Hubs Quick Cross-Links (Direct Authority Flow to Commercial Pages) */}
+        <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
+            <div>
+              <h2 className="text-lg sm:text-xl font-black text-slate-900">
+                Licensed Atlanta Plumbing Services by Specialty
+              </h2>
+              <p className="text-xs text-slate-500">
+                Jump directly from homeowner troubleshooting guides to same-day licensed service pages.
+              </p>
+            </div>
+            <Link href="/services" className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1 shrink-0">
+              <span>All 19 Services</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 text-xs">
+            {[
+              { label: '24/7 Emergency Plumbing', slug: 'emergency-plumbing' },
+              { label: 'Water Heater Repair', slug: 'water-heater-repair' },
+              { label: 'Tankless Water Heaters', slug: 'tankless-water-heater-installation' },
+              { label: 'Hydro-Jetting & Drains', slug: 'drain-cleaning' },
+              { label: 'Trenchless Sewer Repair', slug: 'sewer-repair' },
+              { label: 'Slab Leak Detection', slug: 'leak-detection' },
+              { label: 'Whole-House Repiping', slug: 'repiping' },
+              { label: 'Gas Line Repair', slug: 'gas-line-repair' }
+            ].map((srv) => (
+              <Link
+                key={srv.slug}
+                href={`/service/${srv.slug}`}
+                className="px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 font-bold text-slate-800 hover:text-blue-900 flex items-center justify-between transition-colors"
+              >
+                <span className="truncate">{srv.label}</span>
+                <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+              </Link>
+            ))}
+          </div>
         </section>
 
         {/* Problem to Solution Diagnostic Cross-Linking */}

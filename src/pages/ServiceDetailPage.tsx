@@ -167,15 +167,15 @@ export const ServiceDetailPage: React.FC = () => {
                   href={`tel:${BUSINESS_INFO.formattedPhone}`}
                   className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-2xl shadow-xl flex items-center justify-center gap-2 text-base sm:text-lg transition-all active:scale-95"
                 >
-                  <Phone className="w-5 h-5 text-white animate-pulse" />
-                  <span>Call Emergency Dispatch: {BUSINESS_INFO.phone}</span>
+                  <Phone className="w-5 h-5 text-white" />
+                  <span>Book Dispatch Now: {BUSINESS_INFO.phone}</span>
                 </a>
                 <Link
                   href="/quote"
                   className="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold py-4 px-6 rounded-2xl transition-all text-center text-sm flex items-center justify-center gap-2"
                 >
                   <FileText className="w-4 h-4 text-emerald-400" />
-                  <span>Request Written Quote</span>
+                  <span>Schedule Written Quote</span>
                 </Link>
               </div>
             </div>
@@ -237,48 +237,31 @@ export const ServiceDetailPage: React.FC = () => {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-            {/* Main Text & Technical Content */}
+            {/* Main Text & Technical Content — Solution-First Placement */}
             <div className="lg:col-span-8 space-y-10">
-              {/* Featured Service Action Photo */}
-              {service.imageUrl && (
-                <div className="rounded-3xl overflow-hidden shadow-md border border-slate-200 aspect-[16/9] bg-slate-100">
-                  <img
-                    src={service.imageUrl}
-                    alt={service.imageAlt || `${service.title} in Atlanta GA`}
-                    width={1200}
-                    height={675}
-                    loading="eager"
-                    fetchPriority="high"
-                    decoding="async"
-                    referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              )}
-
-              {/* Direct AEO / GEO Answer Snippet for Search & AI Overviews */}
+              {/* 1. Direct Solution-Oriented AEO Answer Block Above the Fold */}
               <AEOQuickAnswerBox
-                question={`What is ${service.title.replace(' Atlanta GA', '')} and when is it required?`}
-                directAnswer={`${service.shortDescription} Performed in strict compliance with the 2024 International Plumbing Code (IPC) and Georgia Rule 120-3-3, professional repair prevents secondary structural rot, subfloor erosion, and sewer gas migration across Metro Atlanta residential and commercial buildings.`}
+                question={`How does Atlanta Plumbing Services solve ${service.title.replace(' Atlanta GA', '')} fast?`}
+                directAnswer={`${service.shortDescription} Our Georgia State-Licensed Master Plumbers diagnose the root cause on-site, present an itemized written quote before work begins, and complete lasting repairs under the 2024 International Plumbing Code (IPC) and Georgia Rule 120-3-3.`}
                 estimateScope="Written On-Site Quote"
                 responseTime={service.avgResponseTime}
                 codeReference="2024 International Plumbing Code (IPC) & Georgia Rule 120-3-3"
                 diyRating={service.category === 'emergency' ? 'High (Emergency / Professional Required)' : 'Moderate'}
                 permitRequired={service.title.toLowerCase().includes('water heater') || service.title.toLowerCase().includes('sewer') || service.title.toLowerCase().includes('repipe') ? 'Yes (City / County)' : 'Depends on Scope'}
-                expertTip={service.causes && service.causes.length > 0 ? `Metro Atlanta root cause insight: ${service.causes[0]}. Always ensure your plumber is licensed with the State of Georgia to avoid voiding homeowner insurance policies.` : 'Always shut off the main water valve immediately if experiencing uncontained water flow to minimize drywall and flooring damage.'}
+                expertTip={service.causes && service.causes.length > 0 ? `Metro Atlanta root cause insight: ${service.causes[0]}. Always hire a Georgia-licensed master plumber so repairs pass inspection and protect home insurance coverage.` : 'Shut off the main water valve immediately if experiencing uncontained water flow to protect drywall and subfloors.'}
               />
 
-              {/* Detailed Process & Symptoms */}
+              {/* 2. Immediate Problem Symptoms & Root-Cause Solutions */}
               <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
                 <div className="space-y-2">
                   <span className="text-xs font-bold text-emerald-700 uppercase tracking-widest bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
-                    Comprehensive Technical Scope
+                    Problem Diagnosis &amp; Solution Scope
                   </span>
                   <h2 className="text-2xl sm:text-3xl font-black text-slate-900 border-b border-slate-100 pb-3">
-                    Why Professional {service.title} Is Essential in Atlanta
+                    How We Fix {service.title.replace(' Atlanta GA', '')} Permanently in Atlanta
                   </h2>
                 </div>
-                
+
                 <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                   {service.fullContent?.whyUs || service.overview || service.shortDescription}
                 </p>
@@ -353,6 +336,22 @@ export const ServiceDetailPage: React.FC = () => {
                       </li>
                     ))}
                   </ol>
+                </div>
+              )}
+
+              {/* Featured Service Field Photo (Placed After Immediate Solution & Execution Plan) */}
+              {service.imageUrl && (
+                <div className="rounded-3xl overflow-hidden shadow-md border border-slate-200 aspect-[16/9] bg-slate-100">
+                  <img
+                    src={service.imageUrl}
+                    alt={service.imageAlt || `${service.title} in Atlanta GA`}
+                    width={1200}
+                    height={675}
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
               )}
 
@@ -568,16 +567,16 @@ export const ServiceDetailPage: React.FC = () => {
               {/* Sticky Dispatch Box */}
               <div className="sticky top-28 bg-white border border-slate-200 rounded-3xl p-6 shadow-xl space-y-5">
                 <div className="p-3 bg-emerald-50 text-emerald-700 rounded-2xl font-bold text-xs flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-emerald-600 animate-pulse" />
-                  <span>On Duty • Dispatching in 30 Mins</span>
+                  <Clock className="w-4 h-4 text-emerald-600" />
+                  <span>Same-Day Dispatch • {service.avgResponseTime}</span>
                 </div>
 
                 <h2 className="text-xl font-black text-slate-900">
-                  Call For Service Now
+                  Book {service.title.replace(' Atlanta GA', '')} Today
                 </h2>
 
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Need a licensed master plumber right away? Call our local dispatch line directly for immediate response.
+                  Speak directly with our Atlanta dispatch desk for rapid arrival, an itemized written quote on-site, and guaranteed master plumber repairs.
                 </p>
 
                 <div className="space-y-2.5 pt-2">
@@ -586,7 +585,7 @@ export const ServiceDetailPage: React.FC = () => {
                     className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-4 rounded-xl shadow-lg text-sm flex items-center justify-center gap-2 transition-all active:scale-95 uppercase tracking-wide"
                   >
                     <Phone className="w-4 h-4 text-white" />
-                    <span>Call {BUSINESS_INFO.phone}</span>
+                    <span>Call Now: {BUSINESS_INFO.phone}</span>
                   </a>
 
                   <Link
@@ -594,7 +593,7 @@ export const ServiceDetailPage: React.FC = () => {
                     className="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-4 rounded-xl text-xs flex items-center justify-center gap-2 transition-all"
                   >
                     <FileText className="w-3.5 h-3.5 text-slate-600" />
-                    <span>Request Written Quote</span>
+                    <span>Schedule Written On-Site Quote</span>
                   </Link>
                 </div>
 

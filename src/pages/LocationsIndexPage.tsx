@@ -43,10 +43,10 @@ export const LocationsIndexPage: React.FC = () => {
             Metro Atlanta Mobile Coverage
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-            Metro Atlanta Emergency Plumbing Dispatch & Service Zones
+            Hire a Licensed Plumber Across 33 Metro Atlanta Zones
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Our fleet of mobile master plumber vans provides 25 to 35-minute rapid response across Fulton, DeKalb, Cobb, Gwinnett, Henry, and Fayette counties with clear written on-site estimates.
+            Book 25–35 minute emergency dispatch and same-day plumbing repairs across Fulton, DeKalb, Cobb, Gwinnett, Henry, and Fayette counties with itemized written on-site estimates.
           </p>
 
           {/* Search Box */}
@@ -118,9 +118,9 @@ export const LocationsIndexPage: React.FC = () => {
               <div className="pt-6 mt-4 border-t border-slate-100 flex items-center gap-2">
                 <Link
                   href={`/locations/${nh.slug}`}
-                  className="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2.5 px-3 rounded-xl text-center flex items-center justify-center gap-1 transition-colors"
+                  className="flex-1 bg-slate-100 hover:bg-blue-900 hover:text-white text-slate-800 text-xs font-bold py-2.5 px-3 rounded-xl text-center flex items-center justify-center gap-1 transition-colors"
                 >
-                  <span>Zone Details</span>
+                  <span>Book {nh.name} Plumber</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
                 <a

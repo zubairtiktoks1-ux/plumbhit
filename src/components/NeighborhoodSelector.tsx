@@ -23,10 +23,10 @@ export const NeighborhoodSelector: React.FC = () => {
             Metro Atlanta Coverage • {NEIGHBORHOODS_DATA.length} Service Hubs
           </span>
           <h2 className="text-3xl sm:text-4xl font-black tracking-tight">
-            Metro Atlanta Dispatch & Local Neighborhood Hubs
+            Hire a Local Plumber Across 33 Metro Atlanta Zones
           </h2>
           <p className="text-slate-300 text-base leading-relaxed">
-            We provide 24/7 licensed plumbing dispatch across Fulton, DeKalb, Cobb, and Gwinnett counties, with dedicated rapid-response mobile master plumber units stationed throughout Metro Atlanta. Search your neighborhood, county, or zip code below.
+            Book 24/7 licensed plumbing dispatch anywhere in Fulton, DeKalb, Cobb, and Gwinnett counties. Search your city, neighborhood, or 5-digit ZIP code for local solutions and 25–35 minute dispatch.
           </p>
 
           {/* Search Box */}
@@ -73,7 +73,7 @@ export const NeighborhoodSelector: React.FC = () => {
               </div>
 
               <div className="pt-3 mt-3 border-t border-slate-800/80 flex items-center justify-between text-xs font-semibold text-emerald-400">
-                <span>View Service Details</span>
+                <span>Book {nh.name} Plumber</span>
                 <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>

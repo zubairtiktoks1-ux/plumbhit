@@ -112,7 +112,9 @@ export const BlogDetailPage: React.FC = () => {
   }, [post, allPosts]);
 
   const { primaryService, secondaryService } = useMemo(() => {
-    return post ? getServicesForBlogPost(post.slug) : { primaryService: undefined, secondaryService: undefined };
+    return post
+      ? getServicesForBlogPost(post.slug, post.category, post.title)
+      : { primaryService: undefined, secondaryService: undefined };
   }, [post]);
 
   const [copiedLink, setCopiedLink] = useState(false);
@@ -528,6 +530,16 @@ export const BlogDetailPage: React.FC = () => {
           <div className="prose prose-slate max-w-none prose-headings:text-slate-900 prose-headings:font-black prose-p:text-slate-700 prose-p:leading-relaxed prose-li:text-slate-700 prose-strong:text-slate-900 prose-table:border-collapse prose-th:border prose-th:border-slate-200 prose-th:p-3 prose-th:bg-slate-50 prose-td:border prose-td:border-slate-200 prose-td:p-3 prose-blockquote:border-l-4 prose-blockquote:border-blue-900 prose-blockquote:bg-blue-50 prose-blockquote:p-4 prose-blockquote:rounded-r-xl prose-blockquote:text-slate-800">
             <Markdown
               components={{
+                a: ({ href, children, ...props }) => {
+                  if (href && href.startsWith('/')) {
+                    return (
+                      <Link href={href} className="text-blue-900 font-bold underline decoration-blue-900/30 hover:decoration-blue-900">
+                        {children}
+                      </Link>
+                    );
+                  }
+                  return <a href={href} {...props}>{children}</a>;
+                },
                 h1: ({ children, ...props }) => {
                   const id = slugifyHeading(extractTextFromChildren(children));
                   return <h2 id={id} {...props}>{children}</h2>;
@@ -784,7 +796,7 @@ export const BlogDetailPage: React.FC = () => {
         />
 
         {/* Internal Linking: Rapid Metro Atlanta Service Hubs */}
-        <BlogLocationHubs />
+        <BlogLocationHubs blogSlug={post.slug} blogTitle={post.title} />
       </div>
     </div>
   );
