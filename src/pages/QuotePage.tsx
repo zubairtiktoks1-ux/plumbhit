@@ -22,7 +22,7 @@ export const QuotePage: React.FC = () => {
             Request Your Atlanta Plumbing Estimate
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Need plumbing repairs, water heater replacement, or drain clearing? Complete the quick form below for local dispatch across Fulton, DeKalb, Cobb &amp; Gwinnett counties, or call our 24/7 emergency dispatch desk directly.
+            Need a leak repaired, a water heater replaced, or a clogged main line cleared? Fill out the quick form below for same-day local dispatch across Fulton, DeKalb, Cobb &amp; Gwinnett counties, or call our 24/7 dispatch line right now.
           </p>
 
           <div className="pt-2">
@@ -57,8 +57,8 @@ export const QuotePage: React.FC = () => {
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <p className="font-bold text-slate-900 text-sm">Rapid Response Time</p>
-                    <p className="text-slate-500 mt-0.5">Certified technicians dispatched in 25-35 minutes across Metro Atlanta.</p>
+                    <p className="font-bold text-slate-900 text-sm">Fast Local Dispatch</p>
+                    <p className="text-slate-500 mt-0.5">Licensed plumbers reach most Metro Atlanta homes in 25–35 minutes.</p>
                   </div>
                 </div>
 

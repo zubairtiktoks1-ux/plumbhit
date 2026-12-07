@@ -2,7 +2,6 @@ import { BusinessInfo } from '../types';
 
 export const BUSINESS_INFO: BusinessInfo = {
   name: 'Atlanta Plumbing Services',
-  legalName: 'Atlanta Plumbing Company LLC',
   tagline: 'Metro Atlanta 24/7 Emergency Plumbing Services & Licensed Local Dispatch',
   phone: '(877) 549-0728',
   formattedPhone: '8775490728',

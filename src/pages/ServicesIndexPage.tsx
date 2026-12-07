@@ -28,7 +28,7 @@ export const ServicesIndexPage: React.FC = () => {
             Book Same-Day Plumbing Solutions in Atlanta, GA
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Fix burst pipes, sewer backups, failing water heaters, and slab leaks today. Every service is completed by {BUSINESS_INFO.licensingStatus} with itemized written on-site estimates.
+            Get fast, code-compliant help for burst pipes, backed-up drains, failing water heaters, and sewer line issues. Every job starts with a clear written estimate on-site from our Georgia-licensed team.
           </p>
 
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">

@@ -22,7 +22,7 @@ export const TermsPage: React.FC = () => {
             Terms of Service &amp; Workmanship Warranty Policy
           </h1>
           <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto">
-            Last Revised: November 2026 • {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName})
+            Last Revised: November 2026 • {BUSINESS_INFO.name}
           </p>
         </div>
 
@@ -37,7 +37,7 @@ export const TermsPage: React.FC = () => {
             </h2>
           </div>
           <p className="text-xs sm:text-sm leading-relaxed text-emerald-900">
-            <strong>atlantaplumbings.com</strong> is operated by <strong>{BUSINESS_INFO.name}</strong> ({BUSINESS_INFO.legalName}), headquartered at {BUSINESS_INFO.address.fullAddress}. We operate a dedicated 24/7 Metro Atlanta plumbing dispatch network overseen by Lead Technical Director Marcus Vance and our <strong>{BUSINESS_INFO.licensingStatus}</strong>, serving exclusively Fulton, DeKalb, Cobb, and Gwinnett counties.
+            <strong>atlantaplumbings.com</strong> is operated by <strong>{BUSINESS_INFO.name}</strong>, headquartered at {BUSINESS_INFO.address.fullAddress}. We operate a dedicated 24/7 Metro Atlanta plumbing dispatch network overseen by Lead Technical Director Marcus Vance and our <strong>{BUSINESS_INFO.licensingStatus}</strong>, serving exclusively Fulton, DeKalb, Cobb, and Gwinnett counties.
           </p>
           <p className="text-xs sm:text-sm leading-relaxed text-emerald-900">
             Depending on call volume and neighborhood proximity, service dispatch is fulfilled by our in-house licensed technicians or pre-vetted, state-licensed partner master plumbers operating under Georgia Master Plumber code standards, active commercial general liability insurance, and an itemized written workmanship warranty on every authorized work order.
@@ -53,7 +53,7 @@ export const TermsPage: React.FC = () => {
               1. Acceptance of Terms
             </h2>
             <p>
-              By accessing, browsing, calling {BUSINESS_INFO.phone}, or submitting service requests through <strong>atlantaplumbings.com</strong> (the "Website"), you agree to be bound by these Terms of Service ("Terms") and our Privacy Policy on behalf of {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName}).
+              By accessing, browsing, calling {BUSINESS_INFO.phone}, or submitting service requests through <strong>atlantaplumbings.com</strong> (the "Website"), you agree to be bound by these Terms of Service ("Terms") and our Privacy Policy on behalf of {BUSINESS_INFO.name}.
             </p>
           </section>
 
@@ -127,7 +127,7 @@ export const TermsPage: React.FC = () => {
             <div className="space-y-2 text-xs sm:text-sm font-medium text-slate-800">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span>Entity: {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName}) • {BUSINESS_INFO.licensingStatus}</span>
+                <span>Entity: {BUSINESS_INFO.name} • {BUSINESS_INFO.licensingStatus}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-blue-700 shrink-0" />

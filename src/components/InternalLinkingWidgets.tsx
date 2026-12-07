@@ -58,7 +58,7 @@ export const ServiceLocationsCoverage: React.FC<{
       </div>
 
       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-        Our mobile emergency dispatch units provide 25 to 35-minute arrival times for <strong>{shortTitle.toLowerCase()}</strong> across the following Metro Atlanta municipalities and counties:
+        Our local plumbing trucks reach most neighborhoods in 25 to 35 minutes for <strong>{shortTitle.toLowerCase()}</strong> across these Metro Atlanta cities and counties:
       </p>
 
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5">
@@ -587,8 +587,8 @@ export const RelatedSolutionsBySymptom: React.FC<{
   title?: string;
   subtitle?: string;
 }> = ({
-  title = "Related Atlanta Plumbing Solutions by Problem Type",
-  subtitle = "Direct emergency solutions diagnosed and repaired by Georgia State-Licensed Master Plumbers."
+  title = "Common Atlanta Plumbing Problems & Fixes",
+  subtitle = "Pick what you are seeing at home to go straight to the right repair service."
 }) => {
   const commonSymptoms = [
     {

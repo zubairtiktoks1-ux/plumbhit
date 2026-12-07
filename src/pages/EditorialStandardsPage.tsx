@@ -24,7 +24,7 @@ export const EditorialStandardsPage: React.FC = () => {
             Editorial Standards & Technical Fact-Checking Policy
           </h1>
           <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-            How Atlanta Plumbing verifies technical advice, enforces zero commercial bias, and maintains compliance with International Plumbing Codes and Google 2026 Quality Standards.
+            How Atlanta Plumbing Services verifies homeowner plumbing advice, checks Georgia code compliance, and avoids vendor-sponsored bias.
           </p>
           <div className="text-xs text-slate-400 font-medium">
             Published & Maintained by Master Plumber Board • Last Audited: August 2026

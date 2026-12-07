@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
             </Link>
 
             <p className="text-xs text-slate-500 leading-relaxed max-w-sm">
-              {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName}) operates a 24/7 Metro Atlanta plumbing dispatch network backed by {BUSINESS_INFO.licensingStatus} across Fulton, DeKalb, Cobb, and Gwinnett counties for drain cleaning, water heater replacement, hydro-jetting, sewer repair, and leak detection.
+              {BUSINESS_INFO.name} operates a 24/7 Metro Atlanta plumbing dispatch network backed by {BUSINESS_INFO.licensingStatus} across Fulton, DeKalb, Cobb, and Gwinnett counties for drain cleaning, water heater replacement, hydro-jetting, sewer repair, and leak detection.
             </p>
 
             <div className="space-y-2 text-xs">
@@ -127,13 +127,13 @@ export const Footer: React.FC = () => {
         {/* Dispatch Network & Warranty Disclosure */}
         <div className="pt-8 border-t border-slate-200 text-[11px] text-slate-500 leading-relaxed text-center md:text-left">
           <p>
-            <strong>Atlanta Dispatch &amp; Warranty Notice:</strong> atlantaplumbings.com ({BUSINESS_INFO.name} / {BUSINESS_INFO.legalName}) operates an Atlanta-based dispatch network serving Fulton, DeKalb, Cobb, and Gwinnett counties with in-house technicians and vetted {BUSINESS_INFO.licensingStatus} carrying full commercial liability coverage. All authorized work orders carry an itemized written workmanship warranty detailed in our <Link href="/terms" className="underline hover:text-slate-700">Terms of Service</Link>.
+            <strong>Atlanta Dispatch &amp; Warranty Notice:</strong> atlantaplumbings.com ({BUSINESS_INFO.name}) operates an Atlanta-based dispatch network serving Fulton, DeKalb, Cobb, and Gwinnett counties with in-house technicians and vetted {BUSINESS_INFO.licensingStatus} carrying full commercial liability coverage. All authorized work orders carry an itemized written workmanship warranty detailed in our <Link href="/terms" className="underline hover:text-slate-700">Terms of Service</Link>.
           </p>
         </div>
 
         {/* Bottom Bar Copyright */}
         <div className="pt-4 flex flex-col md:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-          <p>© {new Date().getUTCFullYear()} {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName}). All rights reserved.</p>
+          <p>© {new Date().getUTCFullYear()} {BUSINESS_INFO.name}. All rights reserved.</p>
           <div className="flex flex-wrap items-center justify-center gap-6">
             <Link href="/diagnostics" className="hover:text-blue-900 transition-colors font-bold text-emerald-700">Diagnostic Troubleshooter</Link>
             <Link href="/blog" className="hover:text-blue-900 transition-colors font-semibold text-blue-900">Blog & Weekly Guides</Link>

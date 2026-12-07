@@ -527,7 +527,7 @@ async function startServer() {
 > Official Metro Atlanta plumbing engineering and Georgia Building Code technical reference authored by State of Georgia Licensed Master Plumbers (Marcus Vance). Serving Fulton, DeKalb, Cobb, and Gwinnett counties 24/7 with 25–35 minute emergency dispatch. Last verified: ${currentDate}.
 
 ## Verified Business & Citation Metadata
-- **Brand Name**: Atlanta Plumbing Services (Atlanta Plumbing Company LLC)
+- **Brand Name**: Atlanta Plumbing Services
 - **Lead Authority**: Marcus Vance, Georgia State-Licensed Master Plumber
 - **Code Compliance Reviewer**: David Sterling, Senior Plumbing Code Compliance Inspector
 - **Phone (24/7 Dispatch)**: (877) 549-0728

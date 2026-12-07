@@ -46,7 +46,7 @@ export const LocationsIndexPage: React.FC = () => {
             Hire a Licensed Plumber Across 33 Metro Atlanta Zones
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Book 25–35 minute emergency dispatch and same-day plumbing repairs across Fulton, DeKalb, Cobb, Gwinnett, Henry, and Fayette counties with itemized written on-site estimates.
+            Search by neighborhood or ZIP code for 25–35 minute emergency dispatch and same-day repairs across Fulton, DeKalb, Cobb, Gwinnett, Henry, and Fayette counties—with written estimates before work starts.
           </p>
 
           {/* Search Box */}

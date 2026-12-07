@@ -39,10 +39,10 @@ export const AboutPage: React.FC = () => {
               Our Local Story
             </span>
             <h2 className="text-3xl font-black text-slate-900">
-              Built on Honest Master Plumbing for Atlanta Homeowners
+              Built on Straightforward Plumbing Work for Atlanta Homeowners
             </h2>
             <p className="text-slate-600 text-sm leading-relaxed">
-              For over two decades, Atlanta homeowners faced a recurring challenge: inconsistent communication, late emergency arrivals, and temporary fixes that failed months later. Atlanta Plumbing Services ({BUSINESS_INFO.legalName}) was established at {BUSINESS_INFO.address.streetAddress}, {BUSINESS_INFO.address.locality}, {BUSINESS_INFO.address.region} {BUSINESS_INFO.address.postalCode} to set an uncompromising local standard.
+              Too many Atlanta homeowners deal with the same frustration when a pipe leaks or a drain backs up: missed arrival windows, vague quotes, and patch jobs that fail a few months later. Atlanta Plumbing Services operates out of {BUSINESS_INFO.address.streetAddress}, {BUSINESS_INFO.address.locality}, {BUSINESS_INFO.address.region} {BUSINESS_INFO.address.postalCode} to give homeowners clear answers and repairs built to pass code.
             </p>
             <p className="text-slate-600 text-sm leading-relaxed">
               We operate an Atlanta-based dispatch network uniting in-house technicians and vetted Georgia-licensed partner master plumbers stationed across Buckhead, Midtown, Decatur, Sandy Springs, Alpharetta, and Marietta. Every service truck operates under {BUSINESS_INFO.licensingStatus} oversight, carries full commercial liability coverage, and issues an itemized written workmanship warranty.
@@ -72,7 +72,7 @@ export const AboutPage: React.FC = () => {
 
             <div className="grid grid-cols-2 gap-4 text-center">
               <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
-                <span className="text-2xl font-black text-emerald-400 block">25 Min</span>
+                <span className="text-2xl font-black text-emerald-400 block">25–35 Min</span>
                 <span className="text-xs text-slate-400 font-medium">Avg Response</span>
               </div>
 
@@ -157,21 +157,21 @@ export const AboutPage: React.FC = () => {
             <div className="space-y-1.5">
               <strong className="text-white block font-bold text-sm">2. Real-World Field Diagnostics</strong>
               <p className="leading-relaxed">
-                Our diagnostic procedures and repair steps reflect actual field telemetry and job records from thousands of residential and commercial repairs across Metro Atlanta.
+                Our diagnostic procedures and repair steps come directly from daily service calls—checking static water pressure, scoping clay sewer laterals, and troubleshooting tanks across Metro Atlanta.
               </p>
             </div>
 
             <div className="space-y-1.5">
-              <strong className="text-white block font-bold text-sm">3. Peer Review Process</strong>
+              <strong className="text-white block font-bold text-sm">3. Code &amp; Safety Review</strong>
               <p className="leading-relaxed">
-                Each article undergoes technical fact-checking by our senior field inspection team prior to publication to guarantee homeowner safety and property protection.
+                Each article is checked by our senior inspection team before publication so homeowners get clear, safe shutoff advice and accurate repair expectations.
               </p>
             </div>
 
             <div className="space-y-1.5">
-              <strong className="text-white block font-bold text-sm">4. No Sponsored Editorial Bias</strong>
+              <strong className="text-white block font-bold text-sm">4. Practical Material Standards</strong>
               <p className="leading-relaxed">
-                Our equipment and pipe material recommendations (PEX-a, Uponor, Rheem, Bradford White, Ridgid) are chosen solely on durability, warranty performance, and local water compatibility.
+                Our material choices (Uponor PEX-a, Type-L copper, Rheem, Navien, Bradford White, and Ridgid diagnostic gear) are based on field durability, warranty support, and Metro Atlanta water conditions.
               </p>
             </div>
           </div>

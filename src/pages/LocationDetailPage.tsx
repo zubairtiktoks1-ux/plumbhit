@@ -197,22 +197,22 @@ export const LocationDetailPage: React.FC = () => {
             <div className="lg:col-span-8 space-y-10">
               {/* 1. Local Transactional AEO / GEO Direct Answer Box Above the Fold */}
               <AEOQuickAnswerBox
-                question={`Need a licensed plumber in ${neighborhood.name}, GA today? Fast dispatch & same-day solutions`}
-                directAnswer={`Hire Georgia State-Licensed Master Plumbers in ${neighborhood.name} and ${neighborhood.county} with an average arrival of ${neighborhood.averageResponseTime}. Every service truck brings 4,000 PSI hydro-jetters, digital pipe cameras, and PEX-a/copper stock to solve leaks, clogs, water heaters, and sewer backups on the first visit.`}
+                question={`Need a licensed plumber in ${neighborhood.name}, GA today?`}
+                directAnswer={`Our ${neighborhood.county} plumbing crews arrive in ${neighborhood.name} in ${neighborhood.averageResponseTime} on average with stocked trucks for burst pipes, clogged drains, water heaters, and sewer backups—and always hand you a clear written estimate before work begins.`}
                 estimateScope="Written On-Site Quote"
                 responseTime={neighborhood.averageResponseTime}
                 codeReference={neighborhood.waterInfrastructure?.buildingCodeStandard || '2024 International Plumbing Code (IPC) & GA Rule 120-3-3'}
                 diyRating="High (Emergency / Professional Required)"
                 permitRequired="Depends on Scope"
-                expertTip={`In ${neighborhood.name}, static water pressure frequently reads between ${neighborhood.waterInfrastructure?.typicalWaterPressure || '70-95 PSI'}. Spikes above 80 PSI damage water heaters and burst supply lines unless a calibrated Pressure Reducing Valve (PRV) is installed.`}
+                expertTip={`In ${neighborhood.name}, static water pressure frequently reads ${neighborhood.waterInfrastructure?.typicalWaterPressure || '70-95 PSI'}. Pressures above 80 PSI strain water heaters and supply lines unless a calibrated Pressure Reducing Valve (PRV) is installed.`}
               />
 
               {/* 2. Local Plumbing Challenges & Hyper-Local Solutions */}
               <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-5">
                 <div className="space-y-1 border-b border-slate-100 pb-3">
-                  <span className="text-xs font-bold text-emerald-700 uppercase tracking-wider">Hyper-Local Solutions &amp; Dispatch</span>
+                  <span className="text-xs font-bold text-emerald-700 uppercase tracking-wider">Local Plumbing Conditions &amp; Dispatch</span>
                   <h2 className="text-2xl font-black text-slate-900">
-                    How We Solve {neighborhood.name} Plumbing &amp; Soil Challenges
+                    Common Plumbing &amp; Soil Challenges in {neighborhood.name}
                   </h2>
                 </div>
                 
@@ -269,7 +269,7 @@ export const LocationDetailPage: React.FC = () => {
                 {/* Common Local Issues */}
                 {neighborhood.commonPlumbingIssues && neighborhood.commonPlumbingIssues.length > 0 && (
                   <div className="space-y-3 pt-2">
-                    <h3 className="font-bold text-slate-900 text-sm">Most Common Plumbing Diagnoses in {neighborhood.name}:</h3>
+                    <h3 className="font-bold text-slate-900 text-sm">Frequent Plumbing Calls in {neighborhood.name}:</h3>
                     <ul className="space-y-2">
                       {neighborhood.commonPlumbingIssues.map((issue, idx) => (
                         <li key={idx} className="flex items-start gap-2.5 text-xs text-slate-700">
@@ -286,10 +286,10 @@ export const LocationDetailPage: React.FC = () => {
                   <div className="space-y-4 pt-4 border-t border-slate-100">
                     <div className="space-y-1">
                       <span className="text-[11px] font-bold text-emerald-700 uppercase tracking-wider">
-                        Localized Repair Case Files
+                        Neighborhood Repair Examples
                       </span>
                       <h3 className="text-base font-black text-slate-900">
-                        Common Hyper-Local Plumbing Scenarios in {neighborhood.name}
+                        Typical {neighborhood.name} Service Scenarios
                       </h3>
                     </div>
 
@@ -434,16 +434,16 @@ export const LocationDetailPage: React.FC = () => {
                 adjacentNeighborhoods={adjacentNeighborhoods} 
               />
 
-              {/* Common Plumbing Malfunctions & Diagnostic Factors in this Zone */}
+              {/* Common Plumbing Diagnostics in this Zone */}
               <section className="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-xl space-y-6">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-4">
                   <div className="space-y-1">
                     <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-400">
                       <Activity className="w-3.5 h-3.5" />
-                      <span>Local Malfunction Diagnosis</span>
+                      <span>Local Water &amp; Pipe Profile</span>
                     </div>
                     <h2 className="text-xl sm:text-2xl font-black text-white">
-                      Top Plumbing Challenges Diagnosed in {neighborhood.name}
+                      What Affects Plumbing Lines Most in {neighborhood.name}
                     </h2>
                   </div>
                   <Link
@@ -459,30 +459,30 @@ export const LocationDetailPage: React.FC = () => {
                   <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 space-y-2">
                     <div className="flex items-center gap-2 text-emerald-400 font-bold text-xs uppercase">
                       <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0" />
-                      <span>High Water Pressure</span>
+                      <span>Water Pressure ({neighborhood.waterInfrastructure?.typicalWaterPressure || 'High PSI'})</span>
                     </div>
                     <p className="text-xs text-slate-300 leading-relaxed">
-                      Municipal pressure in {neighborhood.name} regularly exceeds 85–100 PSI, requiring calibrated Pressure Reducing Valves (PRVs) to prevent ruptured appliance hoses and water heater damage.
+                      Homes supplied by {neighborhood.waterInfrastructure?.waterSource || `${neighborhood.county} municipal mains`} commonly test around {neighborhood.waterInfrastructure?.typicalWaterPressure || '80+ PSI'}. A calibrated PRV keeps indoor pressure below the 80 PSI code ceiling.
                     </p>
                   </div>
 
                   <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 space-y-2">
                     <div className="flex items-center gap-2 text-emerald-400 font-bold text-xs uppercase">
                       <Wrench className="w-4 h-4 text-emerald-400 shrink-0" />
-                      <span>Piedmont Red Clay Soil</span>
+                      <span>Local Ground &amp; Soil</span>
                     </div>
                     <p className="text-xs text-slate-300 leading-relaxed">
-                      Seasonal expansion and contraction in {neighborhood.county} red clay shears underground sewer lines and causes low-pitch pipe bellies prone to standing wastewater clogs.
+                      {neighborhood.waterInfrastructure?.predominantSoil || `Seasonal shifting in ${neighborhood.county} red clay puts uneven stress on underground sewer laterals and creates low spots where debris collects.`}
                     </p>
                   </div>
 
                   <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 space-y-2">
                     <div className="flex items-center gap-2 text-emerald-400 font-bold text-xs uppercase">
                       <ShieldCheck className="w-4 h-4 text-blue-400 shrink-0" />
-                      <span>Aging Supply Piping</span>
+                      <span>Typical Neighborhood Piping</span>
                     </div>
                     <p className="text-xs text-slate-300 leading-relaxed">
-                      Pre-1990 homes across {neighborhood.name} frequently feature deteriorating galvanized or polybutylene pipes that require non-invasive acoustic leak detection or PEX-a repiping.
+                      {neighborhood.waterInfrastructure?.predominantPipeAges || `Older ${neighborhood.name} properties often combine legacy galvanized, copper, or cast-iron lines that benefit from acoustic leak checks or PEX-a upgrades.`}
                     </p>
                   </div>
                 </div>
@@ -537,8 +537,8 @@ export const LocationDetailPage: React.FC = () => {
 
               {/* Related Symptoms & Problem to Solution Cross-Linking */}
               <RelatedSolutionsBySymptom 
-                title={`Common Plumbing Malfunctions & Solutions in ${neighborhood.name}`}
-                subtitle={`Hyper-local diagnostic cross-checks calibrated to ${neighborhood.county} soil conditions and water pressures.`}
+                title={`Common Plumbing Problems & Solutions in ${neighborhood.name}`}
+                subtitle={`Check active symptoms below to jump straight to the right repair for ${neighborhood.county} homes.`}
               />
 
               {/* Georgia Code Standards and Permitting Box */}

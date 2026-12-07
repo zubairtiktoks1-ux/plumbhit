@@ -15,7 +15,7 @@ export const generateWebSiteSchema = () => {
     '@id': `${BASE_URL}/#website`,
     'url': BASE_URL,
     'name': 'Atlanta Plumbing Services',
-    'alternateName': ['Atlanta Plumbing', 'Atlanta Plumbing GA', 'Atlanta Plumbing Company'],
+    'alternateName': ['Atlanta Plumbing', 'Atlanta Plumbing GA'],
     'description': '24/7 emergency local plumbing contractor in Atlanta GA. Water heater repair, hydro-jetting drain cleaning, trenchless CIPP sewer repair & slab leak detection.',
     'publisher': {
       '@id': `${BASE_URL}/#business`
@@ -109,8 +109,7 @@ export const generateLocalBusinessSchema = () => {
     '@type': ['Plumber', 'LocalBusiness', 'PlumbingContractor', 'HomeAndConstructionBusiness'],
     '@id': `${BASE_URL}/#business`,
     'name': BUSINESS_INFO.name,
-    'legalName': BUSINESS_INFO.legalName,
-    'alternateName': ['Atlanta Plumbing Services', 'Atlanta Plumbing GA', 'Atlanta Plumbing Company'],
+    'alternateName': ['Atlanta Plumbing', 'Atlanta Plumbing GA'],
     'description': "24/7 licensed emergency plumbing contractor in Metro Atlanta GA providing water heater repair, hydro-jetting, drain clearing, trenchless sewer replacement, slab leak detection, and commercial plumbing across Fulton, DeKalb, Cobb, and Gwinnett counties.",
     'url': BASE_URL,
     'telephone': BUSINESS_INFO.phone,

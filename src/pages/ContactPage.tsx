@@ -28,10 +28,10 @@ export const ContactPage: React.FC<Props> = () => {
             24/7 Contact & Dispatch
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-            Contact Atlanta Plumbing &amp; 24/7 Dispatch Desk
+            Contact Atlanta Plumbing Services &amp; Dispatch
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Need emergency service or scheduling a routine installation? Reach out to our 24/7 local Atlanta dispatch desk.
+            Dealing with an urgent leak or planning a fixture or water heater upgrade? Call our 24/7 Atlanta dispatch desk or message us below.
           </p>
         </div>
 
@@ -41,7 +41,7 @@ export const ContactPage: React.FC<Props> = () => {
           <div className="lg:col-span-5 space-y-6">
             <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
               <h2 className="text-2xl font-black text-slate-900 border-b border-slate-100 pb-3">
-                Company Details
+                Atlanta Office &amp; Dispatch Details
               </h2>
 
               <div className="space-y-4 text-sm text-slate-700">

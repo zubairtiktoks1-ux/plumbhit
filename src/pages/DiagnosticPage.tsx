@@ -87,13 +87,13 @@ export const DiagnosticPage: React.FC = () => {
           <div className="max-w-3xl space-y-3">
             <div className="inline-flex items-center gap-2 text-emerald-700 bg-emerald-100/80 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
               <Bookmark className="w-3.5 h-3.5 text-emerald-600" />
-              <span>Full Symptom &amp; Diagnostic Directory</span>
+              <span>All 22 Home Plumbing Scenarios</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-              Metro Atlanta Plumbing Malfunction Index &amp; Repair Guide
+              22 Common Atlanta Plumbing Problems &amp; How to Fix Them
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Explore common plumbing failures across Fulton, DeKalb, Cobb, and Gwinnett County homes. Click any issue to see technical diagnosis, immediate safety actions, and Georgia State Plumbing Code compliance requirements.
+              Browse common plumbing issues in Fulton, DeKalb, Cobb, and Gwinnett County homes—including what to shut off first, likely causes, and Georgia code standards.
             </p>
           </div>
 
@@ -179,10 +179,10 @@ export const DiagnosticPage: React.FC = () => {
                 Active Leak or Severe Sewer Backup?
               </span>
               <h2 className="text-2xl sm:text-3xl font-black">
-                Need an Emergency Master Plumber on Site Right Now?
+                Need a Licensed Plumber at Your Door Right Now?
               </h2>
               <p className="text-slate-400 text-xs sm:text-sm max-w-xl">
-                Our licensed dispatch team operates 24 hours a day, 7 days a week with a guaranteed 25–35 minute response time across all Atlanta zip codes.
+                Our Atlanta dispatch desk answers 24/7 with 25–35 minute average emergency arrival across Fulton, DeKalb, Cobb, and Gwinnett zip codes.
               </p>
             </div>
 
@@ -267,7 +267,7 @@ export const DiagnosticPage: React.FC = () => {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
               <span className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
                 <MapPin className="w-4 h-4 text-emerald-600" />
-                <span>On-Site Acoustic &amp; Video Diagnostic Service Hubs</span>
+                <span>Fast Plumbing Dispatch Across Metro Atlanta</span>
               </span>
               <Link href="/service-area" className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1">
                 <span>View All {NEIGHBORHOODS_DATA.length} Metro Zones</span>

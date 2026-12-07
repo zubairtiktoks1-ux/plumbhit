@@ -22,7 +22,7 @@ export const PrivacyPage: React.FC = () => {
             Privacy Policy &amp; Atlanta Dispatch Disclosure
           </h1>
           <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto">
-            Last Updated: November 2026 • {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName})
+            Last Updated: November 2026 • {BUSINESS_INFO.name}
           </p>
         </div>
 
@@ -37,7 +37,7 @@ export const PrivacyPage: React.FC = () => {
             </h2>
           </div>
           <p className="text-xs sm:text-sm leading-relaxed text-emerald-900">
-            <strong>atlantaplumbings.com</strong> is operated by <strong>{BUSINESS_INFO.name}</strong> ({BUSINESS_INFO.legalName}), headquartered at {BUSINESS_INFO.address.fullAddress}, with technical operations overseen by <strong>{BUSINESS_INFO.licensingStatus}</strong>.
+            <strong>atlantaplumbings.com</strong> is operated by <strong>{BUSINESS_INFO.name}</strong>, headquartered at {BUSINESS_INFO.address.fullAddress}, with technical operations overseen by <strong>{BUSINESS_INFO.licensingStatus}</strong>.
           </p>
           <p className="text-xs sm:text-sm leading-relaxed text-emerald-900">
             Information you submit is used exclusively to dispatch our local staff technicians and vetted, Georgia-licensed partner master plumbers across Fulton, DeKalb, Cobb, and Gwinnett counties, and to administer written on-site estimates and written workmanship warranties. We do not sell personal homeowner data to unrelated third-party telemarketers.
@@ -53,7 +53,7 @@ export const PrivacyPage: React.FC = () => {
               1. Overview &amp; Entity Scope
             </h2>
             <p>
-              {BUSINESS_INFO.name} ({BUSINESS_INFO.legalName}, operating <strong>atlantaplumbings.com</strong>) respects your privacy and safeguards personal information shared via telephone ({BUSINESS_INFO.phone}) or online quote forms. This Privacy Policy describes what information we collect, how it supports Metro Atlanta emergency and scheduled plumbing dispatch, and how you can manage your privacy rights.
+              {BUSINESS_INFO.name} (operating <strong>atlantaplumbings.com</strong>) respects your privacy and safeguards personal information shared via telephone ({BUSINESS_INFO.phone}) or online quote forms. This Privacy Policy describes what information we collect, how it supports Metro Atlanta emergency and scheduled plumbing dispatch, and how you can manage your privacy rights.
             </p>
           </section>
 
@@ -125,7 +125,7 @@ export const PrivacyPage: React.FC = () => {
             <div className="space-y-2 text-xs sm:text-sm font-medium text-slate-800">
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span>Operator: <strong>{BUSINESS_INFO.name} ({BUSINESS_INFO.legalName})</strong> • {BUSINESS_INFO.licensingStatus}</span>
+                <span>Operator: <strong>{BUSINESS_INFO.name}</strong> • {BUSINESS_INFO.licensingStatus}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-emerald-600 shrink-0" />

@@ -218,13 +218,13 @@ export const ServiceDetailPage: React.FC = () => {
                     className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-2xl flex items-center justify-center gap-2 text-sm transition-all shadow-lg"
                   >
                     <Phone className="w-4 h-4 text-white" />
-                    <span>Speak to Master Plumber Now</span>
+                    <span>Call Atlanta Dispatch Now</span>
                   </a>
                   <Link
                     href="/editorial-standards"
                     className="text-center text-[11px] text-slate-400 hover:text-emerald-400 transition-colors pt-1"
                   >
-                    Georgia Code & Technical Editorial Standards →
+                    Georgia Code &amp; Editorial Standards →
                   </Link>
                 </div>
               </div>
@@ -255,15 +255,15 @@ export const ServiceDetailPage: React.FC = () => {
               <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
                 <div className="space-y-2">
                   <span className="text-xs font-bold text-emerald-700 uppercase tracking-widest bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
-                    Problem Diagnosis &amp; Solution Scope
+                    What Causes It &amp; How We Fix It
                   </span>
                   <h2 className="text-2xl sm:text-3xl font-black text-slate-900 border-b border-slate-100 pb-3">
-                    How We Fix {service.title.replace(' Atlanta GA', '')} Permanently in Atlanta
+                    Fixing {service.title.replace(' Atlanta GA', '')} in Atlanta Homes
                   </h2>
                 </div>
 
                 <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                  {service.fullContent?.whyUs || service.overview || service.shortDescription}
+                  {service.fullContent?.whyUs || `${service.shortDescription}${service.whyChooseUs && service.whyChooseUs.length > 0 ? ` Homeowners count on our team for ${service.whyChooseUs.slice(0, 2).join(', ').toLowerCase()}, plus a clear written quote before work begins.` : ''}`}
                 </p>
 
                 {/* Causes & Symptoms Grid */}
@@ -271,7 +271,7 @@ export const ServiceDetailPage: React.FC = () => {
                   <div className="bg-amber-50/70 border border-amber-200/80 rounded-2xl p-5 space-y-3">
                     <h3 className="font-bold text-amber-900 text-sm flex items-center gap-2">
                       <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
-                      <span>Recognized Problem Symptoms:</span>
+                      <span>Warning Signs to Watch For</span>
                     </h3>
                     <ul className="space-y-2 text-xs text-slate-700">
                       {(service.symptoms && service.symptoms.length > 0 ? service.symptoms : service.commonProblems).map((prob, idx) => (
@@ -286,7 +286,7 @@ export const ServiceDetailPage: React.FC = () => {
                   <div className="bg-blue-50/70 border border-blue-200/80 rounded-2xl p-5 space-y-3">
                     <h3 className="font-bold text-blue-900 text-sm flex items-center gap-2">
                       <Wrench className="w-4 h-4 text-blue-600 shrink-0" />
-                      <span>Atlanta Subsurface Root Causes:</span>
+                      <span>Common Causes Behind This Issue</span>
                     </h3>
                     <ul className="space-y-2 text-xs text-slate-700">
                       {(service.causes && service.causes.length > 0 ? service.causes : service.features).map((cause, idx) => (
@@ -306,13 +306,13 @@ export const ServiceDetailPage: React.FC = () => {
                   <div className="space-y-1 border-b border-slate-100 pb-3">
                     <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
                       <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                      <span>Standard Operating Protocol</span>
+                      <span>What Happens on the Service Call</span>
                     </div>
                     <h2 className="text-2xl font-black text-slate-900">
-                      Step-by-Step {service.title.replace(' Atlanta GA', '')} Execution Process
+                      How Our Plumbers Handle {service.title.replace(' Atlanta GA', '')} Step by Step
                     </h2>
                     <p className="text-xs sm:text-sm text-slate-500">
-                      All diagnostic and repair workflows are executed by {BUSINESS_INFO.licensingStatus} adhering to 2024 International Plumbing Code (IPC) standards.
+                      Every repair follows 2024 International Plumbing Code (IPC) standards under {BUSINESS_INFO.licensingStatus} oversight.
                     </p>
                   </div>
 
@@ -361,10 +361,10 @@ export const ServiceDetailPage: React.FC = () => {
                   <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-slate-100 pb-3">
                     <div>
                       <span className="text-xs font-bold text-emerald-700 uppercase tracking-widest">
-                        Scope Transparency • Written Estimates
+                        Written Estimate Factors
                       </span>
                       <h2 className="text-2xl font-black text-slate-900 mt-1">
-                        What Factors Influence {service.title.replace(' Atlanta GA', '')} Scope?
+                        What Affects Your {service.title.replace(' Atlanta GA', '')} Estimate?
                       </h2>
                     </div>
                     <div className="bg-slate-900 text-white rounded-xl px-3.5 py-2 text-xs font-bold shrink-0">
@@ -401,13 +401,13 @@ export const ServiceDetailPage: React.FC = () => {
                   <div className="space-y-1 border-b border-slate-100 pb-3">
                     <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
                       <FileText className="w-4 h-4 text-emerald-600" />
-                      <span>Repair Scenarios &amp; Technical Standards</span>
+                      <span>Repair Scenarios &amp; Turnaround</span>
                     </div>
                     <h2 className="text-2xl font-black text-slate-900">
-                      Typical {service.title.replace(' Atlanta GA', '')} Scenarios by Problem Type
+                      Common {service.title.replace(' Atlanta GA', '')} Repairs &amp; Typical Turnaround
                     </h2>
                     <p className="text-xs sm:text-sm text-slate-500">
-                      Diagnostic scopes calibrated to real plumbing calls across Fulton, DeKalb, Cobb, and Gwinnett counties.
+                      Typical turnaround times and Georgia code requirements for homes across Fulton, DeKalb, Cobb, and Gwinnett counties.
                     </p>
                   </div>
 
@@ -472,8 +472,14 @@ export const ServiceDetailPage: React.FC = () => {
                       </tr>
                       <tr>
                         <td className="py-3 px-3 font-bold text-slate-900">Equipment Grade</td>
-                        <td className="py-3 px-3 bg-emerald-50/50 font-semibold text-emerald-900">Spartan 4,000 PSI hydro-jetters, Ridgid HD digital cameras, ProPress crimpers</td>
-                        <td className="py-3 px-3 text-slate-500">Consumer-grade hand augers &amp; hardware store rental snakes</td>
+                        <td className="py-3 px-3 bg-emerald-50/50 font-semibold text-emerald-900">
+                          {service.slug.includes('drain') || service.slug.includes('sewer')
+                            ? 'Spartan 4,000 PSI hydro-jetters & Ridgid HD sewer cameras'
+                            : service.slug.includes('water-heater') || service.slug.includes('gas')
+                            ? 'Digital gas manometers, combustion analyzers & expansion-tank gauges'
+                            : 'Acoustic leak sensors, thermal cameras, ProPress & PEX-a tools'}
+                        </td>
+                        <td className="py-3 px-3 text-slate-500">Consumer-grade hand tools &amp; hardware store rental equipment</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-3 font-bold text-slate-900">Written Warranty</td>
@@ -485,18 +491,18 @@ export const ServiceDetailPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Materials & Diagnostic Equipment Standard (E-E-A-T Quality Section) */}
+              {/* Materials & Diagnostic Equipment Standard (Tailored by Service Domain) */}
               <div className="bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 text-white rounded-3xl p-8 border border-slate-800 shadow-xl space-y-6">
                 <div className="space-y-1 border-b border-slate-800 pb-4">
                   <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-400">
                     <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                    <span>Commercial Equipment &amp; Material Standards</span>
+                    <span>Tools, Parts &amp; Georgia Code Compliance</span>
                   </div>
                   <h2 className="text-2xl font-black text-white">
-                    Industrial Materials &amp; Diagnostic Fleet Deployed for {service.title.replace(' Atlanta GA', '')}
+                    Commercial Tools &amp; Materials Used for {service.title.replace(' Atlanta GA', '')}
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                    We never install builder-grade plastics or uncertified overseas fittings. All installations feature ASTM-certified commercial materials backed by our 100% written warranty.
+                    Our trucks stock commercial-grade parts and code-approved fittings so repairs hold up long after the service call is complete.
                   </p>
                 </div>
 
@@ -504,20 +510,30 @@ export const ServiceDetailPage: React.FC = () => {
                   <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-2">
                     <strong className="text-emerald-400 font-bold text-xs uppercase tracking-wider block flex items-center gap-1.5">
                       <Wrench className="w-3.5 h-3.5 text-emerald-400" />
-                      Diagnostic &amp; Tooling Fleet
+                      Diagnostic &amp; Service Equipment
                     </strong>
                     <p className="text-slate-300 leading-relaxed">
-                      Spartan 4,000 PSI commercial hydro-jetters with root-cutting warthog nozzles, Ridgid SeeSnake HD self-leveling color cameras with 512Hz sonde locators, and SubSurface acoustic leak detection sensors.
+                      {service.slug.includes('drain') || service.slug.includes('sewer')
+                        ? 'Spartan 4,000 PSI hydro-jetters with root-cutting nozzles, Ridgid SeeSnake HD self-leveling sewer cameras, and 512Hz underground locators.'
+                        : service.slug.includes('water-heater') || service.slug.includes('gas')
+                        ? 'Digital gas manometers, combustible gas leak detectors, combustion analyzers, and calibrated water pressure gauges.'
+                        : service.slug.includes('leak') || service.slug.includes('pipe') || service.slug.includes('repipe')
+                        ? 'SubSurface ultrasonic acoustic leak detectors, thermal infrared cameras, ProPress copper crimpers, and Uponor PEX-a expansion tools.'
+                        : 'Ridgid diagnostic cameras, calibrated water pressure gauges, ProPress crimpers, and specialized fixture pullers stocked on every van.'}
                     </p>
                   </div>
 
                   <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-2">
                     <strong className="text-emerald-400 font-bold text-xs uppercase tracking-wider block flex items-center gap-1.5">
                       <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-                      Approved Pipe &amp; Fitting Alloys
+                      Stocked Parts &amp; Piping
                     </strong>
                     <p className="text-slate-300 leading-relaxed">
-                      Uponor ProPEX expansion PEX-a (ASTM F1960), heavy-gauge Type-L seamless copper (ASTM B88), Charlotte Pipe Schedule 40 DWV PVC, and lead-free dezincification-resistant brass ball valves.
+                      {service.slug.includes('water-heater')
+                        ? 'Rheem, Navien, and Bradford White replacement components, thermal expansion tanks, full-port brass shutoff valves, and copper flex connectors.'
+                        : service.slug.includes('drain') || service.slug.includes('sewer')
+                        ? 'Schedule 40 PVC, SDR-35 sewer pipe, Fernco shielded couplings, epoxy CIPP structural liners, and heavy-duty cleanout assemblies.'
+                        : 'Uponor ProPEX PEX-a (ASTM F1960), heavy-gauge Type-L copper (ASTM B88), lead-free brass quarter-turn ball valves, and OEM fixture cartridges.'}
                     </p>
                   </div>
 
@@ -527,7 +543,7 @@ export const ServiceDetailPage: React.FC = () => {
                       Governing Georgia Codes
                     </strong>
                     <p className="text-slate-300 leading-relaxed">
-                      2024 International Plumbing Code (IPC) with Georgia State Amendments (Rule 120-3-3), City of Atlanta Watershed Management Sanitary Standards, and Georgia Water Conservation Act flow ratings.
+                      2024 International Plumbing Code (IPC) with Georgia State Amendments (Rule 120-3-3), City of Atlanta Watershed standards, and local county permitting rules.
                     </p>
                   </div>
 
@@ -537,7 +553,7 @@ export const ServiceDetailPage: React.FC = () => {
                       Written Warranty &amp; Insurance
                     </strong>
                     <p className="text-slate-300 leading-relaxed">
-                      Every installation includes an itemized written warranty covering parts and labor. We carry full commercial liability coverage and Georgia Workers' Compensation.
+                      Every completed job includes an itemized written workmanship warranty on your work order, backed by commercial general liability and Workers&apos; Compensation coverage.
                     </p>
                   </div>
                 </div>
@@ -554,8 +570,8 @@ export const ServiceDetailPage: React.FC = () => {
 
               {/* Related Symptoms & Problem to Solution Cross-Linking */}
               <RelatedSolutionsBySymptom 
-                title={`Related Atlanta Plumbing Malfunctions & Diagnostics`}
-                subtitle={`Explore other common emergency symptoms frequently diagnosed alongside ${service.title.replace(' Atlanta GA', '')}.`}
+                title={`Other Common Atlanta Plumbing Problems & Fixes`}
+                subtitle={`See related repair guides often booked alongside ${service.title.replace(' Atlanta GA', '')}.`}
               />
 
               {/* Service FAQs */}

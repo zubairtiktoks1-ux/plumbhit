@@ -48,7 +48,7 @@ export const STATIC_ROUTE_SEO = {
   services: (): MetaTagProps => ({
     title: 'Book 19 Plumbing Services Atlanta GA | Same-Day Repairs',
     description:
-      'Schedule licensed Atlanta plumbers for emergency leaks, drain cleaning, water heaters & sewer repair. Written on-site quotes. Call (877) 549-0728.',
+      'Need a licensed Atlanta plumber for burst leaks, clogged drains, water heaters, or sewer repair? Get a clear written quote first: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/services`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
@@ -72,7 +72,7 @@ export const STATIC_ROUTE_SEO = {
   serviceArea: (): MetaTagProps => ({
     title: 'Hire Local Plumbers Across 33 Atlanta Zones | 25-Min Fix',
     description:
-      'Book 24/7 plumbers in Buckhead, Midtown, Decatur, Sandy Springs & 29 Metro Atlanta cities. Same-day leak, drain & sewer fixes: (877) 549-0728.',
+      'Find a 24/7 plumber in Buckhead, Midtown, Decatur, Sandy Springs & 29 Metro Atlanta neighborhoods. Fast leak, drain & sewer fixes: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/service-area`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',

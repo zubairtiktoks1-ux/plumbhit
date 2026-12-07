@@ -1,6 +1,5 @@
 export interface BusinessInfo {
   name: string;
-  legalName: string;
   tagline: string;
   phone: string;
   formattedPhone: string;

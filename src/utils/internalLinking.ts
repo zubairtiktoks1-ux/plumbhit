@@ -169,7 +169,7 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
   'how-to-prevent-frozen-pipes-in-georgia': { primary: 'emergency-plumbing', secondary: 'pipe-repair' },
   'water-heater-repair-vs-replacement': { primary: 'water-heater-repair', secondary: 'water-heater-installation' },
   'best-ways-to-avoid-drain-clogs': { primary: 'drain-cleaning', secondary: 'sewer-repair' },
-  'tankless-vs-tank-water-heaters-atlanta': { primary: 'water-heater-installation', secondary: 'water-heater-repair' },
+  'tankless-vs-tank-water-heaters-atlanta': { primary: 'tankless-water-heater-installation', secondary: 'water-heater-installation' },
   'hydro-jetting-vs-snaking-sewer-lines': { primary: 'drain-cleaning', secondary: 'sewer-repair' },
   'signs-of-slab-leak-atlanta-homes': { primary: 'leak-detection', secondary: 'pipe-repair' },
   'polybutylene-pipe-replacement-guide-atlanta': { primary: 'repiping', secondary: 'pipe-repair' },
