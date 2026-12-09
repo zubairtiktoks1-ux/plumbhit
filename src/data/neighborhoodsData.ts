@@ -11,7 +11,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30303', '30308', '30312', '30313', '30314'],
     county: 'Fulton County',
     landmark: 'Centennial Olympic Park & Georgia State University',
-    intro: 'Downtown Atlanta is the bustling urban core of Metro Atlanta, packed with high-rise residential condos, commercial office towers, historic loft conversions, and major sports arenas. Plumbing in Downtown Atlanta presents unique challenges—including high water pressure in multi-story buildings, complex commercial stack drainage, and strict HOA access guidelines. Atlanta Plumbing provides rapid 24/7 plumbing repair across Downtown Atlanta.',
+    intro: 'Downtown Atlanta is the urban core of Metro Atlanta, filled with high-rise residential condos, commercial office towers, historic loft conversions, and entertainment venues. Plumbing in Downtown Atlanta presents distinct challenges—including high municipal pressure in multi-story buildings, vertical drain stack blockages, and HOA shutoff coordination. Atlanta Plumbing Services provides 24/7 plumbing repair across Downtown Atlanta.',
     housingTypes: 'High-rise residential condos, loft conversions, historic mid-rises, commercial office spaces, and student housing.',
     commonPlumbingIssues: [
       'High water pressure spikes causing pressure reducing valve (PRV) failures in high-rises',
@@ -50,7 +50,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     faqs: [
       {
         question: 'Do you work with Downtown Atlanta condo HOA insurance and parking rules?',
-        answer: 'Yes! Our plumbers carry full full commercial liability insurance and are familiar with Downtown condo loading dock, elevator reservation, and HOA water shutoff requirements.'
+        answer: 'Yes! Our plumbers carry full commercial liability insurance and are familiar with Downtown condo loading dock, elevator reservation, and HOA water shutoff requirements.'
       },
       {
         question: 'How fast can you respond to a water leak in a Downtown Atlanta loft?',
@@ -58,7 +58,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1575917649705-5b59aaa12e6b?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Downtown Atlanta, GA'
   },
   {
     id: 'midtown-atlanta',
@@ -70,7 +70,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30308', '30309', '30363'],
     county: 'Fulton County',
     landmark: 'Piedmont Park & High Museum of Art',
-    intro: 'Midtown Atlanta is renowned for its vibrant arts district, luxury high-rise residential towers, tech campuses, and historic bungalows along Piedmont Park. Plumbing repairs in Midtown demand absolute precision—whether navigating delicate tile finishes in luxury condo bathrooms or servicing high-volume commercial kitchens along Peachtree Street. Atlanta Plumbing is Midtown\'s trusted 24/7 master plumbing partner.',
+    intro: 'Midtown Atlanta combines high-rise residential towers and tech offices along Peachtree Street with historic bungalows near Piedmont Park. Plumbing calls in Midtown require careful work around finished tile and multi-unit risers as well as high-volume commercial kitchen drains. Atlanta Plumbing Services provides 24/7 licensed plumbing dispatch across Midtown Atlanta.',
     housingTypes: 'Luxury high-rise residential towers, modern apartment complexes, mid-century homes near Piedmont Park, and commercial retail.',
     commonPlumbingIssues: [
       'Silent water leaks in luxury condo bathroom subfloors',
@@ -117,7 +117,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Midtown Atlanta, GA'
   },
   {
     id: 'buckhead',
@@ -129,7 +129,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30305', '30319', '30326', '30327', '30342'],
     county: 'Fulton County',
     landmark: 'Lenox Square, Phipps Plaza & Governor\'s Mansion',
-    intro: 'Buckhead is Atlanta\'s premier neighborhood, famous for sprawling luxury estates, high-end shopping districts, and historic architecture. Plumbing systems in Buckhead often feature multi-bathroom luxury setups, recirculating hot water loops, custom gas fire features, and extensive underground sewer laterally runs surrounded by mature oak trees. Atlanta Plumbing provides white-glove, master-licensed plumbing solutions across Buckhead.',
+    intro: 'Buckhead features large residential estates, historic Tudor homes, and high-rise residences surrounded by mature oak trees. Plumbing systems in Buckhead frequently include multi-bathroom layouts, hot water recirculation loops, outdoor gas appliances, and long underground sewer lateral runs susceptible to tree roots. Atlanta Plumbing Services provides 24/7 master-licensed plumbing solutions across Buckhead.',
     housingTypes: 'Multi-million dollar luxury estates, historic Tudor homes, custom new builds, and upscale gated communities.',
     commonPlumbingIssues: [
       'Tree root intrusion in long sewer main laterals from mature oak trees',
@@ -167,8 +167,8 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     ],
     faqs: [
       {
-        question: 'Do you offer white-glove floor protection for Buckhead estate homes?',
-        answer: 'Absolutely. Our plumbers wear shoe covers, lay padded floor runners, and use drop cloths on all surfaces to keep your Buckhead home spotless.'
+        question: 'Do you use floor and surface protection inside Buckhead homes?',
+        answer: 'Yes. Our plumbers wear shoe covers, lay padded floor runners, and use drop cloths on work surfaces to keep your Buckhead home clean.'
       },
       {
         question: 'Why does it take so long to get hot water to my Buckhead master bath?',
@@ -176,7 +176,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Buckhead, Atlanta, GA'
   },
   {
     id: 'virginia-highland',
@@ -188,7 +188,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30306'],
     county: 'Fulton / DeKalb County',
     landmark: 'Virginia-Highland Shops & Orme Park',
-    intro: 'Virginia-Highland ("VaHi") is famed for its walkable bungalow shopping streets, historic 1920s Craftsman homes, and vibrant community spirit. Many historic homes in Virginia-Highland still house legacy galvanized iron pipes, clay sewer lines, or uninsulated crawlspace water lines. Atlanta Plumbing specializes in preserving historic charm while upgrading plumbing infrastructure to modern reliability.',
+    intro: 'Virginia-Highland ("VaHi") is known for walkable streets, historic 1920s Craftsman bungalows, and older residential infrastructure. Many homes in Virginia-Highland still house legacy galvanized iron supply pipes, clay sewer laterals, or uninsulated crawlspace water lines. Atlanta Plumbing Services upgrades historic plumbing infrastructure to modern code reliability while preserving original finishes.',
     housingTypes: '1920s Craftsman bungalows, renovated historic homes, Tudor cottages, and boutique apartments.',
     commonPlumbingIssues: [
       'Galvanized water pipes restricted by internal rust scale',
@@ -231,7 +231,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Virginia-Highland, Atlanta, GA'
   },
   {
     id: 'inman-park',
@@ -243,7 +243,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30307'],
     county: 'Fulton County',
     landmark: 'Krog Street Market & Atlanta BeltLine Eastside Trail',
-    intro: 'Inman Park is Atlanta\'s first planned suburb, famous for grand Victorian mansions, lush parks, and proximity to the Atlanta BeltLine and Krog Street Market. Plumbing in Inman Park requires deep expertise in working with historic structures, clay sewer pipes, and modern commercial kitchen spaces along the BeltLine. Atlanta Plumbing is proud to be Inman Park\'s trusted local plumber.',
+    intro: 'Inman Park blends restored Victorian mansions and Craftsman cottages with commercial kitchens and residential lofts along the Atlanta BeltLine and Krog Street Market. Plumbing in Inman Park often involves vertical cast-iron stacks, root-affected clay sewer laterals, and high-use commercial grease lines. Atlanta Plumbing Services provides 24/7 licensed plumbing dispatch across Inman Park.',
     housingTypes: 'Restored Victorian mansions, Craftsman homes, BeltLine modern lofts, and trendy dining venues.',
     commonPlumbingIssues: [
       'Cast iron stack pipe cracking inside historic Victorian walls',
@@ -286,7 +286,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Inman Park, Atlanta, GA'
   },
   {
     id: 'old-fourth-ward',
@@ -298,7 +298,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30312', '30308'],
     county: 'Fulton County',
     landmark: 'Ponce City Market & Historic Fourth Ward Park',
-    intro: 'Old Fourth Ward (O4W) is one of Atlanta\'s most dynamic neighborhoods, blending historic industrial brick lofts, new urban residential apartments, Ponce City Market, and the Atlanta BeltLine. Plumbing in O4W spans from historic cast iron lines to ultra-modern eco-friendly fixture setups. Atlanta Plumbing provides fast 24/7 plumbing dispatch throughout Old Fourth Ward.',
+    intro: 'Old Fourth Ward (O4W) blends converted industrial brick lofts, multi-family apartments, Ponce City Market, and BeltLine corridors. Plumbing systems in O4W range from century-old cast iron drain risers to modern pressurized condo supply manifolds. Atlanta Plumbing Services provides 24/7 plumbing dispatch throughout Old Fourth Ward.',
     housingTypes: 'Converted industrial brick lofts, modern mid-rise apartments, renovated urban bungalows, and Ponce City Market commercial spaces.',
     commonPlumbingIssues: [
       'High water usage strain on water heaters in multi-tenant lofts',
@@ -341,7 +341,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Old Fourth Ward, Atlanta, GA'
   },
   {
     id: 'decatur',
@@ -353,7 +353,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30030', '30032', '30033'],
     county: 'DeKalb County',
     landmark: 'Decatur Square & Agnes Scott College',
-    intro: 'Decatur is a historic city within Metro Atlanta known for top-rated schools, lively Decatur Square dining, and tree-lined neighborhoods of brick ranches and Craftsman homes. DeKalb County plumbing infrastructure faces challenges from mature tree root systems and aging municipal sewer connections. Atlanta Plumbing provides full-service plumbing repair across Decatur GA.',
+    intro: 'Decatur features mid-century brick ranches, historic Craftsman homes, and commercial storefronts around Decatur Square. DeKalb County plumbing infrastructure frequently faces mature tree root intrusion in terracotta sewer lines and corroded galvanized water supply piping. Atlanta Plumbing Services provides full-service plumbing repair across Decatur, GA.',
     housingTypes: 'Mid-century brick ranches, historic Craftsman homes, new infill modern builds, and commercial Square storefronts.',
     commonPlumbingIssues: [
       'Severe tree root intrusion in DeKalb County sewer laterals',
@@ -381,7 +381,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
             "issue": "1920s Bungalow Terracotta Sewer Line Oak Root Intrusion",
             "neighborhoodContext": "Historic Decatur neighborhoods like Oakhurst and Winnona Park feature majestic 80-year-old water oaks whose root systems infiltrate fragile clay pipe joints.",
-            "solution": "Continuous color HD video camera inspection, 4,000 PSI hydro-jetting root excision, followed by seamless CIPP epoxy trenchless pipe lining without digging up landscaping.",
+            "solution": "Continuous color HD video camera inspection, 4,000 PSI hydro-jetting root excision, followed by jointless CIPP epoxy trenchless pipe lining without digging up landscaping.",
       },
       {
             "issue": "Corroded Galvanized Water Supply Low Flow & Rust Discoloration",
@@ -396,7 +396,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Decatur, GA'
   },
   {
     id: 'sandy-springs',
@@ -408,7 +408,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30328', '30338', '30350', '30342'],
     county: 'Fulton County',
     landmark: 'City Springs & Chattahoochee River National Recreation Area',
-    intro: 'Sandy Springs borders the Chattahoochee River north of Buckhead, boasting expansive residential subdivisions, estate homes, corporate headquarters, and vibrant shopping centers. With homes built across various decades, Sandy Springs residents frequently encounter slab leaks, aging water heaters, and sewer lateral issues. Atlanta Plumbing delivers fast, reliable plumbing in Sandy Springs GA.',
+    intro: 'Sandy Springs extends along the Chattahoochee River north of Buckhead, encompassing established 1960s–1980s subdivisions, riverfront homes, townhomes, and commercial offices. Property owners in Sandy Springs routinely contend with under-slab copper leaks, aging water heaters, and elevated supply pressure. Atlanta Plumbing Services delivers 24/7 licensed plumbing across Sandy Springs, GA.',
     housingTypes: 'Suburban single-family subdivisions, riverfront estates, townhomes, and office parks.',
     commonPlumbingIssues: [
       'Under-slab copper pipe leaks in 1970s split-level homes',
@@ -451,7 +451,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Sandy Springs, GA'
   },
   {
     id: 'alpharetta',
@@ -463,7 +463,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30004', '30005', '30009', '30022'],
     county: 'Fulton County',
     landmark: 'Avalon & Ameris Bank Amphitheatre',
-    intro: 'Alpharetta is North Fulton\'s thriving tech hub, celebrated for master-planned neighborhoods, top schools, and premier shopping at Avalon. Homes in Alpharetta benefit from modern plumbing layouts, but still experience water heater breakdowns, garbage disposal jams, gas line extensions, and outdoor irrigation backflow issues. Atlanta Plumbing provides 24/7 master plumbing across Alpharetta.',
+    intro: 'Alpharetta combines established North Fulton subdivisions, luxury townhomes, and commercial hubs near Avalon. Homes in Alpharetta frequently rely on tankless water heaters, multi-zone bathroom fixtures, outdoor gas lines, and irrigation backflow preventers that require routine service. Atlanta Plumbing Services provides 24/7 master plumbing across Alpharetta.',
     housingTypes: 'Modern master-planned subdivisions, executive estates, luxury townhomes, and commercial retail.',
     commonPlumbingIssues: [
       '10-12 year old water heaters leaking in executive homes',
@@ -506,7 +506,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Alpharetta, GA'
   },
   {
     id: 'roswell',
@@ -518,7 +518,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30075', '30076'],
     county: 'Fulton County',
     landmark: 'Canton Street Historic District & Vickery Creek',
-    intro: 'Roswell blends historic Southern charm along Canton Street with expansive family neighborhoods along the Chattahoochee River. Roswell plumbing systems range from historic mill village properties to mid-century ranches and modern riverfront estates. Atlanta Plumbing delivers reliable 24/7 plumbing repair throughout Roswell GA.',
+    intro: 'Roswell spans historic properties near Canton Street, mid-century brick ranches, and residential neighborhoods bordering the Chattahoochee River. Roswell homeowners frequently call for root-affected sewer lateral clearing, crawlspace freeze protection, and commercial kitchen plumbing along Canton Street. Atlanta Plumbing Services delivers 24/7 plumbing repair throughout Roswell, GA.',
     housingTypes: 'Historic Canton Street homes, mid-century brick ranches, riverfront estates, and commercial dining venues.',
     commonPlumbingIssues: [
       'Sewer line backups from mature pine and oak root systems',
@@ -561,7 +561,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Roswell, GA'
   },
   {
     id: 'marietta',
@@ -573,7 +573,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30060', '30062', '30064', '30066', '30067', '30068'],
     county: 'Cobb County',
     landmark: 'Marietta Square & Kennesaw Mountain',
-    intro: 'Marietta is the county seat of Cobb County, famous for historic Marietta Square, Kennesaw Mountain Battlefield, and diverse suburban neighborhoods. Marietta homes built in the 1970s and 1980s often contain polybutylene piping or aging galvanized water mains that require professional replacement. Atlanta Plumbing provides 24/7 plumbing service across Marietta.',
+    intro: 'Marietta is the county seat of Cobb County, spanning historic homes near Marietta Square, Kennesaw Mountain neighborhoods, and East Cobb subdivisions. Homes built in Marietta during the 1970s and 1980s often contain aging polybutylene or galvanized water lines that benefit from whole-home PEX-a repiping. Atlanta Plumbing Services provides 24/7 plumbing service across Marietta.',
     housingTypes: 'Historic Victorian homes near the Square, 1980s suburban subdivisions, East Cobb executive homes, and commercial retail.',
     commonPlumbingIssues: [
       'Burst polybutylene pipes in 1980s Marietta subdivisions',
@@ -612,11 +612,11 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     faqs: [
       {
         question: 'Do you replace polybutylene pipes in Marietta 1980s homes?',
-        answer: 'Yes! We are Cobb County\'s leading repipe specialists, replacing defective polybutylene with top-tier Uponor PEX-a piping.'
+        answer: 'Yes! Our Cobb County repiping crews replace defective polybutylene piping with Uponor PEX-a expansion systems.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Marietta, GA'
   },
   {
     id: 'smyrna',
@@ -628,7 +628,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30080', '30081', '30082'],
     county: 'Cobb County',
     landmark: 'Market Village, Truist Park & The Battery Atlanta, Silver Comet Trail',
-    intro: 'Smyrna, affectionately known as the "Jonquil City", is a thriving Cobb County community situated just northwest of Atlanta near Truist Park and The Battery. Smyrna features a diverse mix of mid-century brick ranches, historic downtown cottages, and dense modern townhomes. Plumbing systems in Smyrna frequently encounter high Cobb County water pressure, aging galvanized pipes, and sewer root blockages. Atlanta Plumbing delivers licensed 24/7 emergency plumbing throughout Smyrna.',
+    intro: 'Smyrna sits just northwest of Atlanta near Truist Park and The Battery, combining mid-century brick ranches, Market Village cottages, and newer townhomes. Plumbing systems in Smyrna frequently face elevated Cobb County water pressure, aging galvanized supply pipes, and tree root intrusion in older sewer laterals. Atlanta Plumbing Services delivers licensed 24/7 emergency plumbing throughout Smyrna.',
     housingTypes: '1950s-1970s brick ranch homes, modern craftsman townhomes, historic cottages near Market Village, and multi-family developments.',
     commonPlumbingIssues: [
       'High municipal water pressure (90-115 PSI) causing PRV failure and pipe hammering',
@@ -682,7 +682,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Smyrna GA emergency master plumber repairing water heater and replacing pressure reducing valve'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Smyrna, GA'
   },
   {
     id: 'east-point',
@@ -694,7 +694,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30344'],
     county: 'Fulton County',
     landmark: 'Historic Downtown East Point & Hartsfield-Jackson Airport',
-    intro: 'East Point is a historic South Fulton city adjacent to Hartsfield-Jackson Atlanta International Airport. With charming historic bungalows and mid-century homes undergoing active renovation, East Point residents frequently rely on plumbing upgrades, sewer line camera checks, and emergency leak repairs. Atlanta Plumbing provides 24/7 service in East Point.',
+    intro: 'East Point is a South Fulton city adjacent to Hartsfield-Jackson Atlanta International Airport, with brick bungalows, Craftsman cottages, and mid-century homes undergoing renovation. Homeowners in East Point frequently rely on drain pipe upgrades, sewer camera inspections, and emergency leak repairs. Atlanta Plumbing Services provides 24/7 plumbing dispatch in East Point.',
     housingTypes: '1940s brick bungalows, Craftsman cottages, updated ranches, and airport commercial logistics spaces.',
     commonPlumbingIssues: [
       'Aging cast iron drain pipes developing cracks and scale',
@@ -727,7 +727,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
             "issue": "Municipal Lead Service Line & Gate Valve Seizure",
             "neighborhoodContext": "Older residences near Main Street feature frozen brass gate valves and aging service lines requiring compliance with the EPA Lead and Copper Rule Improvements.",
-            "solution": "Excavation and replacement of old gate valve with full-port quarter-turn Apollo ball valve and seamless K-copper or CTS PEX service line.",
+            "solution": "Excavation and replacement of old gate valve with full-port quarter-turn Apollo ball valve and jointless K-copper or CTS PEX service line.",
       }
 ],
     faqs: [
@@ -737,7 +737,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving East Point, GA'
   },
   {
     id: 'college-park',
@@ -749,7 +749,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30337', '30349'],
     county: 'Fulton / Clayton County',
     landmark: 'Woodward Academy & Gateway Center Arena',
-    intro: 'College Park is home to Georgia\'s fourth largest historic district, Woodward Academy, and key airport hospitality corridors. College Park homes require historic preservation expertise when updating plumbing lines. Atlanta Plumbing delivers top-tier residential and commercial plumbing across College Park.',
+    intro: 'College Park encompasses historic residential blocks near Woodward Academy alongside busy hotel and hospitality corridors near the airport. Older homes in College Park often need careful repiping around original woodwork, while hotels require dependable commercial water heater and backflow service. Atlanta Plumbing Services delivers residential and commercial plumbing across College Park.',
     housingTypes: 'Historic Victorian and Craftsman homes, mid-century residences, and hotel/commercial properties.',
     commonPlumbingIssues: [
       'Corroded galvanized water pipes in historic homes',
@@ -792,7 +792,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving College Park, GA'
   },
   {
     id: 'johns-creek',
@@ -804,7 +804,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30005', '30022', '30097'],
     county: 'Fulton County',
     landmark: 'Autrey Mill Nature Preserve & Atlanta Athletic Club',
-    intro: 'Johns Creek is an affluent North Fulton city known for pristine gated golf communities, top-ranking public schools, and luxury executive homes. Johns Creek plumbing systems require expert care for multi-bathroom water pressure management, tankless water heater flushing, and gas line additions. Atlanta Plumbing serves Johns Creek with distinction.',
+    intro: 'Johns Creek features golf-community estates and large single-family subdivisions across North Fulton County. Plumbing calls in Johns Creek frequently involve multi-bathroom water pressure regulation, annual tankless water heater descaling, and outdoor gas line additions. Atlanta Plumbing Services provides 24/7 licensed plumbing dispatch across Johns Creek.',
     housingTypes: 'Luxury golf community estates, executive single-family subdivisions, and modern commercial hubs.',
     commonPlumbingIssues: [
       'Tankless water heater mineral scale buildup requiring descaling',
@@ -847,7 +847,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Johns Creek, GA'
   },
   {
     id: 'peachtree-corners',
@@ -859,7 +859,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30092', '30071'],
     county: 'Gwinnett County',
     landmark: 'Town Center & Technology Park Atlanta',
-    intro: 'Peachtree Corners is Gwinnett County\'s largest city, featuring Technology Park, master-planned residential communities along the Chattahoochee River, and vibrant Town Center retail. Atlanta Plumbing provides expert residential and commercial plumbing repair across Peachtree Corners.',
+    intro: 'Peachtree Corners is Gwinnett County\'s largest city, spanning Technology Park office campuses, established residential neighborhoods along the Chattahoochee River, and Town Center retail. Atlanta Plumbing Services provides residential and commercial plumbing repair across Peachtree Corners.',
     housingTypes: 'Suburban single-family homes, riverfront subdivisions, townhomes, and tech campus office buildings.',
     commonPlumbingIssues: [
       'Polybutylene pipe leaks in 1980s riverfront homes',
@@ -902,7 +902,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Peachtree Corners, GA'
   },
   {
     id: 'dunwoody',
@@ -914,7 +914,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30338', '30346', '30360'],
     county: 'DeKalb County',
     landmark: 'Perimeter Mall, Dunwoody Nature Center & Brook Run Park',
-    intro: 'Dunwoody is an affluent, highly desirable DeKalb County community located at the northern top of I-285 near Perimeter Center. Characterized by spacious 1960s-1980s colonial and mid-century ranch homes alongside luxury high-rise residences near Perimeter Mall, Dunwoody properties face unique plumbing challenges. From aging galvanized and cast iron pipes to extreme DeKalb municipal water pressure fluctuations, Atlanta Plumbing provides dependable 24/7 master plumbing service.',
+    intro: 'Dunwoody sits along the northern I-285 Perimeter corridor in DeKalb County, mixing spacious 1960s–1980s colonial and brick ranch homes with multi-story residences near Perimeter Mall. Homes here frequently face aging galvanized and cast-iron piping alongside DeKalb municipal pressure spikes. Atlanta Plumbing Services provides 24/7 licensed plumbing service across Dunwoody.',
     housingTypes: '1960s-1980s brick ranch homes, traditional two-story colonial homes, luxury high-rises at Perimeter Center, and modern infill estates.',
     commonPlumbingIssues: [
       'Pinhole leaks in aging copper lines embedded beneath slab foundations',
@@ -980,7 +980,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30319', '30324', '30329'],
     county: 'DeKalb County',
     landmark: 'Oglethorpe University & Town Brookhaven',
-    intro: 'Brookhaven is an upscale DeKalb County city featuring historic neighborhoods around Oglethorpe University alongside rapid modern luxury infill construction. Brookhaven homeowners trust Atlanta Plumbing for seamless plumbing repairs, sewer line replacements, and tankless water heater installations.',
+    intro: 'Brookhaven spans older residential neighborhoods around Oglethorpe University alongside newer custom-built homes and Town Brookhaven commercial properties. Brookhaven homeowners rely on Atlanta Plumbing Services for leak detection, sewer line replacements, and tankless water heater installations.',
     housingTypes: 'Historic stone homes, 1950s ranches, modern infill luxury builds, and Town Brookhaven mixed-use.',
     commonPlumbingIssues: [
       'Sewer lateral root blockages from mature trees',
@@ -1019,11 +1019,11 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     faqs: [
       {
         question: 'Do you offer emergency weekend plumbing in Brookhaven GA?',
-        answer: 'Yes! Atlanta Plumbing provides 24/7 live emergency dispatch across Brookhaven including Town Brookhaven and Historic Brookhaven.'
+        answer: 'Yes! Atlanta Plumbing Services provides 24/7 live emergency dispatch across Brookhaven including Town Brookhaven and Historic Brookhaven.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Brookhaven, GA'
   },
   {
     id: 'avondale-estates',
@@ -1035,7 +1035,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30002'],
     county: 'DeKalb County',
     landmark: 'Historic Tudor Village & Lake Avondale',
-    intro: 'Avondale Estates is a historic DeKalb County city famous for Tudor Revival architecture, Lake Avondale, and vibrant craft breweries. Historic homes in Avondale Estates demand specialized plumbing care to upgrade aging supply and sewer lines while preserving architectural integrity. Atlanta Plumbing is Avondale Estates\' local master plumber.',
+    intro: 'Avondale Estates features 1920s Tudor Revival homes, mid-century cottages, and small commercial properties near Lake Avondale. Older properties in Avondale Estates often require careful upgrading of corroded galvanized supply pipes and clay sewer laterals without disturbing original plaster walls. Atlanta Plumbing Services provides 24/7 licensed plumbing across Avondale Estates.',
     housingTypes: '1920s Tudor Revival homes, mid-century cottages, and local commercial shops.',
     commonPlumbingIssues: [
       'Corroded galvanized water pipes requiring repiping',
@@ -1063,7 +1063,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
             "issue": "Historic Tudor Terracotta Sewer Line Root Choke & Collapse",
             "neighborhoodContext": "Avondale Estates English Tudor homes constructed in the 1920s feature vitreous clay sewer pipes that have fractured from centuries-old tree roots.",
-            "solution": "Trenchless CIPP pull-in-place pipe restoration creating a seamless structural epoxy pipe within the existing clay conduit.",
+            "solution": "Trenchless CIPP pull-in-place pipe restoration creating a jointless structural epoxy pipe within the existing clay conduit.",
       },
       {
             "issue": "Original Brass Faucet Thread Stripping & Valve Stem Calcification",
@@ -1078,7 +1078,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Avondale Estates, GA'
   },
   {
     id: 'candler-park',
@@ -1090,7 +1090,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30307'],
     county: 'Fulton / DeKalb County',
     landmark: 'Candler Park Golf Course & Mulberry Fields',
-    intro: 'Candler Park is a beloved Intown Atlanta neighborhood listed on the National Register of Historic Places. Known for Craftsman bungalows, tree-canopied streets, and community parks, Candler Park homes face typical historic plumbing issues like root-filled sewer laterals and aging water lines. Atlanta Plumbing provides expert plumbing service across Candler Park.',
+    intro: 'Candler Park is a historic Intown Atlanta neighborhood characterized by 1920s Craftsman bungalows and mature hardwood trees. Older homes throughout Candler Park frequently encounter tree-root intrusion in vitrified clay sewer laterals and low flow from aging galvanized pipes. Atlanta Plumbing Services provides 24/7 plumbing dispatch across Candler Park.',
     housingTypes: '1920s Craftsman bungalows, Victorian cottages, and modern infill residences.',
     commonPlumbingIssues: [
       'Root intrusion in clay sewer lateral lines from oak trees',
@@ -1133,7 +1133,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Atlanta Plumbing service van dispatched for emergency plumbing repair in Georgia'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Candler Park, Atlanta, GA'
   },
   {
     id: 'stockbridge',
@@ -1145,7 +1145,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30281', '30253'],
     county: 'Henry County',
     landmark: 'Eagles Landing, Panola Mountain State Park & Memorial Park',
-    intro: 'Stockbridge is a thriving South Metro Atlanta community in Henry County, featuring established master-planned golf subdivisions like Eagles Landing alongside spacious acreage properties. Plumbing challenges in Stockbridge range from high municipal water pressure delivered by the Henry County Water Authority (HCWA) to private septic tank and drain field maintenance in established subdivisions. Atlanta Plumbing provides rapid 25-minute emergency plumbing dispatch across Stockbridge and Henry County.',
+    intro: 'Stockbridge is a growing South Metro Atlanta community in Henry County, featuring master-planned golf subdivisions like Eagles Landing alongside larger acreage lots. Plumbing service calls in Stockbridge range from high municipal water pressure delivered by the Henry County Water Authority (HCWA) to septic lateral backups and underground clay soil shifts. Atlanta Plumbing Services provides 25–35 minute emergency dispatch across Stockbridge and Henry County.',
     housingTypes: 'Golf course single-family homes in Eagles Landing, mid-century ranch homes, modern subdivisions, and acreage properties on private septic.',
     commonPlumbingIssues: [
       'High municipal water pressure spikes (85-110 PSI) blowing out pressure reducing valves (PRVs)',
@@ -1211,7 +1211,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30214', '30215'],
     county: 'Fayette County',
     landmark: 'Trilith Studios (Pinewood), Historic Downtown Fayetteville Square & Lake Horton',
-    intro: 'Fayetteville is the premier residential and creative hub of Fayette County, celebrated for historic downtown architecture, beautiful lakeside estates, and the world-class Trilith film and media community. Plumbing systems across Fayetteville span vintage downtown homes, custom lakefront properties on private septic, and modern master-planned neighborhoods. Atlanta Plumbing delivers dependable 24/7 plumbing service with clear written on-site estimates throughout Fayetteville.',
+    intro: 'Fayetteville serves as the county seat of Fayette County, encompassing older downtown properties, lakefront residences on private septic, and planned communities near Trilith. Plumbing systems across Fayetteville span vintage downtown copper and galvanized lines as well as modern high-demand tankless installations. Atlanta Plumbing Services delivers 24/7 plumbing service with itemized written estimates throughout Fayetteville.',
     housingTypes: 'Custom brick single-family residences, historic downtown cottages, luxury lakefront homes, and master-planned urban communities at Trilith.',
     commonPlumbingIssues: [
       'Pinhole leaks in aging copper lines beneath slab foundations',
@@ -1257,11 +1257,11 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       },
       {
         question: 'Do you replace polybutylene pipes in 1980s Fayetteville homes?',
-        answer: 'Absolutely. We specialize in turn-key whole-house PEX repiping with minimal drywall disruption, backed by a 25-year manufacturer pipe warranty and our 100% satisfaction guarantee.'
+        answer: 'Yes. We complete whole-home PEX-a repiping with minimal drywall disruption, backed by a 25-year manufacturer pipe warranty on Uponor PEX-a and our written workmanship warranty.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Fayetteville GA emergency plumbing service van for residential water heater and repiping'
+    imageAlt: 'Atlanta Plumbing Services dispatch truck serving Fayetteville, GA'
   },
   {
     id: 'snellville',
@@ -1273,7 +1273,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30039', '30078'],
     county: 'Gwinnett County',
     landmark: 'Briscoe Park, Snellville Towne Center & Scenic Highway Corridor',
-    intro: 'Snellville is one of Gwinnett County\'s most established and rapidly growing suburban centers, situated along the bustling Scenic Highway (GA-124) and US-78 corridor. Homes in Snellville face distinct plumbing challenges, including high water pressure from the Gwinnett County Department of Water Resources (DWR) distribution network, brittle polybutylene piping in established subdivisions, and water heater failures caused by thermal expansion. Atlanta Plumbing delivers licensed, master-certified emergency plumbing across Snellville 24/7.',
+    intro: 'Snellville is an established Gwinnett County suburban center situated along Scenic Highway (GA-124) and US-78. Homes in Snellville routinely deal with high water pressure from Gwinnett County Department of Water Resources (DWR) mains, brittle 1980s–1990s polybutylene piping, and thermal-expansion water heater stress. Atlanta Plumbing Services delivers licensed 24/7 emergency plumbing across Snellville.',
     housingTypes: 'Established 1980s-2000s two-story brick and siding homes, swim/tennis subdivisions, ranch-style slab homes, and modern townhomes.',
     commonPlumbingIssues: [
       'Extreme water pressure spikes (90-120 PSI) leading to failed PRVs and leaking appliances',
@@ -1335,7 +1335,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30269', '30270'],
     county: 'Fayette County',
     landmark: 'Lake Peachtree, The Avenue Peachtree City & 100+ Miles of Multi-Use Cart Paths',
-    intro: 'Peachtree City is world-famous for its master-planned village layout connected by over 100 miles of multi-use golf cart paths surrounding Lake Peachtree and Lake Kedron. Plumbing needs across Peachtree City\'s villages (Braelinn, Aberdeen, Glenloch, Kedron, and Wilksmoor) center on aging 1970s-1990s copper slab plumbing, high-efficiency tankless water heater retrofits, and municipal backflow compliance. Atlanta Plumbing delivers licensed 24/7 emergency dispatch throughout Peachtree City.',
+    intro: 'Peachtree City is known for its planned village communities connected by cart paths around Lake Peachtree and Lake Kedron. Plumbing work across Braelinn, Aberdeen, Glenloch, Kedron, and Wilksmoor regularly involves aging 1970s–1990s under-slab copper lines, tankless water heater retrofits, and annual irrigation backflow compliance. Atlanta Plumbing Services delivers licensed 24/7 emergency dispatch throughout Peachtree City.',
     housingTypes: 'Master-planned single-family golf communities, lakefront executive properties, mid-century ranch homes, and modern village townhomes.',
     commonPlumbingIssues: [
       'Pinhole leaks in pressurized copper lines embedded under slab foundations',
@@ -1396,7 +1396,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30144', '30152', '30156'],
     county: 'Cobb County',
     landmark: 'Kennesaw Mountain National Battlefield Park & Kennesaw State University (KSU)',
-    intro: 'Kennesaw is a historic and energetic Cobb County hub featuring established suburban neighborhoods surrounding Kennesaw Mountain alongside dense modern student housing near KSU. Plumbing systems in Kennesaw frequently experience high municipal water pressure from Cobb County-Marietta Water Authority (CCMWA) trunk lines, polybutylene pipe splits in 1980s-1990s subdivisions, and kitchen grease clogs in multi-family student properties. Atlanta Plumbing provides 24/7 certified master plumbing dispatch across Kennesaw.',
+    intro: 'Kennesaw combines established Cobb County neighborhoods near Kennesaw Mountain with dense multi-family and student housing near Kennesaw State University. Plumbing calls in Kennesaw frequently involve high municipal water pressure from Cobb County-Marietta Water Authority (CCMWA) mains, aging polybutylene lines in 1980s subdivisions, and kitchen grease stoppages. Atlanta Plumbing Services provides 24/7 licensed plumbing dispatch across Kennesaw.',
     housingTypes: '1980s-2000s two-story suburban homes, ranch homes with basements, modern KSU student apartment complexes, and historic downtown cottages.',
     commonPlumbingIssues: [
       'High municipal water pressure spikes (90-115 PSI) wearing out pressure reducing valves (PRVs)',
@@ -1458,7 +1458,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30188', '30189'],
     county: 'Cherokee County',
     landmark: 'Downtown Woodstock Amphitheater, Towne Lake & Olde Rope Mill Park',
-    intro: 'Woodstock is one of Metro Atlanta\'s most celebrated suburban communities, featuring a historic walkable downtown alongside expansive master-planned golf and lake neighborhoods in Towne Lake. Residential plumbing in Woodstock spans 1990s slab homes with aging polybutylene or copper piping, lakefront properties with specialized drainage, and modern mixed-use townhomes downtown. Atlanta Plumbing is Woodstock\'s premier 24/7 master plumbing contractor.',
+    intro: 'Woodstock combines a walkable downtown district with large lake and golf communities around Towne Lake. Residential plumbing calls in Woodstock commonly address 1990s slab leaks, aging polybutylene or copper supply piping, and root intrusion near mature pines. Atlanta Plumbing Services provides 24/7 master plumbing dispatch across Woodstock.',
     housingTypes: '1990s master-planned subdivisions in Towne Lake, historic downtown bungalows, modern mixed-use townhomes, and luxury single-family homes.',
     commonPlumbingIssues: [
       'Slab foundation water leaks in 1990s Towne Lake homes',
@@ -1520,7 +1520,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30096', '30097'],
     county: 'Gwinnett County',
     landmark: 'Historic Downtown Duluth Town Green, Infinite Energy / Gas South Arena & Chattahoochee River',
-    intro: 'Duluth is an energetic, culturally diverse hub in Gwinnett County, blending a historic town green with thriving commercial corridors along Buford Highway and Peachtree Industrial Boulevard. Plumbing in Duluth requires expertise in both residential homes—facing high municipal water pressure from Gwinnett DWR—and high-volume commercial kitchens requiring grease interceptor maintenance and backflow testing. Atlanta Plumbing delivers licensed 24/7 plumbing services across Duluth.',
+    intro: 'Duluth pairs a historic town green and established Gwinnett County subdivisions with busy restaurant and retail corridors along Buford Highway and Peachtree Industrial Boulevard. Plumbing service in Duluth spans high-pressure residential PRV and repiping repairs as well as commercial grease trap hydro-jetting and backflow testing. Atlanta Plumbing Services delivers licensed 24/7 plumbing across Duluth.',
     housingTypes: 'Luxury riverfront single-family homes, established 1980s-1990s subdivisions, modern townhome developments, and high-density retail/restaurant centers.',
     commonPlumbingIssues: [
       'Excessive water pressure (90-120 PSI) causing PRV failure and pipe knocking',
@@ -1582,7 +1582,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30024'],
     county: 'Gwinnett / Forsyth County',
     landmark: 'Suwanee Town Center Park, George Pierce Park & Settles Bridge Park on Chattahoochee',
-    intro: 'Suwanee is consistently ranked among America\'s best places to live, celebrated for its vibrant Town Center, award-winning parks, and upscale master-planned neighborhoods. Plumbing in Suwanee demands high craftsmanship—ranging from luxury multi-head walk-in showers and high-capacity tankless water heaters to Gwinnett County PRV water pressure regulation and whole-home filtration. Atlanta Plumbing delivers white-glove 24/7 master plumbing service throughout Suwanee.',
+    intro: 'Suwanee includes live-work townhomes around Town Center, riverfront neighborhoods, and golf-course subdivisions across Gwinnett and Forsyth counties. Residential plumbing in Suwanee frequently involves multi-head shower valves, high-capacity tankless water heaters, Gwinnett County PRV calibration, and whole-home water filtration. Atlanta Plumbing Services delivers 24/7 master plumbing service throughout Suwanee.',
     housingTypes: 'Upscale executive single-family estates, golf course communities (Laurel Springs, Rivermoore Park), modern townhomes at Town Center, and riverfront properties.',
     commonPlumbingIssues: [
       'High municipal water pressure spikes damaging luxury fixture cartridges and water heaters',
@@ -1644,7 +1644,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30043', '30044', '30045', '30046'],
     county: 'Gwinnett County',
     landmark: 'Historic Lawrenceville Square, Aurora Theatre & Gwinnett County Government Center',
-    intro: 'Lawrenceville is the historic county seat and geographical heart of Gwinnett County, characterized by a vibrant historic downtown square surrounded by extensive residential subdivisions developed between the 1970s and present day. Common plumbing challenges in Lawrenceville include aging galvanized and polybutylene pipes in established neighborhoods, failing 50-gallon water heaters, and high water pressure from Gwinnett DWR transmission mains. Atlanta Plumbing delivers licensed 24/7 emergency dispatch throughout Lawrenceville.',
+    intro: 'Lawrenceville is the county seat of Gwinnett County, mixing older downtown properties with residential subdivisions built from the 1970s onward. Common plumbing problems in Lawrenceville include aging galvanized and polybutylene piping, corroded 50-gallon water heaters, and elevated supply pressure from Gwinnett DWR transmission mains. Atlanta Plumbing Services provides 24/7 emergency dispatch throughout Lawrenceville.',
     housingTypes: '1970s-1990s split-level and two-story suburban homes, historic downtown brick residences, modern swim/tennis subdivisions, and townhomes.',
     commonPlumbingIssues: [
       'Polybutylene water supply pipe failures causing catastrophic ceiling and drywall leaks',
@@ -1706,7 +1706,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30040', '30041'],
     county: 'Forsyth County',
     landmark: 'Sawnee Mountain Preserve, Lake Lanier Mary Alice Park & Cumming City Center',
-    intro: 'Cumming is the fast-growing seat of Forsyth County, situated along the picturesque shores of Lake Lanier and the foothills of Sawnee Mountain. Plumbing in Cumming encompasses luxury lakefront homes, rural properties on private well and septic systems, and modern master-planned communities along the GA-400 tech corridor. Atlanta Plumbing provides certified 24/7 master plumbing solutions across Cumming and South Forsyth.',
+    intro: 'Cumming is the county seat of Forsyth County, stretching along Lake Lanier and Sawnee Mountain toward the GA-400 corridor. Plumbing work in Cumming covers lakefront homes prone to winter line freezes, properties on private well and septic systems, and modern residential subdivisions. Atlanta Plumbing Services provides 24/7 master plumbing solutions across Cumming and South Forsyth.',
     housingTypes: 'Lake Lanier waterfront custom estates, mountain foothill single-family homes, modern swim/tennis master-planned communities, and acreage properties.',
     commonPlumbingIssues: [
       'Lakefront and foothill temperature swings causing winter pipe freeze-ups',
@@ -1768,7 +1768,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30134', '30135'],
     county: 'Douglas County',
     landmark: 'Historic Downtown Douglasville, Arbor Place Mall & Boundary Waters Park',
-    intro: 'Douglasville is the thriving commercial and residential center of Douglas County, situated along the I-20 West corridor. Plumbing systems in Douglasville range from municipal sewer connections managed by the Douglasville-Douglas County Water and Sewer Authority (WSA) to rural properties on private septic and well systems. Atlanta Plumbing provides 24/7 certified master plumbing service with clear written on-site estimates across Douglasville.',
+    intro: 'Douglasville is the commercial and residential hub of Douglas County along the I-20 West corridor. Plumbing systems in Douglasville range from municipal connections managed by the Douglasville-Douglas County Water and Sewer Authority (WSA) to rural properties on private septic and well systems. Atlanta Plumbing Services provides 24/7 licensed plumbing with written on-site estimates across Douglasville.',
     housingTypes: '1980s-2000s single-family suburban subdivisions, historic downtown residences, acreage estates with private septic, and modern townhomes.',
     commonPlumbingIssues: [
       'High municipal water pressure spikes from WSA transmission lines damaging PRVs',
@@ -1830,7 +1830,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30114', '30115'],
     county: 'Cherokee County',
     landmark: 'The Mill on Etowah, Historic Downtown Canton Square & Etowah River',
-    intro: 'Canton is the picturesque county seat of Cherokee County, nestled along the Etowah River with a vibrant adaptive-reuse mill district and rapid residential expansion. Homes in Canton face unique plumbing conditions—from historic downtown plumbing connections to rocky granite excavation for new water mains and well-to-sewer conversions. Atlanta Plumbing provides 24/7 licensed master plumbing throughout Canton.',
+    intro: 'Canton sits along the Etowah River in Cherokee County, combining adaptive-reuse mill buildings and historic downtown blocks with hillside residential subdivisions. Homes in Canton face rocky granite trenching conditions, well-water sediment scaling, and winter crawlspace freeze risks. Atlanta Plumbing Services provides 24/7 licensed master plumbing throughout Canton.',
     housingTypes: 'Historic downtown mill homes, luxury riverfront properties on the Etowah, modern master-planned golf communities (Woodmont, Bridgemill), and acreage estates.',
     commonPlumbingIssues: [
       'Hard water scaling and mineral deposits on tankless water heaters and fixtures',
@@ -1892,7 +1892,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     zipCodes: ['30263', '30265'],
     county: 'Coweta County',
     landmark: 'Historic Downtown Newnan Square, Ashley Park & Greenville Street Park',
-    intro: 'Newnan, renowned as the "City of Homes" in Coweta County, features magnificent antebellum and Victorian historic architecture alongside thriving modern subdivisions along the I-85 South corridor and Ashley Park. Plumbing in Newnan demands both delicate preservation techniques for historic estates and modern high-efficiency plumbing installations for new construction. Atlanta Plumbing provides 24/7 master-certified plumbing throughout Newnan.',
+    intro: 'Newnan is the county seat of Coweta County, mixing historic Victorian and antebellum homes with growing residential subdivisions along the I-85 South corridor and Ashley Park. Plumbing work in Newnan requires both careful repiping in older downtown residences and modern PRV or tankless service in newer neighborhoods. Atlanta Plumbing Services provides 24/7 master plumbing throughout Newnan.',
     housingTypes: 'Historic Victorian and antebellum estates, established 1980s-1990s subdivisions, modern master-planned communities, and rural acreage properties on septic.',
     commonPlumbingIssues: [
       'Aging galvanized supply pipes and cast iron drains in historic downtown homes',

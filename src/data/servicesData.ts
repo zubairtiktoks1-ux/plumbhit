@@ -176,9 +176,9 @@ Atlanta Plumbing Services utilizes heavy-duty professional drain cleaning equipm
     ],
     repairProcess: [
       { step: 1, title: 'Video Pipe Camera Inspection', description: 'We insert a high-definition fiber optic camera into your cleanout to locate the exact nature and depth of the clog.' },
-      { step: 2, title: 'Method Selection', description: 'Depending on whether the blockage is soft sludge or tough tree roots, we select motorized snaking or 3,500 PSI hydro-jetting.' },
-      { step: 3, title: 'Pristine Pipe Scouring', description: 'Our high-pressure hydro-jetter scours pipe walls 360 degrees, blasting away grease, scale, and root systems.' },
-      { step: 4, title: 'Verification Camera Pass', description: 'We perform a second video camera inspection to confirm the pipe is restored to 100% clear diameter.' }
+      { step: 2, title: 'Method Selection', description: 'Depending on whether the blockage is soft sludge or tough tree roots, we select motorized snaking or 4,000 PSI hydro-jetting.' },
+      { step: 3, title: 'Thorough Pipe Scouring', description: 'Our high-pressure hydro-jetter scours pipe walls 360 degrees, clearing grease, scale, and intruding root systems.' },
+      { step: 4, title: 'Verification Camera Pass', description: 'We perform a second video camera inspection to confirm the pipe is restored to full clear diameter.' }
     ],
     pricingFactors: [
       'Location of the clog (branch line vs main sewer stack)',
@@ -189,8 +189,8 @@ Atlanta Plumbing Services utilizes heavy-duty professional drain cleaning equipm
     whyChooseUs: [
       'Direct ground-level cleanout access for fast mechanical clearing',
       'Camera video proof before and after cleaning',
-      'Safe, eco-friendly method with zero chemical pipe damage',
-      'Written 1-year clear drain warranty on select services'
+      'Safe, chemical-free mechanical clearing that protects pipe walls',
+      'Itemized written workmanship warranty on qualifying drain clearings'
     ],
     faqs: [
       {
@@ -199,7 +199,7 @@ Atlanta Plumbing Services utilizes heavy-duty professional drain cleaning equipm
       },
       {
         question: 'What is hydro-jetting and when is it needed?',
-        answer: 'Hydro-jetting uses high-pressure water (up to 3,500 PSI) to scrub the inner walls of your drain pipes clean of all grease, mineral buildup, and tree roots. It is ideal for severe or recurring drain backups.'
+        answer: 'Hydro-jetting uses high-pressure water (up to 4,000 PSI) to scrub the inner walls of your drain pipes clean of grease, mineral buildup, and tree roots. It is ideal for severe or recurring drain backups.'
       }
     ],
     relatedServiceSlugs: ['sewer-repair', 'kitchen-plumbing', 'bathroom-plumbing', 'emergency-plumbing'],
@@ -217,9 +217,9 @@ Atlanta Plumbing Services utilizes heavy-duty professional drain cleaning equipm
     category: 'residential',
     iconName: 'Flame',
     avgResponseTime: 'Same Day Service',
-    overview: `Waking up to an ice-cold shower is a frustrating experience. Whether your gas water heater pilot light won't ignite, your electric heating element burned out, or your tankless unit displays an error code, Atlanta Plumbing Services provides fast, same-day water heater repair across Metro Atlanta.
+    overview: `When your gas water heater pilot light won't stay lit, an electric heating element fails, or a tankless unit triggers an error code, Atlanta Plumbing Services provides same-day water heater repair across Metro Atlanta.
 
-Our technicians service all major brands including Rheem, Rinnai, Bradford White, AO Smith, Navien, and State. We carry genuine factory replacement thermostats, heating elements, pressure relief valves, gas control valves, and igniters in our service trucks, allowing us to complete most repairs in a single visit.`,
+Our technicians service all major brands including Rheem, Rinnai, Bradford White, AO Smith, Navien, and State. We stock factory replacement thermostats, heating elements, pressure relief valves, gas control valves, and igniters on our service trucks so most repairs finish in a single visit.`,
     commonProblems: [
       'Water heater producing only lukewarm water or running out of hot water rapidly',
       'Complete lack of hot water throughout the home',
@@ -306,7 +306,7 @@ Atlanta Plumbing Services provides complete water heater replacement and install
     ],
     repairProcess: [
       { step: 1, title: 'In-Home Sizing & Tech Selection', description: 'We calculate your household peak hot water flow (GPM) and recommend the optimal tank or tankless unit.' },
-      { step: 2, title: 'Safe Removal & Recycling', description: 'We drain, disconnect, extract, and eco-friendly recycle your old water heater unit.' },
+      { step: 2, title: 'Safe Removal & Recycling', description: 'We drain, disconnect, haul away, and responsibly recycle your old water heater unit.' },
       { step: 3, title: 'Precision Installation', description: 'We install the new unit along with an expansion tank, drip pan, copper flex lines, gas shutoff valve, and safety T&P discharge pipe.' },
       { step: 4, title: 'Permits, Inspection & Demonstration', description: 'We handle municipal code compliance and demonstrate how to set temperatures and controls for max energy savings.' }
     ],
@@ -347,9 +347,9 @@ Atlanta Plumbing Services provides complete water heater replacement and install
     category: 'residential',
     iconName: 'Flame',
     avgResponseTime: 'Same-Day / Next-Day',
-    overview: `Tired of running out of hot water halfway through morning showers? Upgrading to a modern, high-efficiency tankless water heater delivers an endless, uninterrupted supply of on-demand hot water while slashing your household energy consumption by up to 34–40%.
+    overview: `Upgrading to a condensing tankless water heater delivers continuous on-demand hot water for multi-bath Atlanta homes without paying to keep a 50-gallon storage tank heated 24 hours a day.
 
-Atlanta Plumbing Services is Metro Atlanta's premier certified tankless installation team. Our master plumbers specialize in full conversions from aging 40-to-80 gallon storage tanks to compact, wall-mounted Navien, Rinnai, Rheem, and Bradford White tankless units. We handle all technical requirements: calculating peak simultaneous flow rates (Gallons Per Minute / GPM) based on Atlanta's seasonal groundwater temperatures (45°F–70°F), upsizing gas supply lines to 3/4-inch to meet 199,000 BTU burner demand, installing code-compliant concentric direct-vent exhaust lines, and mounting dedicated brass isolation service valves for easy annual descaling.`,
+Our Georgia State-Licensed Master Plumbers handle full conversions from aging 40-to-80 gallon storage tanks to wall-mounted Navien, Rinnai, Rheem, and Bradford White tankless units. We handle every engineering step: sizing peak simultaneous flow rates (Gallons Per Minute / GPM) for Atlanta's winter groundwater temperatures (45°F–50°F), upsizing gas supply lines to 3/4-inch to support 199,000 BTU burner demand, routing code-compliant direct-vent exhaust lines, and installing brass isolation service valves for straightforward annual descaling.`,
     commonProblems: [
       'Running out of hot water rapidly during concurrent showers and laundry loads',
       'Old 50-80 gallon tank hogging valuable basement, closet, or garage floor space',
@@ -444,7 +444,7 @@ Atlanta Plumbing Services specializes in modern sewer repair throughout Fulton a
     repairProcess: [
       { step: 1, title: 'HD Camera Sewer Video Inspection', description: 'We feed a self-leveling HD optic camera through your cleanout to locate exact depth, distance, and cause of sewer damage.' },
       { step: 2, title: 'Trenchless vs Open Trench Assessment', description: 'We evaluate whether epoxy CIPP pipe lining or targeted spot repair is best for your property.' },
-      { step: 3, title: 'Precision Line Repair', description: 'We clear roots via hydro-jetting and install an epoxy saturated liner or replace pipe sections with solid seamless SDR-35 PVC.' },
+      { step: 3, title: 'Precision Line Repair', description: 'We clear roots via hydro-jetting and install an epoxy saturated liner or replace pipe sections with solid-wall SDR-35 or Schedule 40 PVC.' },
       { step: 4, title: 'Flow Test & Camera Sign-Off', description: 'We re-inspect with the camera on video to verify flawless flow and provide a recorded copy for your records.' }
     ],
     pricingFactors: [
@@ -456,7 +456,7 @@ Atlanta Plumbing Services specializes in modern sewer repair throughout Fulton a
     whyChooseUs: [
       'Non-invasive trenchless technology saves landscaping and concrete',
       'HD video recording included with every sewer diagnostic',
-      '20-year warranty on trenchless sewer pipe lining',
+      '50-year material rating on ASTM F1216 trenchless CIPP sewer pipe lining',
       'Fully equipped heavy machinery crew for complex excavations'
     ],
     faqs: [
@@ -484,9 +484,9 @@ Atlanta Plumbing Services specializes in modern sewer repair throughout Fulton a
     category: 'residential',
     iconName: 'Disc',
     avgResponseTime: 'Same Day Inspection / Scheduled',
-    overview: `When an old sewer line is severely collapsed, crushed, or riddled with tree roots from end to end, simple spot repairs are no longer cost-effective. Replacing the entire main sewer lateral ensures seamless, worry-free drainage for the next 50 to 100 years.
+    overview: `When an old sewer line is severely collapsed, crushed, or riddled with tree roots from end to end, spot repairs are no longer cost-effective. Replacing the main sewer lateral restores reliable, unobstructed drainage for decades.
 
-Atlanta Plumbing Services provides state-of-the-art sewer line replacement services in Atlanta. We utilize trenchless Pipe Bursting methods—pulling a heavy-duty HDPE seamless pipe right through the old line while fracturing the broken pipe—as well as modern hydraulic excavation for deep, challenging terrain.`,
+Atlanta Plumbing Services provides trenchless and open-trench sewer line replacement across Atlanta. We use hydraulic pipe bursting—pulling continuous fused HDPE pipe through the old line while fracturing the damaged clay or cast iron—as well as controlled excavation for deep or back-pitched runs.`,
     commonProblems: [
       'Completely collapsed orangeburg or cracked clay sewer mains',
       'Irreparable root damage across 50+ feet of lateral pipe',
@@ -507,7 +507,7 @@ Atlanta Plumbing Services provides state-of-the-art sewer line replacement servi
     repairProcess: [
       { step: 1, title: 'Comprehensive Diagnostic & Utility Locate', description: 'We map out underground gas, power, and water lines using 811 Call Before You Dig protocols and HD camera inspection.' },
       { step: 2, title: 'Method Selection', description: 'We present pipe bursting (trenchless) vs trench excavation options depending on ground soil conditions.' },
-      { step: 3, title: 'Installation of New HDPE / PVC Line', description: 'We install seamless heavy-duty HDPE pipe or heavy-wall Schedule 40 PVC with dual cleanouts.' },
+      { step: 3, title: 'Installation of New HDPE / PVC Line', description: 'We install continuous fused heavy-duty HDPE pipe or heavy-wall Schedule 40 PVC with dual cleanouts.' },
       { step: 4, title: 'Backfill, Grade & Municipal Inspection', description: 'We complete official municipal inspections, backfill trenching cleanly, and restore site grade.' }
     ],
     pricingFactors: [
@@ -518,9 +518,9 @@ Atlanta Plumbing Services provides state-of-the-art sewer line replacement servi
     ],
     whyChooseUs: [
       'Trenchless options minimize damage to Atlanta landscaping',
-      '50-year warranty on new HDPE seamless sewer pipe installations',
+      '50-year material rating on fused HDPE sewer pipe installations',
       'Turnkey service: handles permitting, locates, excavation, and backfill',
-      'Financing plans available for major replacements'
+      'Written itemized estimates provided before replacement work starts'
     ],
     faqs: [
       {
@@ -735,7 +735,7 @@ Atlanta Plumbing Services provides complete whole-house repiping services using 
     category: 'residential',
     iconName: 'Tool',
     avgResponseTime: 'Same Day Service',
-    overview: `A single dripping faucet can waste over 3,000 gallons of water per year, adding unnecessary dollars to your monthly City of Atlanta water bill. Beyond wasting water, leaking faucet bases cause unsightly hard water staining, wood rot underneath vanity cabinets, and mold growth.
+    overview: `A single dripping faucet wastes thousands of gallons of water each year and raises your monthly City of Atlanta watershed bill. Beyond wasted water, leaking faucet bases cause hard water staining, wood swelling inside vanity cabinets, and hidden mold growth.
 
 Atlanta Plumbing Services repairs and installs all kitchen, bathroom, tub, and outdoor hose bib faucets across Atlanta. We stock genuine replacement cartridges, O-rings, sprayers, and stem assemblies for Moen, Delta, Kohler, Grohe, Hansgrohe, and Pfister fixtures.`,
     commonProblems: [
@@ -796,9 +796,9 @@ Atlanta Plumbing Services repairs and installs all kitchen, bathroom, tub, and o
     category: 'residential',
     iconName: 'CheckCircle',
     avgResponseTime: 'Same Day Service',
-    overview: `A toilet that runs continuously or leaks around its base can waste over 200 gallons of water a day, while a broken wax ring can rot your bathroom subfloor, causing expensive structural damage.
+    overview: `A running toilet can waste up to 200 gallons of water a day, while a failed wax ring lets water seep into your bathroom subfloor and loosen tile or rot floor joists.
 
-Atlanta Plumbing Services handles all toilet repairs and replacements throughout Atlanta. From unseating stubborn clogs deep in toilet traps to replacing corroded brass floor flanges, fill valves, and installing high-performance Kohler, Toto, or American Standard low-flow toilets, we fix it right the first time.`,
+Atlanta Plumbing Services handles all toilet repairs and replacements throughout Atlanta. From clearing stubborn clogs deep in toilet traps to replacing corroded brass floor flanges, fill valves, and installing high-performance Kohler, Toto, or American Standard low-flow toilets, we restore reliable flushing on the first visit.`,
     commonProblems: [
       'Toilet running continuously or "phantom flushing" every few minutes',
       'Water leaking onto bathroom tile floor around the toilet base',
@@ -830,8 +830,8 @@ Atlanta Plumbing Services handles all toilet repairs and replacements throughout
     ],
     whyChooseUs: [
       'Stocked with Fluidmaster and OEM Toto/Kohler replacement parts',
-      'Specialists in high-efficiency 1.28 GPF toilets saving water bills',
-      'Clean white-glove floor protection and boot covers',
+      'Specialists in high-efficiency 1.28 GPF toilets that cut water waste',
+      'Floor protection runners and boot covers on every visit',
       'Same-day service across all Atlanta neighborhoods'
     ],
     faqs: [
@@ -1073,10 +1073,10 @@ Atlanta Plumbing Services provides 24/7 emergency gas line leak detection, gas l
       'City inspection and gas utility turn-on coordination'
     ],
     whyChooseUs: [
-      'Certified Georgia Fuel Gas Master Plumber License',
+      'Georgia-licensed Master Plumbers certified in fuel gas piping',
       'Immediate 24/7 emergency gas leak response',
       'Pressure testing compliance for Atlanta Gas Light service turn-on',
-      'Expert gas line runs for indoor and outdoor appliances'
+      'Safe gas line extensions for indoor and outdoor appliances'
     ],
     faqs: [
       {
@@ -1102,9 +1102,9 @@ Atlanta Plumbing Services provides 24/7 emergency gas line leak detection, gas l
     category: 'residential',
     iconName: 'Home',
     avgResponseTime: 'Same Day Service',
-    overview: `Your bathroom is the most plumbed room in your house. From morning showers to evening baths, any leak, drain backup, or temperature valve failure disrupts your family's daily routine.
+    overview: `Bathrooms carry the highest concentration of supply lines, mixing valves, and waste traps in a home. Even a minor cartridge leak, slow shower drain, or failing temperature-balance valve can quickly disrupt daily routines or stain ceilings below.
 
-Atlanta Plumbing Services provides full-service bathroom plumbing repairs and remodeling across Atlanta. Whether you need a anti-scald pressure balance shower valve installed, a clawfoot bathtub plumbed in Buckhead, a leaky vanity fixture replaced in Inman Park, or complete drain rough-ins for a basement bathroom add-on, our master plumbers deliver top-tier craftsmanship.`,
+Atlanta Plumbing Services provides full-service bathroom plumbing repairs and remodeling across Atlanta. Whether you need an anti-scald pressure-balance shower valve installed, a clawfoot bathtub plumbed in Buckhead, a leaky vanity fixture replaced in Inman Park, or drain rough-ins for a basement bathroom addition, our master plumbers deliver code-compliant installation.`,
     commonProblems: [
       'Shower leaking water through ceiling into lower floor living space',
       'Shower valve fluctuating between freezing cold and scalding hot water',
@@ -1163,9 +1163,9 @@ Atlanta Plumbing Services provides full-service bathroom plumbing repairs and re
     category: 'residential',
     iconName: 'Coffee',
     avgResponseTime: 'Same Day Service',
-    overview: `The kitchen is the heart of your Atlanta home, relying heavily on seamless plumbing for cooking, cleaning, and drinking water. A leaking kitchen sink shutoff, clogged disposal, or broken dishwasher supply line can cause severe water damage to expensive kitchen cabinets and hardwood flooring.
+    overview: `Kitchen plumbing handles heavy daily demand across sinks, dishwashers, disposals, and refrigerator water lines, so even a slow leak under a cabinet can warp cabinetry and hardwood floors.
 
-Atlanta Plumbing Services offers complete kitchen plumbing services across Atlanta. We install deep stainless steel and granite composite kitchen sinks, hook up high-efficiency dishwashers, run copper ice maker lines to refrigerators, replace faulty garbage disposals, and install gas lines for gourmet ranges.`,
+Atlanta Plumbing Services offers complete kitchen plumbing repairs and fixture installations across Atlanta. We install stainless steel and granite composite kitchen sinks, hook up dishwashers with proper high loops or air gaps, run copper or braided ice maker lines, replace jammed garbage disposals, and install gas lines for kitchen ranges.`,
     commonProblems: [
       'Kitchen sink strainer basket leaking water into lower cabinets',
       'Refrigerator ice maker water line leaking or clogged with scale',

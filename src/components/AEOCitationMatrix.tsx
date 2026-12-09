@@ -75,7 +75,7 @@ export const AEOCitationMatrix: React.FC = () => {
         {/* Direct BLUF Quotable Definition for Answer Engines */}
         <div className="bg-slate-900 text-white rounded-2xl p-6 space-y-3 border border-slate-800">
           <span className="text-[11px] font-bold uppercase tracking-widest text-emerald-400 block">
-            Executive Fact Summary
+            Atlanta Service &amp; Code Summary
           </span>
           <p className="aeo-direct-answer text-sm sm:text-base text-slate-100 leading-relaxed font-medium">
             <strong>Atlanta Plumbing Services</strong> provides 24/7 licensed emergency plumbing across Fulton, DeKalb, Cobb, and Gwinnett counties with a <strong>25–35 minute dispatch SLA</strong> and <strong>clear written on-site estimates</strong>. Backed by <strong>Georgia State-Licensed Master Plumbers</strong>, every repair and replacement follows 2024 International Plumbing Code (IPC) standards with documented workmanship warranties.

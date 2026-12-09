@@ -10,7 +10,7 @@ export const REVIEWS_DATA: CustomerReview[] = [
     rating: 5,
     date: '2026-01-18',
     title: '30-Minute Emergency Response in Buckhead!',
-    comment: 'Our water heater burst in the basement on a Sunday morning. Water was filling up fast. I called Atlanta Plumbing at (877) 549-0728 and Marcus arrived in 28 minutes flat! He shut off the water, drained the basement, and had a new Rheem 50-gallon installed by 2 PM. Outstanding service and clear written quote.',
+    comment: 'Our water heater burst in the basement on a Sunday morning. Water was filling up fast. I called Atlanta Plumbing Services at (877) 549-0728 and Marcus arrived in 28 minutes flat! He shut off the water, drained the basement, and had a new Rheem 50-gallon installed by 2 PM. Outstanding service and clear written quote.',
     verified: true,
     source: 'Google'
   },
@@ -23,7 +23,7 @@ export const REVIEWS_DATA: CustomerReview[] = [
     rating: 5,
     date: '2026-01-12',
     title: 'Saved Our Historic 1920s Craftsman Bungalow',
-    comment: 'We had dismal water pressure in our VaHi bungalow due to 100-year-old rusty galvanized pipes. Atlanta Plumbing completed a full PEX repipe in just 2 days without ruining our historic plaster walls. They patched every small access opening cleanly and our water pressure is now incredible!',
+    comment: 'We had dismal water pressure in our VaHi bungalow due to 100-year-old rusty galvanized pipes. Atlanta Plumbing Services completed a full PEX repipe in just 2 days without ruining our historic plaster walls. They patched every small access opening cleanly and our water pressure is now incredible!',
     verified: true,
     source: 'Google'
   },
@@ -36,7 +36,7 @@ export const REVIEWS_DATA: CustomerReview[] = [
     rating: 5,
     date: '2026-01-05',
     title: 'Found Hidden Slab Leak Without Breaking Tiles',
-    comment: 'Our Midtown water bill suddenly tripled. Atlanta Plumbing used acoustic infrared leak detection to pinpoint a hot water slab leak right under our hallway floor. They repaired the line neatly with minimal disturbance. Highly professional master plumbers!',
+    comment: 'Our Midtown water bill suddenly tripled. Atlanta Plumbing Services used acoustic infrared leak detection to pinpoint a hot water slab leak right under our hallway floor. They repaired the line neatly with minimal disturbance. Highly professional master plumbers!',
     verified: true,
     source: 'Yelp'
   },
@@ -49,7 +49,7 @@ export const REVIEWS_DATA: CustomerReview[] = [
     rating: 5,
     date: '2025-12-28',
     title: 'Trenchless Sewer Saved Our Landscaping',
-    comment: 'Tree roots completely blocked our main sewer line near Decatur Square. Other companies wanted to dig a huge 8-foot deep trench through our garden. Atlanta Plumbing used pipe bursting trenchless replacement. Done in one day with zero lawn destruction!',
+    comment: 'Tree roots completely blocked our main sewer line near Decatur Square. Other companies wanted to dig a huge 8-foot deep trench through our garden. Atlanta Plumbing Services used pipe bursting trenchless replacement. Done in one day with zero lawn destruction!',
     verified: true,
     source: 'Google'
   },
@@ -62,7 +62,7 @@ export const REVIEWS_DATA: CustomerReview[] = [
     rating: 5,
     date: '2025-12-20',
     title: 'Essential Commercial Plumbing Partner in O4W',
-    comment: 'As a restaurant manager near Ponce City Market, plumbing reliability is everything. Atlanta Plumbing handles our annual backflow tests and emergency grease trap hydro-jetting. They always show up on time, day or night.',
+    comment: 'As a restaurant manager near Ponce City Market, plumbing reliability is everything. Atlanta Plumbing Services handles our annual backflow tests and emergency grease trap hydro-jetting. They always show up on time, day or night.',
     verified: true,
     source: 'Direct'
   },
@@ -75,7 +75,7 @@ export const REVIEWS_DATA: CustomerReview[] = [
     rating: 5,
     date: '2025-12-14',
     title: 'Endless Hot Water for Our Big Family',
-    comment: 'Upgraded to a Rinnai tankless water heater with Atlanta Plumbing. They handled all Fulton County permits, removed our old 75-gallon tank, and installed the new unit flawlessly. We never run out of hot water now!',
+    comment: 'Upgraded to a Rinnai tankless water heater with Atlanta Plumbing Services. They handled all Fulton County permits, removed our old 75-gallon tank, and installed the new unit flawlessly. We never run out of hot water now!',
     verified: true,
     source: 'Google'
   },

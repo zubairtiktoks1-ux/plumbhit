@@ -394,7 +394,7 @@ export const SERVICE_REPAIR_SCENARIOS: Record<string, RepairScenarioItem[]> = {
     },
     {
       scenario: 'Silent Dual-Check Valve & 1.5-Inch PVC Discharge Line Upgrade',
-      symptoms: 'Loud loud thumping clunk whenever sump pump shuts off (water hammer backflow)',
+      symptoms: 'Loud thumping clunk whenever sump pump shuts off (water hammer backflow)',
       turnaroundTime: '1 hour',
       codeCompliance: '2024 IPC Section 1101.5.1 (Check valves required on all pump discharges)'
     },
@@ -605,7 +605,7 @@ export const SERVICE_LONG_TAIL_FAQS: Record<string, LongTailFAQItem[]> = {
     },
     {
       question: 'What is the difference between PEX-A (expansion) and PEX-B (crimp) for Georgia repiping?',
-      answer: 'PEX-A (Uponor ProPEX) is manufactured using the Engel method, creating high thermal and pressure memory. Fittings expand and contract over cold water, offering maximum flow capacity and superior freeze resistance. PEX-B uses mechanical metal crimp rings that slightly restrict internal pipe diameter at every joint. At Atlanta Plumbing, we exclusively install commercial-grade Uponor PEX-a for whole-home repipes.'
+      answer: 'PEX-A (Uponor ProPEX) is manufactured using the Engel method, creating high thermal and pressure memory. Fittings expand and contract over cold water, offering maximum flow capacity and superior freeze resistance. PEX-B uses mechanical metal crimp rings that slightly restrict internal pipe diameter at every joint. At Atlanta Plumbing Services, we install commercial-grade Uponor PEX-a for whole-home repipes.'
     }
   ],
   'toilet-repair': [

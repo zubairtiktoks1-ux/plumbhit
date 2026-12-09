@@ -39,7 +39,7 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
       <div className="flex flex-wrap items-center justify-between gap-3 relative z-10">
         <div className="inline-flex items-center gap-2 bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
           <Sparkles className="w-3.5 h-3.5 animate-pulse" />
-          <span>Quick Answer • Google Featured Snippet (BLUF)</span>
+          <span>Quick Answer • Plumbing Summary</span>
         </div>
         <span className="text-[11px] text-slate-400 flex items-center gap-1">
           <UserCheck className="w-3.5 h-3.5 text-emerald-400" />

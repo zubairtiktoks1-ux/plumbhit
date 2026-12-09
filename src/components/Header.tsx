@@ -246,7 +246,7 @@ export const Header: React.FC = () => {
               onClick={() => setIsMobileMenuOpen(false)}
               className="block px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700 hover:text-blue-900"
             >
-              About Atlanta Plumbing
+              About Us
             </Link>
             <Link
               href="/blog"

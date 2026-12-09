@@ -290,12 +290,12 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     codeStandard: '2024 IPC Section 305.4 (Physical & Freezing Protection for Piping in Crawl Spaces)',
     targetServiceSlug: 'leak-detection',
     relatedBlogSlug: 'crawlspace-standing-water-plumbing-leak-atlanta',
-    relatedBlogTitle: 'Standing Water in Atlanta Crawlspace: Plumbing Leak vs Groundwater Guide',
+    relatedBlogTitle: 'Standing Water in Atlanta Crawlspace: Plumbing Leak vs. Groundwater',
     keywords: ['standing water crawl space atlanta', 'water pooling under house', 'crawl space plumbing leak', 'puddles in crawlspace muddy', 'crawl space pipe leak repair']
   },
   {
     id: 'bidet-installation',
-    symptomTitle: 'Adding an electronic heated bidet toilet seat or smart toilet requiring water supply tee & GFCI electrical',
+    symptomTitle: 'Adding an electronic heated bidet toilet seat or smart toilet requiring water supply tee & GFCI outlet',
     shortTag: 'Bidet Seat Installation',
     category: 'gas-pumps',
     iconType: 'bidet',
@@ -447,7 +447,7 @@ export const InteractiveDiagnosticTool: React.FC = () => {
 
         <div className="flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-2xl p-3 text-xs text-slate-600 shrink-0">
           <ShieldCheck className="w-4 h-4 text-emerald-600" />
-          <span>Georgia Master Plumber Verified Algorithm</span>
+          <span>Master Plumber Verified Guide</span>
         </div>
       </div>
 
@@ -682,7 +682,7 @@ export const InteractiveDiagnosticTool: React.FC = () => {
             </p>
           </div>
           <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full shrink-0 w-fit">
-            2026 Verified • GA Licensed
+            GA Master Plumber Reviewed
           </span>
         </div>
 
