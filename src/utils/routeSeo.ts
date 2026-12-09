@@ -1,5 +1,6 @@
 import { HOME_FAQS } from '../data/homeFaqs';
 import { DIAGNOSTIC_FAQS } from '../data/diagnosticFaqs';
+import { OPEN_NOW_FAQS } from '../data/openNowFaqs';
 
 const BASE_URL = 'https://atlantaplumbings.com';
 import { SERVICES_DATA } from '../data/servicesData';
@@ -107,6 +108,25 @@ export const STATIC_ROUTE_SEO = {
       generateBreadcrumbSchema([
         { name: 'Home', url: BASE_URL },
         { name: 'Plumbing Diagnostic Tool', url: `${BASE_URL}/diagnostics` }
+      ])
+    ].filter(Boolean) as object[]
+  }),
+
+  plumberOpenNow: (): MetaTagProps => ({
+    title: 'Plumber Atlanta Open Now | Same-Day & After-Hours Call Desk',
+    description:
+      'Need a plumber in Atlanta open now? Call (877) 549-0728 to check live technician availability for leaks, burst pipes, clogged drains, toilets, and water heaters.',
+    canonicalUrl: `${BASE_URL}/plumber-atlanta-open-now`,
+    ogType: 'website',
+    ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+    ogImageAlt: 'Licensed local plumber loading diagnostic tools and pipe repair fittings into a service truck in Atlanta, GA',
+    schemas: [
+      generateLocalBusinessSchema(),
+      generateFAQSchema(OPEN_NOW_FAQS, `${BASE_URL}/plumber-atlanta-open-now`),
+      generateBreadcrumbSchema([
+        { name: 'Home', url: BASE_URL },
+        { name: 'Services', url: `${BASE_URL}/services` },
+        { name: 'Plumber Atlanta Open Now', url: `${BASE_URL}/plumber-atlanta-open-now` }
       ])
     ].filter(Boolean) as object[]
   }),

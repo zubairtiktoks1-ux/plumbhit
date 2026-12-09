@@ -39,6 +39,9 @@ function resolveRouteSeoAndData(pathname: string, queryObj: Record<string, unkno
   if (cleanPath === '/diagnostics') {
     return { seo: STATIC_ROUTE_SEO.diagnostics(), ssrData: {} };
   }
+  if (cleanPath === '/plumber-atlanta-open-now') {
+    return { seo: STATIC_ROUTE_SEO.plumberOpenNow(), ssrData: {} };
+  }
   if (cleanPath === '/quote') {
     return { seo: STATIC_ROUTE_SEO.quote(), ssrData: {} };
   }
@@ -113,6 +116,7 @@ export function generateDynamicSitemap(): string {
     { loc: `${BASE_URL}/blog`, priority: '0.9', changefreq: 'daily', lastmod: currentDate },
     { loc: `${BASE_URL}/quote`, priority: '0.85', changefreq: 'weekly', lastmod: SITE_LASTMOD },
     { loc: `${BASE_URL}/diagnostics`, priority: '0.85', changefreq: 'weekly', lastmod: SITE_LASTMOD },
+    { loc: `${BASE_URL}/plumber-atlanta-open-now`, priority: '0.9', changefreq: 'weekly', lastmod: SITE_LASTMOD },
     { loc: `${BASE_URL}/about`, priority: '0.8', changefreq: 'monthly', lastmod: SITE_LASTMOD },
     { loc: `${BASE_URL}/contact`, priority: '0.8', changefreq: 'monthly', lastmod: SITE_LASTMOD },
     { loc: `${BASE_URL}/editorial-standards`, priority: '0.7', changefreq: 'monthly', lastmod: SITE_LASTMOD },
