@@ -86,12 +86,20 @@ export function App() {
             <ServiceSlugRedirect />
           </Route>
 
+          <Route path="/service/plumber-atlanta-open-now">
+            <Redirect to="/plumber-atlanta-open-now" replace />
+          </Route>
+
           <Route path="/service/:slug">
             <ServiceDetailPage />
           </Route>
 
           <Route path="/plumber-atlanta-open-now">
             <PlumberAtlantaOpenNowPage />
+          </Route>
+
+          <Route path="/plumber-atlanta-open-now/">
+            <Redirect to="/plumber-atlanta-open-now" replace />
           </Route>
 
           <Route path="/service-area">

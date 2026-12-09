@@ -482,6 +482,18 @@ async function startServer() {
       return res.redirect(301, `/blog${query}`);
     }
 
+    // Redirect alternate service URLs for the open-now landing page
+    if (
+      [
+        '/service/plumber-atlanta-open-now',
+        '/service/plumber-atlanta-open-now/',
+        '/services/plumber-atlanta-open-now',
+        '/services/plumber-atlanta-open-now/'
+      ].includes(pathWithoutQuery.toLowerCase())
+    ) {
+      return res.redirect(301, `/plumber-atlanta-open-now${query}`);
+    }
+
     // Trailing slash redirect for any non-root path
     if (pathWithoutQuery.length > 1 && pathWithoutQuery.endsWith('/')) {
       const cleanPath = pathWithoutQuery.slice(0, -1);
