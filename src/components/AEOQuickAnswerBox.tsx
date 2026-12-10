@@ -72,7 +72,6 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
               {directAnswer}
             </p>
           </div>
-          <meta itemProp="upvoteCount" content="94" />
           <div itemProp="author" itemScope itemType="https://schema.org/Person" className="sr-only">
             <span itemProp="name">{sourceAuthority}</span>
             <span itemProp="jobTitle">Georgia Licensed Master Plumber</span>

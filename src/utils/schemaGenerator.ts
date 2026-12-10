@@ -556,14 +556,38 @@ export const extractHowToFromMarkdown = (post: BlogPost): object | null => {
     }
   }
 
+  // Also parse ordered step lists inside "Step-by-Step" / "Procedure" / "Checklist" / "Protocol" H2 sections
+  if (steps.length < 3) {
+    let inStepSection = false;
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i].trim();
+      if (line.startsWith('## ')) {
+        inStepSection = /step-by-step|procedure|protocol|emergency steps|how to|checklist/i.test(line);
+        continue;
+      }
+      if (line.startsWith('---')) {
+        inStepSection = false;
+        continue;
+      }
+      if (inStepSection) {
+        const match = line.match(/^\d+\.\s+\*\*([^*]+?)(?::)?\*\*:?\s*(.+)$/);
+        if (match) {
+          const stepName = match[1].replace(/:$/, '').trim();
+          const stepText = match[2].replace(/\*\*/g, '').trim();
+          if (stepName.length > 3 && stepText.length > 15) {
+            steps.push({ name: stepName, text: stepText.slice(0, 350) });
+          }
+        }
+      }
+    }
+  }
+
   if (steps.length >= 3) {
     return generateHowToSchema({
       name: `How to ${post.title.replace(/^(How to|How|Guide to)\s+/i, '')}`,
       description: post.metaDescription,
       totalTime: 'PT30M',
-      tools: ['Flashlight', 'Diagnostic Gauge', 'Plumbing Wrench', 'Bucket'],
-      supplies: ['Plumber Tape', 'Protective Gloves'],
-      steps: steps.map((s) => ({ name: s.name, text: s.text }))
+      steps: steps.slice(0, 10).map((s) => ({ name: s.name, text: s.text }))
     });
   }
   return null;
@@ -619,6 +643,14 @@ export const generateBreadcrumbSchema = (crumbs: { name: string; url: string }[]
  * Deep E-E-A-T Article Schema with Author Person, Reviewer Person, Speakable & Citation references
  */
 export const generateArticleSchema = (post: BlogPost) => {
+  const wordCount = post.contentMarkdown
+    ? post.contentMarkdown
+        .replace(/[#>*|`_-]/g, ' ')
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean).length
+    : undefined;
+
   return {
     '@context': 'https://schema.org',
     '@type': ['Article', 'BlogPosting'],
@@ -629,6 +661,7 @@ export const generateArticleSchema = (post: BlogPost) => {
     },
     'headline': post.title,
     'description': post.metaDescription,
+    ...(wordCount ? { 'wordCount': wordCount } : {}),
     'image': {
       '@type': 'ImageObject',
       'url': post.imageUrl,
@@ -641,6 +674,23 @@ export const generateArticleSchema = (post: BlogPost) => {
     'isAccessibleForFree': true,
     'publishingPrinciples': `${BASE_URL}/editorial-standards`,
     'correctionsPolicy': `${BASE_URL}/editorial-standards#corrections`,
+    'about': [
+      {
+        '@type': 'Thing',
+        'name': post.category
+      },
+      {
+        '@type': 'City',
+        'name': 'Atlanta, Georgia',
+        'sameAs': 'https://en.wikipedia.org/wiki/Atlanta'
+      }
+    ],
+    'mentions': [
+      {
+        '@type': 'Legislation',
+        'name': 'International Plumbing Code (IPC) 2024 with Georgia Amendments (Rule 120-3-3)'
+      }
+    ],
     'author': {
       '@type': 'Person',
       '@id': `${BASE_URL}/about#marcus-vance`,
@@ -699,6 +749,7 @@ export const generateArticleSchema = (post: BlogPost) => {
       'cssSelector': [
         '.article-headline',
         '.article-summary',
+        '.aeo-direct-answer',
         '.article-key-takeaways'
       ]
     },

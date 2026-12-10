@@ -330,6 +330,14 @@ Atlanta Plumbing Services provides complete water heater replacement and install
       {
         question: 'Do I need an expansion tank with my new water heater in Atlanta?',
         answer: 'Yes. Georgia Plumbing Code requires a thermal expansion tank on closed water systems to absorb pressure surges created when water heats up, protecting your pipes and new heater from bursting.'
+      },
+      {
+        question: 'Does replacing a water heater in Atlanta require a city or county permit?',
+        answer: 'Yes. Under Georgia Rule 120-3-3 and 2024 IPC Section 504, full gas, electric, and tankless water heater replacements require a municipal plumbing permit and code inspection verifying flue draft, pan drainage, and thermal expansion control.'
+      },
+      {
+        question: 'How long does a standard residential water heater installation take?',
+        answer: 'Most like-for-like 40-to-50 gallon gas or electric water heater replacements are completed in 2 to 4 hours same day, including draining and hauling away the old tank and testing safety valves.'
       }
     ],
     relatedServiceSlugs: ['water-heater-repair', 'gas-line-repair', 'plumbing-repair'],
@@ -530,6 +538,14 @@ Atlanta Plumbing Services provides trenchless and open-trench sewer line replace
       {
         question: 'How do I know if I need a full replacement instead of a repair?',
         answer: 'If your sewer line has multiple fractures, widespread root infestation, or structural collapses along more than 30% of its length, full replacement is more economical long-term than endless spot repairs.'
+      },
+      {
+        question: 'Will trenchless pipe bursting destroy my driveway or mature Atlanta trees?',
+        answer: 'No. Pipe bursting uses two small access pits at the foundation and curb tap to fracture the old clay or cast-iron pipe while pulling continuous fused HDPE pipe through the same underground path, preserving driveways and mature oak roots.'
+      },
+      {
+        question: 'What sewer pipe materials meet Georgia plumbing code for replacements?',
+        answer: 'Under 2024 IPC Chapter 7 and local watershed rules, approved replacements use Schedule 40 PVC, SDR-35 sewer pipe with elastomeric gasket joints, or ASTM-rated fused HDPE pipe sloped at a minimum 1/8 to 1/4 inch per foot.'
       }
     ],
     relatedServiceSlugs: ['sewer-repair', 'drain-cleaning', 'repiping'],
@@ -656,6 +672,14 @@ Atlanta Plumbing Services provides reliable pipe repair services for all materia
       {
         question: 'How do I prevent my crawlspace pipes from freezing in winter?',
         answer: 'Insulate exposed water lines with high-density foam pipe insulation sleeves, seal crawlspace vents before cold snaps, and keep home heat set to at least 55°F.'
+      },
+      {
+        question: 'Should I repair a single pinhole copper leak or consider repiping?',
+        answer: 'A single localized leak from mechanical abrasion or a bad solder joint can be repaired cleanly with a ProPress copper coupling or PEX bridge. However, if two or more pinhole leaks appear across separate runs within 12 months, internal pitting corrosion means whole-home repiping is usually smarter.'
+      },
+      {
+        question: 'Can high Atlanta water pressure cause pipes to leak or burst?',
+        answer: 'Yes. Hilly Metro Atlanta neighborhoods frequently receive 90–115 PSI street pressure. When a Pressure Reducing Valve fails above the 2024 IPC 80 PSI limit, water hammer and pressure spikes fatigue copper joints, supply hoses, and shutoff valves.'
       }
     ],
     relatedServiceSlugs: ['repiping', 'leak-detection', 'emergency-plumbing'],
@@ -780,10 +804,19 @@ Atlanta Plumbing Services repairs and installs all kitchen, bathroom, tub, and o
       {
         question: 'Why is my outdoor hose spigot leaking inside my wall?',
         answer: 'Outdoor hose bibs can freeze and split during Atlanta winters if a garden hose is left attached in freezing weather. When turned on in spring, water leaks directly into the wall cavity. Installing a frost-free hose bib prevents this.'
+      },
+      {
+        question: 'Why do faucet washers and seals wear out faster in Atlanta tap water?',
+        answer: 'Metro Atlanta municipal utilities treat water with chloramines and chlorine disinfectants that swell and brittle-crack standard black-rubber washers. Replacing them with chloramine-resistant silicone seals and OEM ceramic cartridges prevents recurring drips.'
+      },
+      {
+        question: 'Should I upgrade old multi-turn shutoff valves when replacing a faucet?',
+        answer: 'Yes. Older multi-turn gate-style angle stops frequently seize or drip at the packing nut once disturbed. Installing solid brass 1/4-turn ball valves with braided stainless steel supply lines protects under-sink cabinets from hidden leaks.'
       }
     ],
     relatedServiceSlugs: ['bathroom-plumbing', 'kitchen-plumbing', 'plumbing-repair'],
-    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Licensed Atlanta plumber repairing kitchen faucet ceramic cartridge and installing brass quarter-turn shutoff valves'
   },
   {
     id: 'toilet-repair',
@@ -796,9 +829,9 @@ Atlanta Plumbing Services repairs and installs all kitchen, bathroom, tub, and o
     category: 'residential',
     iconName: 'CheckCircle',
     avgResponseTime: 'Same Day Service',
-    overview: `A running toilet can waste up to 200 gallons of water a day, while a failed wax ring lets water seep into your bathroom subfloor and loosen tile or rot floor joists.
+    overview: `A running toilet can waste up to 200 gallons of water a day, while a failed wax ring or cracked closet flange lets wastewater seep silently into your bathroom subfloor and rot floor joists or loosen tile.
 
-Atlanta Plumbing Services handles all toilet repairs and replacements throughout Atlanta. From clearing stubborn clogs deep in toilet traps to replacing corroded brass floor flanges, fill valves, and installing high-performance Kohler, Toto, or American Standard low-flow toilets, we restore reliable flushing on the first visit.`,
+Atlanta Plumbing Services handles all toilet repairs, flange rebuilds, and high-efficiency WaterSense 1.28 GPF replacements throughout Metro Atlanta. Whether clearing compacted trap obstructions with protective porcelain-safe closet augers, setting reinforced silicone-wax seals flush with finished tile per 2024 IPC standards, or installing chloramine-resistant silicone flappers, fill valves, and Kohler, Toto, or American Standard fixtures, we restore reliable flushing on the first visit.`,
     commonProblems: [
       'Toilet running continuously or "phantom flushing" every few minutes',
       'Water leaking onto bathroom tile floor around the toilet base',
@@ -845,7 +878,8 @@ Atlanta Plumbing Services handles all toilet repairs and replacements throughout
       }
     ],
     relatedServiceSlugs: ['bathroom-plumbing', 'drain-cleaning', 'plumbing-repair'],
-    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Master plumber rebuilding residential toilet tank fill valve, silicone flapper, and closet flange wax seal in Atlanta'
   },
   {
     id: 'garbage-disposal-repair',
@@ -902,10 +936,19 @@ We carry 1/2 HP, 3/4 HP, and 1 HP heavy-duty stainless steel InSinkErator and Mo
       {
         question: 'Can you put coffee grounds or rice down a garbage disposal?',
         answer: 'No! Coffee grounds form a dense, paste-like sediment that clogs trap pipes, while uncooked or expanded rice swells in water and creates stubborn gelatinous clogs.'
+      },
+      {
+        question: 'What horsepower garbage disposal is best for a family kitchen in Atlanta?',
+        answer: 'For busy households, a 3/4 HP or 1.0 HP stainless-steel unit such as an InSinkErator Evolution model provides stronger anti-jam torque, quieter sound insulation, and resists chamber corrosion far better than builder-grade 1/3 HP galvanized models.'
+      },
+      {
+        question: 'Can a leaking garbage disposal be repaired, or does it need replacement?',
+        answer: 'If water leaks from the top sink flange or dishwasher hose clamp, tightening or resealing the connection solves the leak cleanly. If water drips from the bottom motor housing or reset switch, the internal shaft seal has failed and the unit requires replacement.'
       }
     ],
     relatedServiceSlugs: ['kitchen-plumbing', 'drain-cleaning', 'faucet-repair'],
-    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Under-sink installation of stainless steel residential kitchen garbage disposal and P-trap drain assembly'
   },
   {
     id: 'sump-pump-repair',
@@ -966,7 +1009,8 @@ Atlanta Plumbing Services installs, repairs, and tests submersible sump pumps, d
       }
     ],
     relatedServiceSlugs: ['emergency-plumbing', 'drain-cleaning', 'leak-detection'],
-    imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80'
+    imageUrl: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
+    imageAlt: 'Cast-iron submersible primary sump pump and marine battery backup pit installation in Atlanta basement'
   },
   {
     id: 'commercial-plumbing',
@@ -1024,6 +1068,14 @@ Our commercial master plumbers understand complex municipal commercial plumbing 
       {
         question: 'Do you offer preventative commercial plumbing contracts?',
         answer: 'Yes! We provide custom preventative maintenance plans including scheduled hydro-jetting, grease trap maintenance, water heater flushes, and backflow testing.'
+      },
+      {
+        question: 'How often do Atlanta restaurants need grease interceptor service under FOG rules?',
+        answer: 'Under City of Atlanta Watershed FOG regulations, commercial grease traps must be pumped whenever floating grease and settled solids reach 25% of total tank capacity, with signed waste manifests kept on-site for 3 years.'
+      },
+      {
+        question: 'Can you perform commercial repairs after business hours to avoid downtime?',
+        answer: 'Yes. We schedule non-emergency pipe tie-ins, commercial booster pump swaps, hydro-jetting, and backflow testing overnight or outside peak dining and office hours.'
       }
     ],
     relatedServiceSlugs: ['drain-cleaning', 'water-heater-installation', 'gas-line-repair', 'emergency-plumbing'],
@@ -1147,6 +1199,14 @@ Atlanta Plumbing Services provides full-service bathroom plumbing repairs and re
       {
         question: 'How do I know if my shower pan liner is leaking?',
         answer: 'If water stains appear on the ceiling directly beneath your shower only while someone is taking a shower (and not when running water into a bucket), your under-tile shower pan liner has likely deteriorated.'
+      },
+      {
+        question: 'Do bathroom remodels and new basement bathrooms require plumbing permits in Atlanta?',
+        answer: 'Yes. Adding a new toilet, moving drain stacks, or roughing in a basement wet bar or shower requires municipal permitting and rough-in pressure/DWV testing under 2024 IPC and Georgia Rule 120-3-3; like-for-like faucet trim or toilet swaps do not.'
+      },
+      {
+        question: 'What causes slow-draining bathroom sinks and foul odors?',
+        answer: 'Hair and soap buildup trapped around pop-up stoppers or dried-out P-trap seals are the primary causes. If multiple bathroom fixtures drain slowly together or gurgle, a roof vent blockage or main sewer restriction may be present.'
       }
     ],
     relatedServiceSlugs: ['toilet-repair', 'faucet-repair', 'drain-cleaning', 'plumbing-repair'],
@@ -1208,6 +1268,14 @@ Atlanta Plumbing Services offers complete kitchen plumbing repairs and fixture i
       {
         question: 'Are saddle valves for refrigerator ice makers safe?',
         answer: 'No. Needle saddle valves puncture small holes in copper pipe and are prone to sudden leaks. We always replace them with solid brass quarter-turn shutoff valves for reliable leak protection.'
+      },
+      {
+        question: 'Can you install a pot filler faucet or dedicated Reverse Osmosis drinking line?',
+        answer: 'Yes. We rough in behind-range pot filler cold supply lines with dual shutoff control and install ASSE-compliant under-sink Reverse Osmosis systems connected to your refrigerator ice maker.'
+      },
+      {
+        question: 'What is the proper way to fix a chronically slow kitchen sink drain?',
+        answer: 'Avoid harsh liquid drain openers that pool against PVC seals. Mechanical snake clearing or 3,500–4,000 PSI hydro-jetting removes solidified cooking fats and food sludge along horizontal 1.5-inch and 2-inch branch lines cleanly.'
       }
     ],
     relatedServiceSlugs: ['garbage-disposal-repair', 'faucet-repair', 'drain-cleaning', 'gas-line-repair'],

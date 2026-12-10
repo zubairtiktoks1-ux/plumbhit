@@ -228,6 +228,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Can you upgrade plumbing in a 1920s Virginia-Highland bungalow without tearing down plaster walls?',
         answer: 'Yes! We specialize in minimal-invasive PEX repiping that fishes flexible pipes through existing wall cavities, preserving original historic plaster and trim.'
+      },
+      {
+        question: 'Why do Virginia-Highland oak trees repeatedly clog clay sewer lines?',
+        answer: 'Legacy vitrified clay sewer laterals in 30306 use short hub-and-spigot joints that shift in Piedmont red clay, creating moisture seams that mature water oak and pine roots enter. After hydro-jetting, trenchless CIPP epoxy lining seals those joints seamlessly without digging up front yards.'
+      },
+      {
+        question: 'How fast can an emergency plumber reach Virginia-Highland?',
+        answer: 'Our staged Intown dispatch trucks reach Virginia-Highland, Orme Park, and Morningside addresses in an average of 25 to 30 minutes 24/7 with written on-site estimates.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80',
@@ -283,6 +291,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Do you service commercial restaurants near Krog Street Market in Inman Park?',
         answer: 'Yes! We provide 24/7 commercial plumbing, grease trap jetting, and gas line repairs for Inman Park eateries and businesses.'
+      },
+      {
+        question: 'How do you repair cracked cast-iron stacks inside historic Inman Park Victorians?',
+        answer: 'We inspect the vertical drain stack by HD fiber-optic camera and isolate only the compromised section, transitioning cleanly to Schedule 40 PVC or cast iron with stainless-steel shielded couplings while protecting original woodwork.'
+      },
+      {
+        question: 'What causes sewage backups after heavy storms in Inman Park?',
+        answer: 'Older clay laterals along the BeltLine corridor frequently suffer root intrusion and combined-sewer pressure surcharges; hydro-jetting combined with an IPC Section 714 backwater valve prevents basement backups.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
@@ -338,6 +354,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Where is your shop located in relation to Old Fourth Ward?',
         answer: 'Our main office is right in O4W at 701 John Wesley Dobbs Ave NE! We are literally minutes away from any emergency in Old Fourth Ward.'
+      },
+      {
+        question: 'Why do converted lofts in Old Fourth Ward experience high water pressure issues?',
+        answer: 'Multi-family corridors along Boulevard and North Ave often receive 75–100+ PSI from municipal mains and booster systems. Calibrating a bronze Pressure Reducing Valve (PRV) to 65 PSI prevents premature supply hose and water heater relief valve leaks.'
+      },
+      {
+        question: 'Do you replace polybutylene pipes in 1990s O4W townhomes and condos?',
+        answer: 'Yes. We replace aging gray polybutylene risers and plastic acetal fittings with cold-expansion Uponor PEX-a and lead-free brass quarter-turn shutoffs to satisfy Georgia insurance underwriting requirements.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
@@ -393,6 +417,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Do you handle DeKalb County plumbing permits for Decatur homes?',
         answer: 'Yes! We obtain all required DeKalb County or City of Decatur building and plumbing permits for water heater replacements and sewer line repairs.'
+      },
+      {
+        question: 'Can trenchless sewer lining fix tree roots in Oakhurst and Winnona Park?',
+        answer: 'Yes. When an HD camera inspection confirms a clay or cast-iron lateral is structurally aligned, we clear roots with 4,000 PSI hydro-jetting and install an ASTM-rated CIPP epoxy liner that seals out future oak roots for decades.'
+      },
+      {
+        question: 'Why is water pressure low in older 1950s Decatur brick ranches?',
+        answer: 'Original galvanized steel water pipes accumulate heavy internal rust tuberculation over 50+ years, choking flow to upper-floor fixtures. Whole-home Uponor PEX-a repiping restores full volume and clean water.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80',
@@ -448,6 +480,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Why are slab leaks so common in Sandy Springs split-level homes?',
         answer: 'Many Sandy Springs homes built in the 1970s have copper water lines laid directly beneath concrete slabs. Soil friction and thermal expansion cause pinhole leaks in the copper.'
+      },
+      {
+        question: 'Do you install Pressure Reducing Valves (PRVs) along Roswell Road and Abernathy?',
+        answer: 'Yes. Sandy Springs homes frequently see 80–110 PSI street pressure. We test static PSI and install 2024 IPC-compliant Wilkins or Watts PRVs calibrated to 60–65 PSI alongside thermal expansion tanks.'
+      },
+      {
+        question: 'Can you replace ruptured blue polybutylene yard service lines without trenching my whole lawn?',
+        answer: 'Yes. Using pneumatic directional boring and pipe-pulling equipment, we replace failing 1980s blue polybutylene main lines between the Fulton County meter box and foundation with seamless 200 PSI tubing in one day.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80',
@@ -503,6 +543,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Do you install natural gas lines for outdoor kitchens in Alpharetta?',
         answer: 'Yes! We run certified underground gas lines for outdoor grills, fire pits, and pool heaters in Alpharetta subdivisions.'
+      },
+      {
+        question: 'How often should Navien or Rinnai tankless water heaters be serviced in Alpharetta?',
+        answer: 'Every 12 to 18 months. Annual descaling flushes mineral buildup from the copper heat exchanger, clears inlet debris screens, and prevents error codes during peak winter hot water demand.'
+      },
+      {
+        question: 'Do you certify residential irrigation RPZ backflow preventers in North Fulton?',
+        answer: 'Yes. Our certified testers inspect, rebuild relief assemblies if needed, and submit annual RPZ backflow test documentation to North Fulton water authorities.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
@@ -558,6 +606,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'How do I prevent my crawlspace pipes from freezing in Roswell?',
         answer: 'We install heavy-duty foam pipe insulation, seal crawlspace foundation vents, and replace exposed lines with flexible freeze-resistant PEX.'
+      },
+      {
+        question: 'Do you repair historic septic-to-sewer transition lines near Canton Street?',
+        answer: 'Yes. Soil settling where older Roswell homes connect to municipal sewers frequently causes pipe shear; we inspect by camera and install shielded transition couplings with exterior cleanouts.'
+      },
+      {
+        question: 'Why do sump pumps fail more often near Vickery Creek and the Chattahoochee River?',
+        answer: 'High water tables and alluvial clay silt strain standard primary pumps. We install cast-iron Zoeller submersible pumps paired with marine battery-backup units for severe Georgia storms.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80',
@@ -613,6 +669,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Do you replace polybutylene pipes in Marietta 1980s homes?',
         answer: 'Yes! Our Cobb County repiping crews replace defective polybutylene piping with Uponor PEX-a expansion systems.'
+      },
+      {
+        question: 'How do you fix under-slab copper pinhole leaks in East Cobb without breaking tile?',
+        answer: 'We isolate the sub-slab leak using acoustic and thermal equipment and often run a clean overhead PEX-a bypass through attic or wall chases, permanently eliminating the underground copper vulnerability.'
+      },
+      {
+        question: 'What water pressure is safe for Marietta homes fed by Cobb County-Marietta Water Authority?',
+        answer: 'While Cobb mains often push 80–90+ PSI, 2024 IPC Section 604.8 caps residential indoor water pressure at 80 PSI. Maintaining 55–65 PSI via a calibrated PRV extends appliance and water heater life.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80',
@@ -734,6 +798,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Do you offer emergency 24/7 plumbing in East Point GA?',
         answer: 'Yes! We serve East Point 24 hours a day, 7 days a week with rapid emergency dispatch.'
+      },
+      {
+        question: 'Can you descale or replace corroded cast-iron drain stacks in 1940s East Point bungalows?',
+        answer: 'Yes. We inspect cast-iron vertical stacks with fiber-optic cameras and either mechanically descale tuberculation or replace split pipe runs with Schedule 40 PVC and shielded stainless couplings.'
+      },
+      {
+        question: 'Do you replace seized main shutoff gate valves in older Tri-Cities homes?',
+        answer: 'Yes. We use freeze-isolation tools or curb shutoffs to swap corroded gate valves for full-port quarter-turn brass ball valves so you can shut off water reliably in an emergency.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',
@@ -789,6 +861,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Can you handle commercial plumbing for hotels in College Park?',
         answer: 'Yes! We provide 24/7 commercial boiler, backflow, and drain jetting services for College Park hospitality venues.'
+      },
+      {
+        question: 'Do you clear tree-root sewer blockages in historic College Park neighborhoods?',
+        answer: 'Yes. Our crews run HD sewer cameras to verify root intrusion near Woodward Academy and clear clay laterals using 4,000 PSI rotary hydro-jetting and trenchless CIPP lining options.'
+      },
+      {
+        question: 'Can you inspect older lead or galvanized main service lines in College Park?',
+        answer: 'Yes. We inspect incoming supply lines from the City of College Park meter box and upgrade corroded piping to seamless Type-K copper or PEX-a tubing.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
@@ -844,6 +924,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'How often should a tankless water heater be flushed in Johns Creek?',
         answer: 'We recommend flushing and descaling tankless water heaters annually in Johns Creek to remove calcium buildup and keep heating heat exchangers running efficiently.'
+      },
+      {
+        question: 'Why does hot water fluctuate in dual tankless systems in Johns Creek estates?',
+        answer: 'Faulty recirculation check valves, worn flow sensors, or mineral scale inside heat exchangers often cause cold-water sandwiching. Our technicians test recirculation loops and descale dual-unit manifolds cleanly.'
+      },
+      {
+        question: 'Can you repair freeze-cracked outdoor irrigation RPZ backflow preventers?',
+        answer: 'Yes. We rebuild cracked internal RPZ relief assemblies, test differential pressure to Fulton County standards, and fit insulated enclosures to prevent repeat winter freeze bursts.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
@@ -899,6 +987,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Do you serve both Gwinnett and Fulton sides of Peachtree Corners?',
         answer: 'Yes! We cover all of Peachtree Corners including Tech Park and homes along the Chattahoochee River.'
+      },
+      {
+        question: 'How do you address 1980s polybutylene leaks in Peachtree Corners subdivisions?',
+        answer: 'We replace brittle gray polybutylene supply lines and failing crimp rings with cold-expansion Uponor PEX-a piping, protecting finished ceilings and satisfying insurance underwriting inspections.'
+      },
+      {
+        question: 'Why do PRVs fail frequently in Gwinnett County high-pressure zones?',
+        answer: 'Municipal mains pushing 85–105+ PSI wear out rubber PRV diaphragms every 7 to 10 years. Replacing the regulator and verifying thermal expansion tank pressure protects faucets, water heaters, and appliances.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80',
@@ -1020,6 +1116,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Do you offer emergency weekend plumbing in Brookhaven GA?',
         answer: 'Yes! Atlanta Plumbing Services provides 24/7 live emergency dispatch across Brookhaven including Town Brookhaven and Historic Brookhaven.'
+      },
+      {
+        question: 'How do you repair slab leaks beneath hardwood floors in Historic Brookhaven?',
+        answer: 'We locate the pinhole leak electronically with acoustic and FLIR thermal sensors, then route an overhead PEX-a bypass through attic or interior chases so antique hardwood flooring stays undisturbed.'
+      },
+      {
+        question: 'Can you install battery-backup sump pumps for sloped Brookhaven basements?',
+        answer: 'Yes. We install cast-iron primary submersible pumps paired with 12V marine battery backups and silent check valves to keep lower levels dry even when Atlanta thunderstorms knock out power.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
@@ -1075,6 +1179,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Can you replace plumbing in an Avondale Estates Tudor home without ruining plaster walls?',
         answer: 'Yes! We use flexible PEX-a piping fished carefully through wall cavities to protect your historic plaster work.'
+      },
+      {
+        question: 'How do you restore 1920s clay sewer lines near Lake Avondale without digging up trees?',
+        answer: 'After clearing oak roots with 4,000 PSI hydro-jetting, we verify pipe alignment by camera and install a structural epoxy CIPP liner inside the existing clay tile conduit.'
+      },
+      {
+        question: 'Do you service antique brass faucets and clawfoot tub valves in Avondale Estates?',
+        answer: 'Yes. Our master plumbers repack stem valves, rebuild brass seats, or install period-accurate reproduction trim while ensuring modern code protection.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80',
@@ -1130,6 +1242,14 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'How fast can a plumber arrive at my Candler Park home?',
         answer: 'We arrive at Candler Park locations within 25 to 35 minutes for emergency service.'
+      },
+      {
+        question: 'How do you boost low upstairs water pressure in elevated Candler Park bungalows?',
+        answer: 'Where street static pressure sits around 45 PSI on elevated ridges, we upgrade restricted galvanized pipes to PEX-a and install variable-speed residential booster pumps when needed for balanced upper-story flow.'
+      },
+      {
+        question: 'Why do mixed copper and galvanized pipes leak in remodeled Candler Park homes?',
+        answer: 'Connecting copper directly to steel galvanized pipes without a dielectric union triggers rapid galvanic corrosion. We isolate dissimilar metals with certified dielectric unions or PEX transitions.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80',

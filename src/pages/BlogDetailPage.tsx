@@ -58,6 +58,96 @@ function slugifyHeading(text: string): string {
     .replace(/(^-|-$)/g, '');
 }
 
+interface TopicTakeaway {
+  title: string;
+  body: string;
+}
+
+interface TopicAeoMetadata {
+  codeReference: string;
+  diyRating: 'Low' | 'Moderate' | 'High (Emergency / Professional Required)';
+  permitRequired: 'Yes (City / County)' | 'No (Direct Repair)' | 'Depends on Scope';
+  expertTip: string;
+  takeaways: TopicTakeaway[];
+}
+
+function getTopicAeoMetadata(post: BlogPost): TopicAeoMetadata {
+  const ctx = `${post.slug} ${post.category} ${post.title}`.toLowerCase();
+
+  if (ctx.includes('water-heater') || ctx.includes('tankless') || ctx.includes('anode') || ctx.includes('expansion-tank') || ctx.includes('pilot') || ctx.includes('thermocouple')) {
+    return {
+      codeReference: '2024 IPC §504 & §607.3 + Georgia Rule 120-3-3',
+      diyRating: ctx.includes('flush') || ctx.includes('descale') || ctx.includes('relight') ? 'Moderate' : 'High (Emergency / Professional Required)',
+      permitRequired: ctx.includes('install') || ctx.includes('replace') || ctx.includes('convert') || ctx.includes('tankless-vs') ? 'Yes (City / County)' : 'Depends on Scope',
+      expertTip: 'Always confirm closed-loop thermal expansion tank pre-charge matches static house water pressure (typically 55–65 PSI, max 80 PSI per 2024 IPC §604.8) before replacing heating components or tank assemblies.',
+      takeaways: [
+        { title: 'Thermal Expansion & 80 PSI Limit', body: 'Metro Atlanta municipal water meters contain check valves, making an IPC §607.3 expansion tank mandatory on replacements.' },
+        { title: 'Permitting & Flue Safety', body: 'Full gas, electric, or tankless replacements require municipal permits, sediment traps, and verified draft or condensate routing.' },
+        { title: 'Tank Seam vs. Part Failure', body: 'Thermostats, elements, and T&P valves are serviceable same day; bottom seam rust requires full unit replacement.' },
+        { title: 'Annual Mineral Maintenance', body: 'Yearly sediment flushing and anode checks preserve tank lining and copper tankless heat exchangers against Chattahoochee mineral scale.' }
+      ]
+    };
+  }
+
+  if (ctx.includes('sewer') || ctx.includes('drain') || ctx.includes('hydro-jet') || ctx.includes('cipp') || ctx.includes('root') || ctx.includes('septic') || ctx.includes('grease-trap') || ctx.includes('cleanout') || ctx.includes('toilet-bubble')) {
+    return {
+      codeReference: '2024 IPC Chapters 7 & 9 + City of Atlanta Watershed Lateral Rules',
+      diyRating: ctx.includes('avoid') || ctx.includes('unclog-garbage') || ctx.includes('odors') ? 'Moderate' : 'High (Emergency / Professional Required)',
+      permitRequired: ctx.includes('cipp') || ctx.includes('replace') || ctx.includes('sewer-line') || ctx.includes('septic') ? 'Yes (City / County)' : 'No (Direct Repair)',
+      expertTip: 'Never pour caustic chemical openers into backed-up toilets or drains—pair mechanical clearing with an HD 512Hz camera inspection to locate Georgia red clay bellies or tree root entry before digging.',
+      takeaways: [
+        { title: 'Owner Lateral Responsibility', body: 'Atlanta property owners are responsible for the building sewer from the foundation all the way to the municipal street tap.' },
+        { title: 'Camera Verification Before Repair', body: 'A 512Hz sonde camera scope separates isolated grease clogs from cracked clay joints or cast-iron bottom channeling.' },
+        { title: 'Hydro-Jetting vs. Cabling', body: '4,000 PSI rotary hydro-jetting scours grease and fine oak roots from pipe walls cleanly without cutting PVC or relined joints.' },
+        { title: 'Trenchless Rehabilitation Options', body: 'Intact pipes with joint cracks often qualify for CIPP epoxy lining, saving mature oaks, driveways, and historic hardwood floors.' }
+      ]
+    };
+  }
+
+  if (ctx.includes('gas') || ctx.includes('backflow') || ctx.includes('rpz') || ctx.includes('commercial') || ctx.includes('grease')) {
+    return {
+      codeReference: '2024 IFGC, 2024 IPC §608 & Georgia EPD Cross-Connection Rules',
+      diyRating: 'High (Emergency / Professional Required)',
+      permitRequired: 'Yes (City / County)',
+      expertTip: 'Gas piping modifications require digital manometer pressure testing and municipal inspection; commercial RPZ backflow assemblies require annual certified gauge testing for Atlanta Watershed compliance.',
+      takeaways: [
+        { title: 'Mandatory Certified Testing', body: 'Commercial RPZ backflow devices and natural gas pressure tests must be signed off by Georgia-licensed specialists.' },
+        { title: 'IFGC Gas Sizing & Leaks', body: 'Tankless and high-BTU appliances require dedicated pipe sizing calculations and shutoff valve compliance per 2024 IFGC.' },
+        { title: 'FOG & Trap Compliance', body: 'Atlanta commercial kitchens must pump grease interceptors at the 25% solids threshold and keep manifests on site.' },
+        { title: 'Zero-Disruption Scheduling', body: 'Pre-scheduled off-hours shutoffs and written itemized scopes protect restaurant and commercial operations.' }
+      ]
+    };
+  }
+
+  if (ctx.includes('leak') || ctx.includes('pipe') || ctx.includes('repipe') || ctx.includes('prv') || ctx.includes('polybutylene') || ctx.includes('frozen') || ctx.includes('water-meter') || ctx.includes('crawlspace') || ctx.includes('sump')) {
+    return {
+      codeReference: '2024 IPC §604.8 & Chapter 6 Water Supply Standards',
+      diyRating: ctx.includes('prevent') || ctx.includes('thaw') || ctx.includes('meter') ? 'Moderate' : 'High (Emergency / Professional Required)',
+      permitRequired: ctx.includes('repipe') || ctx.includes('main-water-line') ? 'Yes (City / County)' : 'Depends on Scope',
+      expertTip: 'Always isolate your interior main ball valve and watch the street water meter triangle first—a stopped dial points inside (slab or toilet), while a spinning dial isolates the underground yard service line.',
+      takeaways: [
+        { title: 'Non-Invasive Pinpointing', body: 'Acoustic ground microphones, FLIR thermal imaging, and tracer gas isolate sub-slab leaks within inches before cutting.' },
+        { title: '80 PSI Static Pressure Cap', body: 'Failing PRVs let 90–120 PSI Atlanta main pressure wreck supply hoses and joints; maintain 55–70 PSI per 2024 IPC §604.8.' },
+        { title: 'High-Risk Legacy Piping', body: 'Blue polybutylene (1978–1995) and corroded galvanized steel lines require proactive PEX-a or Type-L copper upgrades.' },
+        { title: 'Utility Bill Leak Adjustments', body: 'Itemized Georgia Master Plumber repair documentation supports municipal water bill leak credit applications.' }
+      ]
+    };
+  }
+
+  return {
+    codeReference: '2024 International Plumbing Code (IPC) & Georgia Rule 120-3-3',
+    diyRating: ctx.includes('diy') || ctx.includes('buying-guide') || ctx.includes('how-to') ? 'Moderate' : 'High (Emergency / Professional Required)',
+    permitRequired: ctx.includes('remodel') || ctx.includes('rough-in') || ctx.includes('permit') ? 'Yes (City / County)' : 'Depends on Scope',
+    expertTip: 'Before opening under-sink angle stops or replacing fixture seals in Metro Atlanta, confirm static pressure stays below 80 PSI and use chloramine-resistant silicone gaskets and braided stainless connectors.',
+    takeaways: [
+      { title: 'Georgia Code Compliance', body: 'Every installation and repair follows 2024 IPC amendments, Georgia Rule 120-3-3, and local municipal inspection rules.' },
+      { title: 'Written On-Site Estimates', body: 'Authorize repairs only after reviewing an itemized written scope covering parts, labor, and warranty terms.' },
+      { title: 'Chloramine-Ready Materials', body: 'Upgraded silicone seals, 1/4-turn brass ball stops, and ceramic cartridges outlast standard black rubber in Atlanta tap water.' },
+      { title: 'Drain-Venting Integrity', body: 'Proper P-trap geometry, 1/4-inch-per-foot drain slope, and ASSE-listed air admittance or roof vents prevent sewer odors.' }
+    ]
+  };
+}
+
 export const BlogDetailPage: React.FC = () => {
   const [, params] = useRoute<{ slug: string }>('/blog/:slug');
   const slug = params ? params.slug : '';
@@ -415,16 +505,21 @@ export const BlogDetailPage: React.FC = () => {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10">
 
         {/* Direct Answer Engine / GEO Snippet */}
-        <AEOQuickAnswerBox
-          question={post.quickAnswer?.question || `What is the professional solution for: ${post.title.replace(/[?]/g, '')}?`}
-          directAnswer={post.quickAnswer?.answer || post.excerpt}
-          estimateScope="Written On-Site Quote"
-          responseTime="25 - 35 Minutes (Emergency Dispatch)"
-          codeReference="2024 International Plumbing Code (IPC) & Georgia Rule 120-3-3"
-          diyRating={post.title.toLowerCase().includes('diy') ? 'Moderate' : 'High (Emergency / Professional Required)'}
-          permitRequired={post.title.toLowerCase().includes('heater') || post.title.toLowerCase().includes('sewer') ? 'Yes (City / County)' : 'Depends on Scope'}
-          expertTip={post.author?.name ? `Master Plumber Recommendation from ${post.author.name}: When diagnosing water or drain issues in Metro Atlanta, always confirm static pressure is under 80 PSI and inspect for expansive red clay pipe intrusion before replacing fixtures.` : 'Always shut off the main water valve at the meter or basement entrance prior to attempting any disassembly.'}
-        />
+        {(() => {
+          const topicMeta = getTopicAeoMetadata(post);
+          return (
+            <AEOQuickAnswerBox
+              question={post.quickAnswer?.question || `How do licensed Atlanta plumbers solve: ${post.title.replace(/[?]/g, '')}?`}
+              directAnswer={post.quickAnswer?.answer || post.excerpt}
+              estimateScope="Written On-Site Quote"
+              responseTime="25 - 35 Minutes (Emergency Dispatch)"
+              codeReference={topicMeta.codeReference}
+              diyRating={topicMeta.diyRating}
+              permitRequired={topicMeta.permitRequired}
+              expertTip={topicMeta.expertTip}
+            />
+          );
+        })()}
 
         {/* High-CTR Dispatch & Estimate Conversion Strip */}
         <section
@@ -468,37 +563,18 @@ export const BlogDetailPage: React.FC = () => {
         <section className="article-key-takeaways bg-gradient-to-br from-blue-50 to-slate-50 border-2 border-blue-200/80 rounded-3xl p-6 sm:p-8 space-y-4 shadow-sm">
           <div className="flex items-center gap-2 text-sm font-black text-blue-950 uppercase tracking-wider">
             <Award className="w-5 h-5 text-blue-900" />
-            <span>Master Plumber Key Takeaways (Quick Answers)</span>
+            <span>Master Plumber Key Takeaways ({post.category})</span>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700 font-medium">
-            <div className="flex items-start gap-2.5 bg-white p-3.5 rounded-2xl border border-blue-100 shadow-xs">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-              <div>
-                <strong className="text-slate-900 block font-bold">Georgia Code Compliance</strong>
-                All repairs must adhere to 2024 IPC standards and City of Atlanta Watershed Management rules.
+            {getTopicAeoMetadata(post).takeaways.map((item, idx) => (
+              <div key={idx} className="flex items-start gap-2.5 bg-white p-3.5 rounded-2xl border border-blue-100 shadow-xs">
+                <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                <div>
+                  <strong className="text-slate-900 block font-bold">{item.title}</strong>
+                  {item.body}
+                </div>
               </div>
-            </div>
-            <div className="flex items-start gap-2.5 bg-white p-3.5 rounded-2xl border border-blue-100 shadow-xs">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-              <div>
-                <strong className="text-slate-900 block font-bold">Written On-Site Estimates</strong>
-                Always require an itemized written quote before authorizing tear-outs or pipe replacements.
-              </div>
-            </div>
-            <div className="flex items-start gap-2.5 bg-white p-3.5 rounded-2xl border border-blue-100 shadow-xs">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-              <div>
-                <strong className="text-slate-900 block font-bold">Emergency Shutoff Protocol</strong>
-                Locate your main water meter valve at the curb or basement entry prior to any DIY attempts.
-              </div>
-            </div>
-            <div className="flex items-start gap-2.5 bg-white p-3.5 rounded-2xl border border-blue-100 shadow-xs">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-              <div>
-                <strong className="text-slate-900 block font-bold">Atlanta Red Clay Dynamics</strong>
-                Underground pipe shifts are exacerbated by expansive red clay; use flexible PEX-a or trenchless CIPP lining.
-              </div>
-            </div>
+            ))}
           </div>
         </section>
 
