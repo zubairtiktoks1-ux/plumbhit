@@ -611,6 +611,13 @@ export const ServiceDetailPage: React.FC = () => {
                     <FileText className="w-3.5 h-3.5 text-slate-600" />
                     <span>Schedule Written On-Site Quote</span>
                   </Link>
+
+                  <Link
+                    href="/plumber-atlanta-open-now"
+                    className="w-full text-center text-[11px] font-bold text-emerald-700 hover:text-emerald-800 hover:underline pt-1 block"
+                  >
+                    Need After-Hours Help? Plumber Atlanta Open Now →
+                  </Link>
                 </div>
 
                 <div className="pt-4 border-t border-slate-100 space-y-2 text-xs text-slate-500">

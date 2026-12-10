@@ -74,6 +74,10 @@ export const Hero: React.FC = () => {
                 <span>Check What Is Wrong in 30 Seconds →</span>
               </Link>
               <span className="text-slate-300 hidden sm:inline">|</span>
+              <Link href="/plumber-atlanta-open-now" className="text-emerald-800 hover:text-emerald-600 underline underline-offset-4">
+                Plumber Atlanta Open Now
+              </Link>
+              <span className="text-slate-300 hidden sm:inline">|</span>
               <Link href="/services" className="text-slate-600 hover:text-blue-900">
                 View All 19 Services
               </Link>

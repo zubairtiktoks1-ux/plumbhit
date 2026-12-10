@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react';
+import { Link } from 'wouter';
 import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 import { BUSINESS_INFO } from '../data/businessInfo';
-import { Phone, ShieldCheck, Clock, Award, CheckCircle } from 'lucide-react';
+import { Phone, ShieldCheck, Clock, Award, ArrowRight } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
 
@@ -95,6 +96,32 @@ export const QuotePage: React.FC = () => {
               >
                 Call Dispatch: {BUSINESS_INFO.phone}
               </a>
+            </div>
+
+            <div className="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-4">
+              <h2 className="text-sm font-black text-slate-900 uppercase tracking-wider">
+                Explore Atlanta Plumbing Services
+              </h2>
+              <div className="grid grid-cols-1 gap-2 text-xs font-semibold">
+                {[
+                  { label: 'Plumber Atlanta Open Now (After-Hours)', href: '/plumber-atlanta-open-now' },
+                  { label: '24/7 Emergency Plumbing Services', href: '/service/emergency-plumbing' },
+                  { label: 'Water Heater Repair & Replacement', href: '/service/water-heater-repair' },
+                  { label: 'Drain Cleaning & Hydro-Jetting', href: '/service/drain-cleaning' },
+                  { label: 'Acoustic & Slab Leak Detection', href: '/service/leak-detection' },
+                  { label: 'Gas Leak & Gas Line Repair', href: '/service/gas-line-repair' },
+                  { label: '30-Second Plumbing Troubleshooter', href: '/diagnostics' }
+                ].map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-emerald-50 text-slate-700 hover:text-emerald-800 border border-slate-200/80 hover:border-emerald-200 transition-colors"
+                  >
+                    <span>{item.label}</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0 text-slate-400" />
+                  </Link>
+                ))}
+              </div>
             </div>
           </div>
         </div>

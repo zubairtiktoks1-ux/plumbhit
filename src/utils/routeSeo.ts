@@ -29,9 +29,9 @@ import { MetaTagProps } from './seoHelper';
 
 export const STATIC_ROUTE_SEO = {
   home: (): MetaTagProps => ({
-    title: '24/7 Emergency Plumber in Atlanta, GA | Same-Day Repair',
+    title: '24/7 Emergency Plumber Atlanta GA | Written Quotes Fast',
     description:
-      'Need a licensed plumber in Atlanta today? Fast 24/7 help for burst pipes, clogged drains, water heaters & sewer lines across Metro Atlanta: (877) 549-0728.',
+      'Call (877) 549-0728 for a licensed 24/7 Atlanta plumber. Same-day help for burst pipes, clogged drains, water heaters & leaks—written quotes before work starts.',
     canonicalUrl: BASE_URL,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -132,9 +132,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   quote: (): MetaTagProps => ({
-    title: 'Book Plumbing Service & Written Quote Atlanta | 24/7 Pros',
+    title: 'Get a Plumbing Quote in Atlanta, GA | Written Estimates',
     description:
-      'Schedule same-day Atlanta plumbing dispatch and get an itemized written on-site quote for leaks, drains, sewers & water heaters: (877) 549-0728.',
+      'Request a no-obligation plumbing quote in Atlanta today. Clear itemized written estimates before work starts for leaks, drains & heaters: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/quote`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
