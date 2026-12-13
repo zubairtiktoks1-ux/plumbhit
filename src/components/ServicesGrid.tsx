@@ -161,6 +161,25 @@ export const ServicesGrid: React.FC = () => {
             );
           })}
         </div>
+
+        {/* Dedicated Open Now After-Hours Callout */}
+        <div className="mt-10 bg-white border border-emerald-200 rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
+          <div className="space-y-1 text-center sm:text-left">
+            <p className="text-sm font-black text-slate-900">
+              Searching for a Plumber in Atlanta Open Now (Evenings, Nights &amp; Weekends)?
+            </p>
+            <p className="text-xs text-slate-600">
+              Check live 24-hour technician availability across Metro Atlanta for burst pipes, leaking water heaters, overflowing toilets, and urgent drain backups.
+            </p>
+          </div>
+          <Link
+            href="/plumber-atlanta-open-now"
+            className="shrink-0 inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-5 py-3 rounded-xl shadow-md transition-colors"
+          >
+            <span>Plumber Atlanta Open Now</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
       </div>
     </section>
   );

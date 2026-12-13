@@ -16,6 +16,7 @@ import {
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { OPEN_NOW_FAQS } from '../data/openNowFaqs';
 import { FAQAccordion } from '../components/FAQAccordion';
+import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
 
@@ -89,15 +90,15 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 bg-emerald-500/15 border border-emerald-500/30 rounded-full px-3.5 py-1.5 text-xs text-emerald-300 font-bold uppercase tracking-wider">
                 <Clock className="w-3.5 h-3.5" />
-                <span>Same-Day &amp; After-Hours Local Dispatch Desk</span>
+                <span>Open Now • 24-Hour &amp; After-Hours Atlanta Dispatch</span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
-                Plumber Atlanta Open Now — Call for Immediate Local Availability
+                Plumber Atlanta Open Now — 24-Hour &amp; Same-Day Local Availability
               </h1>
 
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-                When water is dripping through a kitchen ceiling at 9:30 PM or a main drain backs up right before guests arrive, waiting until tomorrow morning isn&apos;t an option. Finding a plumber in Atlanta open now starts with speaking to a live local dispatch line that can check active technician availability near your neighborhood.
+                When water is dripping through a kitchen ceiling at 9:30 PM or a main drain backs up right before guests arrive, waiting until tomorrow morning isn&apos;t an option. Finding a plumber in Atlanta open now starts with speaking to a live 24-hour local dispatch line that checks active technician availability near your neighborhood.
               </p>
 
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
@@ -108,10 +109,10 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                 >
                   {BUSINESS_INFO.phone}
                 </a>{' '}
-                right now to confirm current scheduling, describe what is happening in your home or business, and get connected with an available local plumbing contractor serving Metro Atlanta.
+                right now to confirm live open-now scheduling, describe what is happening in your home or business, and connect with an available licensed local plumber serving Metro Atlanta day, night, and weekends.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-3 pt-2">
+              <div className="flex flex-col sm:flex-row flex-wrap gap-3 pt-2">
                 <a
                   href={`tel:${BUSINESS_INFO.formattedPhone}`}
                   className="inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-7 py-4 rounded-xl shadow-lg shadow-emerald-600/25 transition-all active:scale-95 text-base"
@@ -119,6 +120,13 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                   <Phone className="w-5 h-5" />
                   <span>Call {BUSINESS_INFO.phone} Now</span>
                 </a>
+                <Link
+                  href="/quote"
+                  className="inline-flex items-center justify-center gap-2 bg-blue-900 hover:bg-blue-800 border border-blue-700 text-white font-bold px-6 py-4 rounded-xl transition-colors text-sm"
+                >
+                  <span>Request No-Obligation Quote</span>
+                  <ArrowRight className="w-4 h-4 text-emerald-400" />
+                </Link>
                 <Link
                   href="/diagnostics"
                   className="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold px-6 py-4 rounded-xl transition-colors text-sm"
@@ -138,7 +146,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                 />
                 <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 space-y-2">
                   <p className="text-xs font-bold uppercase tracking-wider text-emerald-400">
-                    Need Help Right Now?
+                    Live 24-Hour &amp; After-Hours Availability
                   </p>
                   <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                     Skip voicemail trees and check real-time technician availability across Atlanta and surrounding Fulton, DeKalb, Cobb, and Gwinnett neighborhoods by calling{' '}
@@ -154,6 +162,21 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* AEO Quick Answer Block for Search & Voice Citations */}
+      <section className="py-10 bg-slate-50 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <AEOQuickAnswerBox
+            question="How do I reach a licensed plumber open now in Atlanta, GA?"
+            directAnswer="Call (877) 549-0728 to confirm live 24-hour, evening, and weekend technician availability across Metro Atlanta. Our dispatch desk matches urgent calls—including burst pipes, overflowing toilets, main sewer backups, water heater leaks, and natural gas odors—with the nearest open Georgia State-Licensed Master Plumber and provides an itemized written on-site estimate before repair work begins."
+            estimateScope="Written On-Site Quote"
+            responseTime="25–35 Mins (Metro ATL)"
+            diyRating="High (Emergency / Professional Required)"
+            permitRequired="Depends on Scope"
+            expertTip="Locate your home's main water shutoff valve before an emergency happens—most Atlanta crawlspace or basement shutoffs sit where the front water main enters the foundation or near the street meter."
+          />
         </div>
       </section>
 

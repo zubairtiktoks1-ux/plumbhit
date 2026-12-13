@@ -48,5 +48,15 @@ export const OPEN_NOW_FAQS: OpenNowFaqItem[] = [
     question: 'What information should I have ready when I call for an open plumber?',
     answer:
       'Have your street address or ZIP code, a brief description of the symptom (for example, ceiling leak, backed-up main drain, or cold water heater), and whether you have already shut off the water valve ready when calling (877) 549-0728.'
+  },
+  {
+    question: 'Can I get a clear written estimate from an after-hours or weekend Atlanta plumber?',
+    answer:
+      'Yes. Before starting repairs, the on-site plumber inspects the problem, verifies shutoff valves and line pressure, and presents an itemized written estimate for your approval—so you know the full scope of work upfront.'
+  },
+  {
+    question: 'Are 24 hour plumbers available near North and West Metro Atlanta suburbs tonight?',
+    answer:
+      'Yes. Beyond Intown Atlanta, mobile units regularly cover Marietta, Smyrna, Kennesaw, Woodstock, Douglasville, Roswell, Alpharetta, Johns Creek, Snellville, and Lawrenceville. Call (877) 549-0728 to confirm the closest open technician.'
   }
 ];

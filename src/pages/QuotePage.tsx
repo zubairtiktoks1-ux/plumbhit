@@ -1,6 +1,8 @@
 import React, { useEffect } from 'react';
 import { Link } from 'wouter';
 import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
+import { FAQAccordion } from '../components/FAQAccordion';
+import { QUOTE_FAQS } from '../data/quoteFaqs';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { Phone, ShieldCheck, Clock, Award, ArrowRight } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
@@ -17,13 +19,13 @@ export const QuotePage: React.FC = () => {
         {/* Header */}
         <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-2xl text-center max-w-4xl mx-auto space-y-4">
           <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3.5 py-1.5 rounded-full uppercase tracking-wider">
-            Metro Atlanta Coverage • Fast Response • Written Estimates
+            Free Online Quote Request • No Obligation • Written On-Site Estimates
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-            Request Your Atlanta Plumbing Estimate
+            Request a Free Atlanta Plumbing Quote &amp; Written Estimate
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Need a leak repaired, a water heater replaced, or a clogged main line cleared? Fill out the quick form below for same-day local dispatch across Fulton, DeKalb, Cobb &amp; Gwinnett counties, or call our 24/7 dispatch line right now.
+            Need a leak repaired, a water heater replaced, or a clogged main line cleared? Submit a free, no-obligation quote request below for same-day local dispatch across Fulton, DeKalb, Cobb &amp; Gwinnett counties—or call our 24/7 dispatch line right now. Your master plumber provides an itemized written on-site estimate before work begins.
           </p>
 
           <div className="pt-2">
@@ -125,6 +127,9 @@ export const QuotePage: React.FC = () => {
             </div>
           </div>
         </div>
+
+        {/* Quote & Estimate FAQs */}
+        <FAQAccordion faqs={QUOTE_FAQS} title="Atlanta Plumbing Quote & Estimate FAQs" />
       </div>
     </main>
   );

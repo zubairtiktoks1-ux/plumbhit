@@ -1,6 +1,7 @@
 import { HOME_FAQS } from '../data/homeFaqs';
 import { DIAGNOSTIC_FAQS } from '../data/diagnosticFaqs';
 import { OPEN_NOW_FAQS } from '../data/openNowFaqs';
+import { QUOTE_FAQS } from '../data/quoteFaqs';
 
 const BASE_URL = 'https://atlantaplumbings.com';
 import { SERVICES_DATA } from '../data/servicesData';
@@ -9,6 +10,7 @@ import {
   generateWebSiteSchema,
   generateLocalBusinessSchema,
   generateServiceCatalogSchema,
+  generateOpenNowServiceSchema,
   generateFAQSchema,
   generateBreadcrumbSchema,
   generateAuthorSchema,
@@ -29,9 +31,9 @@ import { MetaTagProps } from './seoHelper';
 
 export const STATIC_ROUTE_SEO = {
   home: (): MetaTagProps => ({
-    title: '24/7 Emergency Plumber Atlanta GA | Written Quotes Fast',
+    title: '24/7 Emergency Plumber Atlanta | Atlanta Plumbing Services',
     description:
-      'Call (877) 549-0728 for a licensed 24/7 Atlanta plumber. Same-day help for burst pipes, clogged drains, water heaters & leaks—written quotes before work starts.',
+      'Call (877) 549-0728 for Atlanta Plumbing Services 24/7. Licensed Atlanta plumbers for burst pipes, drains, toilets, gas leaks & water heaters—written quotes.',
     canonicalUrl: BASE_URL,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -47,9 +49,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   services: (): MetaTagProps => ({
-    title: 'Book 19 Plumbing Services Atlanta GA | Same-Day Repairs',
+    title: 'Plumbing Services Atlanta GA | 19 Licensed Solutions',
     description:
-      'Need a licensed Atlanta plumber for burst leaks, clogged drains, water heaters, or sewer repair? Get a clear written quote first: (877) 549-0728.',
+      'Licensed Atlanta plumbing services for burst leaks, clogged drains, toilets, gas lines, repiping & water heaters. Clear written quotes first: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/services`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
@@ -71,9 +73,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   serviceArea: (): MetaTagProps => ({
-    title: 'Hire Local Plumbers Across 33 Atlanta Zones | 25-Min Fix',
+    title: 'Atlanta Plumber Service Areas | 33 Metro GA Dispatch Zones',
     description:
-      'Find a 24/7 plumber in Buckhead, Midtown, Decatur, Sandy Springs & 29 Metro Atlanta neighborhoods. Fast leak, drain & sewer fixes: (877) 549-0728.',
+      'Local 24/7 plumbers in Buckhead, Midtown, Decatur, Sandy Springs, Marietta, Roswell & 27 Metro Atlanta communities. Fast dispatch: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/service-area`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -113,15 +115,16 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   plumberOpenNow: (): MetaTagProps => ({
-    title: 'Plumber Atlanta Open Now | Same-Day & After-Hours Call Desk',
+    title: 'Plumber Atlanta Open Now | 24-Hour & After-Hours Dispatch',
     description:
-      'Need a plumber in Atlanta open now? Call (877) 549-0728 to check live technician availability for leaks, burst pipes, clogged drains, toilets, and water heaters.',
+      'Need a plumber in Atlanta open now? Call (877) 549-0728 for live 24-hour & after-hours technician availability for leaks, burst pipes, drains, toilets & water heaters.',
     canonicalUrl: `${BASE_URL}/plumber-atlanta-open-now`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
     ogImageAlt: 'Licensed local plumber loading diagnostic tools and pipe repair fittings into a service truck in Atlanta, GA',
     schemas: [
       generateLocalBusinessSchema(),
+      generateOpenNowServiceSchema(),
       generateFAQSchema(OPEN_NOW_FAQS, `${BASE_URL}/plumber-atlanta-open-now`),
       generateBreadcrumbSchema([
         { name: 'Home', url: BASE_URL },
@@ -132,9 +135,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   quote: (): MetaTagProps => ({
-    title: 'Get a Plumbing Quote in Atlanta, GA | Written Estimates',
+    title: 'Free Plumbing Quote Request Atlanta GA | Written Estimates',
     description:
-      'Request a no-obligation plumbing quote in Atlanta today. Clear itemized written estimates before work starts for leaks, drains & heaters: (877) 549-0728.',
+      'Request a free, no-obligation plumbing quote online or by phone in Atlanta. Clear itemized written on-site estimates before work starts: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/quote`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -142,15 +145,16 @@ export const STATIC_ROUTE_SEO = {
     schemas: [
       generateLocalBusinessSchema(),
       generateWebPageSchema(
-        'Request an Itemized Plumbing Estimate & Service Dispatch',
-        'Request an on-site plumbing estimate for emergency repairs, drain cleaning, water heaters, and sewer replacement across Metro Atlanta.',
+        'Request a Free No-Obligation Plumbing Quote & Written On-Site Estimate',
+        'Submit a free online plumbing quote request or call for emergency repairs, drain cleaning, water heaters, and sewer replacement across Metro Atlanta.',
         `${BASE_URL}/quote`
       ),
+      generateFAQSchema(QUOTE_FAQS, `${BASE_URL}/quote`),
       generateBreadcrumbSchema([
         { name: 'Home', url: BASE_URL },
         { name: 'Request Estimate', url: `${BASE_URL}/quote` }
       ])
-    ]
+    ].filter(Boolean) as object[]
   }),
 
   contact: (): MetaTagProps => ({

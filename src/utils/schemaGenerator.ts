@@ -305,6 +305,46 @@ export const generateServiceCatalogSchema = () => {
 };
 
 /**
+ * Dedicated Service Schema for /plumber-atlanta-open-now landing page
+ */
+export const generateOpenNowServiceSchema = () => {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${BASE_URL}/plumber-atlanta-open-now#service`,
+    'name': 'Plumber Atlanta Open Now — 24-Hour & After-Hours Local Plumbing Dispatch',
+    'serviceType': '24-Hour & After-Hours Emergency Plumbing Dispatch',
+    'description':
+      'Live local dispatch desk for homeowners searching for a plumber in Atlanta open now. Connect with licensed plumbers for burst pipes, active leaks, clogged drains, running/overflowing toilets, water heater faults, and main sewer backups across Metro Atlanta.',
+    'url': `${BASE_URL}/plumber-atlanta-open-now`,
+    'image': [
+      'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
+    ],
+    'provider': {
+      '@id': `${BASE_URL}/#business`
+    },
+    'areaServed': [
+      { '@type': 'City', 'name': 'Atlanta', 'sameAs': 'https://en.wikipedia.org/wiki/Atlanta' },
+      { '@type': 'AdministrativeArea', 'name': 'Fulton County' },
+      { '@type': 'AdministrativeArea', 'name': 'DeKalb County' },
+      { '@type': 'AdministrativeArea', 'name': 'Cobb County' },
+      { '@type': 'AdministrativeArea', 'name': 'Gwinnett County' }
+    ],
+    'hoursAvailable': {
+      '@type': 'OpeningHoursSpecification',
+      'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      'opens': '00:00',
+      'closes': '23:59'
+    },
+    'speakable': {
+      '@type': 'SpeakableSpecification',
+      'cssSelector': ['h1', '.aeo-direct-answer', '.service-quick-facts']
+    },
+    'termsOfService': `${BASE_URL}/terms`
+  };
+};
+
+/**
  * Enhanced Service Schema with Provider, Offer, and Audience Details
  */
 export const generateServiceSchema = (service: ServiceItem) => {

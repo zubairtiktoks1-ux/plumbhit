@@ -79,17 +79,40 @@ export const Footer: React.FC = () => {
               Plumbing Services
             </p>
             <ul className="space-y-2 text-xs font-medium">
-              {SERVICES_DATA.slice(0, 7).map((srv) => (
-                <li key={srv.slug}>
-                  <Link
-                    href={`/service/${srv.slug}`}
-                    className="hover:text-blue-900 transition-colors flex items-center gap-1.5"
-                  >
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                    <span>{srv.title.replace(' Atlanta GA', '')}</span>
-                  </Link>
-                </li>
-              ))}
+              <li>
+                <Link
+                  href="/plumber-atlanta-open-now"
+                  className="hover:text-blue-900 transition-colors flex items-center gap-1.5 font-bold text-emerald-700"
+                >
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-600" />
+                  <span>Plumber Atlanta Open Now</span>
+                </Link>
+              </li>
+              {[
+                'emergency-plumbing',
+                'plumbing-repair',
+                'drain-cleaning',
+                'water-heater-repair',
+                'leak-detection',
+                'repiping',
+                'toilet-repair',
+                'gas-line-repair',
+                'kitchen-plumbing',
+                'sewer-repair'
+              ]
+                .map((slug) => SERVICES_DATA.find((s) => s.slug === slug))
+                .filter((srv): srv is NonNullable<typeof srv> => Boolean(srv))
+                .map((srv) => (
+                  <li key={srv.slug}>
+                    <Link
+                      href={`/service/${srv.slug}`}
+                      className="hover:text-blue-900 transition-colors flex items-center gap-1.5"
+                    >
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                      <span>{srv.title.replace(' Atlanta GA', '')}</span>
+                    </Link>
+                  </li>
+                ))}
               <li>
                 <Link href="/services" className="text-blue-900 hover:underline font-bold pt-1 inline-block">
                   View All {SERVICES_DATA.length} Services →
@@ -104,17 +127,33 @@ export const Footer: React.FC = () => {
               Service Areas
             </p>
             <ul className="space-y-2 text-xs font-medium">
-              {NEIGHBORHOODS_DATA.slice(0, 7).map((nh) => (
-                <li key={nh.slug}>
-                  <Link
-                    href={`/locations/${nh.slug}`}
-                    className="hover:text-blue-900 transition-colors flex items-center gap-1.5"
-                  >
-                    <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-                    <span>Plumber {nh.name}</span>
-                  </Link>
-                </li>
-              ))}
+              {[
+                'buckhead',
+                'midtown-atlanta',
+                'decatur',
+                'sandy-springs',
+                'marietta',
+                'roswell',
+                'alpharetta',
+                'smyrna',
+                'kennesaw',
+                'woodstock',
+                'douglasville',
+                'lawrenceville'
+              ]
+                .map((slug) => NEIGHBORHOODS_DATA.find((n) => n.slug === slug))
+                .filter((nh): nh is NonNullable<typeof nh> => Boolean(nh))
+                .map((nh) => (
+                  <li key={nh.slug}>
+                    <Link
+                      href={`/locations/${nh.slug}`}
+                      className="hover:text-blue-900 transition-colors flex items-center gap-1.5"
+                    >
+                      <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
+                      <span>Plumber {nh.name}</span>
+                    </Link>
+                  </li>
+                ))}
               <li>
                 <Link href="/service-area" className="text-blue-900 hover:underline font-bold pt-1 inline-block">
                   View All {NEIGHBORHOODS_DATA.length} Service Areas →
@@ -135,6 +174,8 @@ export const Footer: React.FC = () => {
         <div className="pt-4 flex flex-col md:flex-row items-center justify-between text-xs text-slate-500 gap-4">
           <p>© {new Date().getUTCFullYear()} {BUSINESS_INFO.name}. All rights reserved.</p>
           <div className="flex flex-wrap items-center justify-center gap-6">
+            <Link href="/plumber-atlanta-open-now" className="hover:text-blue-900 transition-colors font-bold text-emerald-700">Plumber Open Now</Link>
+            <Link href="/quote" className="hover:text-blue-900 transition-colors font-bold text-blue-900">Free Quote Request</Link>
             <Link href="/diagnostics" className="hover:text-blue-900 transition-colors font-bold text-emerald-700">Diagnostic Troubleshooter</Link>
             <Link href="/blog" className="hover:text-blue-900 transition-colors font-semibold text-blue-900">Blog & Weekly Guides</Link>
             <Link href="/editorial-standards" className="hover:text-blue-900 transition-colors font-medium text-emerald-700">Editorial & Quality Standards</Link>

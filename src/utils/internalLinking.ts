@@ -359,10 +359,10 @@ export function resolveNeighborhoods(neighborhoodNamesOrSlugs: string[]): Neighb
 }
 
 /**
- * Get top service areas for a service page
+ * Get all service areas for a service page
  */
 export function getTopLocationsForService(): NeighborhoodItem[] {
-  return NEIGHBORHOODS_DATA.slice(0, 12);
+  return NEIGHBORHOODS_DATA;
 }
 
 function inferServiceSlugsForBlog(blogSlug: string, category?: string, title?: string): { primary: string; secondary?: string } {

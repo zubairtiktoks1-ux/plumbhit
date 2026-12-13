@@ -4,9 +4,9 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
   {
     "id": "how-much-does-a-plumber-cost-in-atlanta",
     "slug": "how-much-does-a-plumber-cost-in-atlanta",
-    "title": "What Factors Determine Plumbing Repair Estimates in Atlanta GA?",
-    "metaTitle": "Atlanta Plumbing Estimate Guide: Scope & Repair Factors",
-    "metaDescription": "Understand what determines plumbing repair estimates in Atlanta GA: pipe access, material selection, municipal permits & Georgia code standards.",
+    "title": "Plumber Cost & Repair Estimate Factors in Atlanta, GA (2026)",
+    "metaTitle": "Atlanta Plumber Cost & Estimate Factors Guide (2026)",
+    "metaDescription": "Learn what determines Atlanta plumber costs & written estimates: flat diagnostic scopes, pipe access, tank vs. tankless heaters & Georgia permits: (877) 549-0728.",
     "publishDate": "2026-01-06",
     "readTime": "8 min read",
     "category": "Plumbing Guides",
@@ -15,7 +15,7 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
       "role": "Chief Technical Officer, Atlanta Plumbing Services",
       "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
     },
-    "excerpt": "Planning a plumbing repair or system upgrade in Metro Atlanta? Learn how pipe accessibility, diagnostic testing, material selection, and county permit rules shape an itemized master plumber estimate across Fulton and DeKalb counties.",
+    "excerpt": "Planning a plumbing repair or system upgrade in Metro Atlanta? Learn how pipe accessibility, diagnostic testing, material selection, and county permit rules shape an itemized master plumber cost estimate across Fulton, DeKalb, Cobb, and Gwinnett.",
     "imageUrl": "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Plumbing tools, pipe wrench set, and master plumber inspection checklist for Atlanta plumbing repair",
     "quickAnswer": {
@@ -7282,8 +7282,8 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
     "id": "why-faucet-sputters-when-turned-on-air-pocket-causes",
     "slug": "why-faucet-sputters-when-turned-on-air-pocket-causes",
     "title": "Why Does My Faucet Sputter When First Turned On? Air Pocket Causes",
-    "metaTitle": "Why Faucet Sputter When First Turned On? Air Pocket Causes",
-    "metaDescription": "Kitchen sink, faucet & garbage disposal repair guide for Why Does My Faucet Sputter When First Turned On? Air Pocket Causes.. Call (877) 549-0728.",
+    "metaTitle": "Why Faucets Sputter When First Turned On | Air Pocket Fixes",
+    "metaDescription": "Faucet sputtering or spitting air in Atlanta? Learn how water main air pockets, failing cartridges, thermal expansion & PRVs cause sputtering: (877) 549-0728.",
     "publishDate": "2026-05-31",
     "readTime": "7 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -7292,18 +7292,18 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
       "role": "Chief Technical Officer, Atlanta Plumbing Services",
       "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
     },
-    "excerpt": "Kitchen sink, faucet & garbage disposal repair guide for Why Does My Faucet Sputter When First Turned On? Air Pocket Causes. Covers 1/4-inch Allen wrench disposal unjamming, dishwasher knockout plugs & high loops, granite mounting shanks, and 1/4-turn angle stops.",
+    "excerpt": "Diagnose why your kitchen or bathroom faucet sputters when first turned on: municipal main air pockets, degraded rubber washers, PRV pressure drops, and hot-side water heater sediment.",
     "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Why Does My Faucet Sputter When First Turned On? Air Pocket Causes — licensed Georgia plumbing diagnostics and code compliance by Atlanta Plumbing Services",
     "quickAnswer": {
       "question": "Why Does My Faucet Sputter When First Turned On?",
-      "answer": "To solve why does my faucet sputter when first turned on? air pocket causes, check under-sink quarter-turn shutoffs, clean calcified aerator screens, knock out the disposal dishwasher plug if a new unit won't drain, and confirm the dishwasher hose hangs in a tight countertop high-loop (2024 IPC 802.1.6). Leaking disposal housings or cracked ceramic faucet cartridges require complete replacement."
+      "answer": "A faucet sputters when air pockets enter pressurized water lines (after municipal main work, shutoffs, or well pump priming), when a cracked faucet cartridge or loose washer draws air via Venturi suction, or when hydrogen gas/steam pockets form inside an overheated water heater tank."
     },
     "tags": [
-      "fixture repair",
-      "toilet repair",
-      "garbage disposal",
-      "faucet leak",
+      "faucet sputter",
+      "air pockets",
+      "faucet repair",
+      "water pressure",
       "atlanta plumbing"
     ]
   },
@@ -7312,7 +7312,7 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
     "slug": "installing-pot-filler-faucet-over-gas-range-atlanta",
     "title": "Installing a Pot Filler Faucet Over a Gas Range in Atlanta Kitchen",
     "metaTitle": "Installing a Pot Filler Faucet Over a Gas Range (2026)",
-    "metaDescription": "Kitchen sink, faucet & garbage disposal repair guide for Installing a Pot Filler Faucet Over a Gas Range. Covers 1/4-inch Allen. Call (877) 549-0728.",
+    "metaDescription": "Install a pot filler faucet safely over an Atlanta gas range: framing blocking, brass drop-ear elbows, exterior wall freeze protection & shutoffs: (877) 549-0728.",
     "publishDate": "2026-05-31",
     "readTime": "8 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -7321,18 +7321,18 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
       "role": "Chief Technical Officer, Atlanta Plumbing Services",
       "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
     },
-    "excerpt": "Kitchen sink, faucet & garbage disposal repair guide for Installing a Pot Filler Faucet Over a Gas Range. Covers 1/4-inch Allen wrench disposal unjamming, dishwasher knockout plugs & high loops, granite mounting shanks, and 1/4-turn angle stops.",
+    "excerpt": "Complete kitchen rough-in guide for installing a wall-mounted pot filler over a gas stove in Atlanta: drop-ear brass anchoring, exterior wall freeze rules, and dual-shutoff safety.",
     "imageUrl": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Installing a Pot Filler Faucet Over a Gas Range in Atlanta Kitchen — licensed Georgia plumbing diagnostics and code compliance by Atlanta Plumbing Services",
     "quickAnswer": {
-      "question": "What causes installing a pot filler faucet over a gas range, and how is it repaired cleanly?",
-      "answer": "To solve installing a pot filler faucet over a gas range, check under-sink quarter-turn shutoffs, clean calcified aerator screens, knock out the disposal dishwasher plug if a new unit won't drain, and confirm the dishwasher hose hangs in a tight countertop high-loop (2024 IPC 802.1.6). Leaking disposal housings or cracked ceramic faucet cartridges require complete replacement."
+      "question": "What does a code-safe pot filler installation over a gas range require?",
+      "answer": "Installing a pot filler over a gas range requires a 1/2-inch cold water line anchored to a 2x6 wood nailer via a solid-brass drop-ear elbow, placement 14–18 inches above grates clear of gas manifold heat, freeze-insulated routing away from exterior wall cavities, and an accessible inline shutoff valve."
     },
     "tags": [
-      "fixture repair",
-      "toilet repair",
-      "garbage disposal",
-      "faucet leak",
+      "pot filler installation",
+      "kitchen plumbing",
+      "gas range kitchen",
+      "faucet install",
       "atlanta plumbing"
     ]
   },
@@ -7341,7 +7341,7 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
     "slug": "replacing-broken-toilet-tank-lid-vs-new-complete-toilet",
     "title": "Replacing a Broken Toilet Tank Lid vs Buying a New Complete Fixture",
     "metaTitle": "Broken Toilet Tank Lid vs Buying a New Complete Fixture",
-    "metaDescription": "Bathroom fixture engineering & code guide for Replacing a Broken Toilet Tank Lid vs Buying a New Complete Fixture. Covers. Call (877) 549-0728.",
+    "metaDescription": "Cracked or broken toilet tank lid in Atlanta? Compare OEM lid replacement costs vs. upgrading to a WaterSense 1.28 GPF Toto or Kohler toilet: (877) 549-0728.",
     "publishDate": "2026-06-01",
     "readTime": "9 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -7350,18 +7350,18 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
       "role": "Chief Technical Officer, Atlanta Plumbing Services",
       "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
     },
-    "excerpt": "Bathroom fixture engineering & code guide for Replacing a Broken Toilet Tank Lid vs Buying a New Complete Fixture. Covers WaterSense 1.28 GPF MaP flush ratings, broken cast-iron slab flanges, Moen/Delta pressure-balance anti-scald valves, and ADA commercial trim.",
+    "excerpt": "Compare replacing a cracked toilet tank lid by stamped OEM model number versus upgrading an older 3.5 GPF bowl to a high-MaP WaterSense 1.28 GPF toilet.",
     "imageUrl": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Replacing a Broken Toilet Tank Lid vs Buying a New Complete Fixture — licensed Georgia plumbing diagnostics and code compliance by Atlanta Plumbing Services",
     "quickAnswer": {
-      "question": "How do licensed plumbers resolve replacing a broken toilet tank lid vs buying a new complete fixture to 2024 IPC standards?",
-      "answer": "Resolving replacing a broken toilet tank lid vs buying a new complete fixture properly means pairing solid subfloor or valve-body inspection with OEM parts: upgrade failing black rubber toilet flappers to chloramine-resistant red silicone, anchor rocking toilets to flush stainless/cast-iron closet flanges with reinforced wax seals, and install ASSE 1016 pressure-balanced or thermostatic shower cartridges calibrated safely below 120°F."
+      "question": "Should I replace a broken toilet tank lid or the whole toilet?",
+      "answer": "Replace only the tank lid if the tank body has zero hairline cracks, you can read the stamped 4–6 digit model number inside the porcelain tank wall (e.g., Kohler K-4467 or Toto ST743), and the toilet is under 10 years old. Upgrade the complete toilet if the lid is discontinued, costs nearly as much as a new fixture, or the bowl still flushes 3.5+ GPF."
     },
     "tags": [
-      "fixture repair",
+      "toilet tank lid",
+      "toilet replacement",
       "toilet repair",
-      "garbage disposal",
-      "faucet leak",
+      "watersense toilet",
       "atlanta plumbing"
     ]
   },
@@ -7370,7 +7370,7 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
     "slug": "walk-in-shower-trench-drains-vs-center-drains-flow-rate",
     "title": "Walk-In Shower Trench Drains vs Center Drains: Flow Rate Sizing 2026",
     "metaTitle": "Walk-In Shower Trench Drains vs Center Drains: Flow (2026)",
-    "metaDescription": "Bathroom fixture engineering & code guide for Walk-In Shower Trench Drains vs Center Drains: Flow Rate Sizing. Covers. Call (877) 549-0728.",
+    "metaDescription": "Compare linear trench drains vs center shower drains in Atlanta remodels: GPM capacity, 2-inch P-trap sizing, curbless pitch & 2024 IPC slope code: (877) 549-0728.",
     "publishDate": "2026-06-02",
     "readTime": "10 min read",
     "category": "Kitchen, Bath & Commercial",
@@ -7379,18 +7379,18 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
       "role": "Chief Technical Officer, Atlanta Plumbing Services",
       "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
     },
-    "excerpt": "Bathroom fixture engineering & code guide for Walk-In Shower Trench Drains vs Center Drains: Flow Rate Sizing. Covers WaterSense 1.28 GPF MaP flush ratings, broken cast-iron slab flanges, Moen/Delta pressure-balance anti-scald valves, and ADA commercial trim.",
+    "excerpt": "Engineering comparison for Atlanta walk-in showers: linear trench drain vs center point drain flow rates, 2-inch PVC/ABS trap sizing, and 1/4-inch-per-foot pan pitch under 2024 IPC.",
     "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Walk-In Shower Trench Drains vs Center Drains: Flow Rate Sizing 2026 — licensed Georgia plumbing diagnostics and code compliance by Atlanta Plumbing Services",
     "quickAnswer": {
-      "question": "How do licensed plumbers resolve walk-in shower trench drains vs center drains: flow rate sizing to 2024 IPC standards?",
-      "answer": "Resolving walk-in shower trench drains vs center drains: flow rate sizing properly means pairing solid subfloor or valve-body inspection with OEM parts: upgrade failing black rubber toilet flappers to chloramine-resistant red silicone, anchor rocking toilets to flush stainless/cast-iron closet flanges with reinforced wax seals, and install ASSE 1016 pressure-balanced or thermostatic shower cartridges calibrated safely below 120°F."
+      "question": "Should a walk-in shower use a linear trench drain or a center drain?",
+      "answer": "Choose a linear trench drain for curbless (zero-entry) showers or large-format tiles (12x24+ inches) because the floor only needs a single-plane 1/4-inch-per-foot slope toward the wall. Choose a traditional 2-inch center drain for classic framed-curb showers with 2x2 mosaic tiles, lower rough-in cost, and 4-way compound pitching."
     },
     "tags": [
-      "fixture repair",
-      "toilet repair",
-      "garbage disposal",
-      "faucet leak",
+      "trench drain",
+      "walk in shower",
+      "bathroom remodel",
+      "shower drain size",
       "atlanta plumbing"
     ]
   },
@@ -9108,9 +9108,9 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
   {
     "id": "water-heater-replacement-costs-sandy-springs-ga",
     "slug": "water-heater-replacement-costs-sandy-springs-ga",
-    "title": "Water Heater Replacement Guide in Sandy Springs, GA",
-    "metaTitle": "New Water Heater in Sandy Springs GA | 2026 Sizing & Guide",
-    "metaDescription": "Planning a new water heater in Sandy Springs, GA? Compare tank vs. tankless sizing, Fulton permit rules & what shapes your quote: (877) 549-0728.",
+    "title": "New Water Heater Cost Factors & Replacement Guide in Sandy Springs, GA",
+    "metaTitle": "New Water Heater Cost & Guide Sandy Springs GA (2026)",
+    "metaDescription": "What affects the average cost of a new water heater in Sandy Springs, GA? Compare 40–75 gal tank vs. tankless sizing, Fulton permits & written quotes: (877) 549-0728.",
     "publishDate": "2026-07-14",
     "readTime": "10 min read",
     "category": "Water Heaters & Tanks",
@@ -9166,9 +9166,9 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
   {
     "id": "water-heater-replacement-costs-alpharetta-ga",
     "slug": "water-heater-replacement-costs-alpharetta-ga",
-    "title": "Water Heater Replacement Guide in Alpharetta, GA",
-    "metaTitle": "New Water Heater in Alpharetta GA | 2026 Sizing & Guide",
-    "metaDescription": "Replacing a water heater in Alpharetta, GA? Review tank vs. tankless sizing, North Fulton permits & on-site estimate factors: (877) 549-0728.",
+    "title": "New Water Heater Cost Factors & Replacement Guide in Alpharetta, GA",
+    "metaTitle": "New Water Heater Cost & Guide Alpharetta GA (2026)",
+    "metaDescription": "What drives the average cost of a new water heater in Alpharetta, GA? Review tank vs. tankless sizing, North Fulton permits & written quotes: (877) 549-0728.",
     "publishDate": "2026-07-15",
     "readTime": "7 min read",
     "category": "Water Heaters & Tanks",
@@ -9224,9 +9224,9 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
   {
     "id": "water-heater-replacement-costs-marietta-ga",
     "slug": "water-heater-replacement-costs-marietta-ga",
-    "title": "Water Heater Replacement Guide in Marietta, GA",
-    "metaTitle": "New Water Heater in Marietta GA | 2026 Sizing & Code Guide",
-    "metaDescription": "Replacing a water heater in Marietta, GA? Compare tank vs. tankless sizing, Cobb County expansion tank code & estimate factors: (877) 549-0728.",
+    "title": "New Water Heater Cost Factors & Replacement Guide in Marietta, GA",
+    "metaTitle": "New Water Heater Cost & Guide Marietta GA (2026)",
+    "metaDescription": "What affects water heater replacement cost in Marietta, GA? Compare tank vs. tankless sizing, Cobb County expansion tank code & written quotes: (877) 549-0728.",
     "publishDate": "2026-07-16",
     "readTime": "9 min read",
     "category": "Water Heaters & Tanks",
@@ -9282,9 +9282,9 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
   {
     "id": "water-heater-replacement-costs-roswell-ga",
     "slug": "water-heater-replacement-costs-roswell-ga",
-    "title": "Water Heater Replacement Guide in Roswell, GA",
-    "metaTitle": "Water Heater Replacement Guide Roswell, GA",
-    "metaDescription": "Compare tank & tankless water heaters in Roswell, GA—Fulton permit rules, sizing & same-day licensed install: (877) 549-0728.",
+    "title": "New Water Heater Cost Factors & Replacement Guide in Roswell, GA",
+    "metaTitle": "New Water Heater Cost & Guide Roswell, GA (2026)",
+    "metaDescription": "What determines the average cost of a new water heater in Roswell, GA? Compare tank vs. tankless sizing, Fulton permits & written quotes: (877) 549-0728.",
     "publishDate": "2026-07-18",
     "readTime": "11 min read",
     "category": "Water Heaters & Tanks",

@@ -7,8 +7,8 @@ interface FreeQuoteWidgetProps {
 }
 
 export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
-  title = 'Request a Plumbing Service Quote',
-  subtitle = 'Complete the quick form below to schedule service dispatch with Atlanta Plumbing Services across Fulton, DeKalb, Cobb & Gwinnett counties.',
+  title = 'Request a Free Plumbing Service Quote',
+  subtitle = 'Complete this free, no-obligation request form to schedule service dispatch with Atlanta Plumbing Services and receive an itemized written on-site estimate before work begins.',
   compact = false,
 }) => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -35,7 +35,7 @@ export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
       {title && (
         <div className="text-center space-y-2 max-w-xl mx-auto">
           <span className="text-[11px] font-extrabold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-100">
-            No Obligation • Fast Response
+            Free Online Request • No Obligation • Written Estimate
           </span>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
             {title}
