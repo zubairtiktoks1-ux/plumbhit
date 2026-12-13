@@ -1,6 +1,5 @@
 export interface BusinessInfo {
   name: string;
-  legalName: string;
   tagline: string;
   phone: string;
   formattedPhone: string;
@@ -18,7 +17,7 @@ export interface BusinessInfo {
     latitude: number;
     longitude: number;
   };
-  licenseNumber: string;
+  licensingStatus: string;
   hours: {
     regular: string;
     emergency: string;
@@ -27,7 +26,6 @@ export interface BusinessInfo {
     value: number;
     count: number;
   };
-  priceRange: string;
   socials: {
     googleBusiness: string;
     facebook: string;
@@ -45,7 +43,6 @@ export interface ServiceItem {
   shortDescription: string;
   category: 'emergency' | 'residential' | 'commercial' | 'maintenance';
   iconName: string;
-  estimatedPriceRange: string;
   avgResponseTime: string;
   overview: string;
   fullContent?: {
@@ -66,7 +63,6 @@ export interface ServiceItem {
   repairScenarios?: {
     scenario: string;
     symptoms: string;
-    typicalCost2026: string;
     turnaroundTime: string;
     codeCompliance: string;
   }[];
@@ -110,7 +106,6 @@ export interface NeighborhoodItem {
     issue: string;
     neighborhoodContext: string;
     solution: string;
-    typicalCost2026: string;
   }[];
 }
 
@@ -133,7 +128,6 @@ export interface BlogPost {
   quickAnswer?: {
     question: string;
     answer: string;
-    estimatedCost?: string;
   };
   faqs: { question: string; answer: string }[];
   relatedPostSlugs: string[];
@@ -142,6 +136,8 @@ export interface BlogPost {
   imageUrl: string;
   imageAlt?: string;
 }
+
+export type BlogPostSummary = Omit<BlogPost, 'contentMarkdown' | 'faqs' | 'relatedPostSlugs' | 'relatedServiceSlugs'>;
 
 export interface CustomerReview {
   id: string;

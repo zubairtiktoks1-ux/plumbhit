@@ -18,16 +18,16 @@ export const Footer: React.FC = () => {
               </div>
               <div>
                 <span className="text-lg font-bold leading-none text-blue-900 uppercase tracking-tighter block">
-                  Atlanta Plumbing
+                  Atlanta Plumbing Services
                 </span>
                 <p className="text-[10px] text-emerald-600 font-bold uppercase tracking-widest mt-0.5">
-                  Professional Excellence
+                  Georgia-Licensed Master Plumbers
                 </p>
               </div>
             </Link>
 
             <p className="text-xs text-slate-500 leading-relaxed max-w-sm">
-              Atlanta Plumbing provides 24/7 emergency plumbing dispatch across Metro Atlanta, Fulton, DeKalb, Cobb, and Gwinnett counties. Connecting residential and commercial property owners with certified, insured Georgia master plumbers for flat-rate drain cleaning, water heater replacement, hydro-jetting, sewer repair, and leak detection.
+              {BUSINESS_INFO.name} operates a 24/7 Metro Atlanta plumbing dispatch network backed by {BUSINESS_INFO.licensingStatus} across Fulton, DeKalb, Cobb, and Gwinnett counties for drain cleaning, water heater replacement, hydro-jetting, sewer repair, and leak detection.
             </p>
 
             <div className="space-y-2 text-xs">
@@ -55,7 +55,7 @@ export const Footer: React.FC = () => {
               <div className="flex items-center gap-2.5 text-slate-700">
                 <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
                 <span>
-                  <strong>Service Standard:</strong> Certified & Insured
+                  <strong>Credentials:</strong> {BUSINESS_INFO.licensingStatus} • Fully Insured
                 </span>
               </div>
             </div>
@@ -79,20 +79,46 @@ export const Footer: React.FC = () => {
               Plumbing Services
             </p>
             <ul className="space-y-2 text-xs font-medium">
-              {SERVICES_DATA.slice(0, 7).map((srv) => (
-                <li key={srv.slug}>
-                  <Link
-                    href={`/service/${srv.slug}`}
-                    className="hover:text-blue-900 transition-colors flex items-center gap-1.5"
-                  >
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                    <span>{srv.title.replace(' Atlanta GA', '')}</span>
-                  </Link>
-                </li>
-              ))}
+              <li>
+                <Link
+                  href="/plumber-atlanta-open-now"
+                  className="hover:text-blue-900 transition-colors flex items-center gap-1.5 font-bold text-emerald-700"
+                >
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-600" />
+                  <span>Plumber Atlanta Open Now</span>
+                </Link>
+              </li>
+              {[
+                'emergency-plumbing',
+                'plumbing-repair',
+                'drain-cleaning',
+                'water-heater-repair',
+                'water-heater-installation',
+                'tankless-water-heater-installation',
+                'leak-detection',
+                'repiping',
+                'toilet-repair',
+                'gas-line-repair',
+                'kitchen-plumbing',
+                'sewer-repair',
+                'sewer-line-replacement'
+              ]
+                .map((slug) => SERVICES_DATA.find((s) => s.slug === slug))
+                .filter((srv): srv is NonNullable<typeof srv> => Boolean(srv))
+                .map((srv) => (
+                  <li key={srv.slug}>
+                    <Link
+                      href={`/service/${srv.slug}`}
+                      className="hover:text-blue-900 transition-colors flex items-center gap-1.5"
+                    >
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                      <span>{srv.title.replace(' Atlanta GA', '')}</span>
+                    </Link>
+                  </li>
+                ))}
               <li>
                 <Link href="/services" className="text-blue-900 hover:underline font-bold pt-1 inline-block">
-                  View All 18 Services →
+                  View All {SERVICES_DATA.length} Services →
                 </Link>
               </li>
             </ul>
@@ -104,17 +130,38 @@ export const Footer: React.FC = () => {
               Service Areas
             </p>
             <ul className="space-y-2 text-xs font-medium">
-              {NEIGHBORHOODS_DATA.slice(0, 7).map((nh) => (
-                <li key={nh.slug}>
-                  <Link
-                    href={`/locations/${nh.slug}`}
-                    className="hover:text-blue-900 transition-colors flex items-center gap-1.5"
-                  >
-                    <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-                    <span>Plumber {nh.name}</span>
-                  </Link>
-                </li>
-              ))}
+              {[
+                'buckhead',
+                'midtown-atlanta',
+                'decatur',
+                'avondale-estates',
+                'sandy-springs',
+                'marietta',
+                'roswell',
+                'alpharetta',
+                'johns-creek',
+                'smyrna',
+                'dunwoody',
+                'brookhaven',
+                'stockbridge',
+                'kennesaw',
+                'woodstock',
+                'douglasville',
+                'lawrenceville'
+              ]
+                .map((slug) => NEIGHBORHOODS_DATA.find((n) => n.slug === slug))
+                .filter((nh): nh is NonNullable<typeof nh> => Boolean(nh))
+                .map((nh) => (
+                  <li key={nh.slug}>
+                    <Link
+                      href={`/locations/${nh.slug}`}
+                      className="hover:text-blue-900 transition-colors flex items-center gap-1.5"
+                    >
+                      <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
+                      <span>Plumber {nh.name}</span>
+                    </Link>
+                  </li>
+                ))}
               <li>
                 <Link href="/service-area" className="text-blue-900 hover:underline font-bold pt-1 inline-block">
                   View All {NEIGHBORHOODS_DATA.length} Service Areas →
@@ -124,17 +171,19 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Network Disclaimer */}
+        {/* Dispatch Network & Warranty Disclosure */}
         <div className="pt-8 border-t border-slate-200 text-[11px] text-slate-500 leading-relaxed text-center md:text-left">
           <p>
-            <strong>Service Disclaimer:</strong> atlantaplumbings.com connects Metro Atlanta homeowners and commercial property managers with top-rated licensed independent local plumbing contractors. All contractors are verified state-licensed plumbing professionals, and property owners are encouraged to confirm specific project licensing and insurance credentials directly with dispatched technicians.
+            <strong>Atlanta Dispatch &amp; Warranty Notice:</strong> atlantaplumbings.com ({BUSINESS_INFO.name}) operates an Atlanta-based dispatch network serving Fulton, DeKalb, Cobb, and Gwinnett counties with in-house technicians and vetted {BUSINESS_INFO.licensingStatus} carrying full commercial liability coverage. All authorized work orders carry an itemized written workmanship warranty detailed in our <Link href="/terms" className="underline hover:text-slate-700">Terms of Service</Link>.
           </p>
         </div>
 
         {/* Bottom Bar Copyright */}
         <div className="pt-4 flex flex-col md:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-          <p>© {new Date().getFullYear()} Atlanta Plumbing. All rights reserved.</p>
+          <p>© {new Date().getUTCFullYear()} {BUSINESS_INFO.name}. All rights reserved.</p>
           <div className="flex flex-wrap items-center justify-center gap-6">
+            <Link href="/plumber-atlanta-open-now" className="hover:text-blue-900 transition-colors font-bold text-emerald-700">Plumber Open Now</Link>
+            <Link href="/quote" className="hover:text-blue-900 transition-colors font-bold text-blue-900">Free Quote Request</Link>
             <Link href="/diagnostics" className="hover:text-blue-900 transition-colors font-bold text-emerald-700">Diagnostic Troubleshooter</Link>
             <Link href="/blog" className="hover:text-blue-900 transition-colors font-semibold text-blue-900">Blog & Weekly Guides</Link>
             <Link href="/editorial-standards" className="hover:text-blue-900 transition-colors font-medium text-emerald-700">Editorial & Quality Standards</Link>

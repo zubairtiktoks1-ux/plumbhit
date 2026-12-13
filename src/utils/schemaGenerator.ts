@@ -1,6 +1,7 @@
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { REVIEWS_DATA } from '../data/reviewsData';
-import { ServiceItem, NeighborhoodItem, BlogPost, CustomerReview } from '../types';
+import { SERVICES_DATA } from '../data/servicesData';
+import { ServiceItem, NeighborhoodItem, BlogPost } from '../types';
 
 const BASE_URL = 'https://atlantaplumbings.com';
 
@@ -13,11 +14,19 @@ export const generateWebSiteSchema = () => {
     '@type': 'WebSite',
     '@id': `${BASE_URL}/#website`,
     'url': BASE_URL,
-    'name': 'Atlanta Plumbing',
-    'alternateName': ['Atlanta Plumbing GA', 'Atlanta Plumbing Company'],
-    'description': '24/7 emergency local plumbing contractor in Atlanta GA. Upfront flat-rate water heater repair, hydro-jetting drain cleaning, trenchless CIPP sewer repair & slab leak detection.',
+    'name': 'Atlanta Plumbing Services',
+    'alternateName': ['Atlanta Plumbing', 'Atlanta Plumbing GA'],
+    'description': '24/7 emergency local plumbing contractor in Atlanta GA. Water heater repair, hydro-jetting drain cleaning, trenchless CIPP sewer repair & slab leak detection.',
     'publisher': {
       '@id': `${BASE_URL}/#business`
+    },
+    'copyrightHolder': {
+      '@id': `${BASE_URL}/#business`
+    },
+    'publishingPrinciples': `${BASE_URL}/editorial-standards`,
+    'speakable': {
+      '@type': 'SpeakableSpecification',
+      'cssSelector': ['h1', '.aeo-direct-answer', '.aeo-citation-table']
     },
     'potentialAction': {
       '@type': 'SearchAction',
@@ -41,7 +50,7 @@ export const generateAuthorSchema = () => {
     '@id': `${BASE_URL}/about#marcus-vance`,
     'name': 'Marcus Vance',
     'jobTitle': 'Master Plumber & Technical Field Director',
-    'description': 'Georgia Master Plumber (#MP209418) with over 22 years of commercial and residential plumbing engineering experience across Fulton, Cobb, DeKalb, and Gwinnett counties.',
+    'description': 'Georgia State-Licensed Master Plumber with over 22 years of commercial and residential plumbing engineering experience across Fulton, Cobb, DeKalb, and Gwinnett counties.',
     'image': 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80',
     'sameAs': [
       `${BASE_URL}/about`
@@ -51,7 +60,6 @@ export const generateAuthorSchema = () => {
         '@type': 'EducationalOccupationalCredential',
         'credentialCategory': 'State License',
         'name': 'State of Georgia Master Plumber Class II (Unrestricted)',
-        'identifier': 'MP209418',
         'recognizedBy': {
           '@type': 'Organization',
           'name': 'Georgia State Licensing Board for Master Plumbers'
@@ -81,9 +89,6 @@ export const generateAuthorSchema = () => {
 export const generateLocalBusinessSchema = () => {
   const structuredReviews = REVIEWS_DATA.slice(0, 6).map((rev) => ({
     '@type': 'Review',
-    'itemReviewed': {
-      '@id': `${BASE_URL}/#business`
-    },
     'author': {
       '@type': 'Person',
       'name': rev.author
@@ -104,14 +109,11 @@ export const generateLocalBusinessSchema = () => {
     '@type': ['Plumber', 'LocalBusiness', 'PlumbingContractor', 'HomeAndConstructionBusiness'],
     '@id': `${BASE_URL}/#business`,
     'name': BUSINESS_INFO.name,
-    'legalName': BUSINESS_INFO.legalName,
-    'alternateName': ['Atlanta Plumbing GA', 'Atlanta Plumbing Company'],
-    'description': "24/7 licensed emergency plumbing contractor in Metro Atlanta GA providing upfront flat-rate water heater repair, hydro-jetting, drain clearing, trenchless sewer replacement, slab leak detection, and commercial plumbing across Fulton, DeKalb, Cobb, and Gwinnett counties.",
+    'alternateName': ['Atlanta Plumbing', 'Atlanta Plumbing GA'],
+    'description': "24/7 licensed emergency plumbing contractor in Metro Atlanta GA providing water heater repair, hydro-jetting, drain clearing, trenchless sewer replacement, slab leak detection, and commercial plumbing across Fulton, DeKalb, Cobb, and Gwinnett counties.",
     'url': BASE_URL,
     'telephone': BUSINESS_INFO.phone,
     'email': BUSINESS_INFO.email,
-    'priceRange': '$$',
-    'currenciesAccepted': 'USD',
     'paymentAccepted': 'Cash, Credit Card, Debit Card, Check, Financing',
     'publishingPrinciples': `${BASE_URL}/editorial-standards`,
     'correctionsPolicy': `${BASE_URL}/editorial-standards#corrections`,
@@ -178,8 +180,7 @@ export const generateLocalBusinessSchema = () => {
         'recognizedBy': {
           '@type': 'Organization',
           'name': 'State of Georgia Construction Industry Licensing Board'
-        },
-        'identifier': 'MP209418'
+        }
       }
     ],
     'founder': {
@@ -208,15 +209,20 @@ export const generateLocalBusinessSchema = () => {
       { '@type': 'City', 'name': 'Atlanta', 'sameAs': 'https://en.wikipedia.org/wiki/Atlanta' },
       { '@type': 'City', 'name': 'Buckhead' },
       { '@type': 'City', 'name': 'Midtown Atlanta' },
+      { '@type': 'City', 'name': 'Virginia-Highland' },
+      { '@type': 'City', 'name': 'Old Fourth Ward' },
+      { '@type': 'City', 'name': 'Inman Park' },
       { '@type': 'City', 'name': 'Decatur' },
       { '@type': 'City', 'name': 'Sandy Springs' },
       { '@type': 'City', 'name': 'Alpharetta' },
       { '@type': 'City', 'name': 'Roswell' },
       { '@type': 'City', 'name': 'Marietta' },
+      { '@type': 'City', 'name': 'East Cobb' },
       { '@type': 'City', 'name': 'Smyrna' },
       { '@type': 'City', 'name': 'Dunwoody' },
       { '@type': 'City', 'name': 'Brookhaven' },
       { '@type': 'City', 'name': 'Johns Creek' },
+      { '@type': 'City', 'name': 'Peachtree Corners' },
       { '@type': 'AdministrativeArea', 'name': 'Fulton County' },
       { '@type': 'AdministrativeArea', 'name': 'DeKalb County' },
       { '@type': 'AdministrativeArea', 'name': 'Cobb County' },
@@ -236,7 +242,7 @@ export const generateLocalBusinessSchema = () => {
         },
         'result': {
           '@type': 'Reservation',
-          'name': 'Plumbing Service Appointment / Free Estimate'
+          'name': 'Plumbing Service Appointment / On-Site Estimate'
         }
       },
       {
@@ -246,66 +252,7 @@ export const generateLocalBusinessSchema = () => {
       }
     ],
     'hasOfferCatalog': {
-      '@type': 'OfferCatalog',
-      'name': 'Atlanta Emergency & Master Plumbing Services',
-      'itemListElement': [
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': '24/7 Emergency Plumbing Repair',
-            'description': 'Rapid 25-35 minute dispatch for burst pipes, sewer backups, and active flooding across Atlanta.'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Drain Cleaning & Hydro-Jetting',
-            'description': '4,000 PSI high-pressure hydro-jetting and HD fiber-optic sewer video camera inspections.'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Tankless & Conventional Water Heater Repair & Replacement',
-            'description': 'Same-day water heater replacement with Rheem, Bradford White, and Rinnai units.'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Trenchless CIPP Sewer Line Replacement',
-            'description': 'Epoxy pipe lining and pipe bursting trenchless sewer rehabilitation with zero yard excavation.'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Non-Invasive Acoustic & Thermal Slab Leak Detection',
-            'description': 'Pinpoint sub-slab and foundation water leaks without destructive exploratory digging.'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Whole House PEX & Copper Repiping',
-            'description': 'Complete replacement of aging galvanized and defective polybutylene water lines.'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'itemOffered': {
-            '@type': 'Service',
-            'name': 'Certified Commercial Backflow Assembly Testing & Repair',
-            'description': 'Annual certified testing and certification for City of Atlanta Watershed compliance.'
-          }
-        }
-      ]
+      '@id': `${BASE_URL}/services#service-catalog`
     },
     'sameAs': [
       BUSINESS_INFO.socials.googleBusiness,
@@ -316,13 +263,91 @@ export const generateLocalBusinessSchema = () => {
 };
 
 /**
- * Enhanced Service Schema with Provider, Offer, AggregateRating, and Audience Details
+ * Standalone Service & OfferCatalog Schema covering all 19 Metro Atlanta plumbing services
+ */
+export const generateServiceCatalogSchema = () => {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${BASE_URL}/services#service-catalog`,
+    'name': 'Atlanta Plumbing Services — Residential & Commercial Master Plumbing Catalog',
+    'serviceType': 'Plumbing Services',
+    'description': 'Complete 19-service residential and commercial plumbing catalog across Metro Atlanta (Fulton, DeKalb, Cobb, Gwinnett) with 24/7 licensed local dispatch.',
+    'url': `${BASE_URL}/services`,
+    'provider': {
+      '@id': `${BASE_URL}/#business`
+    },
+    'areaServed': [
+      { '@type': 'City', 'name': 'Atlanta', 'sameAs': 'https://en.wikipedia.org/wiki/Atlanta' },
+      { '@type': 'AdministrativeArea', 'name': 'Fulton County' },
+      { '@type': 'AdministrativeArea', 'name': 'DeKalb County' },
+      { '@type': 'AdministrativeArea', 'name': 'Cobb County' },
+      { '@type': 'AdministrativeArea', 'name': 'Gwinnett County' }
+    ],
+    'hasOfferCatalog': {
+      '@type': 'OfferCatalog',
+      'name': 'Metro Atlanta Plumbing Services Directory',
+      'numberOfItems': SERVICES_DATA.length,
+      'itemListElement': SERVICES_DATA.map((srv, idx) => ({
+        '@type': 'Offer',
+        'position': idx + 1,
+        'availability': 'https://schema.org/InStock',
+        'itemOffered': {
+          '@type': 'Service',
+          '@id': `${BASE_URL}/service/${srv.slug}#service`,
+          'name': srv.title,
+          'url': `${BASE_URL}/service/${srv.slug}`,
+          'description': srv.shortDescription
+        }
+      }))
+    }
+  };
+};
+
+/**
+ * Dedicated Service Schema for /plumber-atlanta-open-now landing page
+ */
+export const generateOpenNowServiceSchema = () => {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${BASE_URL}/plumber-atlanta-open-now#service`,
+    'name': 'Plumber Atlanta Open Now — 24-Hour & After-Hours Local Plumbing Dispatch',
+    'serviceType': '24-Hour & After-Hours Emergency Plumbing Dispatch',
+    'description':
+      'Live local dispatch desk for homeowners searching for a plumber in Atlanta open now. Connect with licensed plumbers for burst pipes, active leaks, clogged drains, running/overflowing toilets, water heater faults, and main sewer backups across Metro Atlanta.',
+    'url': `${BASE_URL}/plumber-atlanta-open-now`,
+    'image': [
+      'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
+    ],
+    'provider': {
+      '@id': `${BASE_URL}/#business`
+    },
+    'areaServed': [
+      { '@type': 'City', 'name': 'Atlanta', 'sameAs': 'https://en.wikipedia.org/wiki/Atlanta' },
+      { '@type': 'AdministrativeArea', 'name': 'Fulton County' },
+      { '@type': 'AdministrativeArea', 'name': 'DeKalb County' },
+      { '@type': 'AdministrativeArea', 'name': 'Cobb County' },
+      { '@type': 'AdministrativeArea', 'name': 'Gwinnett County' }
+    ],
+    'hoursAvailable': {
+      '@type': 'OpeningHoursSpecification',
+      'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      'opens': '00:00',
+      'closes': '23:59'
+    },
+    'speakable': {
+      '@type': 'SpeakableSpecification',
+      'cssSelector': ['h1', '.aeo-direct-answer', '.service-quick-facts']
+    },
+    'termsOfService': `${BASE_URL}/terms`
+  };
+};
+
+/**
+ * Enhanced Service Schema with Provider, Offer, and Audience Details
  */
 export const generateServiceSchema = (service: ServiceItem) => {
-  const priceParsed = service.estimatedPriceRange.replace(/[^0-9-]/g, '').split('-');
-  const minPrice = priceParsed[0] || '150';
-  const maxPrice = priceParsed[1] || minPrice;
-
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -339,7 +364,6 @@ export const generateServiceSchema = (service: ServiceItem) => {
       'name': BUSINESS_INFO.name,
       'telephone': BUSINESS_INFO.phone,
       'url': BASE_URL,
-      'priceRange': '$$',
       'address': {
         '@type': 'PostalAddress',
         'streetAddress': BUSINESS_INFO.address.streetAddress,
@@ -371,32 +395,6 @@ export const generateServiceSchema = (service: ServiceItem) => {
         }
       }))
     },
-    'offers': {
-      '@type': 'Offer',
-      'availability': 'https://schema.org/InStock',
-      'priceCurrency': 'USD',
-      'price': minPrice,
-      'priceSpecification': {
-        '@type': 'PriceSpecification',
-        'minPrice': minPrice,
-        'maxPrice': maxPrice,
-        'priceCurrency': 'USD'
-      },
-      'description': 'Upfront flat-rate estimate guaranteed prior to work commencement. Diagnostic dispatch fee waived with repair.',
-      'seller': {
-        '@id': `${BASE_URL}/#business`
-      }
-    },
-    'aggregateRating': {
-      '@type': 'AggregateRating',
-      'ratingValue': BUSINESS_INFO.rating.value.toString(),
-      'reviewCount': BUSINESS_INFO.rating.count.toString(),
-      'bestRating': '5',
-      'worstRating': '1',
-      'itemReviewed': {
-        '@id': `${BASE_URL}/service/${service.slug}#service`
-      }
-    },
     'speakable': {
       '@type': 'SpeakableSpecification',
       'cssSelector': [
@@ -406,7 +404,116 @@ export const generateServiceSchema = (service: ServiceItem) => {
         '.service-quick-facts'
       ]
     },
+    'citation': [
+      'International Plumbing Code (IPC) 2024 with Georgia State Amendments (GA Rule 120-3-3)',
+      'City of Atlanta Department of Watershed Management Technical Standards'
+    ],
     'termsOfService': `${BASE_URL}/terms`
+  };
+};
+
+const getHowToEquipmentForService = (slug: string) => {
+  if (slug.includes('gas-line')) {
+    return {
+      tool: [
+        { '@type': 'HowToTool', 'name': 'Electronic Combustible Gas Sniffer' },
+        { '@type': 'HowToTool', 'name': 'Calibrated Digital Gas Manometer' },
+        { '@type': 'HowToTool', 'name': 'Pipe Threader & Torque Wrench Set' }
+      ],
+      supply: [
+        { '@type': 'HowToSupply', 'name': 'Schedule 40 Black Iron & Bonded CSST Gas Piping' },
+        { '@type': 'HowToSupply', 'name': 'IFGC Drip-Leg Sediment Traps & Brass Shutoff Cocks' },
+        { '@type': 'HowToSupply', 'name': 'Yellow Gas-Rated PTFE Tape & Pipe Sealant' }
+      ]
+    };
+  }
+  if (slug.includes('drain') || slug.includes('sewer')) {
+    return {
+      tool: [
+        { '@type': 'HowToTool', 'name': 'High-Definition 512Hz Sewer Camera & Sonde Locator' },
+        { '@type': 'HowToTool', 'name': '4,000 PSI Commercial Hydro-Jetting Machine' },
+        { '@type': 'HowToTool', 'name': 'Motorized Sewer Cable Auger' }
+      ],
+      supply: [
+        { '@type': 'HowToSupply', 'name': 'Schedule 40 PVC & Two-Way Cleanout Tees' },
+        { '@type': 'HowToSupply', 'name': 'ASTM F1216 CIPP Structural Epoxy Liner / HDPE Pipe' },
+        { '@type': 'HowToSupply', 'name': 'Shielded Neoprene Transition Couplings' }
+      ]
+    };
+  }
+  if (slug.includes('water-heater') || slug.includes('tankless')) {
+    return {
+      tool: [
+        { '@type': 'HowToTool', 'name': 'Digital Gas Manometer & Combustion Analyzer' },
+        { '@type': 'HowToTool', 'name': 'Submersible Descaling Pump & Flush Kit' },
+        { '@type': 'HowToTool', 'name': 'Calibrated Water & Schrader Bladder Pressure Gauges' }
+      ],
+      supply: [
+        { '@type': 'HowToSupply', 'name': '2024 IPC 607.3 Thermal Expansion Tank' },
+        { '@type': 'HowToSupply', 'name': 'Lead-Free Brass Service Isolation Valves & PRV' },
+        { '@type': 'HowToSupply', 'name': 'Type-L Copper Connectors, Drain Pan & Sediment Trap' }
+      ]
+    };
+  }
+  if (slug.includes('leak') || slug.includes('pipe') || slug.includes('repip')) {
+    return {
+      tool: [
+        { '@type': 'HowToTool', 'name': 'Electronic Acoustic Leak Detector' },
+        { '@type': 'HowToTool', 'name': 'FLIR Thermal Imaging Camera' },
+        { '@type': 'HowToTool', 'name': 'Uponor ProPEX Expansion Tool & Pressure Gauge' }
+      ],
+      supply: [
+        { '@type': 'HowToSupply', 'name': 'Uponor PEX-a ASTM F1960 Expansion Tubing' },
+        { '@type': 'HowToSupply', 'name': 'Type-L Copper Pipe & ProPress Couplings' },
+        { '@type': 'HowToSupply', 'name': 'Lead-Free Quarter-Turn Brass Ball Valves' }
+      ]
+    };
+  }
+  if (
+    slug.includes('faucet') ||
+    slug.includes('toilet') ||
+    slug.includes('disposal') ||
+    slug.includes('bathroom') ||
+    slug.includes('kitchen')
+  ) {
+    return {
+      tool: [
+        { '@type': 'HowToTool', 'name': 'Basin & Cartridge Puller Wrench Set' },
+        { '@type': 'HowToTool', 'name': 'Calibrated Static Water Pressure Gauge' },
+        { '@type': 'HowToTool', 'name': 'Closet Flange Alignment & Torque Level' }
+      ],
+      supply: [
+        { '@type': 'HowToSupply', 'name': 'OEM Ceramic Cartridges & Chloramine-Resistant Silicone Seals' },
+        { '@type': 'HowToSupply', 'name': 'Braided Stainless Steel Supply Lines & Brass Angle Stops' },
+        { '@type': 'HowToSupply', 'name': 'Heavy-Duty Flange Ring & Stainless Closet Bolts' }
+      ]
+    };
+  }
+  if (slug.includes('sump') || slug.includes('commercial')) {
+    return {
+      tool: [
+        { '@type': 'HowToTool', 'name': 'Differential Backflow Gauge & Amperage Load Tester' },
+        { '@type': 'HowToTool', 'name': '4,000 PSI Commercial Hydro-Jetter & HD Video Scope' },
+        { '@type': 'HowToTool', 'name': 'Calibrated Pressure & Flow Verification Meter' }
+      ],
+      supply: [
+        { '@type': 'HowToSupply', 'name': 'Cast-Iron Submersible Pump & Silent Spring Check Valve' },
+        { '@type': 'HowToSupply', 'name': 'Sealed Marine AGM Backup Battery & Brass Fittings' },
+        { '@type': 'HowToSupply', 'name': 'NSF Commercial-Grade Pipe & Mixing Valve Seals' }
+      ]
+    };
+  }
+  return {
+    tool: [
+      { '@type': 'HowToTool', 'name': 'Calibrated Static Water Pressure Gauge' },
+      { '@type': 'HowToTool', 'name': 'Electronic Acoustic Leak Detector' },
+      { '@type': 'HowToTool', 'name': 'High-Definition Plumbing Inspection Camera' }
+    ],
+    supply: [
+      { '@type': 'HowToSupply', 'name': 'Uponor PEX-a Expansion Tubing & Copper Fittings' },
+      { '@type': 'HowToSupply', 'name': 'Lead-Free Brass Ball Valves & PRV Regulators' },
+      { '@type': 'HowToSupply', 'name': 'Certified NSF Plumbing Sealants' }
+    ]
   };
 };
 
@@ -415,6 +522,7 @@ export const generateServiceSchema = (service: ServiceItem) => {
  */
 export const generateServiceHowToSchema = (service: ServiceItem) => {
   if (!service.repairProcess || service.repairProcess.length === 0) return null;
+  const equipment = getHowToEquipmentForService(service.slug);
 
   return {
     '@context': 'https://schema.org',
@@ -423,17 +531,8 @@ export const generateServiceHowToSchema = (service: ServiceItem) => {
     'name': `How Professional ${service.title.replace(' Atlanta GA', '')} Is Performed`,
     'description': `Step-by-step master plumber repair and diagnostic protocol for ${service.title} in Atlanta GA according to Georgia State Plumbing Code standards.`,
     'totalTime': service.avgResponseTime ? 'PT1H' : 'PT45M',
-    'tool': [
-      { '@type': 'HowToTool', 'name': 'High-Definition Sewer Camera System' },
-      { '@type': 'HowToTool', 'name': 'Electronic Acoustic Leak Detector' },
-      { '@type': 'HowToTool', 'name': 'Hydro-Jetting Machine / Power Auger' },
-      { '@type': 'HowToTool', 'name': 'Calibrated Water Pressure Gauge' }
-    ],
-    'supply': [
-      { '@type': 'HowToSupply', 'name': 'Uponor PEX-a Expansion Tubing & Copper Fittings' },
-      { '@type': 'HowToSupply', 'name': 'Lead-Free Brass Ball Valves & PRV Regulators' },
-      { '@type': 'HowToSupply', 'name': 'Certified NSF Plumbing Sealants' }
-    ],
+    'tool': equipment.tool,
+    'supply': equipment.supply,
     'step': service.repairProcess.map((proc, index) => ({
       '@type': 'HowToStep',
       'position': proc.step || index + 1,
@@ -452,11 +551,10 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
     '@type': ['Plumber', 'LocalBusiness', 'PlumbingContractor'],
     '@id': `${BASE_URL}/locations/${neighborhood.slug}#local-service`,
     'name': `${BUSINESS_INFO.name} - ${neighborhood.name}`,
-    'description': neighborhood.metaDescription || `Local emergency plumber servicing ${neighborhood.name}, GA in ${neighborhood.county}. Fast ${neighborhood.averageResponseTime} response with upfront flat-rate pricing.`,
+    'description': neighborhood.metaDescription || `Local emergency plumber servicing ${neighborhood.name}, GA in ${neighborhood.county}. Fast ${neighborhood.averageResponseTime} dispatch by Georgia State-Licensed Master Plumbers.`,
     'url': `${BASE_URL}/locations/${neighborhood.slug}`,
     'telephone': BUSINESS_INFO.phone,
     'email': BUSINESS_INFO.email,
-    'priceRange': '$$',
     'image': [
       neighborhood.imageUrl || 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
     ],
@@ -466,10 +564,10 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
     'address': {
       '@type': 'PostalAddress',
       'streetAddress': BUSINESS_INFO.address.streetAddress,
-      'addressLocality': neighborhood.name,
-      'addressRegion': 'GA',
-      'postalCode': neighborhood.zipCodes[0] || '30309',
-      'addressCountry': 'US'
+      'addressLocality': BUSINESS_INFO.address.locality,
+      'addressRegion': BUSINESS_INFO.address.region,
+      'postalCode': BUSINESS_INFO.address.postalCode,
+      'addressCountry': BUSINESS_INFO.address.country
     },
     'geo': {
       '@type': 'GeoCoordinates',
@@ -478,19 +576,19 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
     },
     'areaServed': [
       {
-        '@type': 'AdministrativeArea',
+        '@type': 'City',
         'name': `${neighborhood.name}, GA`
       },
+      {
+        '@type': 'AdministrativeArea',
+        'name': neighborhood.county
+      },
       ...(neighborhood.zipCodes || []).map((zip) => ({
-        '@type': 'Place',
-        'name': `ZIP Code ${zip}`,
-        'address': {
-          '@type': 'PostalAddress',
-          'postalCode': zip,
-          'addressLocality': neighborhood.name,
-          'addressRegion': 'GA',
-          'addressCountry': 'US'
-        }
+        '@type': 'PostalAddress',
+        'postalCode': zip,
+        'addressLocality': neighborhood.name,
+        'addressRegion': 'GA',
+        'addressCountry': 'US'
       }))
     ],
     'openingHoursSpecification': [
@@ -501,22 +599,21 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
         'closes': '23:59'
       }
     ],
-    'aggregateRating': {
-      '@type': 'AggregateRating',
-      'ratingValue': BUSINESS_INFO.rating.value.toString(),
-      'reviewCount': BUSINESS_INFO.rating.count.toString(),
-      'bestRating': '5',
-      'worstRating': '1'
-    },
     'speakable': {
       '@type': 'SpeakableSpecification',
       'cssSelector': [
         'h1',
         '.location-intro',
         '.location-aeo-answer',
+        '.aeo-direct-answer',
         '.location-water-infrastructure'
       ]
-    }
+    },
+    'citation': [
+      'International Plumbing Code (IPC) 2024 with Georgia State Amendments (GA Rule 120-3-3)',
+      neighborhood.waterInfrastructure?.buildingCodeStandard ||
+        'City of Atlanta Department of Watershed Management Technical Standards'
+    ]
   };
 };
 
@@ -589,30 +686,71 @@ export const extractHowToFromMarkdown = (post: BlogPost): object | null => {
     }
   }
 
+  // Also parse ordered step lists inside "Step-by-Step" / "Procedure" / "Checklist" / "Protocol" H2 sections
+  if (steps.length < 3) {
+    let inStepSection = false;
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i].trim();
+      if (line.startsWith('## ')) {
+        inStepSection = /step-by-step|procedure|protocol|emergency steps|how to|checklist/i.test(line);
+        continue;
+      }
+      if (line.startsWith('---')) {
+        inStepSection = false;
+        continue;
+      }
+      if (inStepSection) {
+        const match = line.match(/^\d+\.\s+\*\*([^*]+?)(?::)?\*\*:?\s*(.+)$/);
+        if (match) {
+          const stepName = match[1].replace(/:$/, '').trim();
+          const stepText = match[2].replace(/\*\*/g, '').trim();
+          if (stepName.length > 3 && stepText.length > 15) {
+            steps.push({ name: stepName, text: stepText.slice(0, 350) });
+          }
+        }
+      }
+    }
+  }
+
   if (steps.length >= 3) {
     return generateHowToSchema({
       name: `How to ${post.title.replace(/^(How to|How|Guide to)\s+/i, '')}`,
       description: post.metaDescription,
       totalTime: 'PT30M',
-      tools: ['Flashlight', 'Diagnostic Gauge', 'Plumbing Wrench', 'Bucket'],
-      supplies: ['Plumber Tape', 'Protective Gloves'],
-      steps: steps.map((s) => ({ name: s.name, text: s.text }))
+      steps: steps.slice(0, 10).map((s) => ({ name: s.name, text: s.text }))
     });
   }
   return null;
 };
 
-export const generateFAQSchema = (faqs: { question: string; answer: string }[]) => {
+export const generateFAQSchema = (
+  faqs: { question: string; answer: string }[],
+  pageUrl?: string
+) => {
   if (!faqs || faqs.length === 0) return null;
+  const resolvedUrl = pageUrl || BASE_URL;
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
+    '@id': `${resolvedUrl}#faq`,
+    'url': resolvedUrl,
+    'inLanguage': 'en-US',
+    'isAccessibleForFree': true,
+    'publisher': {
+      '@id': `${BASE_URL}/#business`
+    },
+    'author': {
+      '@id': `${BASE_URL}/about#marcus-vance`
+    },
     'mainEntity': faqs.map((faq) => ({
       '@type': 'Question',
-      'name': faq.question,
+      'name': faq.question.trim(),
       'acceptedAnswer': {
         '@type': 'Answer',
-        'text': faq.answer
+        'text': faq.answer.trim(),
+        'author': {
+          '@id': `${BASE_URL}/about#marcus-vance`
+        }
       }
     }))
   };
@@ -635,9 +773,17 @@ export const generateBreadcrumbSchema = (crumbs: { name: string; url: string }[]
  * Deep E-E-A-T Article Schema with Author Person, Reviewer Person, Speakable & Citation references
  */
 export const generateArticleSchema = (post: BlogPost) => {
+  const wordCount = post.contentMarkdown
+    ? post.contentMarkdown
+        .replace(/[#>*|`_-]/g, ' ')
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean).length
+    : undefined;
+
   return {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
+    '@type': ['Article', 'BlogPosting'],
     '@id': `${BASE_URL}/blog/${post.slug}#article`,
     'mainEntityOfPage': {
       '@type': 'WebPage',
@@ -645,6 +791,7 @@ export const generateArticleSchema = (post: BlogPost) => {
     },
     'headline': post.title,
     'description': post.metaDescription,
+    ...(wordCount ? { 'wordCount': wordCount } : {}),
     'image': {
       '@type': 'ImageObject',
       'url': post.imageUrl,
@@ -657,6 +804,23 @@ export const generateArticleSchema = (post: BlogPost) => {
     'isAccessibleForFree': true,
     'publishingPrinciples': `${BASE_URL}/editorial-standards`,
     'correctionsPolicy': `${BASE_URL}/editorial-standards#corrections`,
+    'about': [
+      {
+        '@type': 'Thing',
+        'name': post.category
+      },
+      {
+        '@type': 'City',
+        'name': 'Atlanta, Georgia',
+        'sameAs': 'https://en.wikipedia.org/wiki/Atlanta'
+      }
+    ],
+    'mentions': [
+      {
+        '@type': 'Legislation',
+        'name': 'International Plumbing Code (IPC) 2024 with Georgia Amendments (Rule 120-3-3)'
+      }
+    ],
     'author': {
       '@type': 'Person',
       '@id': `${BASE_URL}/about#marcus-vance`,
@@ -664,7 +828,12 @@ export const generateArticleSchema = (post: BlogPost) => {
       'jobTitle': post.author.role,
       'image': post.author.avatarUrl,
       'url': `${BASE_URL}/about#marcus-vance`,
-      'description': 'Georgia Master Plumber License #MP209418 with 22+ years field experience in Metro Atlanta plumbing repairs.',
+      'description': 'Georgia State-Licensed Master Plumber with 22+ years field experience in Metro Atlanta plumbing repairs.',
+      'hasCredential': {
+        '@type': 'EducationalOccupationalCredential',
+        'credentialCategory': 'State License',
+        'name': 'State of Georgia Master Plumber Class II (Unrestricted)'
+      },
       'worksFor': {
         '@type': 'Organization',
         '@id': `${BASE_URL}/#business`,
@@ -674,9 +843,17 @@ export const generateArticleSchema = (post: BlogPost) => {
     },
     'reviewedBy': {
       '@type': 'Person',
+      '@id': `${BASE_URL}/editorial-standards#david-sterling`,
       'name': 'David Sterling',
       'jobTitle': 'Senior Plumbing Code Compliance Inspector',
-      'description': 'Georgia Certified Journeyman Plumber and Quality Assurance Inspector specializing in 2024 International Plumbing Code (IPC) and Georgia State Building Standards compliance.'
+      'url': `${BASE_URL}/editorial-standards`,
+      'description': 'Georgia Certified Journeyman Plumber and Quality Assurance Inspector specializing in 2024 International Plumbing Code (IPC) and Georgia State Building Standards compliance.',
+      'worksFor': {
+        '@type': 'Organization',
+        '@id': `${BASE_URL}/#business`,
+        'name': BUSINESS_INFO.name,
+        'url': BASE_URL
+      }
     },
     'publisher': {
       '@type': 'Organization',
@@ -702,6 +879,7 @@ export const generateArticleSchema = (post: BlogPost) => {
       'cssSelector': [
         '.article-headline',
         '.article-summary',
+        '.aeo-direct-answer',
         '.article-key-takeaways'
       ]
     },
@@ -713,14 +891,19 @@ export const generateArticleSchema = (post: BlogPost) => {
   };
 };
 
-export const generateBlogCollectionSchema = (posts: BlogPost[]) => {
+export const generateBlogCollectionSchema = (
+  posts: Pick<BlogPost, 'slug' | 'title'>[],
+  pageUrl = `${BASE_URL}/blog`,
+  page = 1
+) => {
+  const scopedPosts = posts.slice(0, 24);
   return {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    '@id': `${BASE_URL}/blog#collection`,
-    'name': 'Atlanta Plumbing Authority Blog & Master Plumber Guides',
-    'description': 'Expert plumbing guides, 2026 local cost breakdowns, maintenance tips, and emergency troubleshooting for Atlanta GA homeowners.',
-    'url': `${BASE_URL}/blog`,
+    '@id': `${pageUrl}#collection`,
+    'name': page > 1 ? `Atlanta Plumbing Guides & Code Manuals — Page ${page}` : 'Atlanta Plumbing Authority Blog & Master Plumber Guides',
+    'description': 'Expert plumbing guides, Georgia plumbing code references, maintenance tips, and emergency troubleshooting for Atlanta GA homeowners.',
+    'url': pageUrl,
     'publisher': {
       '@type': 'Organization',
       '@id': `${BASE_URL}/#business`,
@@ -732,7 +915,8 @@ export const generateBlogCollectionSchema = (posts: BlogPost[]) => {
     },
     'mainEntity': {
       '@type': 'ItemList',
-      'itemListElement': posts.map((post, idx) => ({
+      'numberOfItems': scopedPosts.length,
+      'itemListElement': scopedPosts.map((post, idx) => ({
         '@type': 'ListItem',
         'position': idx + 1,
         'url': `${BASE_URL}/blog/${post.slug}`,
@@ -790,31 +974,24 @@ export const generateWebPageSchema = (name: string, description: string, url: st
 };
 
 /**
- * WebApplication Schema for Interactive Diagnostics & Cost Calculator
+ * WebApplication Schema for Interactive Diagnostics Tool
  */
 export const generateWebApplicationSchema = () => {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
     '@id': `${BASE_URL}/diagnostics#app`,
-    'name': 'Atlanta Plumbing Interactive Diagnostic Tool & Cost Estimator',
+    'name': 'Atlanta Plumbing Interactive Diagnostic Tool',
     'url': `${BASE_URL}/diagnostics`,
     'applicationCategory': 'UtilitiesApplication',
     'operatingSystem': 'All',
     'browserRequirements': 'Requires JavaScript. Requires HTML5.',
-    'description': 'Interactive diagnostic software tool for identifying plumbing malfunctions, root causes, Georgia Plumbing Code rules, and upfront repair costs in Atlanta GA.',
+    'description': 'Interactive diagnostic software tool for identifying plumbing malfunctions, root causes, and Georgia Plumbing Code rules in Atlanta GA.',
     'inLanguage': 'en-US',
-    'isAccessibleForFree': true,
-    'offers': {
-      '@type': 'Offer',
-      'price': '0',
-      'priceCurrency': 'USD',
-      'availability': 'https://schema.org/InStock'
-    },
     'featureList': [
       'Instant symptom diagnosis for water heaters, PRV valves, drains, and slab leaks',
       'Georgia Plumbing Code (IPC) compliance requirement identification',
-      'Real-time 2026 upfront flat-rate repair cost estimates',
+      '2026 repair scope and safety shutoff action breakdown',
       'Immediate 24/7 Atlanta emergency plumber dispatch connection'
     ],
     'creator': {
@@ -853,7 +1030,7 @@ export const generateAboutPageSchema = () => {
     '@type': 'AboutPage',
     '@id': `${BASE_URL}/about#aboutpage`,
     'name': 'About Atlanta Plumbing & Master Plumber Leadership',
-    'description': 'Learn about Atlanta Plumbing, Master Plumber Marcus Vance (License #MP209418), and our 22+ years of licensed emergency plumbing service across Metro Atlanta.',
+    'description': 'Learn about Atlanta Plumbing Services, Georgia State-Licensed Master Plumber Marcus Vance, and our 22+ years of licensed emergency plumbing service across Metro Atlanta.',
     'url': `${BASE_URL}/about`,
     'mainEntity': {
       '@id': `${BASE_URL}/#business`

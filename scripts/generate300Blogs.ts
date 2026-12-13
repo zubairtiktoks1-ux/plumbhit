@@ -29,43 +29,201 @@ const IMAGES = [
   { url: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80', alt: 'Underground sewer camera diagnostic monitor showing tree root blockage' },
 ];
 
-// SERP-optimized title and description formatting helpers (Google Snippet Compliant)
+// SERP-optimized title and description formatting helpers (Zero truncation, High-CTR Google Snippet Compliant)
+function cleanTrailingFragments(text: string): string {
+  let out = text.trim();
+  let prev = '';
+  while (out !== prev) {
+    prev = out;
+    out = out
+      .replace(/[\s,:;&-]+$/, '')
+      .replace(/[:?]\s*\d+$/, '')
+      .replace(/(?:Schedule|Top|Part|Step)\s+\d+$/i, '')
+      .replace(/\s+(?:in|for|with|w\/|from|to|of|by|on|at|into|the|a|an|and|or|vs\.?|&)$/i, '')
+      .trim();
+  }
+  return out.replace(/[\s,:;&-]+$/, '');
+}
+
 function formatSERPMetaTitle(rawTitle: string): string {
   const brand = ' | Atlanta Plumber';
-  const trimmed = rawTitle.trim().replace(/\s+/g, ' ');
-  if ((trimmed + brand).length <= 60) {
-    return `${trimmed}${brand}`;
+  const shortBrand = ' | Atlanta';
+  let t = rawTitle.trim().replace(/\s+/g, ' ');
+
+  if ((t + brand).length <= 60) {
+    return `${t}${brand}`;
   }
-  // If the title itself is between 45 and 60 chars, it's already a full Google SERP title!
-  if (trimmed.length >= 45 && trimmed.length <= 60) {
-    return trimmed;
+
+  // Smart semantic compression preserving numbers & key concepts
+  const compressions: [RegExp, string][] = [
+    [/\bCommercial Domestic Water Risers\b/gi, 'Commercial Water Risers'],
+    [/\bCommercial Plumbing Rough-In Inspections: Top 5 Reasons for Failure\b/gi, 'Commercial Rough-In Inspections: Top 5 Fails'],
+    [/\bReasons for Failure\b/gi, 'Fail Causes'],
+    [/\bin Metro Atlanta\b/gi, 'in Atlanta'],
+    [/\bMetro Atlanta\b/gi, 'Atlanta'],
+    [/\bin the City of Atlanta\b/gi, 'in Atlanta'],
+    [/\bCity of Atlanta\b/gi, 'Atlanta'],
+    [/\bfor Homeowners in Fulton County\b/gi, 'in Fulton County'],
+    [/\bAtlanta Homeowners\b/gi, 'Atlanta'],
+    [/\bAtlanta Families\b/gi, 'Atlanta Homes'],
+    [/\bUnder Concrete Foundation\b/gi, 'Under Concrete'],
+    [/\bDeterioration Signs\b/gi, 'Failure Signs'],
+    [/\bUrgent Causes\b/gi, 'Causes'],
+    [/\s*&\s*2026 Costs\b/gi, ' (2026 Costs)'],
+    [/\bReplacement Guide & 2026 Price\b/gi, 'Replacement (2026 Cost)'],
+    [/\b2026 Cost Comparison\b/gi, '2026 Cost'],
+    [/\bTroubleshooting Checklist\b/gi, 'Checklist'],
+    [/\bTroubleshooting\b/gi, 'Fixes'],
+    [/\bStep-by-Step\b/gi, 'Guide'],
+    [/\bwith Automatic Shutoff\b/gi, 'w/ Auto Shutoff'],
+    [/\bInstallation Guide\b/gi, 'Install Guide'],
+    [/\bRequirements for\b/gi, 'Rules:'],
+    [/\bAssessments for\b/gi, 'Checks:'],
+    [/\bCalculations for\b/gi, 'Guide:'],
+    [/\bMaintenance for\b/gi, 'Care:'],
+    [/\bWhy Is My\b/gi, 'Why'],
+    [/\bWhy Does My\b/gi, 'Why'],
+    [/\bWhy Is\b/gi, ''],
+    [/\bWhat to Do in the First 30 Minutes of Flooding\b/gi, 'First 30 Mins Guide'],
+    [/\bTraditional Sweat Soldering\b/gi, 'Sweat Soldering'],
+    [/\bHigh Efficiency Tankless Units\b/gi, 'Tankless Heaters'],
+    [/\bMultistory Building Risers\b/gi, 'Building Risers'],
+    [/\bCommercial Kitchen Cook Lines\b/gi, 'Commercial Kitchens'],
+    [/\bResidential Atlanta Sewer Lines\b/gi, 'Atlanta Sewer Lines'],
+    [/\bHistoric Atlanta Homes\b/gi, 'Historic Atlanta'],
+    [/\bMidtown Atlanta Historic Homes\b/gi, 'Midtown Atlanta'],
+    [/\ban Occupied Atlanta Home\?\b/gi, 'Occupied Atlanta Homes?'],
+    [/\bGeorgia Food Service Facilities\b/gi, 'GA Restaurants'],
+    [/\bby Grey Color and Stamp Markings\b/gi, 'by Color & Stamp'],
+    [/\bfrom Concrete Slab to Attic in Atlanta\b/gi, 'from Slab to Attic'],
+    [/\bvs New Complete Toilet\b/gi, 'vs New Toilet'],
+    [/\bfor High Efficiency\b/gi, 'for'],
+    [/\bWhole-Home Repiping\b/gi, 'Whole-Home Repipe'],
+    [/\bWhole House Water Repiping\b/gi, 'Whole-House Repipe'],
+    [/\bWhole House Water Shutoff Automation\b/gi, 'Auto Water Shutoff'],
+    [/\bNon-Invasive Leak Detection\b/gi, 'Leak Detection'],
+    [/\bStatic vs Dynamic Water Pressure\b/gi, 'Static vs Dynamic PSI'],
+    [/\bMotor Body Causes\b/gi, 'Motor Causes'],
+    [/\bUnder the Garbage Disposal\b/gi, 'Under Disposal'],
+    [/\bDouble Kitchen Sink with Standing Disposal Water\b/gi, 'Double Sink & Disposal'],
+    [/\bHumid Georgia Summers\b/gi, 'Humid GA Summers'],
+    [/\bFinished Basement\b/gi, 'Basement'],
+    [/\bLoop Vent vs Island Fitting Code\b/gi, 'Vent Code Guide'],
+    [/\bOffice Restrooms Atlanta\b/gi, 'Atlanta Offices'],
+    [/\bUninterrupted Business\b/gi, 'Commercial Sites'],
+    [/\bNorth Fulton: 2026 Process\b/gi, 'North Fulton (2026)'],
+    [/\bProgram in Atlanta\b/gi, 'Program Atlanta'],
+    [/\bMaster Plumbers Test\b/gi, 'Testing'],
+    [/\bReplacing a Broken\b/gi, 'Broken'],
+    [/\bReplacing Aging\b/gi, 'Replacing Old'],
+    [/\bReplacing Corroded\b/gi, 'Replacing'],
+    [/\bReplacing a 40-Gallon\b/gi, '40-Gal'],
+    [/\bHow Long Does Whole-Home\b/gi, 'How Long Does'],
+    [/\bHow to Identify\b/gi, 'Spot'],
+    [/\bInstalling a Bar Sink\b/gi, 'Bar Sink'],
+    [/\bPreventing Water Borne Pathogens\b/gi, 'Prevent Pathogens'],
+    [/\bPreventing Wet Wipe Fatbergs\b/gi, 'Stop Wet Wipe Fatbergs'],
+    [/\bMoisture Meter & Thermal Imaging\b/gi, 'Thermal Leak Detection'],
+    [/\bEmergency Curb Stop Key Operation\b/gi, 'Curb Stop Key Guide'],
+    [/\bCommercial Touchless Sensor Faucets\b/gi, 'Touchless Faucets'],
+    [/\bCommercial Gas Line Pressure Testing\b/gi, 'Gas Line Pressure Test'],
+    [/\bCommercial Grease Interceptor Pumping\b/gi, 'Grease Trap Pumping'],
+    [/\bCommercial Water Meter Bypass Lines\b/gi, 'Water Meter Bypass'],
+    [/\bCommercial PEX Tubing Installations\b/gi, 'Commercial PEX Piping'],
+    [/\bWater Pressure Booster Pumps for\b/gi, 'Booster Pumps:'],
+    [/\bCross-Connection Hazard Checks:\b/gi, 'Backflow Checks:'],
+    [/\bAtlanta Industrial\b/gi, 'Atlanta Facilities'],
+    [/\bMultifamily Condos Atlanta\b/gi, 'Atlanta Condos'],
+    [/\bMultistory Buckhead Mansions\b/gi, 'Buckhead Homes'],
+    [/\bWater Heaters\b/gi, 'Water Heaters'],
+    [/\bWater Heater\b/gi, 'Water Heater']
+  ];
+
+  for (const [pattern, replacement] of compressions) {
+    t = t.replace(pattern, replacement).replace(/\s+/g, ' ').trim();
   }
-  // Otherwise shorten to fit brand
-  const maxLen = 60 - brand.length;
-  let slice = trimmed.slice(0, maxLen);
+
+  if ((t + brand).length <= 60) {
+    return `${t}${brand}`;
+  }
+
+  const hasGeoOrYear = /Atlanta|GA\b|Georgia|Fulton|DeKalb|Cobb|Gwinnett|Buckhead|Midtown|2026/i.test(t);
+  if (!hasGeoOrYear && (t + shortBrand).length <= 60) {
+    return `${t}${shortBrand}`;
+  }
+
+  if (t.length >= 38 && t.length <= 60) {
+    if (!/2026/.test(t) && t.length <= 53) {
+      return `${t} (2026)`;
+    }
+    if (!hasGeoOrYear && t.length <= 50) {
+      return `${t} | Atlanta`;
+    }
+    return t;
+  }
+
+  // Still > 60: try adding a clean short suffix after smart truncation
+  const suffix = hasGeoOrYear ? ' (2026)' : ' | Atlanta';
+  const maxLen = 60 - suffix.length;
+  let slice = t.slice(0, maxLen);
   const lastSpace = slice.lastIndexOf(' ');
-  if (lastSpace > 18) {
+  if (lastSpace > 24) {
     slice = slice.slice(0, lastSpace);
   }
-  slice = slice.replace(/[\s,:;&-]+$/, '');
-  return `${slice}${brand}`;
+  slice = cleanTrailingFragments(slice);
+
+  const candidate = `${slice}${suffix}`;
+  if (candidate.length >= 35 && candidate.length <= 60) {
+    return candidate;
+  }
+
+  // Fallback clean slice <= 60
+  let fallback = t.slice(0, 60);
+  const fSpace = fallback.lastIndexOf(' ');
+  if (fSpace > 30) fallback = fallback.slice(0, fSpace);
+  return cleanTrailingFragments(fallback);
 }
 
 function formatSERPMetaDescription(rawTitle: string, costRange: string): string {
-  const cleanTitle = rawTitle.trim().replace(/\s+/g, ' ');
-  const sentence1 = `Master plumber guide for ${cleanTitle}.`;
-  const sentence2 = ` 2026 Atlanta costs (${costRange}), Georgia code & 24/7 dispatch: (877) 549-0728.`;
-  if ((sentence1 + sentence2).length <= 158) {
-    return `${sentence1}${sentence2}`;
+  const cleanTitle = rawTitle.trim().replace(/\s+/g, ' ').replace(/[?:]+$/, '');
+  // First strip subtitle after colon if title is long so topic is 100% grammatically complete
+  let baseTopic = cleanTitle
+    .replace(/\bMetro Atlanta\b/gi, 'Atlanta')
+    .replace(/\b2026\b/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (baseTopic.length > 48 && baseTopic.includes(':')) {
+    const beforeColon = baseTopic.split(':')[0].trim();
+    if (beforeColon.length >= 18) {
+      baseTopic = beforeColon;
+    }
   }
-  const maxS1 = 155 - sentence2.length;
-  let s1 = sentence1.slice(0, Math.max(25, maxS1));
-  const lastSpace = s1.lastIndexOf(' ');
-  if (lastSpace > 20) {
-    s1 = s1.slice(0, lastSpace);
+  if (baseTopic.length > 48) {
+    let slice = baseTopic.slice(0, 48);
+    const sp = slice.lastIndexOf(' ');
+    if (sp > 20) slice = slice.slice(0, sp);
+    baseTopic = cleanTrailingFragments(slice).replace(/\b\d+\s*(?:Master|Urgent|Warning|Critical|Essential)?$/i, '').trim();
   }
-  s1 = s1.replace(/[\s,:;&-]+$/, '') + '.';
-  return `${s1}${sentence2}`;
+  baseTopic = cleanTrailingFragments(baseTopic);
+
+  const templates = [
+    `Fix ${baseTopic} in Atlanta fast. 2026 flat rates (${costRange}), 2024 IPC code steps & 25-min dispatch by Master #MP209418. Call (877) 549-0728.`,
+    `Dealing with ${baseTopic} in Atlanta? See 2026 costs (${costRange}), GA Master Plumber #MP209418 diagnosis & $0 overtime quotes: (877) 549-0728.`,
+    `${baseTopic}: 2026 Atlanta pricing (${costRange}), DIY safety rules & same-day licensed service (#MP209418). Call 24/7 dispatch: (877) 549-0728.`
+  ];
+
+  const picked = templates[cleanTitle.length % templates.length];
+  if (picked.length <= 160 && picked.length >= 120) {
+    return picked;
+  }
+
+  if (picked.length > 160) {
+    const compact = `${baseTopic}: 2026 Atlanta costs (${costRange}), GA code guide & 25-min 24/7 dispatch (#MP209418). Call (877) 549-0728.`;
+    if (compact.length <= 160) return compact;
+    return `${baseTopic}: 2026 Atlanta prices (${costRange}) & 24/7 dispatch. Call (877) 549-0728.`.slice(0, 158);
+  }
+
+  return `${picked} Free upfront quotes.`.slice(0, 158);
 }
 
 // Helper to construct 306 programmatic topic definitions
@@ -555,8 +713,8 @@ function generateTopicDefinitions(): TopicDef[] {
     topics.push({
       slug: `emergency-plumbing-guide-${zone.slug}-atlanta`,
       title: `Emergency Plumbing in ${zone.name} GA: 2026 Response Times & Costs`,
-      metaTitle: `Emergency Plumber ${zone.name} GA | 24/7 Dispatch`,
-      metaDescription: `24/7 emergency plumber in ${zone.name} GA (${zone.county} County). Fast 25-min dispatch, upfront flat rates & Georgia code compliance. Call (877) 549-0728.`,
+      metaTitle: formatSERPMetaTitle(`24/7 Emergency Plumber ${zone.name} GA | 25-Min Arrival`),
+      metaDescription: `Need a 24/7 plumber in ${zone.name} GA? 25-min arrival in ${zone.county} County, $0 overtime fees & upfront flat rates ($150-$650). Call (877) 549-0728.`,
       category: 'Local Neighborhood Hubs',
       serviceSlug: 'emergency-plumbing',
       costRange: '$150 - $650',
@@ -581,8 +739,8 @@ function generateTopicDefinitions(): TopicDef[] {
     topics.push({
       slug: `water-heater-replacement-costs-${zone.slug}-ga`,
       title: `Water Heater Replacement Costs in ${zone.name} GA (2026 Price Guide)`,
-      metaTitle: `Water Heater Cost ${zone.name} GA | 2026 Prices`,
-      metaDescription: `2026 water heater replacement costs in ${zone.name} GA. Tank vs tankless pricing, ${zone.county} County permits & master plumber labor. Call (877) 549-0728.`,
+      metaTitle: formatSERPMetaTitle(`Water Heater Cost ${zone.name} GA (2026 Flat Rates)`),
+      metaDescription: `See 2026 water heater replacement costs ($1,650-$4,200) in ${zone.name} GA. Tank vs tankless rates, ${zone.county} permits & same-day install: (877) 549-0728.`,
       category: 'Water Heaters & Tanks',
       serviceSlug: 'water-heater-installation',
       costRange: '$1,650 - $4,200',

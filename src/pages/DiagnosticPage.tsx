@@ -1,17 +1,14 @@
 import React, { useEffect } from 'react';
 import { Link } from 'wouter';
-import { ShieldCheck, Phone, Clock, ArrowRight, HelpCircle, AlertTriangle, Wrench, Activity, DollarSign, CheckCircle2, Bookmark, BookOpen, MapPin } from 'lucide-react';
+import { ShieldCheck, Phone, ArrowRight, Activity, Bookmark, BookOpen, MapPin } from 'lucide-react';
 import { InteractiveDiagnosticTool, DIAGNOSTIC_SCENARIOS } from '../components/InteractiveDiagnosticTool';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { BUSINESS_INFO } from '../data/businessInfo';
+import { DIAGNOSTIC_FAQS } from '../data/diagnosticFaqs';
+import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { 
-  generateBreadcrumbSchema, 
-  generateFAQSchema, 
-  generateLocalBusinessSchema,
-  generateWebApplicationSchema
-} from '../utils/schemaGenerator';
-import { BLOG_POSTS_DATA } from '../data/blogData';
+import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
+import { BLOG_SUMMARIES } from '../data/blogSummaries';
 import { GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 
 export const DiagnosticPage: React.FC = () => {
@@ -23,7 +20,7 @@ export const DiagnosticPage: React.FC = () => {
     'water-pressure-reducing-valve-prv-failure-signs',
     'how-much-does-a-plumber-cost-in-atlanta'
   ]
-    .map((s) => BLOG_POSTS_DATA.find((p) => p.slug === s))
+    .map((s) => BLOG_SUMMARIES.find((p) => p.slug === s))
     .filter(Boolean);
 
   const topDispatchHubs = [
@@ -36,43 +33,9 @@ export const DiagnosticPage: React.FC = () => {
     { name: 'Virginia-Highland', slug: 'virginia-highland', time: '20 mins' },
     { name: 'Dunwoody', slug: 'dunwoody', time: '30 mins' }
   ];
-  const diagnosticFaqs = [
-    {
-      question: 'How accurate is this online plumbing diagnostic tool?',
-      answer: 'Our diagnostic tool is calibrated based on historical dispatch records from over 12,000 service calls in Metro Atlanta. It identifies probable root causes, Georgia Plumbing Code mandates, and accurate local cost ranges. However, a licensed master plumber should always conduct on-site acoustic or video camera confirmation before invasive work.'
-    },
-    {
-      question: 'What should I do first during an active plumbing emergency?',
-      answer: 'Immediately locate and close your home\'s main water shutoff valve. If the leak is isolated to an appliance or toilet, use the local chrome angle-stop valve behind the fixture. Next, shut off power to your water heater at your electrical breaker box if water is leaking near heating elements.'
-    },
-    {
-      question: 'Why is plumbing diagnosis in Atlanta different from other regions?',
-      answer: 'Metro Atlanta features dense, iron-rich red clay soil that expands and contracts drastically during seasonal rainfall shifts, causing foundation shear and bellied sewer lines. Additionally, municipal supply pressure frequently exceeds 85–100 PSI, requiring calibrated Pressure Reducing Valves (PRVs) to protect appliances.'
-    },
-    {
-      question: 'Is your in-person diagnostic inspection free?',
-      answer: 'Yes! When you authorize any recommended repair or replacement, our standard diagnostic dispatch fee is 100% credited toward your total bill with zero hidden truck charges.'
-    }
-  ];
 
   useEffect(() => {
-    updateSEOMetadata({
-      title: 'Plumbing Diagnostic Tool & Cost Estimator | Atlanta',
-      description: 'Troubleshoot Atlanta plumbing issues instantly. Diagnose low pressure, clogged drains, water heaters, and slab leaks with 2026 costs.',
-      canonicalUrl: 'https://atlantaplumbings.com/diagnostics',
-      ogImage: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
-      ogImageAlt: 'Atlanta Plumbing Interactive Diagnostic Tool & Cost Estimator',
-      noIndex: false,
-      schemas: [
-        generateLocalBusinessSchema(),
-        generateWebApplicationSchema(),
-        generateFAQSchema(diagnosticFaqs),
-        generateBreadcrumbSchema([
-          { name: 'Home', url: 'https://atlantaplumbings.com' },
-          { name: 'Plumbing Diagnostic Tool', url: 'https://atlantaplumbings.com/diagnostics' }
-        ])
-      ]
-    });
+    updateSEOMetadata(STATIC_ROUTE_SEO.diagnostics());
   }, []);
 
   return (
@@ -94,17 +57,17 @@ export const DiagnosticPage: React.FC = () => {
             </div>
 
             <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
-              Atlanta Home Plumbing Diagnostic Tool &amp; Cost Estimator
+              Atlanta Home Plumbing Diagnostic Tool
             </h1>
 
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed font-normal">
-              Select your symptom below to discover root causes, safety urgency, Georgia plumbing code requirements, and transparent 2026 Metro Atlanta repair costs in seconds.
+              Select your symptom below to discover root causes, safety urgency, Georgia plumbing code requirements, and recommended Metro Atlanta repair procedures in seconds.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <div className="bg-slate-950 border border-slate-800 rounded-2xl px-4 py-2 text-xs flex items-center gap-2 text-slate-300">
                 <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                <span>Verified by Georgia Master Plumber Class II #MP209418</span>
+                <span>Verified by {BUSINESS_INFO.licensingStatus}</span>
               </div>
             </div>
           </div>
@@ -124,19 +87,19 @@ export const DiagnosticPage: React.FC = () => {
           <div className="max-w-3xl space-y-3">
             <div className="inline-flex items-center gap-2 text-emerald-700 bg-emerald-100/80 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
               <Bookmark className="w-3.5 h-3.5 text-emerald-600" />
-              <span>Full Symptom &amp; Diagnostic Directory</span>
+              <span>All 22 Home Plumbing Scenarios</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-              Metro Atlanta Plumbing Malfunction Index &amp; Repair Guide
+              22 Common Atlanta Plumbing Problems &amp; How to Fix Them
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Explore common plumbing failures across Fulton, DeKalb, Cobb, and Gwinnett County homes. Click any issue to see technical diagnosis, verified 2026 price estimates, and Georgia State Plumbing Code compliance requirements.
+              Browse common plumbing issues in Fulton, DeKalb, Cobb, and Gwinnett County homes—including what to shut off first, likely causes, and Georgia code standards.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {DIAGNOSTIC_SCENARIOS.map((item) => (
-              <div 
+              <article 
                 key={item.id}
                 className="bg-white rounded-3xl border border-slate-200 p-6 flex flex-col justify-between space-y-4 hover:border-emerald-300 hover:shadow-md transition-all group"
               >
@@ -158,12 +121,22 @@ export const DiagnosticPage: React.FC = () => {
                     {item.symptomTitle}
                   </h3>
 
+                  <div className="bg-amber-50/70 rounded-2xl p-3 border border-amber-200/70 space-y-1 text-xs text-slate-700">
+                    <strong className="text-amber-900 font-bold block text-[10px] uppercase tracking-wider">
+                      Immediate Safety Action:
+                    </strong>
+                    <p className="leading-relaxed">{item.immediateAction}</p>
+                  </div>
+
                   <div className="bg-slate-50 rounded-2xl p-3.5 border border-slate-100 space-y-1.5 text-xs text-slate-600">
                     <strong className="text-slate-800 font-bold block text-[11px] uppercase tracking-wider">
                       Root Cause:
                     </strong>
-                    <p className="line-clamp-3 text-xs leading-relaxed">
+                    <p className="text-xs leading-relaxed">
                       {item.likelyDiagnosis}
+                    </p>
+                    <p className="text-[11px] text-blue-900 font-semibold pt-1 border-t border-slate-200/70">
+                      Code Standard: {item.codeStandard}
                     </p>
                   </div>
 
@@ -179,8 +152,8 @@ export const DiagnosticPage: React.FC = () => {
 
                 <div className="pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
                   <div className="text-xs">
-                    <span className="text-[10px] uppercase font-bold text-slate-400 block">2026 Est. Cost</span>
-                    <span className="font-extrabold text-emerald-700 text-xs sm:text-sm">{item.costRange2026.split('|')[0].trim()}</span>
+                    <span className="text-[10px] uppercase font-bold text-slate-400 block">Estimates</span>
+                    <span className="font-extrabold text-emerald-700 text-xs sm:text-sm">Written On-Site Quote</span>
                   </div>
 
                   <Link
@@ -191,7 +164,7 @@ export const DiagnosticPage: React.FC = () => {
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
-              </div>
+              </article>
             ))}
           </div>
         </div>
@@ -206,10 +179,10 @@ export const DiagnosticPage: React.FC = () => {
                 Active Leak or Severe Sewer Backup?
               </span>
               <h2 className="text-2xl sm:text-3xl font-black">
-                Need an Emergency Master Plumber on Site Right Now?
+                Need a Licensed Plumber at Your Door Right Now?
               </h2>
               <p className="text-slate-400 text-xs sm:text-sm max-w-xl">
-                Our licensed dispatch team operates 24 hours a day, 7 days a week with a guaranteed 25–35 minute response time across all Atlanta zip codes.
+                Our Atlanta dispatch desk answers 24/7 with 25–35 minute average emergency arrival across Fulton, DeKalb, Cobb, and Gwinnett zip codes.
               </p>
             </div>
 
@@ -294,10 +267,10 @@ export const DiagnosticPage: React.FC = () => {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
               <span className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
                 <MapPin className="w-4 h-4 text-emerald-600" />
-                <span>On-Site Acoustic &amp; Video Diagnostic Service Hubs</span>
+                <span>Fast Plumbing Dispatch Across Metro Atlanta</span>
               </span>
               <Link href="/service-area" className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1">
-                <span>View All 20 Metro Zones</span>
+                <span>View All {NEIGHBORHOODS_DATA.length} Metro Zones</span>
                 <ArrowRight className="w-3 h-3" />
               </Link>
             </div>
@@ -322,11 +295,7 @@ export const DiagnosticPage: React.FC = () => {
       </section>
 
       {/* Diagnostic FAQs */}
-      <section className="py-16 bg-white border-t border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <FAQAccordion faqs={diagnosticFaqs} title="Plumbing Diagnostic & Safety FAQs" />
-        </div>
-      </section>
+      <FAQAccordion faqs={DIAGNOSTIC_FAQS} title="Plumbing Diagnostic & Safety FAQs" />
     </main>
   );
 };

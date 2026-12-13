@@ -1,11 +1,11 @@
 import React from 'react';
-import { Sparkles, ShieldCheck, Clock, DollarSign, FileText, AlertTriangle, CheckCircle2, UserCheck } from 'lucide-react';
+import { Sparkles, ShieldCheck, Clock, FileText, AlertTriangle, CheckCircle2, UserCheck, ClipboardCheck } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 
 export interface AEOQuickAnswerProps {
   question: string;
   directAnswer: string;
-  costRange?: string;
+  estimateScope?: string;
   responseTime?: string;
   codeReference?: string;
   diyRating?: 'Low' | 'Moderate' | 'High (Emergency / Professional Required)';
@@ -17,13 +17,13 @@ export interface AEOQuickAnswerProps {
 export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
   question,
   directAnswer,
-  costRange = '$150 - $450',
+  estimateScope = 'Written On-Site Quote',
   responseTime = '25 - 35 Mins',
   codeReference = '2024 International Plumbing Code (IPC) with GA Rule 120-3-3',
   diyRating = 'High (Emergency / Professional Required)',
   permitRequired = 'Depends on Scope',
   expertTip,
-  sourceAuthority = 'Marcus Vance, State of Georgia Master Plumber Lic #MP209418'
+  sourceAuthority = 'Marcus Vance, Georgia State-Licensed Master Plumber'
 }) => {
   return (
     <section 
@@ -39,7 +39,7 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
       <div className="flex flex-wrap items-center justify-between gap-3 relative z-10">
         <div className="inline-flex items-center gap-2 bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
           <Sparkles className="w-3.5 h-3.5 animate-pulse" />
-          <span>Quick Answer • Google Featured Snippet (BLUF)</span>
+          <span>Quick Answer • Plumbing Summary</span>
         </div>
         <span className="text-[11px] text-slate-400 flex items-center gap-1">
           <UserCheck className="w-3.5 h-3.5 text-emerald-400" />
@@ -64,14 +64,14 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
           className="space-y-2"
         >
           <div 
-            className="text-slate-200 text-sm sm:text-base leading-relaxed bg-slate-900/70 border border-slate-800 rounded-2xl p-5"
+            className="aeo-direct-answer text-slate-200 text-sm sm:text-base leading-relaxed bg-slate-900/70 border border-slate-800 rounded-2xl p-5"
             itemProp="text"
+            data-aeo-citable="true"
           >
             <p className="font-medium">
               {directAnswer}
             </p>
           </div>
-          <meta itemProp="upvoteCount" content="94" />
           <div itemProp="author" itemScope itemType="https://schema.org/Person" className="sr-only">
             <span itemProp="name">{sourceAuthority}</span>
             <span itemProp="jobTitle">Georgia Licensed Master Plumber</span>
@@ -80,13 +80,13 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
       </div>
 
       {/* Structured Key Facts Grid (AEO / GEO Entity Matrix) */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1 relative z-10">
+      <div className="service-quick-facts grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1 relative z-10">
         <div className="bg-slate-900/80 border border-slate-800 rounded-xl p-3 space-y-1">
           <div className="flex items-center gap-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
-            <DollarSign className="w-3.5 h-3.5 text-emerald-400" />
-            <span>2026 Atlanta Cost</span>
+            <ClipboardCheck className="w-3.5 h-3.5 text-emerald-400" />
+            <span>Estimate Process</span>
           </div>
-          <p className="text-sm font-black text-white">{costRange}</p>
+          <p className="text-sm font-black text-white">{estimateScope}</p>
         </div>
 
         <div className="bg-slate-900/80 border border-slate-800 rounded-xl p-3 space-y-1">
@@ -119,11 +119,13 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
         <div className="flex items-center gap-2">
           <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
           <span>
-            <strong>Governing Code:</strong> {codeReference}
+            <strong>Governing Code:</strong> <cite className="not-italic text-slate-200">{codeReference}</cite>
           </span>
         </div>
-        <div className="text-slate-400">
-          Source: <span className="text-slate-300 font-semibold">{sourceAuthority}</span>
+        <div className="text-slate-400 flex items-center gap-2 flex-wrap">
+          <span>Source: <span className="text-slate-300 font-semibold">{sourceAuthority}</span></span>
+          <span>•</span>
+          <time dateTime="2026-11-25" className="text-slate-400">Verified 2026</time>
         </div>
       </div>
 
