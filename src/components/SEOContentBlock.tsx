@@ -13,87 +13,81 @@ export const SEOContentBlock: React.FC = () => {
         {/* Main Informational Header */}
         <div className="max-w-3xl mx-auto text-center space-y-4">
           <span className="text-xs font-bold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3.5 py-1.5 rounded-full border border-emerald-200">
-            How Atlanta Homes Break &amp; How We Fix Them
+            24/7 Atlanta Plumbing Authority • Licensed & Insured
           </span>
           <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-            Built for Atlanta Water Pressure, Red Clay &amp; Older Neighborhood Piping
+            24-Hour Emergency Plumbing, Hydro-Jetting & CIPP Trenchless Sewer Repair in Atlanta GA
           </h2>
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-            Plumbing in Metro Atlanta behaves differently than it does in newer flat-land suburbs. Steep elevation changes push neighborhood water pressure past safe limits, while shifting Georgia red clay and mature oak roots put year-round stress on underground lines.
+            From midnight pipe bursts and stubborn main line sewer clogs to water heater failures and slab leak detection, Atlanta Plumbing delivers rapid 25–35 minute emergency dispatch and same-day master plumbing repairs across Metro Atlanta.
           </p>
         </div>
 
-        {/* 3-Column Practical Plumbing Deep Dive */}
+        {/* 3-Column Topic Deep Dive */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-
-          {/* Card 1: Drains & Sewer Laterals */}
+          
+          {/* Card 1: Local Infrastructure & Red Clay Challenges */}
           <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-6 sm:p-8 space-y-4 shadow-sm hover:shadow-md transition-shadow">
             <div className="w-12 h-12 bg-emerald-100 text-emerald-700 rounded-xl flex items-center justify-center">
               <Wrench className="w-6 h-6" />
             </div>
             <h3 className="text-xl font-bold text-slate-900">
-              Clearing Tree Roots &amp; Restoring Main Sewers
+              Hydro-Jetting & Trenchless CIPP Sewer Lining
             </h3>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              In older neighborhoods like Virginia-Highland, Decatur, and Inman Park, oak and pine roots work into clay and cast-iron sewer joints looking for moisture. Simply punching a hole with a basic cable often leaves roots behind to grow right back.
+              Metro Atlanta's heavy red clay soils and mature tree canopies cause severe root intrusion, bellied pipes, and cracking in older cast iron and clay sewer lines. 
             </p>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              After snaking a stoppage, we inspect the line by camera so you can see whether hydro-jetting will scour the pipe clean or if a cracked section needs trenchless lining under your lawn or driveway.
+              Our 4,000 PSI hydro-jetting clears 100% of roots, grease, and scale. For cracked or deteriorating pipes, our Cured-in-Place Pipe (CIPP) epoxy lining restores sewer pipes without destroying your lawn, driveway, or historic hardwood floors.
             </p>
             <div className="pt-2 border-t border-slate-200 flex flex-col gap-1.5">
               <Link href="/service/drain-cleaning" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
-                Drain Cleaning &amp; Hydro-Jetting →
+                Hydro-Jetting & Sewer Camera Inspection →
               </Link>
               <Link href="/service/sewer-repair" className="text-xs font-bold text-blue-900 hover:text-blue-800 flex items-center gap-1">
-                Trenchless Sewer Repair Options →
+                Trenchless CIPP Pipe Lining Guide →
               </Link>
             </div>
           </div>
 
-          {/* Card 2: High Pressure & Hidden Leaks */}
+          {/* Card 2: 24/7 Emergency Dispatch */}
           <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-6 sm:p-8 space-y-4 shadow-sm hover:shadow-md transition-shadow">
             <div className="w-12 h-12 bg-blue-100 text-blue-900 rounded-xl flex items-center justify-center">
               <Clock className="w-6 h-6" />
             </div>
             <h3 className="text-xl font-bold text-slate-900">
-              High Water Pressure &amp; Hidden Slab Leaks
+              24-Hour Emergency Plumber Near Me in Atlanta
             </h3>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              Many Metro Atlanta homes sit on high-pressure mains pushing 85 to 110 PSI. When a pressure reducing valve wears out, you hear banging pipes behind walls and start seeing dripping relief valves, toilet fill leaks, and premature water heater wear.
+              Plumbing catastrophes strike without warning. A ruptured water heater, burst freeze pipe, or raw sewage backing up into your basement requires immediate master plumber intervention to prevent structural rot and mold.
             </p>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              If your water bill jumps or a patch of floor feels unusually warm, we test static pressure and isolate under-slab or crawlspace leaks before tearing into finished drywall or tile.
+              We station fully equipped mobile plumbing vans throughout Midtown, Buckhead, Decatur, Sandy Springs, Johns Creek, Dunwoody, and Downtown Atlanta for guaranteed 25–35 minute on-site emergency arrival.
             </p>
-            <div className="pt-2 border-t border-slate-200 flex flex-col gap-1.5">
-              <Link href="/service/leak-detection" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
-                Slab &amp; Hidden Leak Detection →
-              </Link>
-              <Link href="/service/pipe-repair" className="text-xs font-bold text-blue-900 hover:text-blue-800 flex items-center gap-1">
-                Pipe &amp; PRV Valve Repair →
-              </Link>
+            <div className="pt-2 border-t border-slate-200">
+              <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
+                Call 24/7 Emergency Dispatch (877) 549-0728 →
+              </a>
             </div>
           </div>
 
-          {/* Card 3: Water Heaters & Aging Supply Lines */}
+          {/* Card 3: Upfront Flat-Rate Guarantees */}
           <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-6 sm:p-8 space-y-4 shadow-sm hover:shadow-md transition-shadow">
             <div className="w-12 h-12 bg-emerald-100 text-emerald-700 rounded-xl flex items-center justify-center">
               <ShieldCheck className="w-6 h-6" />
             </div>
             <h3 className="text-xl font-bold text-slate-900">
-              Repairing vs. Replacing Your Water Heater
+              Free Estimates & Upfront Flat-Rate Pricing
             </h3>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              Not every cold shower calls for a brand-new tank. Failed heating elements, thermostats, gas control valves, and pressure relief valves can often be repaired the same day if the steel tank itself is still solid.
+              No hidden travel fees, no surprise overtime charges, and no guesswork. Before our certified Georgia master plumbers begin any repair or installation, we perform a thorough diagnosis and provide a guaranteed, itemized flat-rate quote.
             </p>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              When rust shows around the bottom seam or an older tank starts leaking, we walk you through standard tank and tankless replacement options along with thermal expansion tank requirements under Georgia code.
+              All plumbing repairs adhere strictly to the Georgia State Minimum Standard Plumbing Code (IPC) and come with our 100% Workmanship & Satisfaction Guarantee.
             </p>
-            <div className="pt-2 border-t border-slate-200 flex flex-col gap-1.5">
-              <Link href="/service/water-heater-repair" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
-                Water Heater Troubleshooting →
-              </Link>
-              <Link href="/service/water-heater-installation" className="text-xs font-bold text-blue-900 hover:text-blue-800 flex items-center gap-1">
-                Tank &amp; Tankless Replacement →
+            <div className="pt-2 border-t border-slate-200">
+              <Link href="/quote" className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1">
+                Get a Free Online Plumbing Quote →
               </Link>
             </div>
           </div>
@@ -105,13 +99,13 @@ export const SEOContentBlock: React.FC = () => {
           <div className="space-y-3 max-w-2xl text-center lg:text-left">
             <div className="inline-flex items-center gap-2 bg-emerald-500/10 text-emerald-400 px-3 py-1 rounded-full text-xs font-bold border border-emerald-500/20">
               <AlertCircle className="w-4 h-4" />
-              <span>Active Leak or Backup?</span>
+              <span>24/7 Atlanta Emergency Plumbing Dispatch</span>
             </div>
             <h3 className="text-2xl sm:text-3xl font-black">
-              Talk Straight to an Atlanta Plumbing Dispatcher 24/7
+              Burst Pipe, Sewer Backup or Water Heater Emergency?
             </h3>
             <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-              Not sure whether a problem can wait until morning or needs immediate shutoff help? Call us anytime—we will give you practical advice over the phone and get a licensed plumber headed your way.
+              Shut off your main water valve and call Atlanta Plumbing immediately. Our licensed master plumbers arrive in fully stocked mobile vans within 25–35 minutes across Fulton, DeKalb, Cobb & Gwinnett counties.
             </p>
           </div>
 
@@ -119,8 +113,8 @@ export const SEOContentBlock: React.FC = () => {
             href={`tel:${BUSINESS_INFO.formattedPhone}`}
             className="bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-4 px-8 rounded-2xl shadow-lg flex items-center gap-3 text-base sm:text-lg shrink-0 transition-transform active:scale-95"
           >
-            <Phone className="w-5 h-5 text-white" />
-            <span>Call {BUSINESS_INFO.phone}</span>
+            <Phone className="w-5 h-5 text-white animate-pulse" />
+            <span>Call 24/7: {BUSINESS_INFO.phone}</span>
           </a>
         </div>
 
@@ -137,7 +131,7 @@ export const SEOContentBlock: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2.5">
-            {NEIGHBORHOODS_DATA.map((nh) => (
+            {NEIGHBORHOODS_DATA.slice(0, 15).map((nh) => (
               <Link
                 key={nh.slug}
                 href={`/locations/${nh.slug}`}

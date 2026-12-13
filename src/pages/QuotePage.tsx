@@ -1,16 +1,28 @@
 import React, { useEffect } from 'react';
-import { Link } from 'wouter';
 import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
-import { FAQAccordion } from '../components/FAQAccordion';
-import { QUOTE_FAQS } from '../data/quoteFaqs';
 import { BUSINESS_INFO } from '../data/businessInfo';
-import { Phone, ShieldCheck, Clock, Award, ArrowRight } from 'lucide-react';
+import { Phone, ShieldCheck, Clock, Award, CheckCircle } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
+import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateWebPageSchema } from '../utils/schemaGenerator';
 
 export const QuotePage: React.FC = () => {
   useEffect(() => {
-    updateSEOMetadata(STATIC_ROUTE_SEO.quote());
+    updateSEOMetadata({
+      title: 'Get a Free Plumbing Quote in Atlanta GA | Fast Quotes',
+      description: 'Request a fast, 100% free upfront quote from licensed plumbers in Atlanta GA. Emergency repairs, drains, water heaters & sewers. Call (877) 549-0728.',
+      canonicalUrl: 'https://atlantaplumbings.com/quote',
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Free Atlanta Plumbing Estimate & Upfront Flat-Rate Quote',
+      schemas: [
+        generateWebPageSchema('Request a Free Atlanta Plumbing Estimate & Flat-Rate Quote', 'Request a fast, 100% free plumbing quote from licensed local plumbers in Atlanta GA. Emergency repairs, drain cleaning, water heaters & sewer services.', 'https://atlantaplumbings.com/quote'),
+        generateLocalBusinessSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: 'https://atlantaplumbings.com' },
+          { name: 'Get a Free Estimate', url: 'https://atlantaplumbings.com/quote' }
+        ])
+      ]
+    });
   }, []);
 
   return (
@@ -19,13 +31,13 @@ export const QuotePage: React.FC = () => {
         {/* Header */}
         <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-2xl text-center max-w-4xl mx-auto space-y-4">
           <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3.5 py-1.5 rounded-full uppercase tracking-wider">
-            Free Online Quote Request • No Obligation • Written On-Site Estimates
+            Metro Atlanta Coverage • 100% Free • No Hidden Fees
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-            Request a Free Atlanta Plumbing Quote &amp; Written Estimate
+            Request Your Free Atlanta Plumbing Estimate
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Need a leak repaired, a water heater replaced, or a clogged main line cleared? Submit a free, no-obligation quote request below for same-day local dispatch across Fulton, DeKalb, Cobb &amp; Gwinnett counties—or call our 24/7 dispatch line right now. Your master plumber provides an itemized written on-site estimate before work begins.
+            Need plumbing repairs, water heater replacement, or drain clearing? Complete the quick form below for local dispatch across Fulton, DeKalb, Cobb &amp; Gwinnett counties, or call our 24/7 emergency dispatch desk directly.
           </p>
 
           <div className="pt-2">
@@ -43,8 +55,8 @@ export const QuotePage: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-8">
             <FreeQuoteWidget
-              title="Atlanta Plumbing Quote Request"
-              subtitle="Get connected with licensed plumbers in Metro Atlanta for fast same-day service and clear written on-site estimates."
+              title="Instant Atlanta Plumbing Quote Request"
+              subtitle="Get connected with top-rated licensed plumbers in Metro Atlanta for fast same-day service and guaranteed upfront pricing."
             />
           </div>
 
@@ -60,8 +72,8 @@ export const QuotePage: React.FC = () => {
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <p className="font-bold text-slate-900 text-sm">Fast Local Dispatch</p>
-                    <p className="text-slate-500 mt-0.5">Licensed plumbers reach most Metro Atlanta homes in 25–35 minutes.</p>
+                    <p className="font-bold text-slate-900 text-sm">Rapid Response Time</p>
+                    <p className="text-slate-500 mt-0.5">Certified technicians dispatched in 25-35 minutes across Metro Atlanta.</p>
                   </div>
                 </div>
 
@@ -70,8 +82,8 @@ export const QuotePage: React.FC = () => {
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <div>
-                    <p className="font-bold text-slate-900 text-sm">Written On-Site Estimates</p>
-                    <p className="text-slate-500 mt-0.5">Clear, itemized scope and written estimate presented for your approval before work starts.</p>
+                    <p className="font-bold text-slate-900 text-sm">Upfront Flat-Rate Pricing</p>
+                    <p className="text-slate-500 mt-0.5">No surprise hourly rates or hidden fees. Transparent fixed pricing before work starts.</p>
                   </div>
                 </div>
 
@@ -81,7 +93,7 @@ export const QuotePage: React.FC = () => {
                   </div>
                   <div>
                     <p className="font-bold text-slate-900 text-sm">Licensed & Insured Plumbers</p>
-                    <p className="text-slate-500 mt-0.5">Georgia state-certified master plumbers with full commercial liability coverage for complete peace of mind.</p>
+                    <p className="text-slate-500 mt-0.5">State-certified master plumbers with $2M liability coverage for complete peace of mind.</p>
                   </div>
                 </div>
               </div>
@@ -99,37 +111,8 @@ export const QuotePage: React.FC = () => {
                 Call Dispatch: {BUSINESS_INFO.phone}
               </a>
             </div>
-
-            <div className="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-4">
-              <h2 className="text-sm font-black text-slate-900 uppercase tracking-wider">
-                Explore Atlanta Plumbing Services
-              </h2>
-              <div className="grid grid-cols-1 gap-2 text-xs font-semibold">
-                {[
-                  { label: 'Plumber Atlanta Open Now (After-Hours)', href: '/plumber-atlanta-open-now' },
-                  { label: '24/7 Emergency Plumbing Services', href: '/service/emergency-plumbing' },
-                  { label: 'Water Heater Repair & Replacement', href: '/service/water-heater-repair' },
-                  { label: 'Drain Cleaning & Hydro-Jetting', href: '/service/drain-cleaning' },
-                  { label: 'Acoustic & Slab Leak Detection', href: '/service/leak-detection' },
-                  { label: 'Gas Leak & Gas Line Repair', href: '/service/gas-line-repair' },
-                  { label: '30-Second Plumbing Troubleshooter', href: '/diagnostics' }
-                ].map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-emerald-50 text-slate-700 hover:text-emerald-800 border border-slate-200/80 hover:border-emerald-200 transition-colors"
-                  >
-                    <span>{item.label}</span>
-                    <ArrowRight className="w-3.5 h-3.5 shrink-0 text-slate-400" />
-                  </Link>
-                ))}
-              </div>
-            </div>
           </div>
         </div>
-
-        {/* Quote & Estimate FAQs */}
-        <FAQAccordion faqs={QUOTE_FAQS} title="Atlanta Plumbing Quote & Estimate FAQs" />
       </div>
     </main>
   );

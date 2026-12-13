@@ -2,8 +2,6 @@ export interface MetaTagProps {
   title: string;
   description: string;
   canonicalUrl?: string;
-  prevUrl?: string;
-  nextUrl?: string;
   ogType?: string;
   ogImage?: string;
   ogImageAlt?: string;
@@ -24,74 +22,46 @@ export const normalizeCanonicalUrl = (url?: string): string => {
     if (typeof window !== 'undefined') {
       const pathname = window.location.pathname.toLowerCase();
       const cleanPath = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
-      const params = new URLSearchParams(window.location.search);
-      const pageParam = params.get('page');
-      const base = cleanPath === '/' ? BASE_CANONICAL_DOMAIN : `${BASE_CANONICAL_DOMAIN}${cleanPath}`;
-      return cleanPath === '/blog' && pageParam && Number(pageParam) > 1 ? `${base}?page=${Number(pageParam)}` : base;
+      return cleanPath === '/' ? BASE_CANONICAL_DOMAIN : `${BASE_CANONICAL_DOMAIN}${cleanPath}`;
     }
     return BASE_CANONICAL_DOMAIN;
   }
 
-  const clean = url.trim();
+  let clean = url.trim();
 
+  // If passed as relative path
   if (clean.startsWith('/')) {
-    const parsed = new URL(clean, BASE_CANONICAL_DOMAIN);
-    const pathname = parsed.pathname.toLowerCase();
-    const cleanPath = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
-    const pageParam = parsed.searchParams.get('page');
-    const base = cleanPath === '/' ? BASE_CANONICAL_DOMAIN : `${BASE_CANONICAL_DOMAIN}${cleanPath}`;
-    return cleanPath === '/blog' && pageParam && Number(pageParam) > 1 ? `${base}?page=${Number(pageParam)}` : base;
+    const cleanPath = clean.length > 1 && clean.endsWith('/') ? clean.slice(0, -1) : clean;
+    return cleanPath === '/' ? BASE_CANONICAL_DOMAIN : `${BASE_CANONICAL_DOMAIN}${cleanPath}`;
   }
 
   try {
     const parsed = new URL(clean);
     const pathname = parsed.pathname.toLowerCase();
     const cleanPath = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
-    const pageParam = parsed.searchParams.get('page');
-    const base = cleanPath === '/' ? BASE_CANONICAL_DOMAIN : `${BASE_CANONICAL_DOMAIN}${cleanPath}`;
-    return cleanPath === '/blog' && pageParam && Number(pageParam) > 1 ? `${base}?page=${Number(pageParam)}` : base;
+    return cleanPath === '/' ? BASE_CANONICAL_DOMAIN : `${BASE_CANONICAL_DOMAIN}${cleanPath}`;
   } catch {
     return clean;
   }
 };
 
-function syncHeadRelLink(rel: 'prev' | 'next', href?: string) {
-  const existing = document.querySelectorAll(`link[rel="${rel}"]`);
-  if (!href) {
-    existing.forEach((el) => el.remove());
-    return;
-  }
-  if (existing.length > 1) {
-    existing.forEach((el, idx) => {
-      if (idx > 0) el.remove();
-    });
-  }
-  let link = document.querySelector(`link[rel="${rel}"]`);
-  if (!link) {
-    link = document.createElement('link');
-    link.setAttribute('rel', rel);
-    document.head.appendChild(link);
-  }
-  link.setAttribute('href', href);
-}
-
 export const updateSEOMetadata = ({
   title,
   description,
   canonicalUrl,
-  prevUrl,
-  nextUrl,
   ogType = 'website',
   ogImage = 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
-  ogImageAlt = 'Atlanta Plumbing Services - Emergency Plumber in Atlanta GA',
+  ogImageAlt = 'Atlanta Plumbing - Emergency Plumber in Atlanta GA',
   schemas = [],
   noIndex = false,
   article
 }: MetaTagProps) => {
   const normalizedCanonical = normalizeCanonicalUrl(canonicalUrl);
 
+  // Update document title
   document.title = title;
 
+  // Update or create meta description
   let metaDescription = document.querySelector('meta[name="description"]');
   if (!metaDescription) {
     metaDescription = document.createElement('meta');
@@ -100,6 +70,7 @@ export const updateSEOMetadata = ({
   }
   metaDescription.setAttribute('content', description);
 
+  // Robots & Googlebot tags
   const robotsContent = noIndex
     ? 'noindex, nofollow'
     : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
@@ -120,6 +91,7 @@ export const updateSEOMetadata = ({
   }
   googlebotTag.setAttribute('content', robotsContent);
 
+  // Update canonical link (ensure single canonical element in head)
   const canonicalLinks = document.querySelectorAll('link[rel="canonical"]');
   if (canonicalLinks.length > 1) {
     canonicalLinks.forEach((link, idx) => {
@@ -135,9 +107,7 @@ export const updateSEOMetadata = ({
   }
   canonicalLink.setAttribute('href', normalizedCanonical);
 
-  syncHeadRelLink('prev', prevUrl);
-  syncHeadRelLink('next', nextUrl);
-
+  // Open Graph Tags
   const ogTags: Record<string, string> = {
     'og:title': title,
     'og:description': description,
@@ -147,7 +117,7 @@ export const updateSEOMetadata = ({
     'og:image:alt': ogImageAlt,
     'og:image:width': '1200',
     'og:image:height': '630',
-    'og:site_name': 'Atlanta Plumbing Services',
+    'og:site_name': 'Atlanta Plumbing',
     'og:locale': 'en_US'
   };
 
@@ -168,6 +138,7 @@ export const updateSEOMetadata = ({
     tag.setAttribute('content', content);
   });
 
+  // Twitter Card Tags
   const twitterTags: Record<string, string> = {
     'twitter:card': 'summary_large_image',
     'twitter:title': title,
@@ -187,12 +158,13 @@ export const updateSEOMetadata = ({
     tag.setAttribute('content', content);
   });
 
+  // Local Atlanta GA Geo Tags & Author
   const namedMetaTags: Record<string, string> = {
     'geo.region': 'US-GA',
     'geo.placename': 'Atlanta',
     'geo.position': '33.7570;-84.3725',
     'ICBM': '33.7570, -84.3725',
-    'author': 'Marcus Vance, Georgia State-Licensed Master Plumber'
+    'author': 'Marcus Vance, Georgia Master Plumber #MP209418'
   };
 
   Object.entries(namedMetaTags).forEach(([name, content]) => {
@@ -205,6 +177,7 @@ export const updateSEOMetadata = ({
     tag.setAttribute('content', content);
   });
 
+  // Inject dynamic JSON-LD schemas
   const existingScripts = document.querySelectorAll('script[type="application/ld+json"].dynamic-schema');
   existingScripts.forEach((script) => script.remove());
 

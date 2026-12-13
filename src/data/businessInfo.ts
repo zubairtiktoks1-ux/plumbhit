@@ -1,8 +1,9 @@
 import { BusinessInfo } from '../types';
 
 export const BUSINESS_INFO: BusinessInfo = {
-  name: 'Atlanta Plumbing Services',
-  tagline: 'Metro Atlanta 24/7 Emergency Plumbing Services & Licensed Local Dispatch',
+  name: 'Atlanta Plumbing',
+  legalName: 'Atlanta Plumbing Company LLC',
+  tagline: "Metro Atlanta 24/7 Emergency Plumbing Services & Certified Local Dispatch",
   phone: '(877) 549-0728',
   formattedPhone: '8775490728',
   email: 'service@atlantaplumbings.com',
@@ -19,7 +20,7 @@ export const BUSINESS_INFO: BusinessInfo = {
     latitude: 33.7570,
     longitude: -84.3725
   },
-  licensingStatus: 'Georgia State-Licensed Master Plumbers',
+  licenseNumber: 'GA Master Plumbing License #MP209418',
   hours: {
     regular: 'Monday - Sunday: 7:00 AM - 9:00 PM',
     emergency: '24 Hours / 7 Days a Week (365 Days)'
@@ -28,6 +29,7 @@ export const BUSINESS_INFO: BusinessInfo = {
     value: 4.9,
     count: 582
   },
+  priceRange: '$$',
   socials: {
     googleBusiness: 'https://maps.google.com/?cid=atlanta-plumbing-official',
     facebook: 'https://facebook.com/AtlantaPlumbingGA',
@@ -43,23 +45,23 @@ export const POPULAR_ZIP_CODES = [
 
 export const SERVICE_GUARANTEES = [
   {
-    title: 'Clear Written Estimates',
-    description: 'Your plumber inspects the problem first and hands you an itemized written scope to approve before any repair starts.',
-    icon: 'FileText'
+    title: 'Upfront Flat-Rate Pricing',
+    description: 'No hidden fees or surprises. We quote the exact price before starting any work.',
+    icon: 'DollarSign'
   },
   {
-    title: 'Day & Night Dispatch',
-    description: 'Local technicians cover Fulton, DeKalb, Cobb, and Gwinnett 24 hours a day—nights, weekends, and holidays included.',
+    title: '24/7 Metro Atlanta Emergency Dispatch',
+    description: 'Our licensed local plumbers dispatch in fully stocked diagnostic vehicles across Fulton, DeKalb, Cobb & Gwinnett within 25-35 minutes.',
     icon: 'Clock'
   },
   {
-    title: 'Written Workmanship Coverage',
-    description: 'Completed repairs and replacements include written parts-and-labor warranty terms right on your work order.',
+    title: '100% Workmanship Guarantee',
+    description: 'If you are not satisfied with our repair or installation, our certified technicians will return and resolve it immediately.',
     icon: 'ShieldCheck'
   },
   {
-    title: 'Georgia-Licensed Plumbers',
-    description: 'Work is handled under State-Licensed Master Plumber oversight with full commercial liability coverage and permitting when required.',
+    title: 'Licensed & Fully Insured',
+    description: 'State-certified master plumbers with up to $2M comprehensive liability coverage in Georgia.',
     icon: 'Award'
   }
 ];

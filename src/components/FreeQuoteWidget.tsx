@@ -7,8 +7,8 @@ interface FreeQuoteWidgetProps {
 }
 
 export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
-  title = 'Request a Free Plumbing Service Quote',
-  subtitle = 'Complete this free, no-obligation request form to schedule service dispatch with Atlanta Plumbing Services and receive an itemized written on-site estimate before work begins.',
+  title = "Get a Free Instant Plumbing Quote",
+  subtitle = "Fill out the quick form below to connect with top-rated licensed plumbers across Metro Atlanta, Georgia.",
   compact = false,
 }) => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -35,7 +35,7 @@ export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
       {title && (
         <div className="text-center space-y-2 max-w-xl mx-auto">
           <span className="text-[11px] font-extrabold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-100">
-            Free Online Request • No Obligation • Written Estimate
+            No Obligation • Fast Response
           </span>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
             {title}
@@ -55,7 +55,7 @@ export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
       <div className="relative w-full overflow-hidden rounded-2xl bg-slate-50 border border-slate-200 shadow-inner" style={{ minHeight: compact ? '420px' : '520px' }}>
         <iframe
           src={leadsmartIframeUrl}
-          title="Plumbing Service Quote Form"
+          title="Free Plumbing Quote Form"
           className="w-full h-full min-h-[500px] sm:min-h-[540px] border-0 rounded-2xl"
           style={{ width: '100%', border: 'none' }}
           allow="geolocation"
@@ -66,15 +66,15 @@ export const FreeQuoteWidget: React.FC<FreeQuoteWidgetProps> = ({
       <div className="flex items-center justify-center gap-6 pt-2 text-[11px] text-slate-500 font-medium border-t border-slate-100 flex-wrap">
         <span className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
-          Metro Atlanta Coverage
+          Nationwide Coverage
         </span>
         <span className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
-          Written On-Site Estimate
+          100% Free Service
         </span>
         <span className="flex items-center gap-1.5">
           <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
-          GA Licensed Master Plumbers
+          Licensed Pros
         </span>
       </div>
     </div>

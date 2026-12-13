@@ -1,7 +1,7 @@
 import { SERVICES_DATA } from '../data/servicesData';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
-import { BLOG_SUMMARIES } from '../data/blogSummaries';
-import { ServiceItem, NeighborhoodItem, BlogPostSummary } from '../types';
+import { BLOG_POSTS_DATA } from '../data/blogData';
+import { ServiceItem, NeighborhoodItem, BlogPost } from '../types';
 import { DIAGNOSTIC_SCENARIOS, DiagnosticScenario } from '../components/InteractiveDiagnosticTool';
 
 /**
@@ -39,14 +39,6 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
   'water-heater-installation': [
     'water-heater-repair-vs-replacement',
     'tankless-vs-tank-water-heaters-atlanta',
-    'water-heater-expansion-tank-guide',
-    'georgia-plumbing-permits-when-required'
-  ],
-  'tankless-water-heater-installation': [
-    'tankless-vs-tank-water-heaters-atlanta',
-    'how-to-descale-tankless-water-heater-atlanta',
-    'tankless-water-heater-descaling-flushing-guide',
-    'gas-tankless-vs-electric-hybrid-heat-pump-water-heater',
     'water-heater-expansion-tank-guide',
     'georgia-plumbing-permits-when-required'
   ],
@@ -141,9 +133,8 @@ const SERVICE_COMPLEMENTARY_MAPPING: Record<string, string[]> = {
   'emergency-plumbing': ['leak-detection', 'water-heater-repair', 'drain-cleaning', 'pipe-repair'],
   'plumbing-repair': ['emergency-plumbing', 'faucet-repair', 'toilet-repair', 'pipe-repair'],
   'drain-cleaning': ['sewer-repair', 'sewer-line-replacement', 'garbage-disposal-repair', 'emergency-plumbing'],
-  'water-heater-repair': ['water-heater-installation', 'tankless-water-heater-installation', 'gas-line-repair', 'emergency-plumbing'],
-  'water-heater-installation': ['water-heater-repair', 'tankless-water-heater-installation', 'gas-line-repair', 'repiping'],
-  'tankless-water-heater-installation': ['water-heater-installation', 'water-heater-repair', 'gas-line-repair', 'commercial-plumbing'],
+  'water-heater-repair': ['water-heater-installation', 'gas-line-repair', 'pipe-repair', 'emergency-plumbing'],
+  'water-heater-installation': ['water-heater-repair', 'gas-line-repair', 'repiping', 'kitchen-plumbing'],
   'sewer-repair': ['sewer-line-replacement', 'drain-cleaning', 'leak-detection', 'pipe-repair'],
   'sewer-line-replacement': ['sewer-repair', 'drain-cleaning', 'repiping', 'sump-pump-repair'],
   'leak-detection': ['pipe-repair', 'repiping', 'emergency-plumbing', 'faucet-repair'],
@@ -169,7 +160,7 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
   'how-to-prevent-frozen-pipes-in-georgia': { primary: 'emergency-plumbing', secondary: 'pipe-repair' },
   'water-heater-repair-vs-replacement': { primary: 'water-heater-repair', secondary: 'water-heater-installation' },
   'best-ways-to-avoid-drain-clogs': { primary: 'drain-cleaning', secondary: 'sewer-repair' },
-  'tankless-vs-tank-water-heaters-atlanta': { primary: 'tankless-water-heater-installation', secondary: 'water-heater-installation' },
+  'tankless-vs-tank-water-heaters-atlanta': { primary: 'water-heater-installation', secondary: 'water-heater-repair' },
   'hydro-jetting-vs-snaking-sewer-lines': { primary: 'drain-cleaning', secondary: 'sewer-repair' },
   'signs-of-slab-leak-atlanta-homes': { primary: 'leak-detection', secondary: 'pipe-repair' },
   'polybutylene-pipe-replacement-guide-atlanta': { primary: 'repiping', secondary: 'pipe-repair' },
@@ -223,7 +214,7 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
 /**
  * Get related blog posts for a given service slug (up to 6 guides)
  */
-export function getRelatedBlogPostsForService(serviceSlug: string): BlogPostSummary[] {
+export function getRelatedBlogPostsForService(serviceSlug: string): BlogPost[] {
   const blogSlugs = SERVICE_BLOG_MAPPING[serviceSlug] || [
     'how-much-does-a-plumber-cost-in-atlanta',
     'signs-you-need-emergency-plumbing-repair',
@@ -231,20 +222,13 @@ export function getRelatedBlogPostsForService(serviceSlug: string): BlogPostSumm
   ];
 
   const matched = blogSlugs
-    .map((slug) => BLOG_SUMMARIES.find((p) => p.slug === slug))
-    .filter((post): post is BlogPostSummary => Boolean(post));
+    .map((slug) => BLOG_POSTS_DATA.find((p) => p.slug === slug))
+    .filter((post): post is BlogPost => Boolean(post));
 
+  // If fewer than 6, fill with relevant published posts
   if (matched.length < 6) {
-    const tokens = serviceSlug.split('-').filter((t) => t.length > 3 && t !== 'repair' && t !== 'installation');
-    const topical = BLOG_SUMMARIES.filter(
-      (p) =>
-        !matched.some((m) => m.slug === p.slug) &&
-        tokens.some((tok) => p.slug.includes(tok) || p.title.toLowerCase().includes(tok))
-    );
-    const extra = BLOG_SUMMARIES.filter(
-      (p) => !matched.some((m) => m.slug === p.slug) && !topical.some((t) => t.slug === p.slug)
-    );
-    return [...matched, ...topical, ...extra].slice(0, 6);
+    const extra = BLOG_POSTS_DATA.filter((p) => !matched.some((m) => m.slug === p.slug));
+    return [...matched, ...extra].slice(0, 6);
   }
 
   return matched.slice(0, 6);
@@ -359,142 +343,31 @@ export function resolveNeighborhoods(neighborhoodNamesOrSlugs: string[]): Neighb
 }
 
 /**
- * Get all service areas for a service page
+ * Get top service areas for a service page
  */
 export function getTopLocationsForService(): NeighborhoodItem[] {
-  return NEIGHBORHOODS_DATA;
-}
-
-function inferServiceSlugsForBlog(blogSlug: string, category?: string, title?: string): { primary: string; secondary?: string } {
-  const slugLower = blogSlug.toLowerCase();
-  const titleLower = (title || '').toLowerCase();
-  const catLower = (category || '').toLowerCase();
-  const text = `${slugLower} ${titleLower} ${catLower}`;
-
-  if (text.includes('tankless')) {
-    if (text.includes('install') || text.includes('size') || text.includes('convert') || text.includes('hybrid') || text.includes('vs-tank')) {
-      return { primary: 'tankless-water-heater-installation', secondary: 'water-heater-repair' };
-    }
-    return { primary: 'water-heater-repair', secondary: 'tankless-water-heater-installation' };
-  }
-  if (text.includes('water-heater') || text.includes('water heater') || text.includes('anode') || text.includes('thermocouple') || text.includes('pilot') || text.includes('expansion-tank') || text.includes('expansion tank') || text.includes('t&p') || text.includes('recirculating') || catLower.includes('water heater')) {
-    if (text.includes('replac') || text.includes('install') || text.includes('new') || text.includes('gallon') || text.includes('sizing')) {
-      return { primary: 'water-heater-installation', secondary: 'water-heater-repair' };
-    }
-    return { primary: 'water-heater-repair', secondary: 'water-heater-installation' };
-  }
-  if (text.includes('gas') || text.includes('ifgc') || text.includes('manometer')) {
-    return { primary: 'gas-line-repair', secondary: 'emergency-plumbing' };
-  }
-  if (text.includes('sump') || text.includes('french-drain') || text.includes('basement-flood')) {
-    return { primary: 'sump-pump-repair', secondary: 'emergency-plumbing' };
-  }
-  if (text.includes('trenchless') || text.includes('cipp') || text.includes('sewer-line-replace') || text.includes('clay-sewer') || text.includes('orangeburg') || text.includes('cast-iron-sewer') || text.includes('belly')) {
-    return { primary: 'sewer-line-replacement', secondary: 'sewer-repair' };
-  }
-  if (text.includes('sewer') || text.includes('septic') || text.includes('cleanout') || text.includes('root-intrusion') || text.includes('tree-root') || text.includes('backwater')) {
-    return { primary: 'sewer-repair', secondary: 'drain-cleaning' };
-  }
-  if (text.includes('hydro-jet') || text.includes('drain') || text.includes('clog') || text.includes('grease-trap') || text.includes('gurgling') || text.includes('bubble') || text.includes('vent-stack') || text.includes('p-trap') || text.includes('odor') || catLower.includes('drain')) {
-    return { primary: 'drain-cleaning', secondary: 'sewer-repair' };
-  }
-  if (text.includes('repipe') || text.includes('polybutylene') || text.includes('pex') || text.includes('galvanized') || text.includes('copper-pipe') || text.includes('main-water-line') || catLower.includes('repiping')) {
-    return { primary: 'repiping', secondary: 'pipe-repair' };
-  }
-  if (text.includes('slab-leak') || text.includes('slab leak') || text.includes('leak-detect') || text.includes('acoustic') || text.includes('water-meter') || text.includes('high-water-bill') || text.includes('thermal-imaging') || text.includes('smart-leak') || catLower.includes('leak')) {
-    return { primary: 'leak-detection', secondary: 'pipe-repair' };
-  }
-  if (text.includes('prv') || text.includes('pressure') || text.includes('water-hammer') || text.includes('shutoff') || text.includes('freeze') || text.includes('frozen') || text.includes('burst-pipe') || text.includes('pipe-')) {
-    return { primary: 'pipe-repair', secondary: 'emergency-plumbing' };
-  }
-  if (text.includes('garbage-disposal') || text.includes('disposal')) {
-    return { primary: 'garbage-disposal-repair', secondary: 'kitchen-plumbing' };
-  }
-  if (text.includes('toilet') || text.includes('bidet') || text.includes('wax-ring') || text.includes('flapper')) {
-    return { primary: 'toilet-repair', secondary: 'bathroom-plumbing' };
-  }
-  if (text.includes('faucet') || text.includes('hose-bib') || text.includes('spigot') || text.includes('pot-filler') || text.includes('shower-valve') || text.includes('mixing-valve')) {
-    return { primary: 'faucet-repair', secondary: 'plumbing-repair' };
-  }
-  if (text.includes('kitchen') || text.includes('dishwasher') || text.includes('reverse-osmosis') || text.includes('filtration')) {
-    return { primary: 'kitchen-plumbing', secondary: 'faucet-repair' };
-  }
-  if (text.includes('bathroom') || text.includes('shower') || text.includes('bathtub') || text.includes('tub')) {
-    return { primary: 'bathroom-plumbing', secondary: 'toilet-repair' };
-  }
-  if (text.includes('commercial') || text.includes('backflow') || text.includes('osha') || text.includes('fog') || text.includes('permit') || text.includes('code') || text.includes('stewardship') || catLower.includes('commercial')) {
-    return { primary: 'commercial-plumbing', secondary: 'plumbing-repair' };
-  }
-  if (text.includes('emergency') || text.includes('flood')) {
-    return { primary: 'emergency-plumbing', secondary: 'leak-detection' };
-  }
-
-  return { primary: 'plumbing-repair', secondary: 'emergency-plumbing' };
+  return NEIGHBORHOODS_DATA.slice(0, 12);
 }
 
 /**
  * Get primary and secondary service objects for a blog post
  */
-export function getServicesForBlogPost(
-  blogSlug: string,
-  category?: string,
-  title?: string
-): { primaryService: ServiceItem | undefined; secondaryService: ServiceItem | undefined } {
-  const explicit = BLOG_PRIMARY_SERVICE_MAPPING[blogSlug];
-  const summary = !category || !title ? BLOG_SUMMARIES.find((p) => p.slug === blogSlug) : undefined;
-  const mapping = explicit || inferServiceSlugsForBlog(blogSlug, category || summary?.category, title || summary?.title);
+export function getServicesForBlogPost(blogSlug: string): { primaryService: ServiceItem | undefined; secondaryService: ServiceItem | undefined } {
+  const mapping = BLOG_PRIMARY_SERVICE_MAPPING[blogSlug];
+  if (!mapping) {
+    return {
+      primaryService: SERVICES_DATA.find((s) => s.slug === 'emergency-plumbing'),
+      secondaryService: SERVICES_DATA.find((s) => s.slug === 'plumbing-repair')
+    };
+  }
 
   const primary = SERVICES_DATA.find((s) => s.slug === mapping.primary);
   const secondary = mapping.secondary ? SERVICES_DATA.find((s) => s.slug === mapping.secondary) : undefined;
 
   return {
-    primaryService: primary || SERVICES_DATA.find((s) => s.slug === 'plumbing-repair'),
+    primaryService: primary || SERVICES_DATA.find((s) => s.slug === 'emergency-plumbing'),
     secondaryService: secondary
   };
-}
-
-/**
- * Match a blog post to a specific Metro Atlanta neighborhood hub when mentioned in slug or title
- */
-export function getMatchedNeighborhoodForBlog(blogSlug: string, title?: string): NeighborhoodItem | undefined {
-  const haystack = `${blogSlug} ${title || ''}`.toLowerCase();
-  return NEIGHBORHOODS_DATA.find(
-    (nh) => haystack.includes(nh.slug.toLowerCase()) || haystack.includes(nh.name.toLowerCase())
-  );
-}
-
-/**
- * Get neighborhood-relevant local guides for a LocationDetailPage (including its dedicated hub guide when available)
- */
-export function getLocalGuidesForNeighborhood(neighborhoodSlug: string, neighborhoodName: string): BlogPostSummary[] {
-  const nhLower = neighborhoodSlug.toLowerCase();
-  const nameLower = neighborhoodName.toLowerCase();
-
-  const localExact = BLOG_SUMMARIES.filter(
-    (p) => p.slug.toLowerCase().includes(nhLower) || p.title.toLowerCase().includes(nameLower)
-  );
-
-  const evergreenSlugs = [
-    'burst-pipe-insurance-claim-georgia-homeowners',
-    'crawlspace-standing-water-plumbing-leak-atlanta',
-    'sewer-odor-in-house-causes-atlanta',
-    'signs-of-slab-leak-atlanta-homes',
-    'why-toilet-bubbles-when-shower-drains-atlanta',
-    'water-heater-makes-popping-knocking-noise-atlanta',
-    'water-pressure-reducing-valve-prv-failure-signs',
-    'polybutylene-pipe-replacement-guide-atlanta'
-  ];
-
-  const offset = NEIGHBORHOODS_DATA.findIndex((n) => n.slug === neighborhoodSlug);
-  const rotated = offset > 0
-    ? [...evergreenSlugs.slice(offset % evergreenSlugs.length), ...evergreenSlugs.slice(0, offset % evergreenSlugs.length)]
-    : evergreenSlugs;
-
-  const evergreen = rotated
-    .map((s) => BLOG_SUMMARIES.find((p) => p.slug === s))
-    .filter((p): p is BlogPostSummary => Boolean(p) && !localExact.some((e) => e.slug === p.slug));
-
-  return [...localExact, ...evergreen].slice(0, 6);
 }
 
 /**
@@ -526,7 +399,7 @@ export function getGroupedServices(): ServiceCategoryGroup[] {
       categoryName: 'Water Heating Solutions',
       categoryDescription: 'Tankless on-demand conversion, gas & electric tank repairs, and expansion tanks.',
       services: SERVICES_DATA.filter((s) =>
-        ['water-heater-repair', 'water-heater-installation', 'tankless-water-heater-installation'].includes(s.slug)
+        ['water-heater-repair', 'water-heater-installation'].includes(s.slug)
       )
     },
     {

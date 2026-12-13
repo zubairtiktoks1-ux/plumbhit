@@ -2,7 +2,11 @@ import React, { useEffect, useState } from 'react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { MapPin, Phone, Mail, Clock, ShieldCheck, ExternalLink, Zap, CheckCircle } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
+import { 
+  generateLocalBusinessSchema, 
+  generateBreadcrumbSchema, 
+  generateContactPageSchema 
+} from '../utils/schemaGenerator';
 import { FreeQuoteWidget } from '../components/FreeQuoteWidget';
 
 interface Props {}
@@ -11,7 +15,21 @@ export const ContactPage: React.FC<Props> = () => {
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
-    updateSEOMetadata(STATIC_ROUTE_SEO.contact());
+    updateSEOMetadata({
+      title: 'Contact Atlanta Plumbing | 24/7 Dispatch (877) 549-0728',
+      description: 'Contact Atlanta Plumbing 24/7 for emergency repairs, drain cleaning, and free estimates across Metro Atlanta. Call (877) 549-0728 or book online.',
+      canonicalUrl: 'https://atlantaplumbings.com/contact',
+      ogImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Atlanta Plumbing Headquarters & 24/7 Dispatch Desk',
+      schemas: [
+        generateContactPageSchema(),
+        generateLocalBusinessSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: 'https://atlantaplumbings.com' },
+          { name: 'Contact & 24/7 Dispatch', url: 'https://atlantaplumbings.com/contact' }
+        ])
+      ]
+    });
   }, []);
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -28,10 +46,10 @@ export const ContactPage: React.FC<Props> = () => {
             24/7 Contact & Dispatch
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-            Contact Atlanta Plumbing Services &amp; Dispatch
+            Contact Atlanta Plumbing &amp; 24/7 Dispatch Desk
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Dealing with an urgent leak or planning a fixture or water heater upgrade? Call our 24/7 Atlanta dispatch desk or message us below.
+            Need emergency service or scheduling a routine installation? Reach out to our 24/7 local Atlanta dispatch desk.
           </p>
         </div>
 
@@ -41,7 +59,7 @@ export const ContactPage: React.FC<Props> = () => {
           <div className="lg:col-span-5 space-y-6">
             <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
               <h2 className="text-2xl font-black text-slate-900 border-b border-slate-100 pb-3">
-                Atlanta Office &amp; Dispatch Details
+                Company Details
               </h2>
 
               <div className="space-y-4 text-sm text-slate-700">
@@ -92,9 +110,9 @@ export const ContactPage: React.FC<Props> = () => {
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-slate-900">State Licensing &amp; Insurance</h3>
-                    <p className="text-slate-600 text-xs mt-0.5">{BUSINESS_INFO.licensingStatus} • Metro Atlanta Dispatch Network</p>
-                    <p className="text-slate-500 text-xs">Active Commercial General Liability • Written Workmanship Warranty</p>
+                    <h3 className="font-bold text-slate-900">State Certification & Insurance</h3>
+                    <p className="text-slate-600 text-xs mt-0.5">Certified Plumbers</p>
+                    <p className="text-slate-500 text-xs">$2,000,000 Active General Liability</p>
                   </div>
                 </div>
               </div>
@@ -104,10 +122,10 @@ export const ContactPage: React.FC<Props> = () => {
             <div className="bg-slate-900 text-white rounded-3xl p-6 border border-slate-800 shadow-xl space-y-3">
               <h2 className="font-bold text-base text-emerald-400 flex items-center gap-2">
                 <MapPin className="w-4 h-4" />
-                Atlanta Dispatch Radius
+                Atlanta Service Radius
               </h2>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Headquartered at {BUSINESS_INFO.address.fullAddress}. Dispatching licensed local master plumbers across Fulton, DeKalb, Cobb, and Gwinnett counties 24/7.
+                Stationed near Old Fourth Ward & Downtown Atlanta. Servicing all zip codes in Fulton, DeKalb, and Cobb counties.
               </p>
             </div>
           </div>
@@ -115,8 +133,8 @@ export const ContactPage: React.FC<Props> = () => {
           {/* Col 2: Free LeadSmart Quote Widget Form */}
           <div className="lg:col-span-7">
             <FreeQuoteWidget
-              title="Request a Plumbing Quote"
-              subtitle="Get connected with licensed Atlanta plumbers for fast response and clear written estimates."
+              title="Request a Free Plumbing Quote"
+              subtitle="Get connected with licensed Atlanta plumbers for fast response and transparent estimates."
             />
           </div>
         </div>

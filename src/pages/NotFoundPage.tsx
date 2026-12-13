@@ -5,11 +5,15 @@ import { SERVICES_DATA } from '../data/servicesData';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { Phone, Home, FileText, AlertTriangle, ArrowRight, ShieldCheck, Wrench, MapPin } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
 
 export const NotFoundPage: React.FC = () => {
   useEffect(() => {
-    updateSEOMetadata(STATIC_ROUTE_SEO.notFound());
+    updateSEOMetadata({
+      title: '404 Page Not Found | 24/7 Emergency Atlanta Plumbing',
+      description: 'The requested page could not be found. Return to the Atlanta Plumbing homepage or call our 24/7 emergency dispatch line at (877) 549-0728.',
+      canonicalUrl: 'https://atlantaplumbings.com/404',
+      noIndex: true
+    });
   }, []);
 
   return (
@@ -47,7 +51,7 @@ export const NotFoundPage: React.FC = () => {
               className="w-full sm:w-auto bg-blue-900 hover:bg-blue-800 text-white font-bold py-3.5 px-6 rounded-xl text-sm flex items-center justify-center gap-2 transition-all active:scale-95 shadow-md"
             >
               <FileText className="w-4 h-4" />
-              <span>Request Quote</span>
+              <span>Get Free Quote</span>
             </Link>
           </div>
 

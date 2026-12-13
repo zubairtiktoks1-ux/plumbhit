@@ -14,16 +14,17 @@ import {
   Award,
   Activity,
   AlertTriangle,
+  DollarSign,
   FileText,
-  HelpCircle
+  HelpCircle,
+  Calculator
 } from 'lucide-react';
-import { ServiceItem, NeighborhoodItem, BlogPost, BlogPostSummary } from '../types';
+import { ServiceItem, NeighborhoodItem, BlogPost } from '../types';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { 
   getGroupedServices, 
   getDiagnosticScenariosForService, 
-  getDiagnosticScenarioForBlog,
-  getMatchedNeighborhoodForBlog
+  getDiagnosticScenarioForBlog 
 } from '../utils/internalLinking';
 import { DiagnosticScenario } from './InteractiveDiagnosticTool';
 
@@ -52,13 +53,13 @@ export const ServiceLocationsCoverage: React.FC<{
           href="/service-area"
           className="text-xs font-bold text-blue-900 hover:text-blue-700 flex items-center gap-1 shrink-0"
         >
-          <span>All 33 Service Zones</span>
+          <span>All 20 Service Zones</span>
           <ArrowRight className="w-3.5 h-3.5" />
         </Link>
       </div>
 
       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-        Our local plumbing trucks reach most neighborhoods in 25 to 35 minutes for <strong>{shortTitle.toLowerCase()}</strong> across these Metro Atlanta cities and counties:
+        Our mobile emergency dispatch units provide 25 to 35-minute arrival times for <strong>{shortTitle.toLowerCase()}</strong> across the following Metro Atlanta municipalities and counties:
       </p>
 
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5">
@@ -93,7 +94,7 @@ export const ServiceLocationsCoverage: React.FC<{
  */
 export const ServiceGuidesWidget: React.FC<{
   service: ServiceItem;
-  guides: (BlogPost | BlogPostSummary)[];
+  guides: BlogPost[];
 }> = ({ service, guides }) => {
   if (!guides || guides.length === 0) return null;
 
@@ -108,7 +109,7 @@ export const ServiceGuidesWidget: React.FC<{
             <span>Master Plumber Knowledge Base</span>
           </div>
           <h2 className="text-xl sm:text-2xl font-black text-white">
-            Related Guides, Diagnostics &amp; Code Standards
+            Related Guides, Costs &amp; Code Standards
           </h2>
         </div>
         <Link
@@ -218,8 +219,8 @@ export const ServiceDiagnosticCheckWidget: React.FC<{
 
             <div className="pt-3 border-t border-slate-200 flex items-center justify-between text-xs">
               <div>
-                <span className="text-[10px] uppercase font-bold text-slate-400 block">Estimates</span>
-                <span className="font-bold text-emerald-700">Written On-Site Quote</span>
+                <span className="text-[10px] uppercase font-bold text-slate-400 block">Est. Repair</span>
+                <span className="font-bold text-emerald-700">{scen.costRange2026.split('|')[0].trim()}</span>
               </div>
               <Link
                 href="/diagnostics"
@@ -351,10 +352,10 @@ export const LocationCategorizedServices: React.FC<{
           <span>Full Master Plumbing Catalog</span>
         </div>
         <h2 className="text-2xl sm:text-3xl font-black text-white">
-          All 19 Plumbing Services Available in {neighborhoodName}
+          All 18 Plumbing Services Available in {neighborhoodName}
         </h2>
         <p className="text-xs sm:text-sm text-slate-300">
-          Every repair is executed by Georgia-licensed master plumbers with clear written on-site estimates and 100% code compliance.
+          Every repair is executed by Georgia-licensed master plumbers with upfront flat-rate pricing and 100% code compliance.
         </p>
       </div>
 
@@ -414,7 +415,7 @@ export const BlogServiceCallout: React.FC<{
             Need Expert Help with {primaryService.title.replace(' Atlanta GA', '')}?
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            {primaryService.shortDescription} Our licensed master plumbers provide same-day dispatch across Fulton, DeKalb, and Cobb counties with clear written estimates before work begins.
+            {primaryService.shortDescription} Our licensed master plumbers provide same-day dispatch across Fulton, DeKalb, and Cobb counties with guaranteed upfront flat rates.
           </p>
           {secondaryService && (
             <div className="text-xs text-slate-500 pt-1">
@@ -483,7 +484,7 @@ export const BlogRelatedDiagnosticWidget: React.FC<{
             Symptom: {scenario.shortTag}
           </span>
           <span className="text-xs font-bold text-slate-500">
-            Urgency: <strong className="text-slate-900 font-extrabold">{scenario.urgencyLevel}</strong>
+            Est. 2026 Cost: <strong className="text-slate-900 font-extrabold">{scenario.costRange2026.split('|')[0].trim()}</strong>
           </span>
         </div>
 
@@ -504,7 +505,7 @@ export const BlogRelatedDiagnosticWidget: React.FC<{
             href="/diagnostics"
             className="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1 hover:underline"
           >
-            <span>Test all symptoms &amp; review repair scope</span>
+            <span>Test all symptoms &amp; calculate exact repair cost</span>
             <ArrowRight className="w-3 h-3" />
           </Link>
         </div>
@@ -516,11 +517,8 @@ export const BlogRelatedDiagnosticWidget: React.FC<{
 /**
  * Blog Local Service Areas Quick Links Box
  */
-export const BlogLocationHubs: React.FC<{
-  blogSlug?: string;
-  blogTitle?: string;
-}> = ({ blogSlug, blogTitle }) => {
-  const baseHubs = [
+export const BlogLocationHubs: React.FC = () => {
+  const premierHubs = [
     { name: 'Buckhead', slug: 'buckhead', time: '25 mins' },
     { name: 'Midtown', slug: 'midtown-atlanta', time: '20 mins' },
     { name: 'Decatur', slug: 'decatur', time: '25 mins' },
@@ -535,27 +533,15 @@ export const BlogLocationHubs: React.FC<{
     { name: 'Smyrna', slug: 'smyrna', time: '25 mins' }
   ];
 
-  const matchedHub = blogSlug ? getMatchedNeighborhoodForBlog(blogSlug, blogTitle) : undefined;
-  const premierHubs = matchedHub
-    ? [
-        { name: matchedHub.name, slug: matchedHub.slug, time: matchedHub.averageResponseTime },
-        ...baseHubs.filter((h) => h.slug !== matchedHub.slug)
-      ].slice(0, 12)
-    : baseHubs;
-
   return (
     <div className="bg-slate-50 rounded-2xl border border-slate-200 p-6 space-y-4">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200/70 pb-3">
         <span className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
           <MapPin className="w-4 h-4 text-emerald-600" />
-          <span>
-            {matchedHub
-              ? `${matchedHub.name} & Metro Atlanta Emergency Dispatch Hubs`
-              : 'Metro Atlanta Emergency Dispatch Hubs'}
-          </span>
+          <span>Metro Atlanta Emergency Dispatch Hubs</span>
         </span>
         <Link href="/service-area" className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1">
-          <span>View All 33 Zones</span>
+          <span>View All 20 Zones</span>
           <ArrowRight className="w-3 h-3" />
         </Link>
       </div>
@@ -565,11 +551,7 @@ export const BlogLocationHubs: React.FC<{
           <Link
             key={hub.slug}
             href={`/locations/${hub.slug}`}
-            className={`px-3 py-2 rounded-xl font-medium transition-colors flex items-center justify-between group border ${
-              matchedHub && hub.slug === matchedHub.slug
-                ? 'bg-emerald-50 border-emerald-300 text-emerald-950'
-                : 'bg-white hover:bg-emerald-50 border-slate-200 text-slate-700 hover:text-emerald-900'
-            }`}
+            className="bg-white hover:bg-emerald-50 border border-slate-200 text-slate-700 hover:text-emerald-900 px-3 py-2 rounded-xl font-medium transition-colors flex items-center justify-between group"
           >
             <span className="font-bold text-slate-800 group-hover:text-emerald-900 truncate">{hub.name}</span>
             <span className="text-[10px] text-emerald-700 font-semibold shrink-0 ml-1">{hub.time}</span>
@@ -587,8 +569,8 @@ export const RelatedSolutionsBySymptom: React.FC<{
   title?: string;
   subtitle?: string;
 }> = ({
-  title = "Common Atlanta Plumbing Problems & Fixes",
-  subtitle = "Pick what you are seeing at home to go straight to the right repair service."
+  title = "Related Atlanta Plumbing Solutions by Problem Type",
+  subtitle = "Direct emergency solutions diagnosed and repaired by Georgia Master Plumber Class II #MP209418."
 }) => {
   const commonSymptoms = [
     {
@@ -596,7 +578,8 @@ export const RelatedSolutionsBySymptom: React.FC<{
       likelyCause: "Tank corrosion or failed temperature & pressure relief valve",
       serviceSlug: "water-heater-repair",
       serviceName: "Water Heater Repair",
-      guideSlug: "water-heater-leaking-from-bottom-urgent-causes-2026",
+      guideSlug: "water-heater-leaking-from-bottom-causes-fixes",
+      costRange: "$180 - $450",
       urgency: "High"
     },
     {
@@ -605,6 +588,7 @@ export const RelatedSolutionsBySymptom: React.FC<{
       serviceSlug: "sewer-repair",
       serviceName: "Emergency Sewer Repair",
       guideSlug: "what-to-do-when-sewer-backs-up-into-basement",
+      costRange: "$350 - $850",
       urgency: "Emergency"
     },
     {
@@ -613,6 +597,7 @@ export const RelatedSolutionsBySymptom: React.FC<{
       serviceSlug: "leak-detection",
       serviceName: "Acoustic Leak Detection",
       guideSlug: "high-water-bill-no-visible-leak-causes-diagnosis",
+      costRange: "$275 - $650",
       urgency: "Medium"
     },
     {
@@ -621,6 +606,7 @@ export const RelatedSolutionsBySymptom: React.FC<{
       serviceSlug: "pipe-repair",
       serviceName: "PRV Valve & Pipe Repair",
       guideSlug: "water-pressure-reducing-valve-prv-failure-signs",
+      costRange: "$380 - $680",
       urgency: "Medium"
     },
     {
@@ -628,7 +614,8 @@ export const RelatedSolutionsBySymptom: React.FC<{
       likelyCause: "Blocked roof plumbing vent stack or main drain restriction",
       serviceSlug: "drain-cleaning",
       serviceName: "Hydro-Jetting Drain Cleaning",
-      guideSlug: "why-toilet-bubbles-when-shower-drains-atlanta",
+      guideSlug: "gurgling-drain-causes-and-solutions",
+      costRange: "$225 - $495",
       urgency: "Medium"
     },
     {
@@ -637,6 +624,7 @@ export const RelatedSolutionsBySymptom: React.FC<{
       serviceSlug: "gas-line-repair",
       serviceName: "Gas Line & Sewer Gas Repair",
       guideSlug: "gas-line-leak-safety-and-repair-guide",
+      costRange: "$250 - $750",
       urgency: "Emergency"
     }
   ];
@@ -683,7 +671,7 @@ export const RelatedSolutionsBySymptom: React.FC<{
                   {item.urgency} Urgency
                 </span>
                 <span className="text-[11px] font-bold text-emerald-700">
-                  Written On-Site Quote
+                  Est: {item.costRange}
                 </span>
               </div>
               <h3 className="text-sm font-bold text-slate-900 leading-snug group-hover:text-emerald-900">
@@ -737,8 +725,8 @@ export const GeorgiaCodeStandardsBox: React.FC<{
       </p>
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-xs">
         <div className="p-3 bg-slate-950 rounded-xl border border-slate-800">
-          <strong className="text-emerald-400 block font-bold text-[11px] uppercase">State Licensing:</strong>
-          <span className="text-slate-300">Georgia State-Licensed Master Plumbers</span>
+          <strong className="text-emerald-400 block font-bold text-[11px] uppercase">State License:</strong>
+          <span className="text-slate-300">Georgia Master Plumber #MP209418</span>
         </div>
         <div className="p-3 bg-slate-950 rounded-xl border border-slate-800">
           <strong className="text-emerald-400 block font-bold text-[11px] uppercase">Building Code:</strong>
@@ -746,7 +734,7 @@ export const GeorgiaCodeStandardsBox: React.FC<{
         </div>
         <div className="p-3 bg-slate-950 rounded-xl border border-slate-800">
           <strong className="text-emerald-400 block font-bold text-[11px] uppercase">Liability Insurance:</strong>
-          <span className="text-slate-300">Full Commercial Liability Coverage</span>
+          <span className="text-slate-300">$2,000,000 Commercial Coverage</span>
         </div>
       </div>
     </section>

@@ -1,34 +1,10 @@
-import { StrictMode } from 'react';
-import { createRoot, hydrateRoot } from 'react-dom/client';
-import { Router } from 'wouter';
+import {StrictMode} from 'react';
+import {createRoot} from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
-import { SsrDataProvider, SsrPayload } from './utils/ssrDataContext';
 
-const rootEl = document.getElementById('root')!;
-const ssrScript = document.getElementById('__SSR_DATA__');
-let ssrPayload: SsrPayload = {};
-
-if (ssrScript?.textContent) {
-  try {
-    ssrPayload = JSON.parse(ssrScript.textContent) as SsrPayload;
-  } catch {
-    ssrPayload = {};
-  }
-}
-
-const tree = (
+createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <SsrDataProvider value={ssrPayload}>
-      <Router>
-        <App />
-      </Router>
-    </SsrDataProvider>
-  </StrictMode>
+    <App />
+  </StrictMode>,
 );
-
-if (rootEl.hasChildNodes()) {
-  hydrateRoot(rootEl, tree);
-} else {
-  createRoot(rootEl).render(tree);
-}

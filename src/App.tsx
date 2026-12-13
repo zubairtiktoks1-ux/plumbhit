@@ -19,7 +19,6 @@ import { TermsPage } from './pages/TermsPage';
 import { EditorialStandardsPage } from './pages/EditorialStandardsPage';
 import { QuotePage } from './pages/QuotePage';
 import { DiagnosticPage } from './pages/DiagnosticPage';
-import { PlumberAtlantaOpenNowPage } from './pages/PlumberAtlantaOpenNowPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 function ServiceSlugRedirect() {
@@ -86,20 +85,8 @@ export function App() {
             <ServiceSlugRedirect />
           </Route>
 
-          <Route path="/service/plumber-atlanta-open-now">
-            <Redirect to="/plumber-atlanta-open-now" replace />
-          </Route>
-
           <Route path="/service/:slug">
             <ServiceDetailPage />
-          </Route>
-
-          <Route path="/plumber-atlanta-open-now">
-            <PlumberAtlantaOpenNowPage />
-          </Route>
-
-          <Route path="/plumber-atlanta-open-now/">
-            <Redirect to="/plumber-atlanta-open-now" replace />
           </Route>
 
           <Route path="/service-area">

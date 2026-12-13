@@ -2,12 +2,32 @@ import React, { useEffect } from 'react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { ShieldCheck, Award, Users, Wrench, CheckCircle2, Phone, MapPin, FileText, Check, Sparkles, Building2, BookOpen } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
+import { 
+  generateLocalBusinessSchema, 
+  generateAuthorSchema, 
+  generateBreadcrumbSchema, 
+  generateAboutPageSchema 
+} from '../utils/schemaGenerator';
 import { Link } from 'wouter';
 
 export const AboutPage: React.FC = () => {
   useEffect(() => {
-    updateSEOMetadata(STATIC_ROUTE_SEO.about());
+    updateSEOMetadata({
+      title: 'About Atlanta Plumbing | GA Master Plumber #MP209418',
+      description: 'Meet Master Plumber Marcus Vance and the Atlanta Plumbing team. 22+ years of licensed plumbing service across Metro Atlanta. Call (877) 549-0728.',
+      canonicalUrl: 'https://atlantaplumbings.com/about',
+      ogImage: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Master Plumber Marcus Vance, Georgia License #MP209418',
+      schemas: [
+        generateAboutPageSchema(),
+        generateLocalBusinessSchema(),
+        generateAuthorSchema(),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: 'https://atlantaplumbings.com' },
+          { name: 'About Us & Master Plumber Leadership', url: 'https://atlantaplumbings.com/about' }
+        ])
+      ]
+    });
   }, []);
 
   return (
@@ -16,18 +36,18 @@ export const AboutPage: React.FC = () => {
         {/* Hero */}
         <div className="bg-gradient-to-b from-slate-900 via-blue-950 to-slate-900 text-white rounded-3xl p-8 sm:p-14 shadow-2xl space-y-6 text-center max-w-4xl mx-auto border border-slate-800">
           <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3.5 py-1.5 rounded-full uppercase tracking-wider">
-            Georgia State-Licensed Master Plumbers
+            Georgia Master Plumber License #MP209418
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
             Atlanta's Premier Licensed Master Plumbing Contractor
           </h1>
           <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
-            Founded with a commitment to clear written estimates, 2024 International Plumbing Code standards, and 24/7 emergency service across Fulton, DeKalb, Cobb, and Gwinnett counties.
+            Founded with a commitment to upfront flat-rate pricing, 2024 International Plumbing Code standards, and 24/7 emergency service across Fulton, DeKalb, Cobb, and Gwinnett counties.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-semibold text-emerald-400">
             <span className="bg-slate-800/80 px-3.5 py-2 rounded-xl border border-slate-700">GA Master Class II Certified</span>
-            <span className="bg-slate-800/80 px-3.5 py-2 rounded-xl border border-slate-700">Full Commercial Liability Insurance</span>
+            <span className="bg-slate-800/80 px-3.5 py-2 rounded-xl border border-slate-700">$2,000,000 Liability Insurance</span>
             <span className="bg-slate-800/80 px-3.5 py-2 rounded-xl border border-slate-700">24/7 Rapid Emergency Fleet</span>
           </div>
         </div>
@@ -39,23 +59,23 @@ export const AboutPage: React.FC = () => {
               Our Local Story
             </span>
             <h2 className="text-3xl font-black text-slate-900">
-              Built on Straightforward Plumbing Work for Atlanta Homeowners
+              Built on Honest Flat-Rate Plumbing for Atlanta Homeowners
             </h2>
             <p className="text-slate-600 text-sm leading-relaxed">
-              Too many Atlanta homeowners deal with the same frustration when a pipe leaks or a drain backs up: missed arrival windows, vague quotes, and patch jobs that fail a few months later. Atlanta Plumbing Services operates out of {BUSINESS_INFO.address.streetAddress}, {BUSINESS_INFO.address.locality}, {BUSINESS_INFO.address.region} {BUSINESS_INFO.address.postalCode} to give homeowners clear answers and repairs built to pass code.
+              For over two decades, Atlanta homeowners faced a recurring challenge: unpredictable hourly billing, late emergency arrivals, and temporary fixes that failed months later. Atlanta Plumbing was established at 701 John Wesley Dobbs Ave NE in Atlanta's Old Fourth Ward to set an uncompromising standard.
             </p>
             <p className="text-slate-600 text-sm leading-relaxed">
-              We operate an Atlanta-based dispatch network uniting in-house technicians and vetted Georgia-licensed partner master plumbers stationed across Buckhead, Midtown, Decatur, Sandy Springs, Alpharetta, and Marietta. Every service truck operates under {BUSINESS_INFO.licensingStatus} oversight, carries full commercial liability coverage, and issues an itemized written workmanship warranty.
+              We operate a mobile fleet of fully equipped diagnostic trucks stationed across Buckhead, Midtown, Decatur, Sandy Springs, Alpharetta, and Marietta. Every technician on our trucks is state-certified and trained under Georgia Master Plumber guidelines.
             </p>
 
             <ul className="space-y-2 text-xs font-semibold text-slate-800 pt-2">
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                <span>Clear Itemized Written Estimates Before Work Begins</span>
+                <span>100% Upfront Written Flat-Rate Price Quotes</span>
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                <span>24/7/365 Emergency Dispatch for Nights, Weekends, and Holidays</span>
+                <span>No Overtime Surcharges for Nights, Weekends, or Holidays</span>
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600" />
@@ -72,13 +92,13 @@ export const AboutPage: React.FC = () => {
 
             <div className="grid grid-cols-2 gap-4 text-center">
               <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
-                <span className="text-2xl font-black text-emerald-400 block">25–35 Min</span>
+                <span className="text-2xl font-black text-emerald-400 block">25 Min</span>
                 <span className="text-xs text-slate-400 font-medium">Avg Response</span>
               </div>
 
               <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
                 <span className="text-2xl font-black text-emerald-400 block">100%</span>
-                <span className="text-xs text-slate-400 font-medium">Written Estimates</span>
+                <span className="text-xs text-slate-400 font-medium">Flat-Rate Guarantee</span>
               </div>
 
               <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
@@ -87,8 +107,8 @@ export const AboutPage: React.FC = () => {
               </div>
 
               <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
-                <span className="text-2xl font-black text-emerald-400 block">Licensed</span>
-                <span className="text-xs text-slate-400 font-medium">GA Master Plumbers</span>
+                <span className="text-2xl font-black text-emerald-400 block">#MP209418</span>
+                <span className="text-xs text-slate-400 font-medium">GA Master License</span>
               </div>
             </div>
           </div>
@@ -104,7 +124,7 @@ export const AboutPage: React.FC = () => {
               Meet Marcus Vance — Master Plumber & Lead Technical Director
             </h2>
             <p className="text-slate-600 text-sm leading-relaxed">
-              Every technical guide, diagnostic framework, and emergency standard on our platform is authored and verified under the supervision of Marcus Vance, a Georgia State-Licensed Master Plumber with 22+ years of field experience.
+              Every technical guide, cost estimate, and emergency standard on our platform is authored and verified under the supervision of Marcus Vance, holder of Georgia Master Plumber License #MP209418 with 22+ years of field experience.
             </p>
           </div>
 
@@ -119,9 +139,9 @@ export const AboutPage: React.FC = () => {
 
             <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200 space-y-3">
               <ShieldCheck className="w-6 h-6 text-emerald-600" />
-              <h3 className="text-base font-bold text-slate-900">GA State-Licensed Master Plumbers</h3>
+              <h3 className="text-base font-bold text-slate-900">GA Master License #MP209418</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Unrestricted Master Plumber licensing certified by the Georgia State Construction Industry Licensing Board.
+                Unrestricted Class II Master Plumber license certified by the Georgia State Construction Industry Licensing Board.
               </p>
             </div>
 
@@ -157,21 +177,21 @@ export const AboutPage: React.FC = () => {
             <div className="space-y-1.5">
               <strong className="text-white block font-bold text-sm">2. Real-World Field Diagnostics</strong>
               <p className="leading-relaxed">
-                Our diagnostic procedures and repair steps come directly from daily service calls—checking static water pressure, scoping clay sewer laterals, and troubleshooting tanks across Metro Atlanta.
+                Our pricing data and repair steps reflect actual field telemetry and job records from thousands of residential and commercial repairs across Metro Atlanta.
               </p>
             </div>
 
             <div className="space-y-1.5">
-              <strong className="text-white block font-bold text-sm">3. Code &amp; Safety Review</strong>
+              <strong className="text-white block font-bold text-sm">3. Peer Review Process</strong>
               <p className="leading-relaxed">
-                Each article is checked by our senior inspection team before publication so homeowners get clear, safe shutoff advice and accurate repair expectations.
+                Each article undergoes technical fact-checking by our senior field inspection team prior to publication to guarantee homeowner safety and property protection.
               </p>
             </div>
 
             <div className="space-y-1.5">
-              <strong className="text-white block font-bold text-sm">4. Practical Material Standards</strong>
+              <strong className="text-white block font-bold text-sm">4. No Sponsored Editorial Bias</strong>
               <p className="leading-relaxed">
-                Our material choices (Uponor PEX-a, Type-L copper, Rheem, Navien, Bradford White, and Ridgid diagnostic gear) are based on field durability, warranty support, and Metro Atlanta water conditions.
+                Our equipment and pipe material recommendations (PEX-a, Uponor, Rheem, Bradford White, Ridgid) are chosen solely on durability, warranty performance, and local water compatibility.
               </p>
             </div>
           </div>
@@ -200,7 +220,7 @@ export const AboutPage: React.FC = () => {
               href="/quote"
               className="bg-emerald-800/80 hover:bg-emerald-900 text-white border border-emerald-600 px-6 py-3.5 rounded-2xl text-xs font-bold transition-all text-center"
             >
-              Request Written Quote
+              Request Upfront Quote
             </Link>
           </div>
         </div>

@@ -5,7 +5,7 @@ import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { SERVICES_DATA } from '../data/servicesData';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { updateSEOMetadata } from '../utils/seoHelper';
-import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
+import { generateLocalBusinessSchema, generateBreadcrumbSchema, generateCollectionPageSchema } from '../utils/schemaGenerator';
 import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 
 export const LocationsIndexPage: React.FC = () => {
@@ -13,7 +13,30 @@ export const LocationsIndexPage: React.FC = () => {
   const [selectedCounty, setSelectedCounty] = useState<string>('All');
 
   useEffect(() => {
-    updateSEOMetadata(STATIC_ROUTE_SEO.serviceArea());
+    updateSEOMetadata({
+      title: 'Plumber Service Areas & Metro Atlanta Dispatch Hubs',
+      description: 'Find licensed emergency plumbers in Metro Atlanta. 24/7 rapid 25-minute dispatch across Fulton, DeKalb, Cobb, and Gwinnett. Call (877) 549-0728.',
+      canonicalUrl: 'https://atlantaplumbings.com/service-area',
+      ogType: 'website',
+      ogImage: 'https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80',
+      ogImageAlt: 'Metro Atlanta Plumbing Dispatch Hubs & Service Areas',
+      schemas: [
+        generateLocalBusinessSchema(),
+        generateCollectionPageSchema(
+          'Metro Atlanta Plumbing Service Areas & Coverage Hubs',
+          'Complete directory of emergency plumbing dispatch hubs across 20+ Atlanta neighborhoods and counties.',
+          'https://atlantaplumbings.com/service-area',
+          NEIGHBORHOODS_DATA.map((n) => ({
+            name: `Plumber ${n.name}`,
+            url: `https://atlantaplumbings.com/locations/${n.slug}`
+          }))
+        ),
+        generateBreadcrumbSchema([
+          { name: 'Home', url: 'https://atlantaplumbings.com' },
+          { name: 'Service Areas', url: 'https://atlantaplumbings.com/service-area' }
+        ])
+      ].filter(Boolean) as object[]
+    });
   }, []);
 
   const counties = useMemo(() => {
@@ -43,10 +66,10 @@ export const LocationsIndexPage: React.FC = () => {
             Metro Atlanta Mobile Coverage
           </span>
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-            Hire a Licensed Plumber Across 33 Metro Atlanta Zones
+            Metro Atlanta Emergency Plumbing Dispatch & Service Zones
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Search by neighborhood or ZIP code for 25–35 minute emergency dispatch and same-day repairs across Fulton, DeKalb, Cobb, Gwinnett, Henry, and Fayette counties—with written estimates before work starts.
+            Our fleet of mobile master plumber vans provides 25 to 35-minute rapid response across Fulton, DeKalb, Cobb, Gwinnett, Henry, and Fayette counties with 100% upfront flat-rate quotes.
           </p>
 
           {/* Search Box */}
@@ -118,9 +141,9 @@ export const LocationsIndexPage: React.FC = () => {
               <div className="pt-6 mt-4 border-t border-slate-100 flex items-center gap-2">
                 <Link
                   href={`/locations/${nh.slug}`}
-                  className="flex-1 bg-slate-100 hover:bg-blue-900 hover:text-white text-slate-800 text-xs font-bold py-2.5 px-3 rounded-xl text-center flex items-center justify-center gap-1 transition-colors"
+                  className="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2.5 px-3 rounded-xl text-center flex items-center justify-center gap-1 transition-colors"
                 >
-                  <span>Book {nh.name} Plumber</span>
+                  <span>Zone Details</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
                 <a
@@ -157,13 +180,13 @@ export const LocationsIndexPage: React.FC = () => {
               href="/services"
               className="text-xs font-bold text-blue-900 hover:underline flex items-center gap-1 shrink-0"
             >
-              <span>View All {SERVICES_DATA.length} Services</span>
+              <span>View All 18 Services</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
-            {SERVICES_DATA.map((srv) => (
+            {SERVICES_DATA.slice(0, 12).map((srv) => (
               <Link
                 key={srv.slug}
                 href={`/service/${srv.slug}`}
