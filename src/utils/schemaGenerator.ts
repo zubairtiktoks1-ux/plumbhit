@@ -1,5 +1,4 @@
 import { BUSINESS_INFO } from '../data/businessInfo';
-import { REVIEWS_DATA } from '../data/reviewsData';
 import { SERVICES_DATA } from '../data/servicesData';
 import { ServiceItem, NeighborhoodItem, BlogPost } from '../types';
 
@@ -24,10 +23,6 @@ export const generateWebSiteSchema = () => {
       '@id': `${BASE_URL}/#business`
     },
     'publishingPrinciples': `${BASE_URL}/editorial-standards`,
-    'speakable': {
-      '@type': 'SpeakableSpecification',
-      'cssSelector': ['h1', '.aeo-direct-answer', '.aeo-citation-table']
-    },
     'potentialAction': {
       '@type': 'SearchAction',
       'target': {
@@ -84,29 +79,12 @@ export const generateAuthorSchema = () => {
 };
 
 /**
- * Enhanced LocalBusiness / PlumbingContractor Schema with strict E-E-A-T signals, reviews & offers
+ * Enhanced LocalBusiness / Plumber Schema with verified credentials & offers
  */
 export const generateLocalBusinessSchema = () => {
-  const structuredReviews = REVIEWS_DATA.slice(0, 6).map((rev) => ({
-    '@type': 'Review',
-    'author': {
-      '@type': 'Person',
-      'name': rev.author
-    },
-    'datePublished': rev.date,
-    'reviewBody': rev.comment,
-    'name': rev.title,
-    'reviewRating': {
-      '@type': 'Rating',
-      'ratingValue': rev.rating.toString(),
-      'bestRating': '5',
-      'worstRating': '1'
-    }
-  }));
-
   return {
     '@context': 'https://schema.org',
-    '@type': ['Plumber', 'LocalBusiness', 'PlumbingContractor', 'HomeAndConstructionBusiness'],
+    '@type': ['Plumber', 'LocalBusiness'],
     '@id': `${BASE_URL}/#business`,
     'name': BUSINESS_INFO.name,
     'alternateName': ['Atlanta Plumbing', 'Atlanta Plumbing GA'],
@@ -117,7 +95,6 @@ export const generateLocalBusinessSchema = () => {
     'paymentAccepted': 'Cash, Credit Card, Debit Card, Check, Financing',
     'publishingPrinciples': `${BASE_URL}/editorial-standards`,
     'correctionsPolicy': `${BASE_URL}/editorial-standards#corrections`,
-    'isAccessibleForFree': true,
     'knowsAbout': [
       'Emergency Plumbing Repair',
       'Drain Cleaning & Hydro-Jetting',
@@ -189,14 +166,6 @@ export const generateLocalBusinessSchema = () => {
       'name': 'Marcus Vance',
       'jobTitle': 'Master Plumber'
     },
-    'aggregateRating': {
-      '@type': 'AggregateRating',
-      'ratingValue': BUSINESS_INFO.rating.value.toString(),
-      'reviewCount': BUSINESS_INFO.rating.count.toString(),
-      'bestRating': '5',
-      'worstRating': '1'
-    },
-    'review': structuredReviews,
     'openingHoursSpecification': [
       {
         '@type': 'OpeningHoursSpecification',
@@ -336,10 +305,6 @@ export const generateOpenNowServiceSchema = () => {
       'opens': '00:00',
       'closes': '23:59'
     },
-    'speakable': {
-      '@type': 'SpeakableSpecification',
-      'cssSelector': ['h1', '.aeo-direct-answer', '.service-quick-facts']
-    },
     'termsOfService': `${BASE_URL}/terms`
   };
 };
@@ -359,7 +324,7 @@ export const generateServiceSchema = (service: ServiceItem) => {
       service.imageUrl || 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
     ],
     'provider': {
-      '@type': ['Plumber', 'LocalBusiness', 'PlumbingContractor'],
+      '@type': ['Plumber', 'LocalBusiness'],
       '@id': `${BASE_URL}/#business`,
       'name': BUSINESS_INFO.name,
       'telephone': BUSINESS_INFO.phone,
@@ -395,19 +360,6 @@ export const generateServiceSchema = (service: ServiceItem) => {
         }
       }))
     },
-    'speakable': {
-      '@type': 'SpeakableSpecification',
-      'cssSelector': [
-        'h1',
-        '.service-overview',
-        '.aeo-direct-answer',
-        '.service-quick-facts'
-      ]
-    },
-    'citation': [
-      'International Plumbing Code (IPC) 2024 with Georgia State Amendments (GA Rule 120-3-3)',
-      'City of Atlanta Department of Watershed Management Technical Standards'
-    ],
     'termsOfService': `${BASE_URL}/terms`
   };
 };
@@ -548,7 +500,7 @@ export const generateServiceHowToSchema = (service: ServiceItem) => {
 export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
   return {
     '@context': 'https://schema.org',
-    '@type': ['Plumber', 'LocalBusiness', 'PlumbingContractor'],
+    '@type': ['Plumber', 'LocalBusiness'],
     '@id': `${BASE_URL}/locations/${neighborhood.slug}#local-service`,
     'name': `${BUSINESS_INFO.name} - ${neighborhood.name}`,
     'description': neighborhood.metaDescription || `Local emergency plumber servicing ${neighborhood.name}, GA in ${neighborhood.county}. Fast ${neighborhood.averageResponseTime} dispatch by Georgia State-Licensed Master Plumbers.`,
@@ -598,21 +550,6 @@ export const generateLocationSchema = (neighborhood: NeighborhoodItem) => {
         'opens': '00:00',
         'closes': '23:59'
       }
-    ],
-    'speakable': {
-      '@type': 'SpeakableSpecification',
-      'cssSelector': [
-        'h1',
-        '.location-intro',
-        '.location-aeo-answer',
-        '.aeo-direct-answer',
-        '.location-water-infrastructure'
-      ]
-    },
-    'citation': [
-      'International Plumbing Code (IPC) 2024 with Georgia State Amendments (GA Rule 120-3-3)',
-      neighborhood.waterInfrastructure?.buildingCodeStandard ||
-        'City of Atlanta Department of Watershed Management Technical Standards'
     ]
   };
 };
