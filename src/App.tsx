@@ -34,6 +34,15 @@ function LocationSlugRedirect() {
   return <Redirect to={slug ? `/locations/${slug}` : '/service-area'} replace />;
 }
 
+function BlogSlugRedirect() {
+  const [, p1] = useRoute<{ slug: string }>('/posts/:slug');
+  const [, p2] = useRoute<{ slug: string }>('/post/:slug');
+  const [, p3] = useRoute<{ slug: string }>('/articles/:slug');
+  const [, p4] = useRoute<{ slug: string }>('/article/:slug');
+  const slug = p1?.slug || p2?.slug || p3?.slug || p4?.slug;
+  return <Redirect to={slug ? `/blog/${slug}` : '/blog'} replace />;
+}
+
 export function App() {
   const [location] = useLocation();
 
@@ -58,11 +67,35 @@ export function App() {
             <HomePage />
           </Route>
 
+          <Route path="/home">
+            <Redirect to="/" replace />
+          </Route>
+
+          <Route path="/index.html">
+            <Redirect to="/" replace />
+          </Route>
+
           <Route path="/quote">
             <QuotePage />
           </Route>
 
           <Route path="/free-quote">
+            <Redirect to="/quote" replace />
+          </Route>
+
+          <Route path="/free-estimate">
+            <Redirect to="/quote" replace />
+          </Route>
+
+          <Route path="/estimate">
+            <Redirect to="/quote" replace />
+          </Route>
+
+          <Route path="/pricing">
+            <Redirect to="/quote" replace />
+          </Route>
+
+          <Route path="/rates">
             <Redirect to="/quote" replace />
           </Route>
 
@@ -74,12 +107,24 @@ export function App() {
             <Redirect to="/diagnostics" replace />
           </Route>
 
+          <Route path="/diagnostics-tool">
+            <Redirect to="/diagnostics" replace />
+          </Route>
+
           <Route path="/troubleshooter">
             <Redirect to="/diagnostics" replace />
           </Route>
 
           <Route path="/services">
             <ServicesIndexPage />
+          </Route>
+
+          <Route path="/service">
+            <Redirect to="/services" replace />
+          </Route>
+
+          <Route path="/services/plumber-atlanta-open-now">
+            <Redirect to="/plumber-atlanta-open-now" replace />
           </Route>
 
           <Route path="/services/:slug">
@@ -104,6 +149,18 @@ export function App() {
 
           <Route path="/service-area">
             <LocationsIndexPage />
+          </Route>
+
+          <Route path="/service-areas">
+            <Redirect to="/service-area" replace />
+          </Route>
+
+          <Route path="/areas">
+            <Redirect to="/service-area" replace />
+          </Route>
+
+          <Route path="/coverage">
+            <Redirect to="/service-area" replace />
           </Route>
 
           <Route path="/locations">
@@ -134,11 +191,31 @@ export function App() {
             <BlogDetailPage />
           </Route>
 
+          <Route path="/posts/:slug">
+            <BlogSlugRedirect />
+          </Route>
+
+          <Route path="/post/:slug">
+            <BlogSlugRedirect />
+          </Route>
+
+          <Route path="/articles/:slug">
+            <BlogSlugRedirect />
+          </Route>
+
+          <Route path="/article/:slug">
+            <BlogSlugRedirect />
+          </Route>
+
           <Route path="/posts">
             <Redirect to="/blog" replace />
           </Route>
 
           <Route path="/articles">
+            <Redirect to="/blog" replace />
+          </Route>
+
+          <Route path="/news">
             <Redirect to="/blog" replace />
           </Route>
 

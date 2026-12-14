@@ -9,6 +9,7 @@ export interface MetaTagProps {
   ogImageAlt?: string;
   schemas?: object[];
   noIndex?: boolean;
+  omitRobotsMeta?: boolean;
   article?: {
     publishedTime?: string;
     modifiedTime?: string;
@@ -86,6 +87,7 @@ export const updateSEOMetadata = ({
   ogImageAlt = 'Atlanta Plumbing Services - Emergency Plumber in Atlanta GA',
   schemas = [],
   noIndex = false,
+  omitRobotsMeta = false,
   article
 }: MetaTagProps) => {
   const normalizedCanonical = normalizeCanonicalUrl(canonicalUrl);
@@ -100,25 +102,29 @@ export const updateSEOMetadata = ({
   }
   metaDescription.setAttribute('content', description);
 
-  const robotsContent = noIndex
-    ? 'noindex, nofollow'
-    : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+  if (omitRobotsMeta) {
+    document.querySelectorAll('meta[name="robots"], meta[name="googlebot"]').forEach((el) => el.remove());
+  } else {
+    const robotsContent = noIndex
+      ? 'noindex, nofollow'
+      : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 
-  let robotsTag = document.querySelector('meta[name="robots"]');
-  if (!robotsTag) {
-    robotsTag = document.createElement('meta');
-    robotsTag.setAttribute('name', 'robots');
-    document.head.appendChild(robotsTag);
-  }
-  robotsTag.setAttribute('content', robotsContent);
+    let robotsTag = document.querySelector('meta[name="robots"]');
+    if (!robotsTag) {
+      robotsTag = document.createElement('meta');
+      robotsTag.setAttribute('name', 'robots');
+      document.head.appendChild(robotsTag);
+    }
+    robotsTag.setAttribute('content', robotsContent);
 
-  let googlebotTag = document.querySelector('meta[name="googlebot"]');
-  if (!googlebotTag) {
-    googlebotTag = document.createElement('meta');
-    googlebotTag.setAttribute('name', 'googlebot');
-    document.head.appendChild(googlebotTag);
+    let googlebotTag = document.querySelector('meta[name="googlebot"]');
+    if (!googlebotTag) {
+      googlebotTag = document.createElement('meta');
+      googlebotTag.setAttribute('name', 'googlebot');
+      document.head.appendChild(googlebotTag);
+    }
+    googlebotTag.setAttribute('content', robotsContent);
   }
-  googlebotTag.setAttribute('content', robotsContent);
 
   const canonicalLinks = document.querySelectorAll('link[rel="canonical"]');
   if (canonicalLinks.length > 1) {

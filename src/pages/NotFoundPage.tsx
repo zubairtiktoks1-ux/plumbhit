@@ -6,11 +6,19 @@ import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { Phone, Home, FileText, AlertTriangle, ArrowRight, ShieldCheck, Wrench, MapPin } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
+import { useSsrData } from '../utils/ssrDataContext';
 
 export const NotFoundPage: React.FC = () => {
+  const { isSsr404 } = useSsrData();
+
   useEffect(() => {
-    updateSEOMetadata(STATIC_ROUTE_SEO.notFound());
-  }, []);
+    const baseSeo = STATIC_ROUTE_SEO.notFound();
+    updateSEOMetadata(
+      isSsr404
+        ? { ...baseSeo, noIndex: false, omitRobotsMeta: true }
+        : baseSeo
+    );
+  }, [isSsr404]);
 
   return (
     <main className="min-h-screen bg-slate-50 py-16 px-4 sm:px-6 lg:px-8 flex items-center justify-center">

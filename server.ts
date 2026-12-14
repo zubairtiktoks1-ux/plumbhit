@@ -24,7 +24,7 @@ interface RouteResolution {
 }
 
 function resolveRouteSeoAndData(pathname: string, queryObj: Record<string, unknown>): RouteResolution {
-  const cleanPath = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+  const cleanPath = (pathname.length > 1 ? pathname.replace(/\/+$/, '') || '/' : pathname).toLowerCase();
   const currentDate = getCurrentDateString();
 
   if (cleanPath === '' || cleanPath === '/') {
@@ -101,7 +101,7 @@ function resolveRouteSeoAndData(pathname: string, queryObj: Record<string, unkno
 
   return {
     seo: STATIC_ROUTE_SEO.notFound(`${BASE_URL}${cleanPath}`),
-    ssrData: {}
+    ssrData: { isSsr404: true }
   };
 }
 
@@ -297,26 +297,32 @@ function injectPageMetadata(html: string, seo: MetaTagProps, appHtml: string, ss
     }
   }
 
-  // Robots & Googlebot directives
-  const robotsDirective = seo.noIndex
-    ? 'noindex, nofollow'
-    : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+  // Robots & Googlebot directives:
+  // On 200 indexable pages, enforce index, follow. On true HTTP 404 responses, omit noindex
+  // meta tags so Google Search Console classifies missing pages as 404 instead of "Excluded by noindex".
+  if (seo.noIndex) {
+    result = result
+      .replace(/\s*<meta\s+name="robots"\s+content=".*?"\s*\/?>/gi, '')
+      .replace(/\s*<meta\s+name="googlebot"\s+content=".*?"\s*\/?>/gi, '');
+  } else {
+    const robotsDirective = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 
-  if (/<meta\s+name="robots"\s+content=".*?"\s*\/?>/i.test(result)) {
-    result = result.replace(
-      /<meta\s+name="robots"\s+content=".*?"\s*\/?>/i,
-      `<meta name="robots" content="${robotsDirective}" />`
-    );
-  } else {
-    result = result.replace('</head>', `  <meta name="robots" content="${robotsDirective}" />\n</head>`);
-  }
-  if (/<meta\s+name="googlebot"\s+content=".*?"\s*\/?>/i.test(result)) {
-    result = result.replace(
-      /<meta\s+name="googlebot"\s+content=".*?"\s*\/?>/i,
-      `<meta name="googlebot" content="${robotsDirective}" />`
-    );
-  } else {
-    result = result.replace('</head>', `  <meta name="googlebot" content="${robotsDirective}" />\n</head>`);
+    if (/<meta\s+name="robots"\s+content=".*?"\s*\/?>/i.test(result)) {
+      result = result.replace(
+        /<meta\s+name="robots"\s+content=".*?"\s*\/?>/i,
+        `<meta name="robots" content="${robotsDirective}" />`
+      );
+    } else {
+      result = result.replace('</head>', `  <meta name="robots" content="${robotsDirective}" />\n</head>`);
+    }
+    if (/<meta\s+name="googlebot"\s+content=".*?"\s*\/?>/i.test(result)) {
+      result = result.replace(
+        /<meta\s+name="googlebot"\s+content=".*?"\s*\/?>/i,
+        `<meta name="googlebot" content="${robotsDirective}" />`
+      );
+    } else {
+      result = result.replace('</head>', `  <meta name="googlebot" content="${robotsDirective}" />\n</head>`);
+    }
   }
 
   // Inject JSON-LD Schema scripts into <head>
@@ -333,8 +339,8 @@ function injectPageMetadata(html: string, seo: MetaTagProps, appHtml: string, ss
   // Inject SSR-rendered React HTML into #root
   result = result.replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`);
 
-  // Inject serialized initial hydration payload (e.g. full BlogPost) when present
-  if (ssrData.initialPost) {
+  // Inject serialized initial hydration payload (e.g. full BlogPost or isSsr404 flag) when present
+  if (ssrData.initialPost || ssrData.isSsr404) {
     const payloadScript = `<script id="__SSR_DATA__" type="application/json">${safeJsonForHtml(ssrData)}</script>`;
     result = result.replace('</body>', `    ${payloadScript}\n  </body>`);
   }
@@ -644,9 +650,15 @@ ${blogsSection}
     }
   });
 
-  // Serve static files from public directory (except index.html)
+  // Serve static files from public directory (except index.html and 404.html so /404.html routes through SSR 404)
   const publicPath = path.join(process.cwd(), 'public');
-  app.use(express.static(publicPath, { index: false }));
+  const publicStatic = express.static(publicPath, { index: false });
+  app.use((req, res, next) => {
+    if (req.path.toLowerCase() === '/404.html') {
+      return next();
+    }
+    return publicStatic(req, res, next);
+  });
 
   app.get('/api/health', (_req, res) => {
     res.json({ status: 'ok' });
@@ -657,12 +669,8 @@ ${blogsSection}
       server: { middlewareMode: true },
       appType: 'custom'
     });
-    app.use(vite.middlewares);
 
-    app.get('*', async (req, res, next) => {
-      if (req.originalUrl.startsWith('/api') || (req.originalUrl.includes('.') && !req.originalUrl.endsWith('.html'))) {
-        return next();
-      }
+    const renderDevSsr = async (req: express.Request, res: express.Response, next: express.NextFunction) => {
       try {
         const indexPath = path.resolve(process.cwd(), 'index.html');
         let template = fs.readFileSync(indexPath, 'utf-8');
@@ -674,25 +682,41 @@ ${blogsSection}
         const renderedHtml = injectPageMetadata(template, seo, appHtml, ssrData);
 
         const statusCode = seo.noIndex ? 404 : 200;
-        const robotsHeader = seo.noIndex
-          ? 'noindex, nofollow'
-          : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+        const headers: Record<string, string> = {
+          'Content-Type': 'text/html; charset=utf-8'
+        };
+        if (!seo.noIndex) {
+          headers['X-Robots-Tag'] = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+        }
 
         res
           .status(statusCode)
-          .set({
-            'Content-Type': 'text/html; charset=utf-8',
-            'X-Robots-Tag': robotsHeader
-          })
+          .set(headers)
           .send(renderedHtml);
       } catch (e) {
         vite.ssrFixStacktrace(e as Error);
         next(e);
       }
+    };
+
+    app.get('/404.html', renderDevSsr);
+    app.use(vite.middlewares);
+
+    app.get('*', async (req, res, next) => {
+      if (req.originalUrl.startsWith('/api') || (req.originalUrl.includes('.') && !req.originalUrl.endsWith('.html'))) {
+        return next();
+      }
+      return renderDevSsr(req, res, next);
     });
   } else {
     const distPath = path.join(process.cwd(), 'dist');
-    app.use(express.static(distPath, { index: false }));
+    const distStatic = express.static(distPath, { index: false });
+    app.use((req, res, next) => {
+      if (req.path.toLowerCase() === '/404.html') {
+        return next();
+      }
+      return distStatic(req, res, next);
+    });
 
     app.get('*', (req, res, next) => {
       if (req.originalUrl.startsWith('/api') || (req.originalUrl.includes('.') && !req.originalUrl.endsWith('.html'))) {
@@ -709,16 +733,16 @@ ${blogsSection}
           const renderedHtml = injectPageMetadata(template, seo, appHtml, ssrData);
 
           const statusCode = seo.noIndex ? 404 : 200;
-          const robotsHeader = seo.noIndex
-            ? 'noindex, nofollow'
-            : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+          const headers: Record<string, string> = {
+            'Content-Type': 'text/html; charset=utf-8'
+          };
+          if (!seo.noIndex) {
+            headers['X-Robots-Tag'] = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+          }
 
           return res
             .status(statusCode)
-            .set({
-              'Content-Type': 'text/html; charset=utf-8',
-              'X-Robots-Tag': robotsHeader
-            })
+            .set(headers)
             .send(renderedHtml);
         }
         return res.status(404).send('Production build missing');

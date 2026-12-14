@@ -150,16 +150,20 @@ function getTopicAeoMetadata(post: BlogPost): TopicAeoMetadata {
 
 export const BlogDetailPage: React.FC = () => {
   const [, params] = useRoute<{ slug: string }>('/blog/:slug');
-  const slug = params ? params.slug : '';
+  const rawSlug =
+    params?.slug ||
+    (typeof window !== 'undefined' ? window.location.pathname.split('/').filter(Boolean).pop() : '') ||
+    '';
+  const slug = rawSlug.trim().toLowerCase().replace(/\/+$/, '');
   const currentDate = getCurrentDateString();
-  const { initialPost } = useSsrData();
+  const { initialPost, isSsr404 } = useSsrData();
 
   const [loadedPost, setLoadedPost] = useState<BlogPost | null | undefined>(() =>
-    initialPost && initialPost.slug === slug ? initialPost : undefined
+    initialPost && initialPost.slug.toLowerCase() === slug ? initialPost : undefined
   );
 
   useEffect(() => {
-    if (initialPost && initialPost.slug === slug) {
+    if (initialPost && initialPost.slug.toLowerCase() === slug) {
       setLoadedPost(initialPost);
       return;
     }
@@ -259,12 +263,17 @@ export const BlogDetailPage: React.FC = () => {
     }
 
     if (post === null) {
-      updateSEOMetadata(STATIC_ROUTE_SEO.notFound('https://atlantaplumbings.com/blog'));
+      const notFoundSeo = STATIC_ROUTE_SEO.notFound(
+        slug ? `https://atlantaplumbings.com/blog/${slug}` : 'https://atlantaplumbings.com/404'
+      );
+      updateSEOMetadata(
+        isSsr404 ? { ...notFoundSeo, noIndex: false, omitRobotsMeta: true } : notFoundSeo
+      );
       return;
     }
 
     updateSEOMetadata(buildBlogPostSeo(post));
-  }, [post]);
+  }, [post, slug, isSsr404]);
 
   const handleCopyLink = () => {
     if (typeof window !== 'undefined') {

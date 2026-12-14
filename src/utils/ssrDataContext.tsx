@@ -3,6 +3,7 @@ import { BlogPost } from '../types';
 
 export interface SsrPayload {
   initialPost?: BlogPost | null;
+  isSsr404?: boolean;
 }
 
 const SsrDataContext = createContext<SsrPayload>({});

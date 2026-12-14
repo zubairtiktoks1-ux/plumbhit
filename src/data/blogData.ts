@@ -34,7 +34,8 @@ export const getUpcomingBlogPosts = (_refDate?: string): BlogPost[] => {
 };
 
 export const getBlogPostBySlug = (slug: string, _refDate?: string, _allowFuture = true): BlogPost | undefined => {
-  return BLOG_POSTS_DATA.find((p) => p.slug === slug);
+  const normalizedSlug = slug.trim().toLowerCase().replace(/\/+$/, '');
+  return BLOG_POSTS_DATA.find((p) => p.slug.toLowerCase() === normalizedSlug);
 };
 
 export const getPublishedCategories = (refDate?: string): string[] => {
