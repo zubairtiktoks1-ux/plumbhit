@@ -31,9 +31,9 @@ import { MetaTagProps } from './seoHelper';
 
 export const STATIC_ROUTE_SEO = {
   home: (): MetaTagProps => ({
-    title: '24-Hour Plumber Atlanta GA — Open Now | Atlanta Plumbing Services',
+    title: '24/7 Emergency Plumber Atlanta GA | Fast Local Dispatch',
     description:
-      'Need a 24-hour plumber in Atlanta open now? Call (877) 549-0728 for same-day licensed dispatch—burst pipes, drains, toilets, gas leaks & water heaters.',
+      'Need a licensed 24/7 plumber in Atlanta? 25–35 min local dispatch for burst pipes, drains, water heaters & gas leaks—written quotes: (877) 549-0728.',
     canonicalUrl: BASE_URL,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -115,9 +115,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   plumberOpenNow: (): MetaTagProps => ({
-    title: 'Plumber Atlanta Open Now | 24-Hour & After-Hours Dispatch',
+    title: 'Plumber Atlanta Open Now | 24-Hour Dispatch (25–35 Mins)',
     description:
-      'Need a plumber in Atlanta open now? Call (877) 549-0728 for live 24-hour & after-hours technician availability for leaks, burst pipes, drains, toilets & water heaters.',
+      'Need a plumber in Atlanta open now? Call (877) 549-0728 for live 24/7 night & weekend availability—25–35 min arrival & written quotes before work starts.',
     canonicalUrl: `${BASE_URL}/plumber-atlanta-open-now`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -135,9 +135,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   quote: (): MetaTagProps => ({
-    title: 'Plumbers With Free Quotes & Estimates Atlanta | Atlanta Plumbing',
+    title: 'Plumbers With Free Quotes & Written Estimates | Atlanta GA',
     description:
-      'Looking for plumbers with free quotes in Atlanta? Submit a no-obligation online quote request or call (877) 549-0728 for itemized written on-site estimates.',
+      'Compare plumbers with free quotes in Atlanta—request a free plumbing quote online or call (877) 549-0728 for written on-site estimates today.',
     canonicalUrl: `${BASE_URL}/quote`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',

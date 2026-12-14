@@ -65,7 +65,7 @@ export const Hero: React.FC = () => {
                 className="bg-blue-900 hover:bg-blue-800 text-white font-bold py-4 px-6 rounded-xl text-center transition-all flex items-center justify-center gap-2 text-base shadow-md whitespace-nowrap"
               >
                 <Wrench className="w-5 h-5 text-emerald-400" />
-                <span>Request a Quote</span>
+                <span>Free Plumbing Quote</span>
               </Link>
             </div>
 
@@ -76,6 +76,10 @@ export const Hero: React.FC = () => {
               <span className="text-slate-300 hidden sm:inline">|</span>
               <Link href="/plumber-atlanta-open-now" className="text-emerald-800 hover:text-emerald-600 underline underline-offset-4">
                 Plumber Atlanta Open Now
+              </Link>
+              <span className="text-slate-300 hidden sm:inline">|</span>
+              <Link href="/service/gas-line-repair" className="text-slate-700 hover:text-blue-900 underline underline-offset-4">
+                Gas Leak Repair
               </Link>
               <span className="text-slate-300 hidden sm:inline">|</span>
               <Link href="/services" className="text-slate-600 hover:text-blue-900">

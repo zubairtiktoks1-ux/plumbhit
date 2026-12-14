@@ -220,6 +220,12 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                 <span>Sewer odors or wastewater backing up into showers and tubs</span>
               </li>
+              <li className="flex items-start gap-2.5">
+                <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                <span>
+                  Natural gas odors, red-tagged meters (<Link href="/service/gas-line-repair" className="text-blue-900 font-semibold underline hover:text-emerald-700">gas leak repair</Link>), or storm <Link href="/service/sump-pump-repair" className="text-blue-900 font-semibold underline hover:text-emerald-700">sump pump failures</Link>
+                </span>
+              </li>
             </ul>
             <p className="text-xs sm:text-sm text-slate-600 pt-2">
               Not sure how urgent your symptom is? Review our{' '}

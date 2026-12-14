@@ -100,6 +100,30 @@ export const SEOContentBlock: React.FC = () => {
 
         </div>
 
+        {/* High-Priority Service & Estimate Links */}
+        <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <p className="text-xs sm:text-sm font-semibold text-slate-700">
+            Targeted Atlanta Repairs &amp; Free Written Quotes:
+          </p>
+          <div className="flex flex-wrap gap-2 text-xs font-bold">
+            <Link href="/service/gas-line-repair" className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-blue-900 hover:border-emerald-400 hover:text-emerald-700 transition-colors">
+              Gas Leak Repair
+            </Link>
+            <Link href="/service/toilet-repair" className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-blue-900 hover:border-emerald-400 hover:text-emerald-700 transition-colors">
+              Toilet Repair &amp; Unclogging
+            </Link>
+            <Link href="/service/kitchen-plumbing" className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-blue-900 hover:border-emerald-400 hover:text-emerald-700 transition-colors">
+              Kitchen Plumbing Services
+            </Link>
+            <Link href="/service/sump-pump-repair" className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-blue-900 hover:border-emerald-400 hover:text-emerald-700 transition-colors">
+              Emergency Sump Pump Service
+            </Link>
+            <Link href="/quote" className="px-3 py-1.5 rounded-lg bg-emerald-600 text-white hover:bg-emerald-500 transition-colors">
+              Free Plumbing Quote →
+            </Link>
+          </div>
+        </div>
+
         {/* Emergency Quick Action Callout */}
         <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl border border-slate-800 flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="space-y-3 max-w-2xl text-center lg:text-left">

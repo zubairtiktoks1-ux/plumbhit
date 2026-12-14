@@ -112,6 +112,9 @@ export const QuotePage: React.FC = () => {
                   { label: 'Drain Cleaning & Hydro-Jetting', href: '/service/drain-cleaning' },
                   { label: 'Acoustic & Slab Leak Detection', href: '/service/leak-detection' },
                   { label: 'Gas Leak & Gas Line Repair', href: '/service/gas-line-repair' },
+                  { label: 'Kitchen Plumbing Services', href: '/service/kitchen-plumbing' },
+                  { label: 'Toilet Repair & Unclogging', href: '/service/toilet-repair' },
+                  { label: 'Emergency Sump Pump Service', href: '/service/sump-pump-repair' },
                   { label: '30-Second Plumbing Troubleshooter', href: '/diagnostics' }
                 ].map((item) => (
                   <Link
@@ -273,6 +276,37 @@ export const QuotePage: React.FC = () => {
                 className="px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-emerald-50 border border-slate-200/80 hover:border-emerald-300 text-slate-800 hover:text-emerald-800 flex items-center justify-between transition-colors"
               >
                 <span className="truncate">{hub.name}</span>
+                <ArrowRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        {/* Local 2026 Cost & Georgia Code Guides */}
+        <section className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-4">
+          <div className="space-y-1 border-b border-slate-100 pb-3">
+            <span className="text-xs font-bold text-blue-900 uppercase tracking-widest">
+              2026 Cost &amp; Georgia Code Reference Guides
+            </span>
+            <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+              Compare Water Heater &amp; Repair Cost Guides Before Booking
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs font-semibold">
+            {[
+              { label: 'Average Water Heater Cost in Sandy Springs GA', href: '/blog/water-heater-replacement-costs-sandy-springs-ga' },
+              { label: 'Average Water Heater Cost in Roswell GA', href: '/blog/water-heater-replacement-costs-roswell-ga' },
+              { label: 'Average Water Heater Cost in Marietta GA', href: '/blog/water-heater-replacement-costs-marietta-ga' },
+              { label: 'Average Water Heater Cost in Alpharetta GA', href: '/blog/water-heater-replacement-costs-alpharetta-ga' },
+              { label: '2026 Tankless vs. Tank Water Heater Costs Atlanta', href: '/blog/tankless-vs-tank-water-heater-2026-cost-comparison-atlanta' },
+              { label: 'Georgia Expansion Tank Code Guide (IPC 607.3)', href: '/blog/water-heater-expansion-tank-guide' }
+            ].map((guide) => (
+              <Link
+                key={guide.href}
+                href={guide.href}
+                className="px-4 py-3 rounded-xl bg-slate-50 hover:bg-emerald-50 border border-slate-200/80 hover:border-emerald-300 text-slate-800 hover:text-emerald-800 flex items-center justify-between gap-2 transition-colors"
+              >
+                <span>{guide.label}</span>
                 <ArrowRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
               </Link>
             ))}
