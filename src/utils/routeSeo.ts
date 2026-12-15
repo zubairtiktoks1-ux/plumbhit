@@ -31,9 +31,9 @@ import { MetaTagProps } from './seoHelper';
 
 export const STATIC_ROUTE_SEO = {
   home: (): MetaTagProps => ({
-    title: '24/7 Emergency Plumber Atlanta GA | Fast Local Dispatch',
+    title: '24/7 Emergency Plumber Atlanta GA | 25-Min Local Dispatch',
     description:
-      'Need a licensed 24/7 plumber in Atlanta? 25–35 min local dispatch for burst pipes, drains, water heaters & gas leaks—written quotes: (877) 549-0728.',
+      'Need a 24/7 emergency plumber in Atlanta? 25–35 min dispatch for burst pipes, drains, water heaters & gas leaks—written quotes first: (877) 549-0728.',
     canonicalUrl: BASE_URL,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -115,9 +115,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   plumberOpenNow: (): MetaTagProps => ({
-    title: 'Plumber Atlanta Open Now | 24-Hour Dispatch (25–35 Mins)',
+    title: 'Plumber Atlanta Open Now | Live 24/7 Dispatch (25 Min)',
     description:
-      'Need a plumber in Atlanta open now? Call (877) 549-0728 for live 24/7 night & weekend availability—25–35 min arrival & written quotes before work starts.',
+      'Need a plumber in Atlanta open now? Call (877) 549-0728 for live 24/7 night & weekend availability—25–35 min arrival & written quotes upfront.',
     canonicalUrl: `${BASE_URL}/plumber-atlanta-open-now`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -135,9 +135,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   quote: (): MetaTagProps => ({
-    title: 'Plumbers With Free Quotes & Written Estimates | Atlanta GA',
+    title: 'Free Plumbing Quote & Written Estimate | Atlanta GA 24/7',
     description:
-      'Compare plumbers with free quotes in Atlanta—request a free plumbing quote online or call (877) 549-0728 for written on-site estimates today.',
+      'Get a free plumbing quote in Atlanta today. Compare written on-site estimates from GA-licensed master plumbers—call (877) 549-0728 or book online.',
     canonicalUrl: `${BASE_URL}/quote`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',

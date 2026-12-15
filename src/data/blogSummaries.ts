@@ -10235,6 +10235,122 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
       "georgia plumbing guide",
       "georgia code"
     ]
+  },
+  {
+    "id": "how-to-compare-free-plumbing-quotes-atlanta-written-estimates",
+    "slug": "how-to-compare-free-plumbing-quotes-atlanta-written-estimates",
+    "title": "How to Compare Free Plumbing Quotes in Atlanta: 2026 Written Estimate Checklist",
+    "metaTitle": "Free Plumbing Quotes Atlanta | Written Estimate Checklist",
+    "metaDescription": "Comparing plumbers with free quotes in Atlanta? Use our 2026 written estimate checklist to verify permits, parts & pricing upfront: (877) 549-0728.",
+    "publishDate": "2026-12-15",
+    "readTime": "8 min read",
+    "category": "Plumbing Guides",
+    "author": {
+      "name": "Master Plumber Marcus Vance",
+      "role": "Chief Technical Officer, Atlanta Plumbing Services",
+      "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
+    },
+    "excerpt": "Comparing plumbers with free quotes in Metro Atlanta? Learn why vague phone ballpark estimates lead to surprise add-ons, what every written on-site plumbing scope must itemize under Georgia code, and how to compare two estimates side by side.",
+    "imageUrl": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Licensed Atlanta master plumber reviewing an itemized written plumbing quote and diagnostic report with homeowner",
+    "quickAnswer": {
+      "question": "What should a free plumbing quote in Atlanta include in writing?",
+      "answer": "A trustworthy written plumbing estimate in Atlanta should itemize the exact root-cause repair scope, pipe or fixture material specs (such as Type-L copper, PEX-a, or brass ball valves), mandatory 2024 IPC code items like thermal expansion tanks or PRVs, applicable county permit fees, and written workmanship warranty terms—all approved before work begins."
+    },
+    "tags": [
+      "Free Plumbing Quote",
+      "Plumbers With Free Quotes",
+      "Written Plumbing Estimate",
+      "Atlanta Plumber Cost",
+      "Georgia Plumbing Code"
+    ]
+  },
+  {
+    "id": "after-hours-and-weekend-plumber-atlanta-open-now-guide",
+    "slug": "after-hours-and-weekend-plumber-atlanta-open-now-guide",
+    "title": "24-Hour & Weekend Plumber in Atlanta Open Now: What Fixes Wait vs. Dispatch Tonight",
+    "metaTitle": "24/7 & Weekend Plumber Atlanta Open Now | Emergency Triage",
+    "metaDescription": "Need a 24-hour or weekend plumber in Atlanta open now? Learn which leaks demand tonight's dispatch vs. morning service & shutoff steps: (877) 549-0728.",
+    "publishDate": "2026-12-15",
+    "readTime": "7 min read",
+    "category": "Emergency Plumbing",
+    "author": {
+      "name": "Master Plumber Marcus Vance",
+      "role": "Chief Technical Officer, Atlanta Plumbing Services",
+      "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
+    },
+    "excerpt": "Searching for a 24 hour plumber in Atlanta open now on a weeknight, Saturday, or Sunday? Use this Master Plumber triage guide to tell true flooding emergencies apart from repairs that can safely wait until morning after a quick valve shutoff.",
+    "imageUrl": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "24-hour Atlanta emergency plumber inspecting valves and equipment before night dispatch",
+    "quickAnswer": {
+      "question": "When should I call a 24-hour plumber in Atlanta open now versus waiting until morning?",
+      "answer": "Call an open-now 24/7 Atlanta plumber immediately for active leaks you cannot isolate at a shutoff valve, sewage backing up into showers or floor drains, rotten-egg natural gas odors, or leaking water heater tanks overflowing drain pans. Single slow sinks, minor faucet drips, or toilets you can shut off cleanly at the wall valve can safely wait for a morning appointment."
+    },
+    "tags": [
+      "Plumber Atlanta Open Now",
+      "24 Hour Plumber Atlanta",
+      "Weekend Plumber Atlanta",
+      "After Hours Emergency Plumbing",
+      "Atlanta Dispatch"
+    ]
+  },
+  {
+    "id": "kitchen-plumbing-services-repair-cost-guide-atlanta",
+    "slug": "kitchen-plumbing-services-repair-cost-guide-atlanta",
+    "title": "Kitchen Plumbing Services & Repair Guide for Atlanta Homes (2026 Scope & Fixes)",
+    "metaTitle": "Kitchen Plumbing Services & Sink Repair | Atlanta 2026",
+    "metaDescription": "Clogged kitchen sink, disposal leak, or island AAV issue in Atlanta? Compare 2026 kitchen plumbing repair scopes, air-gap code & fixes: (877) 549-0728.",
+    "publishDate": "2026-12-15",
+    "readTime": "8 min read",
+    "category": "Fixture & Kitchen Plumbing",
+    "author": {
+      "name": "Master Plumber Marcus Vance",
+      "role": "Chief Technical Officer, Atlanta Plumbing Services",
+      "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
+    },
+    "excerpt": "From backed-up double kitchen sinks and leaking garbage disposals to island sink Studor vents, pot fillers, and braided ice-maker lines—learn how Atlanta master plumbers repair and upgrade kitchen plumbing to 2024 IPC standards.",
+    "imageUrl": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Master plumber inspecting kitchen sink P-trap, garbage disposal mount, and brass shutoff valves in Atlanta home",
+    "quickAnswer": {
+      "question": "What do professional kitchen plumbing services cover in Atlanta?",
+      "answer": "Licensed Atlanta kitchen plumbing services cover motorized augering and hydro-jetting for deep sink grease clogs, 1/4-turn brass shutoff valve upgrades, garbage disposal replacement, island sink Air Admittance Valve (AAV) swaps, dishwasher high-loop or air-gap compliance under 2024 IPC Section 802.1.6, braided refrigerator ice-maker lines, and pot filler or gas range installations."
+    },
+    "tags": [
+      "Kitchen Plumbing Services",
+      "Kitchen Sink Unclogging",
+      "Garbage Disposal Repair",
+      "Island Sink AAV Vent",
+      "Atlanta Plumber"
+    ]
+  },
+  {
+    "id": "annual-plumbing-service-agreement-inspection-atlanta",
+    "slug": "annual-plumbing-service-agreement-inspection-atlanta",
+    "title": "Atlanta Plumbing Service Agreements & Annual Inspection Checklist (2026 Guide)",
+    "metaTitle": "Plumbing Service Agreement & Annual Check | Atlanta 2026",
+    "metaDescription": "Avoid burst pipes & water heater leaks in Atlanta with a licensed plumbing service agreement—80 PSI PRV checks, tank flushes & more: (877) 549-0728.",
+    "publishDate": "2026-12-15",
+    "readTime": "8 min read",
+    "category": "Plumbing Maintenance",
+    "author": {
+      "name": "Master Plumber Marcus Vance",
+      "role": "Chief Technical Officer, Atlanta Plumbing Services",
+      "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
+    },
+    "excerpt": "Considering a plumbing service agreement or whole-home plumbing inspection in Metro Atlanta? See the exact 10-point Master Plumber diagnostic checklist—covering 80 PSI PRV valves, water heater flushing, expansion tanks, and sewer cleanouts—that prevents costly flood emergencies.",
+    "imageUrl": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Georgia licensed master plumber performing annual whole-home plumbing inspection and static pressure gauge check",
+    "quickAnswer": {
+      "question": "What does a licensed Atlanta plumbing service agreement inspection include?",
+      "answer": "A comprehensive annual Atlanta plumbing inspection includes testing static water pressure against the 80 PSI 2024 IPC limit, checking thermal expansion tank air charge, flushing water heater sediment and testing T&P relief valves, exercising main and fixture shutoff valves, dye-testing toilets for silent leaks, and inspecting crawlspace piping and sump pumps."
+    },
+    "tags": [
+      "Plumbing Service Agreement",
+      "Annual Plumbing Inspection Atlanta",
+      "PRV Water Pressure Test",
+      "Water Heater Maintenance",
+      "Preventative Plumbing"
+    ]
   }
 ];
 

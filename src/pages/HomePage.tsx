@@ -158,6 +158,22 @@ export const HomePage: React.FC = () => {
                 </article>
               ))}
             </div>
+
+            <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center gap-2 text-xs">
+              <span className="font-bold text-slate-600 uppercase tracking-wider text-[11px] mr-1">Popular 2026 Guides:</span>
+              <Link href="/blog/how-much-does-a-plumber-cost-in-atlanta" className="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-emerald-50 text-blue-900 hover:text-emerald-800 font-semibold transition-colors">
+                2026 Atlanta Plumber Cost Guide
+              </Link>
+              <Link href="/blog/how-to-compare-free-plumbing-quotes-atlanta-written-estimates" className="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-emerald-50 text-blue-900 hover:text-emerald-800 font-semibold transition-colors">
+                Free Plumbing Quote Checklist
+              </Link>
+              <Link href="/blog/after-hours-and-weekend-plumber-atlanta-open-now-guide" className="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-emerald-50 text-blue-900 hover:text-emerald-800 font-semibold transition-colors">
+                24/7 &amp; Weekend Triage Guide
+              </Link>
+              <Link href="/blog/kitchen-plumbing-services-repair-cost-guide-atlanta" className="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-emerald-50 text-blue-900 hover:text-emerald-800 font-semibold transition-colors">
+                Kitchen Plumbing Repairs
+              </Link>
+            </div>
           </div>
         </section>
       )}

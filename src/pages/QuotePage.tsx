@@ -166,6 +166,15 @@ export const QuotePage: React.FC = () => {
               </p>
             </div>
           </div>
+
+          <div className="pt-2 flex flex-wrap items-center justify-between gap-3 text-xs">
+            <p className="text-slate-600">
+              Want a line-by-line checklist before choosing a contractor? Read our{' '}
+              <Link href="/blog/how-to-compare-free-plumbing-quotes-atlanta-written-estimates" className="text-blue-900 font-bold underline hover:text-emerald-700">
+                2026 Atlanta Free Plumbing Quote Comparison Checklist →
+              </Link>
+            </p>
+          </div>
         </section>
 
         {/* 2026 Metro Atlanta Plumbing Scope & Estimate Reference Guide */}
@@ -294,9 +303,12 @@ export const QuotePage: React.FC = () => {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs font-semibold">
             {[
+              { label: 'How to Compare Free Plumbing Quotes in Atlanta (2026)', href: '/blog/how-to-compare-free-plumbing-quotes-atlanta-written-estimates' },
+              { label: 'Kitchen Plumbing Services & Repair Guide (Atlanta 2026)', href: '/blog/kitchen-plumbing-services-repair-cost-guide-atlanta' },
+              { label: 'Atlanta Plumbing Service Agreements & Inspection Guide', href: '/blog/annual-plumbing-service-agreement-inspection-atlanta' },
               { label: 'Average Water Heater Cost in Sandy Springs GA', href: '/blog/water-heater-replacement-costs-sandy-springs-ga' },
-              { label: 'Average Water Heater Cost in Roswell GA', href: '/blog/water-heater-replacement-costs-roswell-ga' },
               { label: 'Average Water Heater Cost in Marietta GA', href: '/blog/water-heater-replacement-costs-marietta-ga' },
+              { label: 'Average Water Heater Cost in Roswell GA', href: '/blog/water-heater-replacement-costs-roswell-ga' },
               { label: 'Average Water Heater Cost in Alpharetta GA', href: '/blog/water-heater-replacement-costs-alpharetta-ga' },
               { label: '2026 Tankless vs. Tank Water Heater Costs Atlanta', href: '/blog/tankless-vs-tank-water-heater-2026-cost-comparison-atlanta' },
               { label: 'Georgia Expansion Tank Code Guide (IPC 607.3)', href: '/blog/water-heater-expansion-tank-guide' }

@@ -9,12 +9,15 @@ import { DIAGNOSTIC_SCENARIOS, DiagnosticScenario } from '../components/Interact
  */
 const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
   'emergency-plumbing': [
+    'after-hours-and-weekend-plumber-atlanta-open-now-guide',
     'signs-you-need-emergency-plumbing-repair',
     'emergency-water-shutoff-valve-types-and-locations',
     'how-to-prevent-frozen-pipes-in-georgia',
     'how-much-does-a-plumber-cost-in-atlanta'
   ],
   'plumbing-repair': [
+    'how-to-compare-free-plumbing-quotes-atlanta-written-estimates',
+    'annual-plumbing-service-agreement-inspection-atlanta',
     'common-plumbing-problems-in-atlanta-homes',
     'how-much-does-a-plumber-cost-in-atlanta',
     'georgia-plumbing-permits-when-required'
@@ -110,6 +113,7 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'fall-plumbing-inspection-checklist-atlanta'
   ],
   'commercial-plumbing': [
+    'annual-plumbing-service-agreement-inspection-atlanta',
     'commercial-grease-trap-cleaning-fog-regulations',
     'commercial-plumbing-maintenance-checklist',
     'backflow-preventer-testing-georgia-requirements',
@@ -127,6 +131,7 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'pex-vs-copper-pipes-pros-and-cons'
   ],
   'kitchen-plumbing': [
+    'kitchen-plumbing-services-repair-cost-guide-atlanta',
     'kitchen-sink-faucet-installation-guide',
     'how-to-unclog-garbage-disposal-safely',
     'garbage-disposal-buying-guide-horsepower-and-noise',
@@ -217,7 +222,11 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
   'burst-pipe-insurance-claim-georgia-homeowners': { primary: 'emergency-plumbing', secondary: 'leak-detection' },
   'gas-water-heater-pilot-light-keeps-going-out': { primary: 'water-heater-repair', secondary: 'gas-line-repair' },
   'crawlspace-standing-water-plumbing-leak-atlanta': { primary: 'leak-detection', secondary: 'pipe-repair' },
-  'bidet-seat-installation-plumbing-electrical-atlanta': { primary: 'toilet-repair', secondary: 'bathroom-plumbing' }
+  'bidet-seat-installation-plumbing-electrical-atlanta': { primary: 'toilet-repair', secondary: 'bathroom-plumbing' },
+  'how-to-compare-free-plumbing-quotes-atlanta-written-estimates': { primary: 'plumbing-repair', secondary: 'water-heater-installation' },
+  'after-hours-and-weekend-plumber-atlanta-open-now-guide': { primary: 'emergency-plumbing', secondary: 'drain-cleaning' },
+  'kitchen-plumbing-services-repair-cost-guide-atlanta': { primary: 'kitchen-plumbing', secondary: 'garbage-disposal-repair' },
+  'annual-plumbing-service-agreement-inspection-atlanta': { primary: 'plumbing-repair', secondary: 'water-heater-repair' }
 };
 
 /**

@@ -227,16 +227,65 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                 </span>
               </li>
             </ul>
+            <div className="overflow-x-auto pt-2">
+              <table className="w-full text-left text-xs border-collapse bg-white rounded-xl overflow-hidden border border-slate-200">
+                <thead>
+                  <tr className="bg-slate-100 text-slate-700 uppercase tracking-wider text-[11px] border-b border-slate-200">
+                    <th className="py-3 px-3.5">Urgent Issue</th>
+                    <th className="py-3 px-3.5">Open-Now Dispatch Window</th>
+                    <th className="py-3 px-3.5">First Safety Action</th>
+                    <th className="py-3 px-3.5">Direct Service</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100 text-slate-700">
+                  <tr className="hover:bg-slate-50">
+                    <td className="py-3 px-3.5 font-bold text-slate-900">Burst Pipe or Active Ceiling Leak</td>
+                    <td className="py-3 px-3.5 font-semibold text-emerald-700">25–35 Mins (24/7 Priority)</td>
+                    <td className="py-3 px-3.5">Turn main house shutoff valve clockwise</td>
+                    <td className="py-3 px-3.5"><Link href="/service/emergency-plumbing" className="text-blue-900 font-bold underline">Emergency Plumbing →</Link></td>
+                  </tr>
+                  <tr className="hover:bg-slate-50">
+                    <td className="py-3 px-3.5 font-bold text-slate-900">Main Sewer or Tub Backup</td>
+                    <td className="py-3 px-3.5 font-semibold text-emerald-700">25–45 Mins (Night &amp; Weekend)</td>
+                    <td className="py-3 px-3.5">Stop running showers, laundry &amp; toilets</td>
+                    <td className="py-3 px-3.5"><Link href="/service/drain-cleaning" className="text-blue-900 font-bold underline">Drain &amp; Hydro-Jetting →</Link></td>
+                  </tr>
+                  <tr className="hover:bg-slate-50">
+                    <td className="py-3 px-3.5 font-bold text-slate-900">Leaking Water Heater or No Hot Water</td>
+                    <td className="py-3 px-3.5 font-semibold text-emerald-700">Same-Day / After-Hours</td>
+                    <td className="py-3 px-3.5">Shut cold inlet valve &amp; switch unit off</td>
+                    <td className="py-3 px-3.5"><Link href="/service/water-heater-repair" className="text-blue-900 font-bold underline">Water Heater Repair →</Link></td>
+                  </tr>
+                  <tr className="hover:bg-slate-50">
+                    <td className="py-3 px-3.5 font-bold text-slate-900">Natural Gas Odor / Red-Tagged Meter</td>
+                    <td className="py-3 px-3.5 font-semibold text-red-700">Immediate Dispatch</td>
+                    <td className="py-3 px-3.5">Evacuate home &amp; call 911 / utility outside</td>
+                    <td className="py-3 px-3.5"><Link href="/service/gas-line-repair" className="text-blue-900 font-bold underline">Gas Leak Repair →</Link></td>
+                  </tr>
+                  <tr className="hover:bg-slate-50">
+                    <td className="py-3 px-3.5 font-bold text-slate-900">Overflowing Toilet / Stuck Shutoff</td>
+                    <td className="py-3 px-3.5 font-semibold text-emerald-700">Same-Day / Evening</td>
+                    <td className="py-3 px-3.5">Lift tank lid &amp; press rubber flapper down</td>
+                    <td className="py-3 px-3.5"><Link href="/service/toilet-repair" className="text-blue-900 font-bold underline">Toilet Repair →</Link></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
             <p className="text-xs sm:text-sm text-slate-600 pt-2">
-              Not sure how urgent your symptom is? Review our{' '}
-              <Link href="/service/emergency-plumbing" className="text-blue-800 font-semibold underline hover:text-blue-600">
-                emergency plumbing service overview
-              </Link>{' '}
-              or check our{' '}
+              Not sure whether to dispatch tonight or book morning service? Read our{' '}
+              <Link href="/blog/after-hours-and-weekend-plumber-atlanta-open-now-guide" className="text-blue-800 font-semibold underline hover:text-blue-600">
+                24-hour &amp; weekend Atlanta plumber triage guide
+              </Link>
+              , check our{' '}
               <Link href="/diagnostics" className="text-blue-800 font-semibold underline hover:text-blue-600">
-                interactive symptom diagnostic tool
+                30-second symptom diagnostic tool
+              </Link>
+              , or request a{' '}
+              <Link href="/quote" className="text-blue-800 font-semibold underline hover:text-blue-600">
+                written plumbing estimate
               </Link>{' '}
-              before calling {BUSINESS_INFO.phone}.
+              at {BUSINESS_INFO.phone}.
             </p>
           </div>
         </div>

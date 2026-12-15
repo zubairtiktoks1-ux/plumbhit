@@ -125,7 +125,7 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
         <div className="text-slate-400 flex items-center gap-2 flex-wrap">
           <span>Source: <span className="text-slate-300 font-semibold">{sourceAuthority}</span></span>
           <span>•</span>
-          <time dateTime="2026-11-25" className="text-slate-400">Verified 2026</time>
+          <time dateTime="2026-12-15" className="text-slate-400">Verified Dec 2026</time>
         </div>
       </div>
 
