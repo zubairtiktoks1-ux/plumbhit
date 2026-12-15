@@ -10351,6 +10351,122 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
       "Water Heater Maintenance",
       "Preventative Plumbing"
     ]
+  },
+  {
+    "id": "home-repiping-companies-pex-repipe-atlanta-ga-guide",
+    "slug": "home-repiping-companies-pex-repipe-atlanta-ga-guide",
+    "title": "Home Repiping Companies in Atlanta, GA: What to Compare Before a PEX Repipe",
+    "metaTitle": "Home Repiping Companies & PEX Repipe Atlanta GA | 2026",
+    "metaDescription": "Comparing home repiping companies in Atlanta, GA for a PEX repipe? Verify Master Plumber licensing, Uponor PEX-a vs. crimp & permits: (877) 549-0728.",
+    "publishDate": "2026-12-15",
+    "readTime": "8 min read",
+    "category": "Whole-Home Piping & Repiping",
+    "author": {
+      "name": "Master Plumber Marcus Vance",
+      "role": "Chief Technical Officer, Atlanta Plumbing Services",
+      "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
+    },
+    "excerpt": "Vetting home repiping companies in Atlanta, GA for a full PEX repipe? Compare Uponor PEX-a cold expansion vs. PEX-b crimp, quarter-turn brass shutoff upgrades, municipal permit requirements, and 2-day turnaround standards.",
+    "imageUrl": "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Licensed Atlanta repiping plumbers installing red and blue PEX-a water supply lines inside wall framing",
+    "quickAnswer": {
+      "question": "What should you look for when comparing home repiping companies in Atlanta, GA?",
+      "answer": "Choose a Georgia State-Licensed Master Plumber who specifies ASTM F1960 Uponor PEX-a expansion tubing (or Type-L copper), includes new quarter-turn brass fixture shutoffs and stainless supply lines, tests home static pressure against the 80 PSI IPC limit, restores household water each evening during 1–3 day installs, and pulls the county plumbing permit."
+    },
+    "tags": [
+      "Home Repiping Companies Atlanta",
+      "PEX Repipe Atlanta GA",
+      "Uponor PEX-a Expansion",
+      "Polybutylene Replacement",
+      "Whole House Repiping"
+    ]
+  },
+  {
+    "id": "book-under-slab-leak-detection-rental-home-atlanta",
+    "slug": "book-under-slab-leak-detection-rental-home-atlanta",
+    "title": "How to Book Under-Slab Leak Detection for a Rental Home in Atlanta (Landlord Guide)",
+    "metaTitle": "Book Under-Slab Leak Detection for a Rental Home | Atlanta",
+    "metaDescription": "Own a rental home in Atlanta with high water bills or warm floors? Book non-invasive under-slab leak detection & tenant dispatch easily: (877) 549-0728.",
+    "publishDate": "2026-12-15",
+    "readTime": "7 min read",
+    "category": "Leak Detection & Pipe Repair",
+    "author": {
+      "name": "Master Plumber Marcus Vance",
+      "role": "Chief Technical Officer, Atlanta Plumbing Services",
+      "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
+    },
+    "excerpt": "Managing a Metro Atlanta rental house with a soaring watershed bill, warm LVP flooring, or spinning street meter? Follow this exact step-by-step booking workflow for landlords and property managers to locate an under-slab leak without tearing up occupied rooms.",
+    "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Master plumber using ultrasonic acoustic leak detection gear on residential concrete slab floor",
+    "quickAnswer": {
+      "question": "How do I book under-slab leak detection for my rental home in Atlanta?",
+      "answer": "Call (877) 549-0728 or submit your rental address, on-site tenant phone number, and owner contact details through our online quote form. Our dispatch desk coordinates arrival directly with your tenant, performs non-invasive acoustic and thermal testing without breaking floors, and sends the property owner a written diagnostic report and repair/reroute estimate for approval."
+    },
+    "tags": [
+      "Under Slab Leak Detection Rental",
+      "Landlord Slab Leak Atlanta",
+      "Acoustic Slab Leak Detection",
+      "Slab Leak Reroute",
+      "Atlanta Plumber"
+    ]
+  },
+  {
+    "id": "who-installs-toilet-partitions-atlanta-commercial-restrooms",
+    "slug": "who-installs-toilet-partitions-atlanta-commercial-restrooms",
+    "title": "Who Installs Toilet Partitions in Atlanta? Division 10 Installers vs. Commercial Plumbers",
+    "metaTitle": "Who Installs Toilet Partitions in Atlanta? | Commercial",
+    "metaDescription": "Need toilet partitions installed in Atlanta? See when to hire a Division 10 stall contractor vs. a commercial plumber for ADA rough-ins: (877) 549-0728.",
+    "publishDate": "2026-12-15",
+    "readTime": "7 min read",
+    "category": "Commercial & Code Compliance",
+    "author": {
+      "name": "Master Plumber Marcus Vance",
+      "role": "Chief Technical Officer, Atlanta Plumbing Services",
+      "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
+    },
+    "excerpt": "Building out or remodeling a commercial office, restaurant, or retail restroom in Metro Atlanta? Learn which contractors install physical toilet partitions (Division 10 architectural specialties) versus what licensed commercial plumbers handle before stalls are bolted in.",
+    "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Commercial restroom plumbing infrastructure and multi-stall ADA flushometer installation in Atlanta",
+    "quickAnswer": {
+      "question": "Who installs toilet partitions in Atlanta?",
+      "answer": "Commercial toilet partitions (steel, HDPE, phenolic, and stainless steel stall panels and pilasters) are installed by Division 10 architectural specialty contractors or commercial general contractors—not residential plumbers. Meanwhile, Georgia-licensed commercial plumbers handle the rough-in drains, wall-hung carriers, 16–18 inch ADA stall clearances, toilets, and flushometer valves before and after partition hanging."
+    },
+    "tags": [
+      "Commercial Toilet Partitions Atlanta",
+      "Commercial Restroom Buildout",
+      "ADA Restroom Plumbing",
+      "Commercial Plumber Atlanta",
+      "Division 10 Coordination"
+    ]
+  },
+  {
+    "id": "sewage-backup-who-to-call-atlanta-ga",
+    "slug": "sewage-backup-who-to-call-atlanta-ga",
+    "title": "Sewage Backup in Atlanta, GA: Exactly Who to Call First (Plumber vs. City Watershed)",
+    "metaTitle": "Sewage Backup: Who to Call in Atlanta GA | 24/7 Guide",
+    "metaDescription": "Dealing with a sewage backup in Atlanta, GA? Know when to call a 24/7 emergency plumber vs. City Watershed (404-546-0311) or cleanup crews: (877) 549-0728.",
+    "publishDate": "2026-12-15",
+    "readTime": "7 min read",
+    "category": "Drains & Sewer Infrastructure",
+    "author": {
+      "name": "Master Plumber Marcus Vance",
+      "role": "Chief Technical Officer, Atlanta Plumbing Services",
+      "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
+    },
+    "excerpt": "Raw sewage backing up into a basement floor drain, shower, or yard in Atlanta? See the exact decision table for who to call first—your 24/7 emergency sewer plumber, City of Atlanta Watershed Management (404-546-0311), or biohazard remediation.",
+    "imageUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "24/7 Atlanta emergency sewer plumber operating hydro-jetting and HD camera line inspection equipment",
+    "quickAnswer": {
+      "question": "Who should I call for a sewage backup in Atlanta, GA?",
+      "answer": "If sewage is backing up only inside your home or yard cleanout, call a Georgia State-Licensed 24/7 emergency sewer plumber at (877) 549-0728 first to clear and camera-inspect your private sewer lateral. If neighbors are backing up too or a street manhole is overflowing, call City of Atlanta Watershed Management (404-546-0311 / ATL311) or your county sewer authority—and hire biohazard cleanup crews once the pipe flows."
+    },
+    "tags": [
+      "Sewage Backup Atlanta GA",
+      "Who To Call Sewage Backup",
+      "City of Atlanta Watershed",
+      "Emergency Sewer Plumber",
+      "Main Sewer Line Clearing"
+    ]
   }
 ];
 

@@ -9,6 +9,7 @@ import { DIAGNOSTIC_SCENARIOS, DiagnosticScenario } from '../components/Interact
  */
 const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
   'emergency-plumbing': [
+    'sewage-backup-who-to-call-atlanta-ga',
     'after-hours-and-weekend-plumber-atlanta-open-now-guide',
     'signs-you-need-emergency-plumbing-repair',
     'emergency-water-shutoff-valve-types-and-locations',
@@ -54,6 +55,7 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'georgia-plumbing-permits-when-required'
   ],
   'sewer-repair': [
+    'sewage-backup-who-to-call-atlanta-ga',
     'septic-tank-pumping-and-maintenance-stockbridge-ga',
     'hydro-jetting-vs-snaking-sewer-lines',
     'trenchless-pipe-lining-cipp-explained',
@@ -67,6 +69,7 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'what-to-do-when-sewer-backs-up-into-basement'
   ],
   'leak-detection': [
+    'book-under-slab-leak-detection-rental-home-atlanta',
     'high-water-bill-no-visible-leak-causes-diagnosis',
     'signs-of-slab-leak-atlanta-homes',
     'smart-leak-detectors-and-auto-shutoff-valves',
@@ -83,6 +86,7 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'low-water-pressure-causes-and-fixes'
   ],
   'repiping': [
+    'home-repiping-companies-pex-repipe-atlanta-ga-guide',
     'main-water-line-replacement-cost-atlanta',
     'cast-iron-sewer-pipe-deterioration-historic-homes',
     'polybutylene-pipe-replacement-guide-atlanta',
@@ -113,6 +117,7 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'fall-plumbing-inspection-checklist-atlanta'
   ],
   'commercial-plumbing': [
+    'who-installs-toilet-partitions-atlanta-commercial-restrooms',
     'annual-plumbing-service-agreement-inspection-atlanta',
     'commercial-grease-trap-cleaning-fog-regulations',
     'commercial-plumbing-maintenance-checklist',
@@ -226,7 +231,11 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
   'how-to-compare-free-plumbing-quotes-atlanta-written-estimates': { primary: 'plumbing-repair', secondary: 'water-heater-installation' },
   'after-hours-and-weekend-plumber-atlanta-open-now-guide': { primary: 'emergency-plumbing', secondary: 'drain-cleaning' },
   'kitchen-plumbing-services-repair-cost-guide-atlanta': { primary: 'kitchen-plumbing', secondary: 'garbage-disposal-repair' },
-  'annual-plumbing-service-agreement-inspection-atlanta': { primary: 'plumbing-repair', secondary: 'water-heater-repair' }
+  'annual-plumbing-service-agreement-inspection-atlanta': { primary: 'plumbing-repair', secondary: 'water-heater-repair' },
+  'home-repiping-companies-pex-repipe-atlanta-ga-guide': { primary: 'repiping', secondary: 'pipe-repair' },
+  'book-under-slab-leak-detection-rental-home-atlanta': { primary: 'leak-detection', secondary: 'repiping' },
+  'who-installs-toilet-partitions-atlanta-commercial-restrooms': { primary: 'commercial-plumbing', secondary: 'toilet-repair' },
+  'sewage-backup-who-to-call-atlanta-ga': { primary: 'emergency-plumbing', secondary: 'sewer-repair' }
 };
 
 /**

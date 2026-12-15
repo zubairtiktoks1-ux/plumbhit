@@ -7,7 +7,7 @@ const RAW_SERVICES_DATA: ServiceItem[] = [
     slug: 'emergency-plumbing',
     title: 'Emergency Plumbing Service Atlanta GA',
     h1Header: 'Emergency Plumbing Services & Same-Day Crisis Dispatch in Atlanta, GA',
-    metaTitle: 'Emergency Plumber Atlanta GA | Urgent Burst Pipe & Leak Fix',
+    metaTitle: '24/7 Emergency Plumber Atlanta GA | Burst Pipe & Sewage',
     metaDescription: 'Urgent emergency plumbing services in Atlanta: 25–35 min dispatch for burst pipes, sewer backups, active leaks & shutoffs—call (877) 549-0728.',
     shortDescription: 'Rapid 24/7 emergency plumbing dispatch across Metro Atlanta. On-site in 25–35 minutes for burst pipes, sewage backups, and major leaks.',
     category: 'emergency',
@@ -68,6 +68,10 @@ Our fleet of mobile service vans is stationed throughout Atlanta—from Buckhead
       {
         question: 'Do you charge extra for late-night or weekend emergency calls?',
         answer: 'At Atlanta Plumbing Services, every visit starts with an on-site diagnostic assessment and a clear, itemized written scope of work before any repair begins.'
+      },
+      {
+        question: 'Sewage backup: who should I call first in Atlanta, GA?',
+        answer: 'If raw sewage is backing up into your drains, call a Georgia State-Licensed 24/7 emergency plumber at (877) 549-0728 first to clear your private sewer lateral and inspect with an HD camera. If multiple neighboring homes are backing up or street manholes are overflowing, also report a municipal main blockage to City of Atlanta Watershed Management (404-546-0311 / ATL311) or your county water/sewer authority, and call a certified cleanup team for biohazard sanitization.'
       }
     ],
     relatedServiceSlugs: ['leak-detection', 'pipe-repair', 'sewer-repair', 'water-heater-repair'],
@@ -474,7 +478,7 @@ Atlanta Plumbing Services specializes in modern sewer repair throughout Fulton a
       },
       {
         question: 'Who is responsible for sewer line repair in Atlanta?',
-        answer: 'In Metro Atlanta, the homeowner is responsible for the entire sewer lateral line running from the home all the way to the connection point at the City main sewer line.'
+        answer: 'In Metro Atlanta, the homeowner is responsible for the entire private sewer lateral running from the home to the municipal street sewer tap. Call a licensed Atlanta sewer plumber at (877) 549-0728 to clear and scope your lateral first—and contact City of Atlanta Watershed (404-546-0311) if camera inspection confirms the blockage sits in the public street main.'
       }
     ],
     relatedServiceSlugs: ['sewer-line-replacement', 'drain-cleaning', 'leak-detection'],
@@ -558,14 +562,14 @@ Atlanta Plumbing Services provides trenchless and open-trench sewer line replace
     title: 'Water Leak Detection Atlanta GA',
     h1Header: 'Non-Invasive Water Leak Detection in Atlanta, GA',
     metaTitle: 'Water Leak Detection Atlanta GA | Acoustic & Slab Pinpoint',
-    metaDescription: 'Hidden water leak or spinning meter in Atlanta? Non-invasive acoustic & thermal leak detection with same-day isolation & repair: (877) 549-0728.',
+    metaDescription: 'Hidden slab leak or high water bill in Atlanta? Non-invasive acoustic & thermal under-slab leak detection for homeowners & rentals: (877) 549-0728.',
     shortDescription: 'Non-invasive acoustic and thermal imaging water leak detection in Atlanta. Pinpoint hidden wall, subterranean, and concrete slab leaks without destruction.',
     category: 'residential',
     iconName: 'Search',
     avgResponseTime: 'Same Day Service',
     overview: `Water leaks aren't always obvious. A pinhole leak inside drywall, underneath a concrete slab foundation, or underground between your water meter and house can silently waste thousands of gallons of water while causing massive structural wood rot, mold growth, and foundation damage.
 
-Atlanta Plumbing Services uses non-invasive electronic leak detection technology across Metro Atlanta. Our technicians utilize ultrasonic acoustic listening devices, thermal imaging infrared cameras, electromagnetic pipe locators, and helium tracer gas testing to pinpoint hidden leaks within inches—saving you from unnecessary demolition of walls or concrete floors.`,
+Atlanta Plumbing Services uses non-invasive electronic leak detection technology across Metro Atlanta for both owner-occupied homes and rental properties. Our technicians utilize ultrasonic acoustic listening devices, thermal imaging infrared cameras, electromagnetic pipe locators, and helium tracer gas testing to pinpoint under-slab leaks within inches—and provide landlords and property managers with written findings and repair quotes before concrete is opened.`,
     commonProblems: [
       'Hidden slab leaks under home concrete foundation',
       'Pinhole copper pipe corrosion leaks inside interior walls',
@@ -610,6 +614,10 @@ Atlanta Plumbing Services uses non-invasive electronic leak detection technology
       {
         question: 'Can leak detection be submitted to homeowners insurance in Georgia?',
         answer: 'Yes! Most insurance policies cover the cost of locating and exposing hidden water leaks. We provide itemized reports and thermal photos to submit directly to your adjuster.'
+      },
+      {
+        question: 'How do I book under-slab leak detection for my rental home in Atlanta?',
+        answer: 'Landlords and property managers can call (877) 549-0728 or submit the rental address and tenant contact through our online quote form. We coordinate arrival directly with your tenant, run non-invasive acoustic and pressure testing without breaking floors, and send the property owner an itemized diagnostic report and written repair or reroute quote before any work begins.'
       }
     ],
     relatedServiceSlugs: ['pipe-repair', 'repiping', 'plumbing-repair', 'emergency-plumbing'],
@@ -691,15 +699,15 @@ Atlanta Plumbing Services provides reliable pipe repair services for all materia
     slug: 'repiping',
     title: 'Whole House Repiping Atlanta GA',
     h1Header: 'Whole-Home Repiping Specialists in Atlanta, GA',
-    metaTitle: 'Whole House Repiping Plumbers Atlanta GA | PEX-a & Copper',
-    metaDescription: 'Replace risky polybutylene or rusty galvanized pipes in Atlanta in 2 days. Licensed repiping plumbers for PEX-a & copper with written quotes: (877) 549-0728.',
+    metaTitle: 'Home Repiping & PEX Repipe Atlanta GA | Written Quotes',
+    metaDescription: 'Comparing home repiping companies in Atlanta? Licensed PEX-a & copper repipe pros—2-day installs, new shutoffs & written quotes: (877) 549-0728.',
     shortDescription: 'Complete whole-home water line repiping in Atlanta. Replace defective polybutylene or rusty galvanized pipes with premium PEX-a or Type L copper.',
     category: 'residential',
     iconName: 'RefreshCw',
     avgResponseTime: 'Scheduled On-Site Assessment',
     overview: `Many homes built in Metro Atlanta between 1970 and 1995 still contain defective Polybutylene ("Quest") piping or heavily corroded galvanized iron pipes. Polybutylene is notorious for sudden flaking and catastrophic burst leaks, while galvanized steel rusts from the inside out, restricting water flow to a trickle and discoloring tap water.
 
-Atlanta Plumbing Services provides complete whole-house repiping services using modern PEX-a expansion piping or Type L copper. Our specialized repipe crews complete most single-family home repipes in just 2 to 3 days with minimal wall cuts, drywall patching included, and clean daily operations.`,
+Among licensed home repiping companies in Atlanta, GA, Atlanta Plumbing Services specializes in whole-house PEX repipe upgrades using ASTM F1960 Uponor PEX-a expansion tubing or Type-L copper. Our dedicated repipe crews complete most single-family homes in 1 to 3 days with minimal wall access, new quarter-turn brass shutoff valves at every fixture, county permit sign-off, and water restored each evening.`,
     commonProblems: [
       'Defective polybutylene pipes triggering insurance cancellation or home sale failure',
       'Galvanized steel pipes choked with internal rust scale causing dismal water pressure',
@@ -742,6 +750,14 @@ Atlanta Plumbing Services provides complete whole-house repiping services using 
       {
         question: 'Why do insurance companies mandate replacing polybutylene pipes in Georgia?',
         answer: 'Polybutylene pipes degrade unexpectedly due to chlorine in municipal water, leading to sudden high-volume flood leaks. Most home insurance carriers require polybutylene replacement before issuing or renewing policies.'
+      },
+      {
+        question: 'What should I compare when choosing between home repiping companies in Atlanta, GA?',
+        answer: 'Verify Georgia State Master Plumber licensing, whether the quote specifies Uponor PEX-a expansion tubing vs. narrower PEX-b crimp fittings, inclusion of new quarter-turn brass shutoff valves and PRV checks (<80 PSI), county plumbing permit sign-off, and documented workmanship warranty terms.'
+      },
+      {
+        question: 'Why choose a PEX-a repipe over copper in Atlanta homes?',
+        answer: 'ASTM F1960 Uponor PEX-a cold-expansion tubing expands up to 3x during Georgia winter freezes without splitting, eliminates copper pinhole corrosion, requires fewer wall cuts during installation, and carries a 25-year manufacturer system warranty.'
       }
     ],
     relatedServiceSlugs: ['pipe-repair', 'leak-detection', 'plumbing-repair'],
@@ -1076,6 +1092,10 @@ Our commercial master plumbers understand complex municipal commercial plumbing 
       {
         question: 'Can you perform commercial repairs after business hours to avoid downtime?',
         answer: 'Yes. We schedule non-emergency pipe tie-ins, commercial booster pump swaps, hydro-jetting, and backflow testing overnight or outside peak dining and office hours.'
+      },
+      {
+        question: 'Who installs toilet partitions in Atlanta vs. commercial stall plumbing?',
+        answer: 'Commercial toilet partitions (steel, HDPE, or phenolic stall dividers and pilasters) are installed by Division 10 restroom partition specialty contractors or commercial general contractors—while licensed commercial plumbers like Atlanta Plumbing Services handle all rough-in drainage, wall-hung toilet carriers, ADA stall toilet spacing (16–18 inch centerline, 60-inch wheelchair stall clearances), and Sloan/Zurn flushometer valves inside those stalls.'
       }
     ],
     relatedServiceSlugs: ['drain-cleaning', 'water-heater-installation', 'gas-line-repair', 'emergency-plumbing'],

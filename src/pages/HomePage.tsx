@@ -173,6 +173,12 @@ export const HomePage: React.FC = () => {
               <Link href="/blog/kitchen-plumbing-services-repair-cost-guide-atlanta" className="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-emerald-50 text-blue-900 hover:text-emerald-800 font-semibold transition-colors">
                 Kitchen Plumbing Repairs
               </Link>
+              <Link href="/blog/home-repiping-companies-pex-repipe-atlanta-ga-guide" className="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-emerald-50 text-blue-900 hover:text-emerald-800 font-semibold transition-colors">
+                Atlanta PEX Repipe Guide
+              </Link>
+              <Link href="/blog/sewage-backup-who-to-call-atlanta-ga" className="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-emerald-50 text-blue-900 hover:text-emerald-800 font-semibold transition-colors">
+                Sewage Backup: Who to Call
+              </Link>
             </div>
           </div>
         </section>
