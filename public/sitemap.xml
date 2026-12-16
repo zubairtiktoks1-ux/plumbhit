@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://atlantaplumbings.com/service/toilet-repair</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://atlantaplumbings.com/locations/buckhead</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -381,6 +381,12 @@
   <url>
     <loc>https://atlantaplumbings.com/locations/newnan</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://atlantaplumbings.com/blog/fix-running-toilet-buckhead-ga</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

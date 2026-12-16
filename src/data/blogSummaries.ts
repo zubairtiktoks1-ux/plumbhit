@@ -10467,6 +10467,35 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
       "Emergency Sewer Plumber",
       "Main Sewer Line Clearing"
     ]
+  },
+  {
+    "id": "fix-running-toilet-buckhead-ga",
+    "slug": "fix-running-toilet-buckhead-ga",
+    "title": "How to Fix a Running Toilet in Buckhead, Atlanta (Flapper, Fill Valve & Luxury Bowl Guide)",
+    "metaTitle": "Fix a Running Toilet in Buckhead GA | Same-Day Plumbers",
+    "metaDescription": "Hearing a running or phantom-flushing toilet in Buckhead? Learn 4 DIY checks for flappers & fill valves plus same-day Buckhead repair: (877) 549-0728.",
+    "publishDate": "2026-12-16",
+    "readTime": "7 min read",
+    "category": "Toilet & Fixture Repair",
+    "author": {
+      "name": "Master Plumber Marcus Vance",
+      "role": "Chief Technical Officer, Atlanta Plumbing Services",
+      "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
+    },
+    "excerpt": "Hearing a phantom flush or constant hissing in your Buckhead bathroom? Learn why North Atlanta Pressure Zone 3 (65–90 PSI), chloramine flapper rot, and proprietary Toto or Kohler tower seals cause running toilets—and how to fix them fast.",
+    "imageUrl": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Licensed Buckhead plumber inspecting running toilet tank fill valve, silicone flapper, and brass shutoff valve",
+    "quickAnswer": {
+      "question": "How do you fix a running toilet in Buckhead, Atlanta?",
+      "answer": "First run a 10-minute food-coloring dye test in the tank: if color seeps into the bowl, replace the warped black-rubber flapper or Kohler/Toto canister gasket with a chloramine-resistant silicone seal. If water overflows the center standpipe, adjust or replace the fill valve and verify home static pressure stays below 80 PSI in Buckhead's 65–90 PSI water zone."
+    },
+    "tags": [
+      "Fix Running Toilet Buckhead",
+      "Buckhead Toilet Repair",
+      "Phantom Flush Toilet",
+      "Buckhead Plumber 30305",
+      "Toto Kohler Toilet Repair"
+    ]
   }
 ];
 

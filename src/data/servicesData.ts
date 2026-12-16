@@ -891,6 +891,10 @@ Atlanta Plumbing Services handles all toilet repairs, flange rebuilds, and high-
       {
         question: 'Is a leaking toilet base dangerous?',
         answer: 'Yes. Water leaking around the base of a toilet means sewage-tainted water is seeping into your subfloor every time you flush. Over time, this rots floor joists and causes major ceiling damage below.'
+      },
+      {
+        question: 'Do you repair running luxury Toto, Kohler, and wall-hung toilets in Buckhead?',
+        answer: 'Yes. We provide same-day running toilet repair across Buckhead (30305, 30319, 30326, 30327, 30342) and all Metro Atlanta—replacing chloramine-swollen flappers, Toto and Kohler canister seals, Fluidmaster PRO45 fill valves, and booster-strained shutoffs with full floor protection.'
       }
     ],
     relatedServiceSlugs: ['bathroom-plumbing', 'drain-cleaning', 'plumbing-repair'],

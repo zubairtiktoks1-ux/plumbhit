@@ -100,6 +100,7 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'low-water-pressure-causes-and-fixes'
   ],
   'toilet-repair': [
+    'fix-running-toilet-buckhead-ga',
     'how-to-fix-running-toilet-diy-vs-pro',
     'how-to-choose-best-toilet-for-atlanta-home',
     'best-ways-to-avoid-drain-clogs'
@@ -235,7 +236,8 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
   'home-repiping-companies-pex-repipe-atlanta-ga-guide': { primary: 'repiping', secondary: 'pipe-repair' },
   'book-under-slab-leak-detection-rental-home-atlanta': { primary: 'leak-detection', secondary: 'repiping' },
   'who-installs-toilet-partitions-atlanta-commercial-restrooms': { primary: 'commercial-plumbing', secondary: 'toilet-repair' },
-  'sewage-backup-who-to-call-atlanta-ga': { primary: 'emergency-plumbing', secondary: 'sewer-repair' }
+  'sewage-backup-who-to-call-atlanta-ga': { primary: 'emergency-plumbing', secondary: 'sewer-repair' },
+  'fix-running-toilet-buckhead-ga': { primary: 'toilet-repair', secondary: 'bathroom-plumbing' }
 };
 
 /**

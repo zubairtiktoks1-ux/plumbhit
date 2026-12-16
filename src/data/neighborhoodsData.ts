@@ -133,6 +133,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     housingTypes: 'Multi-million dollar luxury estates, historic Tudor homes, custom new builds, and upscale gated communities.',
     commonPlumbingIssues: [
       'Tree root intrusion in long sewer main laterals from mature oak trees',
+      'Running or phantom-flushing Toto/Kohler toilets from chloramines & 65–90 PSI fill-valve strain',
       'Complex hot water recirculating pump failures causing long hot water waits',
       'Low pressure in multi-head custom thermostatic luxury showers',
       'Underground main water supply line leaks in long estate driveways'
@@ -173,6 +174,10 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'Why does it take so long to get hot water to my Buckhead master bath?',
         answer: 'Large homes often require a dedicated hot water recirculation pump. If your pump fails, water cools in long pipe runs. We repair and install smart instant hot water loops.'
+      },
+      {
+        question: 'Can you fix a running toilet in Buckhead the same day, including Toto or Kohler units?',
+        answer: 'Yes. We provide same-day Buckhead toilet repair across 30305, 30319, 30326, 30327, and 30342—rebuilding chloramine-damaged flappers, Kohler/Toto canister seals, Fluidmaster PRO45 fill valves, and 1/4-turn shutoffs while verifying static pressure stays below 80 PSI.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
