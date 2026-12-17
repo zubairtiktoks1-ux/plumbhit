@@ -17,11 +17,11 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
     'how-much-does-a-plumber-cost-in-atlanta'
   ],
   'plumbing-repair': [
+    'georgia-plumbing-permits-when-required',
     'how-to-compare-free-plumbing-quotes-atlanta-written-estimates',
     'annual-plumbing-service-agreement-inspection-atlanta',
     'common-plumbing-problems-in-atlanta-homes',
-    'how-much-does-a-plumber-cost-in-atlanta',
-    'georgia-plumbing-permits-when-required'
+    'how-much-does-a-plumber-cost-in-atlanta'
   ],
   'drain-cleaning': [
     'why-toilet-bubbles-when-shower-drains-atlanta',
@@ -127,6 +127,7 @@ const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
   ],
   'gas-line-repair': [
     'gas-line-leak-safety-and-repair-guide',
+    'georgia-plumbing-permits-when-required',
     'tankless-vs-tank-water-heaters-atlanta',
     'emergency-water-shutoff-valve-types-and-locations'
   ],

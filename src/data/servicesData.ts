@@ -138,6 +138,10 @@ We don't do temporary patches. We diagnose root causes using advanced acoustic l
       {
         question: 'How do I know if my water pressure is too high?',
         answer: 'Standard residential water pressure in Atlanta should sit between 45 and 65 PSI. If your pressure gauge reads above 80 PSI, your Pressure Reducing Valve (PRV) may have failed, putting your appliances and pipes at risk of bursting.'
+      },
+      {
+        question: 'How do I know if a plumbing repair needs a permit in Georgia?',
+        answer: 'Under Georgia’s 2024 IPC amendments, routine like-for-like repairs—clearing drains, rebuilding toilets, replacing faucets, or patching minor accessible leaks—do not require a permit. You DO need a Georgia State-Licensed Master Plumber to pull a permit for water heater replacements, gas line work, whole-home repiping, under-slab reroutes, or main water and sewer lateral replacements.'
       }
     ],
     relatedServiceSlugs: ['emergency-plumbing', 'leak-detection', 'pipe-repair', 'faucet-repair'],

@@ -15,7 +15,7 @@ import { findServiceBySlug } from './src/pages/ServiceDetailPage';
 import { findNeighborhoodBySlug } from './src/pages/LocationDetailPage';
 
 const BASE_URL = 'https://atlantaplumbings.com';
-const SITE_LASTMOD = '2026-12-16';
+const SITE_LASTMOD = '2026-12-17';
 const BLOG_POSTS_PER_PAGE = 18;
 
 interface RouteResolution {

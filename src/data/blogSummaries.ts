@@ -774,24 +774,31 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
   {
     "id": "georgia-plumbing-permits-when-required",
     "slug": "georgia-plumbing-permits-when-required",
-    "title": "When Do You Need a Plumbing Permit in Atlanta & Fulton County?",
-    "metaTitle": "Georgia Plumbing Permits Guide | Atlanta & Fulton Code",
-    "metaDescription": "Do you need a permit for a water heater or remodel in Atlanta GA? Learn Georgia codes, permit costs, and master plumber rules. Call (877) 549-0728.",
-    "publishDate": "2026-08-28",
-    "readTime": "6 min read",
+    "title": "How to Know If a Plumbing Repair Needs a Permit in Georgia (2026 Rulebook)",
+    "metaTitle": "Does a Plumbing Repair Need a Permit in Georgia? (2026)",
+    "metaDescription": "Unsure if a Georgia plumbing repair needs a permit? Check our 5-step 2024 IPC rulebook for spot fixes, water heaters, gas & sewer lines: (877) 549-0728.",
+    "publishDate": "2026-12-17",
+    "readTime": "8 min read",
     "category": "Homeowner Advice",
     "author": {
       "name": "Master Plumber Marcus Vance",
       "role": "Chief Technical Officer, Atlanta Plumbing Services",
       "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
     },
-    "excerpt": "Navigating Georgia plumbing codes and municipal permits. Learn which plumbing projects require official permits and why licensed master plumbers must pull them.",
+    "excerpt": "Stop guessing whether a plumbing repair requires a Georgia building permit. Use this 5-step decision rulebook based on Georgia's 2024 IPC amendments, O.C.G.A. § 43-14 licensing rules, and local City of Atlanta & county portals.",
     "imageUrl": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Licensed master plumber architectural blueprints, Georgia plumbing permits, and municipal inspection checklist",
     "quickAnswer": {
-      "question": "When is a plumbing permit legally required in Atlanta, Fulton, and DeKalb counties?",
-      "answer": "Under Georgia State Amendments to the 2024 IPC, permits are required for all water heater replacements, tankless conversions, whole-home repiping, main water or sewer lateral replacements, new gas piping, and fixture relocations. Like-for-like faucet, toilet, and drain-clearing repairs do not require permits."
-    }
+      "question": "How do you know if a plumbing repair needs a permit in Georgia?",
+      "answer": "Under Georgia's 2024 IPC amendments (Rule 110-11-1), routine like-for-like maintenance—snaking drains, swapping faucets, rebuilding toilets, replacing P-traps, or patching a minor exposed leak—does not require a permit. You DO need a Georgia State-Licensed Master Plumber to pull a permit for water heater replacements, gas line repairs, main water or sewer lateral work, whole-home repiping, or relocating drains and fixtures."
+    },
+    "tags": [
+      "Georgia Plumbing Permit",
+      "Plumbing Repair Permit Georgia",
+      "2024 IPC Georgia Rules",
+      "OCGA 43-14 Master Plumber",
+      "Atlanta Plumbing Inspection"
+    ]
   },
   {
     "id": "high-water-bill-no-visible-leak-causes-diagnosis",
