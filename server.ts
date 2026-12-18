@@ -491,6 +491,8 @@ async function startServer() {
     // Redirect alternate service URLs for the open-now landing page
     if (
       [
+        '/plumber-atlanta',
+        '/plumber-atlanta/',
         '/service/plumber-atlanta-open-now',
         '/service/plumber-atlanta-open-now/',
         '/services/plumber-atlanta-open-now',
@@ -498,6 +500,11 @@ async function startServer() {
       ].includes(pathWithoutQuery.toLowerCase())
     ) {
       return res.redirect(301, `/plumber-atlanta-open-now${query}`);
+    }
+
+    // Redirect legacy /locations/midtown alias to canonical /locations/midtown-atlanta
+    if (['/locations/midtown', '/locations/midtown/'].includes(pathWithoutQuery.toLowerCase())) {
+      return res.redirect(301, `/locations/midtown-atlanta${query}`);
     }
 
     // Trailing slash redirect for any non-root path

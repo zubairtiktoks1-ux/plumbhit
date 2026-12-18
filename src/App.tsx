@@ -139,6 +139,14 @@ export function App() {
             <ServiceDetailPage />
           </Route>
 
+          <Route path="/plumber-atlanta">
+            <Redirect to="/plumber-atlanta-open-now" replace />
+          </Route>
+
+          <Route path="/plumber-atlanta/">
+            <Redirect to="/plumber-atlanta-open-now" replace />
+          </Route>
+
           <Route path="/plumber-atlanta-open-now">
             <PlumberAtlantaOpenNowPage />
           </Route>
@@ -173,6 +181,14 @@ export function App() {
 
           <Route path="/service-area/:slug">
             <LocationSlugRedirect />
+          </Route>
+
+          <Route path="/locations/midtown">
+            <Redirect to="/locations/midtown-atlanta" replace />
+          </Route>
+
+          <Route path="/locations/midtown/">
+            <Redirect to="/locations/midtown-atlanta" replace />
           </Route>
 
           <Route path="/locations/:slug">

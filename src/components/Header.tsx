@@ -65,8 +65,11 @@ export const Header: React.FC = () => {
               <ChevronDown className="w-4 h-4 text-slate-400" />
             </button>
 
-            {isServicesHover && (
-              <div className="absolute top-full left-0 w-[560px] bg-white border border-slate-200 rounded-2xl shadow-xl p-4 animate-fade-in z-50 space-y-2">
+            <div
+              className={`absolute top-full left-0 w-[560px] bg-white border border-slate-200 rounded-2xl shadow-xl p-4 z-50 space-y-2 transition-opacity duration-150 ${
+                isServicesHover ? 'opacity-100 visible pointer-events-auto' : 'opacity-0 invisible pointer-events-none'
+              }`}
+            >
                 <div className="text-[11px] uppercase tracking-wider text-slate-400 font-bold px-3 py-1 border-b border-slate-100 flex items-center justify-between">
                   <span>Atlanta Plumbing Services</span>
                   <span className="text-emerald-600">{SERVICES_DATA.length} Services + 24h Open Now</span>
@@ -95,8 +98,7 @@ export const Header: React.FC = () => {
                 >
                   View All {SERVICES_DATA.length} Services →
                 </Link>
-              </div>
-            )}
+            </div>
           </div>
 
           {/* Service Areas Dropdown */}
@@ -114,8 +116,11 @@ export const Header: React.FC = () => {
               <ChevronDown className="w-4 h-4 text-slate-400" />
             </button>
 
-            {isAreasHover && (
-              <div className="absolute top-full left-0 w-[640px] bg-white border border-slate-200 rounded-2xl shadow-xl p-4 animate-fade-in z-50 space-y-2">
+            <div
+              className={`absolute top-full left-0 w-[640px] bg-white border border-slate-200 rounded-2xl shadow-xl p-4 z-50 space-y-2 transition-opacity duration-150 ${
+                isAreasHover ? 'opacity-100 visible pointer-events-auto' : 'opacity-0 invisible pointer-events-none'
+              }`}
+            >
                 <div className="text-[11px] uppercase tracking-wider text-slate-400 font-bold px-3 py-1 border-b border-slate-100 flex items-center justify-between">
                   <span>Atlanta Neighborhoods &amp; Suburbs</span>
                   <span className="text-emerald-600">{NEIGHBORHOODS_DATA.length} Locations</span>
@@ -138,8 +143,7 @@ export const Header: React.FC = () => {
                 >
                   View All {NEIGHBORHOODS_DATA.length} Service Zones →
                 </Link>
-              </div>
-            )}
+            </div>
           </div>
 
           <Link

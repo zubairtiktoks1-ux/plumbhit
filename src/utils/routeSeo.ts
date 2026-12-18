@@ -31,9 +31,9 @@ import { MetaTagProps } from './seoHelper';
 
 export const STATIC_ROUTE_SEO = {
   home: (): MetaTagProps => ({
-    title: '24/7 Emergency Plumber Atlanta GA | 25-Min Local Dispatch',
+    title: '24/7 Emergency Plumber Atlanta GA | Same-Day Local Service',
     description:
-      'Need a 24/7 emergency plumber in Atlanta? 25–35 min dispatch for burst pipes, drains, water heaters & gas leaks—written quotes first: (877) 549-0728.',
+      '24/7 emergency plumber in Atlanta open now for burst pipes, drains, water heaters & gas leaks. 25–35 min dispatch & free written quote: (877) 549-0728.',
     canonicalUrl: BASE_URL,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -115,9 +115,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   plumberOpenNow: (): MetaTagProps => ({
-    title: 'Plumber Atlanta Open Now | Live 24/7 Dispatch (25 Min)',
+    title: 'Plumber in Atlanta Open Now | 24/7 Dispatch in 25–35 Min',
     description:
-      'Need a plumber in Atlanta open now? Call (877) 549-0728 for live 24/7 night & weekend availability—25–35 min arrival & written quotes upfront.',
+      'Need a plumber in Atlanta open right now? 24/7 local dispatch arrives in 25–35 min for urgent leaks, drains & water heaters. Free quote: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/plumber-atlanta-open-now`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',

@@ -1403,7 +1403,7 @@ export const BLOG_SUMMARIES: BlogPostSummary[] = [
     "slug": "tankless-vs-tank-water-heater-2026-cost-comparison-atlanta",
     "title": "Tankless Water Heater Cost vs. Tank in Atlanta, GA (2026 Price Guide)",
     "metaTitle": "Tankless vs Tank Water Heater Cost Atlanta GA (2026 Guide)",
-    "metaDescription": "Compare 2026 Atlanta tankless vs. 50-gal tank install costs ($1,650–$4,600+), 3/4\" gas line sizing, permits & written quotes: (877) 549-0728.",
+    "metaDescription": "Compare 2026 Atlanta water heater install costs: $1,650–$2,650 tank vs. $2,800–$4,600+ tankless, permits & free written quotes: (877) 549-0728.",
     "publishDate": "2026-01-11",
     "readTime": "9 min read",
     "category": "Water Heaters & Tanks",
