@@ -1568,6 +1568,10 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
       {
         question: 'How fast can a plumber reach my home near Kennesaw Mountain or KSU?',
         answer: 'Our mobile plumbing units stationed along Cobb Parkway (US-41) and Chastain Road arrive in 25 to 35 minutes for emergency calls.'
+      },
+      {
+        question: 'Who offers the fastest emergency plumbing response times in Kennesaw, GA?',
+        answer: 'Atlanta Plumbing Services provides 25–35 minute average emergency arrival across Kennesaw ZIP codes 30144, 30152, and 30156 by staging stocked mobile service trucks directly along Cobb Parkway (US-41) and Chastain Road rather than dispatching from inside I-285. Call (877) 549-0728 24/7 for live local dispatch.'
       }
     ],
     imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',

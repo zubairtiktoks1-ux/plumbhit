@@ -49,6 +49,7 @@ const ATLANTA_ZONES = [
       { name: 'Roswell', slug: 'roswell' },
       { name: 'Alpharetta', slug: 'alpharetta' },
       { name: 'Marietta', slug: 'marietta' },
+      { name: 'Kennesaw', slug: 'kennesaw' },
       { name: 'Smyrna', slug: 'smyrna' }
     ]
   },

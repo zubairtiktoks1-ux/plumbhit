@@ -10,11 +10,11 @@ import { DIAGNOSTIC_SCENARIOS, DiagnosticScenario } from '../components/Interact
 const SERVICE_BLOG_MAPPING: Record<string, string[]> = {
   'emergency-plumbing': [
     'sewage-backup-who-to-call-atlanta-ga',
+    'fastest-plumbing-response-times-kennesaw-ga',
     'after-hours-and-weekend-plumber-atlanta-open-now-guide',
     'signs-you-need-emergency-plumbing-repair',
     'emergency-water-shutoff-valve-types-and-locations',
-    'how-to-prevent-frozen-pipes-in-georgia',
-    'how-much-does-a-plumber-cost-in-atlanta'
+    'how-to-prevent-frozen-pipes-in-georgia'
   ],
   'plumbing-repair': [
     'georgia-plumbing-permits-when-required',
@@ -238,7 +238,8 @@ const BLOG_PRIMARY_SERVICE_MAPPING: Record<string, { primary: string; secondary?
   'book-under-slab-leak-detection-rental-home-atlanta': { primary: 'leak-detection', secondary: 'repiping' },
   'who-installs-toilet-partitions-atlanta-commercial-restrooms': { primary: 'commercial-plumbing', secondary: 'toilet-repair' },
   'sewage-backup-who-to-call-atlanta-ga': { primary: 'emergency-plumbing', secondary: 'sewer-repair' },
-  'fix-running-toilet-buckhead-ga': { primary: 'toilet-repair', secondary: 'bathroom-plumbing' }
+  'fix-running-toilet-buckhead-ga': { primary: 'toilet-repair', secondary: 'bathroom-plumbing' },
+  'fastest-plumbing-response-times-kennesaw-ga': { primary: 'emergency-plumbing', secondary: 'plumbing-repair' }
 };
 
 /**
