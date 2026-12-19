@@ -53,7 +53,7 @@ export const PrivacyPage: React.FC = () => {
               1. Overview &amp; Entity Scope
             </h2>
             <p>
-              {BUSINESS_INFO.name} (operating <strong>atlantaplumbings.com</strong>) respects your privacy and safeguards personal information shared via telephone ({BUSINESS_INFO.phone}) or online quote forms. This Privacy Policy describes what information we collect, how it supports Metro Atlanta emergency and scheduled plumbing dispatch, and how you can manage your privacy rights.
+              {BUSINESS_INFO.name} (operating <strong>atlantaplumbings.com</strong>) respects your privacy and safeguards personal information shared via telephone (<a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 font-bold underline hover:text-emerald-600">{BUSINESS_INFO.phone}</a>) or online quote forms. This Privacy Policy describes what information we collect, how it supports Metro Atlanta emergency and scheduled plumbing dispatch, and how you can manage your privacy rights.
             </p>
           </section>
 
@@ -100,7 +100,7 @@ export const PrivacyPage: React.FC = () => {
               4. Telephone &amp; SMS Dispatch Communications (TCPA)
             </h2>
             <p>
-              By calling {BUSINESS_INFO.phone} or submitting an estimate request on {BUSINESS_INFO.name}, you consent to receive service-related calls and SMS dispatch confirmations from our Atlanta dispatch desk and assigned licensed technician at the number provided. You may reply "STOP" to any SMS notification at any time to opt out.
+              By calling <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 font-bold underline hover:text-emerald-600">{BUSINESS_INFO.phone}</a> or submitting an estimate request on {BUSINESS_INFO.name}, you consent to receive service-related calls and SMS dispatch confirmations from our Atlanta dispatch desk and assigned licensed technician at the number provided. You may reply "STOP" to any SMS notification at any time to opt out.
             </p>
           </section>
 
@@ -133,7 +133,7 @@ export const PrivacyPage: React.FC = () => {
               </div>
               <div className="flex items-center gap-2">
                 <PhoneCall className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span>Phone: {BUSINESS_INFO.phone}</span>
+                <span>Phone: <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 font-bold underline hover:text-emerald-600">{BUSINESS_INFO.phone}</a></span>
               </div>
               <div className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-emerald-600 shrink-0" />

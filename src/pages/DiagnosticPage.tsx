@@ -187,7 +187,7 @@ export const DiagnosticPage: React.FC = () => {
             </div>
 
             <a
-              href={`tel:${BUSINESS_INFO.formattedPhone}`}
+              href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
               className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-2xl shadow-xl flex items-center gap-3 text-base sm:text-lg transition-all active:scale-95 shrink-0"
             >
               <Phone className="w-5 h-5 text-white animate-bounce" />

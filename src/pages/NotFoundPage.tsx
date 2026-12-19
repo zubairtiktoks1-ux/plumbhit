@@ -68,7 +68,7 @@ export const NotFoundPage: React.FC = () => {
               Our emergency dispatchers are standing by 24/7 across Metro Atlanta with 30-minute average response times.
             </p>
             <a
-              href={`tel:${BUSINESS_INFO.formattedPhone}`}
+              href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
               className="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-black py-3 px-6 rounded-xl text-sm transition-transform active:scale-95 shadow-md"
             >
               <Phone className="w-4 h-4 text-slate-900" />

@@ -105,7 +105,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
                 Call{' '}
                 <a
-                  href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                  href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                   className="text-emerald-400 font-bold underline underline-offset-4 hover:text-emerald-300"
                 >
                   {BUSINESS_INFO.phone}
@@ -115,7 +115,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-3 pt-2">
                 <a
-                  href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                  href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                   className="inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-7 py-4 rounded-xl shadow-lg shadow-emerald-600/25 transition-all active:scale-95 text-base"
                 >
                   <Phone className="w-5 h-5" />
@@ -125,7 +125,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                   href="/quote"
                   className="inline-flex items-center justify-center gap-2 bg-blue-900 hover:bg-blue-800 border border-blue-700 text-white font-bold px-6 py-4 rounded-xl transition-colors text-sm"
                 >
-                  <span>Request No-Obligation Quote</span>
+                  <span>Free Written Quote</span>
                   <ArrowRight className="w-4 h-4 text-emerald-400" />
                 </Link>
                 <Link
@@ -152,7 +152,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                   <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                     Skip voicemail trees and check real-time technician availability across Atlanta and surrounding Fulton, DeKalb, Cobb, and Gwinnett neighborhoods by calling{' '}
                     <a
-                      href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                      href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                       className="text-white font-bold hover:text-emerald-400 underline"
                     >
                       {BUSINESS_INFO.phone}
@@ -286,7 +286,14 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
               <Link href="/quote" className="text-blue-800 font-semibold underline hover:text-blue-600">
                 written plumbing estimate
               </Link>{' '}
-              at {BUSINESS_INFO.phone}.
+              at{' '}
+              <a
+                href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
+                className="text-emerald-700 font-bold underline hover:text-emerald-600"
+              >
+                {BUSINESS_INFO.phone}
+              </a>
+              .
             </p>
           </div>
         </div>
@@ -324,7 +331,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                 <Link href="/service/leak-detection" className="text-blue-900 hover:text-blue-700 underline">
                   Explore Water Leak Detection →
                 </Link>
-                <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
+                <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
                   Call {BUSINESS_INFO.phone}
                 </a>
               </div>
@@ -357,7 +364,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                 <Link href="/service/pipe-repair" className="text-blue-900 hover:text-blue-700 underline">
                   View Pipe Repair Services →
                 </Link>
-                <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
+                <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
                   Call {BUSINESS_INFO.phone}
                 </a>
               </div>
@@ -385,7 +392,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                 <Link href="/service/drain-cleaning" className="text-blue-900 hover:text-blue-700 underline">
                   See Drain Cleaning in Atlanta →
                 </Link>
-                <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
+                <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
                   Call {BUSINESS_INFO.phone}
                 </a>
               </div>
@@ -411,7 +418,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                 <Link href="/service/toilet-repair" className="text-blue-900 hover:text-blue-700 underline">
                   Explore Toilet Repair &amp; Replacement →
                 </Link>
-                <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
+                <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
                   Call {BUSINESS_INFO.phone}
                 </a>
               </div>
@@ -445,7 +452,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                 <Link href="/service/water-heater-repair" className="text-blue-900 hover:text-blue-700 underline">
                   Read Water Heater Repair Details →
                 </Link>
-                <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
+                <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
                   Call {BUSINESS_INFO.phone}
                 </a>
               </div>
@@ -481,7 +488,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
                 <Link href="/service/sewer-line-replacement" className="text-blue-900 hover:text-blue-700 underline">
                   Sewer Line Replacement →
                 </Link>
-                <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
+                <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 hover:text-emerald-600">
                   Call {BUSINESS_INFO.phone}
                 </a>
               </div>
@@ -505,7 +512,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
           </p>
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
             Instead of guessing from static online listings, calling{' '}
-            <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-blue-900 font-bold underline">
+            <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-blue-900 font-bold underline">
               {BUSINESS_INFO.phone}
             </a>{' '}
             lets you check live technician availability for your exact Atlanta ZIP code—whether you need urgent after-hours stabilization tonight or the next open same-day arrival window.
@@ -558,7 +565,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
               Metro Atlanta service areas directory
             </Link>
             , or call{' '}
-            <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 font-bold underline">
+            <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 font-bold underline">
               {BUSINESS_INFO.phone}
             </a>{' '}
             with your address or ZIP code to confirm open dispatch nearby.
@@ -660,14 +667,20 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
       <section className="py-16 bg-gradient-to-r from-blue-950 via-slate-900 to-blue-950 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <h2 className="text-3xl sm:text-4xl font-black tracking-tight">
-            Need a Plumber in Atlanta Open Now? Call {BUSINESS_INFO.phone}
+            Need a Plumber in Atlanta Open Now? Call{' '}
+            <a
+              href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
+              className="text-emerald-400 hover:text-emerald-300 underline underline-offset-4"
+            >
+              {BUSINESS_INFO.phone}
+            </a>
           </h2>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
             Don&apos;t let an active leak, backed-up sewer line, or broken water heater cause avoidable water damage while waiting on email forms. Speak with our Atlanta dispatch desk right now to check live technician availability near you.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
             <a
-              href={`tel:${BUSINESS_INFO.formattedPhone}`}
+              href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-8 py-4 rounded-xl shadow-xl shadow-emerald-600/25 transition-all active:scale-95 text-base"
             >
               <Phone className="w-5 h-5" />

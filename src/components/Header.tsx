@@ -16,7 +16,7 @@ export const Header: React.FC = () => {
       {/* Top Emergency Bar */}
       <div className="bg-emerald-600 text-white py-2 px-4 sm:px-8 flex justify-between items-center text-xs font-bold uppercase tracking-widest">
         <span className="truncate">24/7 Emergency Plumbing Services in Metro Atlanta • 25–35 Min Dispatch</span>
-        <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="flex items-center gap-2 shrink-0 hover:text-emerald-100">
+        <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="flex items-center gap-2 shrink-0 hover:text-emerald-100">
           <Phone className="w-3.5 h-3.5" />
           <span>{BUSINESS_INFO.phone}</span>
         </a>
@@ -201,7 +201,7 @@ export const Header: React.FC = () => {
             Request Quote
           </Link>
           <a
-            href={`tel:${BUSINESS_INFO.formattedPhone}`}
+            href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
             className="bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-2.5 rounded-full text-xs font-bold shadow-lg shadow-emerald-600/20 transition-all active:scale-95 flex items-center gap-1.5"
           >
             <Phone className="w-3.5 h-3.5 text-white animate-pulse" />
@@ -223,7 +223,7 @@ export const Header: React.FC = () => {
         <div className="lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3 animate-fade-in">
           <div className="pb-3 border-b border-slate-200">
             <a
-              href={`tel:${BUSINESS_INFO.formattedPhone}`}
+              href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
               className="w-full bg-emerald-600 text-white font-bold py-3.5 px-4 rounded-xl text-sm flex items-center justify-center gap-2 text-center shadow-lg"
             >
               <Phone className="w-4 h-4" />

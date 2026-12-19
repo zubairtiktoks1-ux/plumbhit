@@ -49,9 +49,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   services: (): MetaTagProps => ({
-    title: 'Plumbing Services Atlanta GA | 19 Licensed Solutions',
+    title: 'Atlanta Plumbing Services | 19 Fixes & Free Written Quote',
     description:
-      'Licensed Atlanta plumbing services for burst leaks, clogged drains, toilets, gas lines, repiping & water heaters. Clear written quotes first: (877) 549-0728.',
+      'Browse 19 licensed Atlanta plumbing services: leaks, drains, water heaters, gas & sewer repair. 24/7 dispatch & free written quote: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/services`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
@@ -135,9 +135,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   quote: (): MetaTagProps => ({
-    title: 'Free Plumbing Quote & Written Estimate | Atlanta GA 24/7',
+    title: 'Free Plumbing Estimate Atlanta | Plumbers With Free Quotes',
     description:
-      'Get a free plumbing quote in Atlanta today. Compare written on-site estimates from GA-licensed master plumbers—call (877) 549-0728 or book online.',
+      'Atlanta plumbers with free quotes: get a free plumbing estimate & itemized written quote online or call 24/7 dispatch (25–35 min): (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/quote`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',

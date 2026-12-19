@@ -140,7 +140,7 @@ export const SEOContentBlock: React.FC = () => {
           </div>
 
           <a
-            href={`tel:${BUSINESS_INFO.formattedPhone}`}
+            href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
             className="bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-4 px-8 rounded-2xl shadow-lg flex items-center gap-3 text-base sm:text-lg shrink-0 transition-transform active:scale-95"
           >
             <Phone className="w-5 h-5 text-white" />

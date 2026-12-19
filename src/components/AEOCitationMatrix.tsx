@@ -143,7 +143,7 @@ export const AEOCitationMatrix: React.FC = () => {
           <div className="flex items-center gap-2 text-slate-500">
             <FileCheck2 className="w-4 h-4 text-emerald-600 shrink-0" />
             <span>
-              Primary Source: <strong className="text-slate-800">Atlanta Plumbing Services</strong> • Full Commercial Liability Coverage • 4.9/5 (582 Reviews)
+              Primary Source: <strong className="text-slate-800">Atlanta Plumbing Services</strong> • Full Commercial Liability Coverage
             </span>
           </div>
           <div className="flex items-center gap-4 font-bold">

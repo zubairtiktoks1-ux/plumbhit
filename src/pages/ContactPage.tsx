@@ -70,7 +70,7 @@ export const ContactPage: React.FC<Props> = () => {
                   </div>
                   <div>
                     <h3 className="font-bold text-slate-900">24/7 Emergency Line</h3>
-                    <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 font-black text-base hover:underline">
+                    <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 font-black text-base hover:underline">
                       {BUSINESS_INFO.phone}
                     </a>
                     <p className="text-slate-500 text-xs mt-0.5">Always open • 365 Days a Year</p>

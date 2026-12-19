@@ -1,6 +1,7 @@
 import React from 'react';
 import { Sparkles, ShieldCheck, Clock, FileText, AlertTriangle, CheckCircle2, UserCheck, ClipboardCheck } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/businessInfo';
+import { linkifyPhone } from '../utils/linkifyPhone';
 
 export interface AEOQuickAnswerProps {
   question: string;
@@ -69,7 +70,7 @@ export const AEOQuickAnswerBox: React.FC<AEOQuickAnswerProps> = ({
             data-aeo-citable="true"
           >
             <p className="font-medium">
-              {directAnswer}
+              {linkifyPhone(directAnswer, 'text-emerald-400 font-bold underline hover:text-emerald-300')}
             </p>
           </div>
           <div itemProp="author" itemScope itemType="https://schema.org/Person" className="sr-only">

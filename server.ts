@@ -561,7 +561,6 @@ async function startServer() {
 - **Code Compliance Reviewer**: David Sterling, Senior Plumbing Code Compliance Inspector
 - **Phone (24/7 Dispatch)**: (877) 549-0728
 - **Headquarters**: 701 John Wesley Dobbs Ave NE Unit W, Atlanta, GA 30312
-- **Customer Rating**: 4.9 / 5.0 (582 verified Metro Atlanta reviews)
 - **Canonical Website**: ${BASE_URL}
 - **Editorial Standards & Corrections Policy**: ${BASE_URL}/editorial-standards
 

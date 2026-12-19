@@ -190,7 +190,7 @@ export const AboutPage: React.FC = () => {
 
           <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
             <a
-              href={`tel:${BUSINESS_INFO.formattedPhone}`}
+              href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
               className="bg-white text-emerald-800 hover:bg-emerald-50 px-6 py-3.5 rounded-2xl text-xs font-black shadow-md transition-all flex items-center justify-center gap-2"
             >
               <Phone className="w-4 h-4 text-emerald-700" />

@@ -216,7 +216,7 @@ export const generateLocalBusinessSchema = () => {
       },
       {
         '@type': 'CommunicateAction',
-        'target': `tel:${BUSINESS_INFO.formattedPhone}`,
+        'target': `tel:+1${BUSINESS_INFO.formattedPhone}`,
         'name': 'Call 24/7 Emergency Dispatch'
       }
     ],

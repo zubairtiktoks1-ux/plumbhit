@@ -53,7 +53,7 @@ export const Hero: React.FC = () => {
             {/* Action Buttons */}
             <div className="flex flex-col sm:flex-row gap-3 mb-4">
               <a
-                href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                 className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-7 rounded-xl shadow-lg shadow-emerald-600/20 text-center transition-all flex items-center justify-center gap-2 text-lg whitespace-nowrap"
               >
                 <Phone className="w-5 h-5 text-white" />
@@ -129,7 +129,7 @@ export const Hero: React.FC = () => {
                 </div>
 
                 <a
-                  href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                  href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                   className="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-extrabold py-4 rounded-xl shadow-xl shadow-emerald-500/20 text-base transition-colors flex items-center justify-center gap-2"
                 >
                   <Phone className="w-5 h-5 text-slate-900" />

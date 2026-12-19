@@ -7,7 +7,7 @@ import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-white border-t border-slate-200 text-slate-600 pt-16 pb-24 sm:pb-16">
+    <footer className="bg-white border-t border-slate-200 text-slate-600 pt-16 pb-28 sm:pb-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-200">
           {/* Col 1: Business Identity & Contact */}
@@ -41,7 +41,7 @@ export const Footer: React.FC = () => {
                 <Phone className="w-4 h-4 text-emerald-600 shrink-0" />
                 <span>
                   <strong>24/7 Emergency Line:</strong>{' '}
-                  <a href={`tel:${BUSINESS_INFO.formattedPhone}`} className="text-blue-900 hover:underline font-bold">
+                  <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-blue-900 hover:underline font-bold">
                     {BUSINESS_INFO.phone}
                   </a>
                 </span>
@@ -130,6 +130,15 @@ export const Footer: React.FC = () => {
               Service Areas
             </p>
             <ul className="space-y-2 text-xs font-medium">
+              <li>
+                <Link
+                  href="/"
+                  className="hover:text-blue-900 transition-colors flex items-center gap-1.5 font-bold text-blue-900"
+                >
+                  <span className="w-1.5 h-1.5 rounded-full bg-blue-700" />
+                  <span>Plumber Atlanta (Metro Hub)</span>
+                </Link>
+              </li>
               {[
                 'buckhead',
                 'midtown-atlanta',

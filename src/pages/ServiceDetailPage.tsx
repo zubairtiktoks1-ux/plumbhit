@@ -164,7 +164,7 @@ export const ServiceDetailPage: React.FC = () => {
               {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-4">
                 <a
-                  href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                  href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                   className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-2xl shadow-xl flex items-center justify-center gap-2 text-base sm:text-lg transition-all active:scale-95"
                 >
                   <Phone className="w-5 h-5 text-white" />
@@ -214,7 +214,7 @@ export const ServiceDetailPage: React.FC = () => {
 
                 <div className="pt-2 flex flex-col gap-2">
                   <a
-                    href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                    href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                     className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-2xl flex items-center justify-center gap-2 text-sm transition-all shadow-lg"
                   >
                     <Phone className="w-4 h-4 text-white" />
@@ -597,7 +597,7 @@ export const ServiceDetailPage: React.FC = () => {
 
                 <div className="space-y-2.5 pt-2">
                   <a
-                    href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                    href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                     className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-4 rounded-xl shadow-lg text-sm flex items-center justify-center gap-2 transition-all active:scale-95 uppercase tracking-wide"
                   >
                     <Phone className="w-4 h-4 text-white" />

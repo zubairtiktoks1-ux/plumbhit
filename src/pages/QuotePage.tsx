@@ -30,7 +30,7 @@ export const QuotePage: React.FC = () => {
 
           <div className="pt-2">
             <a
-              href={`tel:${BUSINESS_INFO.formattedPhone}`}
+              href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
               className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold px-6 py-3 rounded-xl text-sm shadow-lg transition-transform active:scale-95"
             >
               <Phone className="w-4 h-4" />
@@ -41,7 +41,18 @@ export const QuotePage: React.FC = () => {
 
         {/* Content Grid: Form + Side Benefits */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          <div className="lg:col-span-8">
+          <div className="lg:col-span-8 space-y-4">
+            <div className="bg-emerald-50 border border-emerald-200 rounded-2xl px-5 py-3.5 text-xs sm:text-sm text-emerald-950 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <p className="leading-relaxed">
+                <strong>Free written quote before work begins:</strong> share your issue below for same-day Metro Atlanta scheduling (25–35 min emergency dispatch).
+              </p>
+              <a
+                href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
+                className="text-emerald-800 hover:text-emerald-700 font-black underline whitespace-nowrap shrink-0"
+              >
+                Call {BUSINESS_INFO.phone}
+              </a>
+            </div>
             <FreeQuoteWidget
               title="Atlanta Plumbing Quote Request"
               subtitle="Get connected with licensed plumbers in Metro Atlanta for fast same-day service and clear written on-site estimates."
@@ -93,7 +104,7 @@ export const QuotePage: React.FC = () => {
                 For active pipe bursts, major sewer backups, or gas leaks, call our emergency hotline immediately rather than waiting for an online response.
               </p>
               <a
-                href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                 className="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-black py-3 px-4 rounded-xl text-xs text-center block transition-colors"
               >
                 Call Dispatch: {BUSINESS_INFO.phone}

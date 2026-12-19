@@ -641,7 +641,7 @@ export const InteractiveDiagnosticTool: React.FC = () => {
           {/* Direct CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
             <a
-              href={`tel:${BUSINESS_INFO.formattedPhone}`}
+              href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
               className="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-xl flex items-center justify-center gap-2 text-sm shadow-lg transition-all active:scale-95"
             >
               <Phone className="w-4 h-4 text-white animate-pulse" />

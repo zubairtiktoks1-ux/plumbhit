@@ -8,7 +8,7 @@ const RAW_SERVICES_DATA: ServiceItem[] = [
     title: 'Emergency Plumbing Service Atlanta GA',
     h1Header: 'Emergency Plumbing Services & Same-Day Crisis Dispatch in Atlanta, GA',
     metaTitle: 'Emergency Plumbing Services Atlanta | Burst Pipes & Sewage',
-    metaDescription: 'Urgent 24/7 emergency plumbing services in Atlanta: 25–35 min dispatch for burst pipes, sewage backups & active leaks. Free quote: (877) 549-0728.',
+    metaDescription: 'Urgent 24/7 emergency plumbing services in Atlanta: 25–35 min dispatch for burst pipes, sewage backups & active leaks. Free written quote: (877) 549-0728.',
     shortDescription: 'Rapid 24/7 emergency plumbing dispatch across Metro Atlanta. On-site in 25–35 minutes for burst pipes, sewage backups, and major leaks.',
     category: 'emergency',
     iconName: 'AlertTriangle',

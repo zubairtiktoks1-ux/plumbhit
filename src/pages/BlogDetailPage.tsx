@@ -234,7 +234,18 @@ export const BlogDetailPage: React.FC = () => {
 
   const cleanedMarkdown = useMemo(() => {
     if (!post?.contentMarkdown) return '';
-    return post.contentMarkdown.replace(/^\s*#\s+[^\n]+\n+/, '').trimStart();
+    const withoutTitle = post.contentMarkdown.replace(/^\s*#\s+[^\n]+\n+/, '').trimStart();
+    // Wrap standalone **(877) 549-0728** or (877) 549-0728 occurrences not already inside markdown links
+    return withoutTitle
+      .replace(/(\*\*|__)?(\(877\)\s*549-0728)(\*\*|__)?/g, (match, open, phone, close, offset, str) => {
+        const before = str.slice(Math.max(0, offset - 2), offset);
+        const after = str.slice(offset + match.length, offset + match.length + 2);
+        if (before.includes('[') || after.startsWith('](')) {
+          return match;
+        }
+        const wrapped = `[${phone}](tel:+1${BUSINESS_INFO.formattedPhone})`;
+        return open && close ? `${open}${wrapped}${close}` : wrapped;
+      });
   }, [post]);
 
   const tableOfContents = useMemo(() => {
@@ -547,7 +558,7 @@ export const BlogDetailPage: React.FC = () => {
 
           <div className="flex flex-wrap items-center gap-2.5 w-full md:w-auto shrink-0">
             <a
-              href={`tel:${BUSINESS_INFO.formattedPhone}`}
+              href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
               className="flex-1 sm:flex-none bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold px-4 py-2.5 rounded-xl shadow-sm transition-colors flex items-center justify-center gap-1.5"
             >
               <Phone className="w-3.5 h-3.5" />
@@ -621,6 +632,13 @@ export const BlogDetailPage: React.FC = () => {
                       <Link href={href} className="text-blue-900 font-bold underline decoration-blue-900/30 hover:decoration-blue-900">
                         {children}
                       </Link>
+                    );
+                  }
+                  if (href && href.startsWith('tel:')) {
+                    return (
+                      <a href={href} className="text-emerald-700 font-bold underline decoration-emerald-700/40 hover:decoration-emerald-700" {...props}>
+                        {children}
+                      </a>
                     );
                   }
                   return <a href={href} {...props}>{children}</a>;
@@ -748,7 +766,7 @@ export const BlogDetailPage: React.FC = () => {
           </div>
 
           <a
-            href={`tel:${BUSINESS_INFO.formattedPhone}`}
+            href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
             className="shrink-0 bg-white text-emerald-800 hover:bg-emerald-50 px-6 py-3.5 rounded-2xl text-xs font-black shadow-md transition-all flex items-center gap-2"
           >
             <Phone className="w-4 h-4 text-emerald-700 animate-bounce" />

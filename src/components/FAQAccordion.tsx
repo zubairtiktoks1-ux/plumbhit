@@ -1,5 +1,6 @@
 import React from 'react';
 import { HelpCircle } from 'lucide-react';
+import { linkifyPhone } from '../utils/linkifyPhone';
 
 interface FAQItem {
   question: string;
@@ -30,7 +31,7 @@ export const FAQAccordion: React.FC<Props> = ({
             <span>Plumbing Q&amp;A</span>
           </div>
           <h2 className="text-3xl font-black text-slate-900 tracking-tight">{title}</h2>
-          <p className="text-slate-600 text-sm leading-relaxed max-w-2xl mx-auto">{subtitle}</p>
+          <p className="text-slate-600 text-sm leading-relaxed max-w-2xl mx-auto">{linkifyPhone(subtitle)}</p>
         </div>
 
         <div className="space-y-4">
@@ -43,7 +44,7 @@ export const FAQAccordion: React.FC<Props> = ({
                 {faq.question}
               </h3>
               <p className="px-5 py-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
-                {faq.answer}
+                {linkifyPhone(faq.answer)}
               </p>
             </article>
           ))}

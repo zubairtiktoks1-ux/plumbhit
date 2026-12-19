@@ -20,6 +20,11 @@ export const OPEN_NOW_FAQS: OpenNowFaqItem[] = [
       'Many local plumbing contractors maintain extended evening, weekend, and after-hours coverage for urgent leaks, backups, and no-hot-water emergencies. Call (877) 549-0728 at any hour to check current after-hours dispatch availability in your neighborhood.'
   },
   {
+    question: 'How fast can an open-now plumber arrive in Atlanta?',
+    answer:
+      'Our 24/7 Metro Atlanta dispatch aims for a 25–35 minute emergency arrival window across Fulton, DeKalb, Cobb, and Gwinnett neighborhoods depending on live call volume and proximity. Call (877) 549-0728 to confirm the current ETA for your address.'
+  },
+  {
     question: 'What should I do first if a pipe bursts in my Atlanta home?',
     answer:
       'Shut off your main water valve immediately to stop incoming pressure, open a lower faucet briefly to relieve line pressure, and move valuables away from pooling water. Once water is isolated, call (877) 549-0728 and avoid turning the main valve back on until the pipe is repaired.'
@@ -50,9 +55,9 @@ export const OPEN_NOW_FAQS: OpenNowFaqItem[] = [
       'Have your street address or ZIP code, a brief description of the symptom (for example, ceiling leak, backed-up main drain, or cold water heater), and whether you have already shut off the water valve ready when calling (877) 549-0728.'
   },
   {
-    question: 'Can I get a clear written estimate from an after-hours or weekend Atlanta plumber?',
+    question: 'Can I get a free written quote from an after-hours or weekend Atlanta plumber?',
     answer:
-      'Yes. Before starting repairs, the on-site plumber inspects the problem, verifies shutoff valves and line pressure, and presents an itemized written estimate for your approval—so you know the full scope of work upfront.'
+      'Yes. Before starting repairs, the on-site plumber inspects the problem, verifies shutoff valves and line pressure, and presents a free written quote with an itemized scope of work for your approval—so you know what to expect upfront.'
   },
   {
     question: 'Are 24 hour plumbers available near North and West Metro Atlanta suburbs tonight?',

@@ -127,7 +127,7 @@ export const LocationDetailPage: React.FC = () => {
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-4">
                 <a
-                  href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                  href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                   className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-8 rounded-2xl shadow-xl flex items-center justify-center gap-2 text-base sm:text-lg transition-all active:scale-95"
                 >
                   <Phone className="w-5 h-5 text-white" />
@@ -138,9 +138,19 @@ export const LocationDetailPage: React.FC = () => {
                   className="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold py-4 px-6 rounded-2xl transition-all text-center text-sm flex items-center justify-center gap-2"
                 >
                   <FileText className="w-4 h-4 text-emerald-400" />
-                  <span>Schedule Written Quote</span>
+                  <span>Free Written Quote</span>
                 </Link>
               </div>
+              <p className="text-xs text-slate-300 flex flex-wrap items-center gap-x-3 gap-y-1">
+                <span>Need immediate dispatch?</span>
+                <Link href="/plumber-atlanta-open-now" className="text-emerald-400 font-bold underline hover:text-emerald-300">
+                  Plumber Atlanta Open Now
+                </Link>
+                <span className="text-slate-600">•</span>
+                <Link href="/service/emergency-plumbing" className="text-emerald-400 font-bold underline hover:text-emerald-300">
+                  24/7 Emergency Plumbing
+                </Link>
+              </p>
             </div>
 
             {/* Local Dispatch Status Card */}
@@ -171,7 +181,7 @@ export const LocationDetailPage: React.FC = () => {
 
                 <div className="pt-2 flex flex-col gap-2">
                   <a
-                    href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                    href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                     className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-6 rounded-2xl flex items-center justify-center gap-2 text-sm transition-all shadow-lg"
                   >
                     <Phone className="w-4 h-4 text-white" />
@@ -566,7 +576,7 @@ export const LocationDetailPage: React.FC = () => {
 
                 <div className="space-y-2.5 pt-2">
                   <a
-                    href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                    href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                     className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-4 rounded-xl shadow-lg text-sm flex items-center justify-center gap-2 transition-all active:scale-95"
                   >
                     <Phone className="w-4 h-4 text-white" />
@@ -578,8 +588,17 @@ export const LocationDetailPage: React.FC = () => {
                     className="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-4 rounded-xl text-xs flex items-center justify-center gap-2 transition-all"
                   >
                     <FileText className="w-3.5 h-3.5 text-slate-600" />
-                    <span>Schedule Written On-Site Quote</span>
+                    <span>Request Free Written Quote</span>
                   </Link>
+                  <div className="flex items-center justify-center gap-2 pt-1 text-[11px] font-semibold">
+                    <Link href="/plumber-atlanta-open-now" className="text-emerald-700 hover:underline">
+                      Open Now Dispatch
+                    </Link>
+                    <span className="text-slate-300">•</span>
+                    <Link href="/service/emergency-plumbing" className="text-blue-900 hover:underline">
+                      Emergency Plumbing
+                    </Link>
+                  </div>
                 </div>
 
                 <div className="pt-4 border-t border-slate-100 space-y-2 text-xs text-slate-500">

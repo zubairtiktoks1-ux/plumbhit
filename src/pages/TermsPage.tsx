@@ -53,7 +53,7 @@ export const TermsPage: React.FC = () => {
               1. Acceptance of Terms
             </h2>
             <p>
-              By accessing, browsing, calling {BUSINESS_INFO.phone}, or submitting service requests through <strong>atlantaplumbings.com</strong> (the "Website"), you agree to be bound by these Terms of Service ("Terms") and our Privacy Policy on behalf of {BUSINESS_INFO.name}.
+              By accessing, browsing, calling <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 font-bold underline hover:text-emerald-600">{BUSINESS_INFO.phone}</a>, or submitting service requests through <strong>atlantaplumbings.com</strong> (the "Website"), you agree to be bound by these Terms of Service ("Terms") and our Privacy Policy on behalf of {BUSINESS_INFO.name}.
             </p>
           </section>
 
@@ -81,7 +81,7 @@ export const TermsPage: React.FC = () => {
               3. Telephone Consumer Protection Act (TCPA) Consent
             </h2>
             <p>
-              By dialing {BUSINESS_INFO.phone} or submitting a quote form on the Website, you authorize {BUSINESS_INFO.name} and our dispatched Metro Atlanta plumbing specialists to contact you regarding your service request:
+              By dialing <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 font-bold underline hover:text-emerald-600">{BUSINESS_INFO.phone}</a> or submitting a quote form on the Website, you authorize {BUSINESS_INFO.name} and our dispatched Metro Atlanta plumbing specialists to contact you regarding your service request:
             </p>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-2 text-xs sm:text-sm text-slate-700">
               <p className="font-semibold text-slate-900">Your Dispatch Communication Consent Covers:</p>
@@ -135,7 +135,7 @@ export const TermsPage: React.FC = () => {
               </div>
               <div className="flex items-center gap-2">
                 <PhoneCall className="w-4 h-4 text-blue-700 shrink-0" />
-                <span>24/7 Dispatch Line: {BUSINESS_INFO.phone}</span>
+                <span>24/7 Dispatch Line: <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-blue-900 font-bold underline hover:text-blue-700">{BUSINESS_INFO.phone}</a></span>
               </div>
               <div className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-blue-700 shrink-0" />

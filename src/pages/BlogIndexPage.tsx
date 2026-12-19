@@ -579,7 +579,7 @@ export const BlogIndexPage: React.FC = () => {
 
           <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0 w-full md:w-auto">
             <a
-              href={`tel:${BUSINESS_INFO.formattedPhone}`}
+              href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
               className="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-black px-6 py-3.5 rounded-2xl shadow-lg transition-all flex items-center justify-center gap-2"
             >
               <Phone className="w-4 h-4 animate-bounce" />

@@ -124,7 +124,7 @@ export const LocationsIndexPage: React.FC = () => {
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
                 <a
-                  href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                  href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                   className="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-2.5 px-3 rounded-xl text-center shadow-md flex items-center gap-1 shrink-0 transition-colors"
                 >
                   <Phone className="w-3.5 h-3.5 text-white" />

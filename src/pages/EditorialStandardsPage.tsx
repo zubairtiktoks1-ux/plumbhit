@@ -151,7 +151,7 @@ export const EditorialStandardsPage: React.FC = () => {
               </div>
               <div className="flex items-center gap-2 text-slate-800">
                 <Phone className="w-4 h-4 text-emerald-600" />
-                <span><strong>Direct Operations Line:</strong> {BUSINESS_INFO.phone}</span>
+                <span><strong>Direct Operations Line:</strong> <a href={`tel:+1${BUSINESS_INFO.formattedPhone}`} className="text-emerald-700 font-bold underline hover:text-emerald-600">{BUSINESS_INFO.phone}</a></span>
               </div>
               <p className="text-[11px] text-slate-500 pt-2 border-t border-slate-200">
                 Corrections are reviewed by our Chief Inspector within 48 business hours and updated with a transparent changelog note.

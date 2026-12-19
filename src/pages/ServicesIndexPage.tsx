@@ -33,7 +33,7 @@ export const ServicesIndexPage: React.FC = () => {
 
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
             <a
-              href={`tel:${BUSINESS_INFO.formattedPhone}`}
+              href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
               className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-8 rounded-xl shadow-lg flex items-center gap-2 text-base transition-all active:scale-95"
             >
               <Phone className="w-5 h-5 text-white" />
@@ -44,7 +44,14 @@ export const ServicesIndexPage: React.FC = () => {
               className="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold py-3.5 px-6 rounded-xl transition-all text-sm flex items-center gap-2"
             >
               <FileText className="w-4 h-4 text-emerald-400" />
-              <span>Schedule Written Quote</span>
+              <span>Free Written Quote</span>
+            </Link>
+            <Link
+              href="/plumber-atlanta-open-now"
+              className="bg-blue-900/90 hover:bg-blue-800 text-white border border-blue-700 font-bold py-3.5 px-6 rounded-xl transition-all text-sm flex items-center gap-2"
+            >
+              <Clock className="w-4 h-4 text-emerald-400" />
+              <span>Plumber Open Now</span>
             </Link>
           </div>
         </div>
@@ -127,7 +134,7 @@ export const ServicesIndexPage: React.FC = () => {
                         <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                       <a
-                        href={`tel:${BUSINESS_INFO.formattedPhone}`}
+                        href={`tel:+1${BUSINESS_INFO.formattedPhone}`}
                         className="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl text-center shadow-md flex items-center gap-1 shrink-0 transition-colors"
                       >
                         <Phone className="w-3.5 h-3.5 text-white" />

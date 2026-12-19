@@ -1517,7 +1517,7 @@ export const NEIGHBORHOODS_DATA: NeighborhoodItem[] = [
     name: 'Kennesaw',
     h1Header: 'Emergency Plumber in Kennesaw, GA',
     metaTitle: 'Kennesaw GA Plumber | 24/7 Emergency Drain, PRV & Heater',
-    metaDescription: 'Stop burst pipes, high water pressure & clogged drains in Kennesaw today. Book Cobb County master plumbers 24/7: (877) 549-0728.',
+    metaDescription: '24/7 plumber in Kennesaw GA: burst pipes, high pressure PRVs, clogged drains & water heaters. Free written quote—call (877) 549-0728.',
     zipCodes: ['30144', '30152', '30156'],
     county: 'Cobb County',
     landmark: 'Kennesaw Mountain National Battlefield Park & Kennesaw State University (KSU)',
