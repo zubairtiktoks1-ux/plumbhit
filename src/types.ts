@@ -112,6 +112,7 @@ export interface BlogPost {
   metaTitle: string;
   metaDescription: string;
   publishDate: string;
+  updatedDate?: string;
   readTime: string;
   category: string;
   author: {

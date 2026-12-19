@@ -735,7 +735,7 @@ export const generateArticleSchema = (post: BlogPost) => {
       'caption': post.imageAlt || post.title
     },
     'datePublished': `${post.publishDate}T08:00:00-05:00`,
-    'dateModified': `${post.publishDate}T08:00:00-05:00`,
+    'dateModified': `${post.updatedDate || post.publishDate}T08:00:00-05:00`,
     'articleSection': post.category,
     'inLanguage': 'en-US',
     'isAccessibleForFree': true,

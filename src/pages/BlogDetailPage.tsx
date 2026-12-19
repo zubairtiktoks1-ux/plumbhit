@@ -2,6 +2,8 @@ import React, { useEffect, useState, useMemo } from 'react';
 import { useRoute, Link } from 'wouter';
 import Markdown from 'react-markdown';
 import { linkifyPhone } from '../utils/linkifyPhone';
+import { MetroAtlantaPermitMatrix } from '../components/MetroAtlantaPermitMatrix';
+import { PERMIT_DISCLAIMER, PERMIT_MATRIX_LAST_VERIFIED } from '../data/metroAtlantaPermitMatrix';
 import {
   Calendar,
   Clock,
@@ -543,6 +545,11 @@ export const BlogDetailPage: React.FC = () => {
           );
         })()}
 
+        {/* Dedicated Metro Atlanta Plumbing Permit Matrix (SSR-rendered) */}
+        {post.slug === 'georgia-plumbing-permits-when-required' && (
+          <MetroAtlantaPermitMatrix />
+        )}
+
         {/* High-CTR Dispatch & Estimate Conversion Strip */}
         <section
           aria-label="Estimate and Dispatch Options"
@@ -751,6 +758,17 @@ export const BlogDetailPage: React.FC = () => {
               ))}
             </div>
           </section>
+        )}
+
+        {/* Repeated Permit Matrix Closing Disclaimer */}
+        {post.slug === 'georgia-plumbing-permits-when-required' && (
+          <aside
+            aria-label="Closing Permit Verification Disclaimer"
+            className="bg-amber-50 border border-amber-300 rounded-2xl p-5 text-xs sm:text-sm text-amber-950 leading-relaxed"
+          >
+            <strong className="font-bold">Reminder:</strong> {PERMIT_DISCLAIMER}{' '}
+            <strong className="font-bold">Last verified: {PERMIT_MATRIX_LAST_VERIFIED}.</strong>
+          </aside>
         )}
 
         {/* Emergency 24/7 Callout Box */}

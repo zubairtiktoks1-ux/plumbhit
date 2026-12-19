@@ -332,7 +332,7 @@ export function buildBlogPostSeo(post: BlogPost): MetaTagProps {
     ogImageAlt: post.imageAlt || post.title,
     article: {
       publishedTime: `${post.publishDate}T08:00:00-05:00`,
-      modifiedTime: `${post.publishDate}T08:00:00-05:00`,
+      modifiedTime: `${post.updatedDate || post.publishDate}T08:00:00-05:00`,
       section: post.category,
       author: post.author.name
     },
