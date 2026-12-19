@@ -22,10 +22,6 @@ export interface BusinessInfo {
     regular: string;
     emergency: string;
   };
-  rating: {
-    value: number;
-    count: number;
-  };
   socials: {
     googleBusiness: string;
     facebook: string;

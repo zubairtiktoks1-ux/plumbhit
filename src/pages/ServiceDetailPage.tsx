@@ -5,6 +5,7 @@ import { BUSINESS_INFO } from '../data/businessInfo';
 import { Phone, ShieldCheck, Clock, CheckCircle2, AlertTriangle, ArrowRight, Wrench, MapPin, FileText, Sparkles, Activity, Check, X, HelpCircle } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { buildServiceSeo } from '../utils/routeSeo';
+import { linkifyPhone } from '../utils/linkifyPhone';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 import { NotFoundPage } from './NotFoundPage';
@@ -150,7 +151,10 @@ export const ServiceDetailPage: React.FC = () => {
               </h1>
 
               <p className="service-overview text-slate-300 text-base sm:text-lg leading-relaxed font-normal">
-                {service.fullContent?.overview || service.overview}
+                {linkifyPhone(
+                  service.fullContent?.overview || service.overview,
+                  'text-emerald-400 font-bold underline hover:text-emerald-300'
+                )}
               </p>
 
               {/* Guarantee Pill */}
@@ -263,7 +267,10 @@ export const ServiceDetailPage: React.FC = () => {
                 </div>
 
                 <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                  {service.fullContent?.whyUs || `${service.shortDescription}${service.whyChooseUs && service.whyChooseUs.length > 0 ? ` Homeowners count on our team for ${service.whyChooseUs.slice(0, 2).join(', ').toLowerCase()}, plus a clear written quote before work begins.` : ''}`}
+                  {linkifyPhone(
+                    service.fullContent?.whyUs ||
+                      `${service.shortDescription}${service.whyChooseUs && service.whyChooseUs.length > 0 ? ` Homeowners count on our team for ${service.whyChooseUs.slice(0, 2).join(', ').toLowerCase()}, plus a clear written quote before work begins.` : ''}`
+                  )}
                 </p>
 
                 {/* Causes & Symptoms Grid */}

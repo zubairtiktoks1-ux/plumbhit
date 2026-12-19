@@ -1,13 +1,14 @@
 import React from 'react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 
-const PHONE_REGEX = /\(877\)\s*549-0728/g;
+// Matches (877) 549-0728, 877-549-0728, 877.549.0728, 1-877-549-0728, +1 (877) 549-0728, etc.
+const PHONE_REGEX = /(?:\+?1[-.\s]?)?(?:\(877\)|877)[-.\s]?549[-.\s]?0728/g;
 
 export function linkifyPhone(
-  text: string,
+  text: string | undefined | null,
   linkClassName = 'text-emerald-700 font-bold underline hover:text-emerald-600'
 ): React.ReactNode {
-  if (!text || !text.includes('549-0728')) {
+  if (!text || !/549[-.\s]?0728/.test(text)) {
     return text;
   }
 

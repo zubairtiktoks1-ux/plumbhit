@@ -1,5 +1,6 @@
 import React, { useEffect, useState, useMemo } from 'react';
 import { Link, useSearch, useLocation } from 'wouter';
+import { linkifyPhone } from '../utils/linkifyPhone';
 import {
   BookOpen,
   Calendar,
@@ -398,7 +399,7 @@ export const BlogIndexPage: React.FC = () => {
                         </Link>
 
                         <p className="text-xs text-slate-500 leading-relaxed line-clamp-3">
-                          {post.excerpt}
+                          {linkifyPhone(post.excerpt)}
                         </p>
                       </div>
                     </div>

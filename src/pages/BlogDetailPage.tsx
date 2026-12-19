@@ -1,6 +1,7 @@
 import React, { useEffect, useState, useMemo } from 'react';
 import { useRoute, Link } from 'wouter';
 import Markdown from 'react-markdown';
+import { linkifyPhone } from '../utils/linkifyPhone';
 import {
   Calendar,
   Clock,
@@ -235,17 +236,18 @@ export const BlogDetailPage: React.FC = () => {
   const cleanedMarkdown = useMemo(() => {
     if (!post?.contentMarkdown) return '';
     const withoutTitle = post.contentMarkdown.replace(/^\s*#\s+[^\n]+\n+/, '').trimStart();
-    // Wrap standalone **(877) 549-0728** or (877) 549-0728 occurrences not already inside markdown links
-    return withoutTitle
-      .replace(/(\*\*|__)?(\(877\)\s*549-0728)(\*\*|__)?/g, (match, open, phone, close, offset, str) => {
-        const before = str.slice(Math.max(0, offset - 2), offset);
-        const after = str.slice(offset + match.length, offset + match.length + 2);
-        if (before.includes('[') || after.startsWith('](')) {
-          return match;
-        }
-        const wrapped = `[${phone}](tel:+1${BUSINESS_INFO.formattedPhone})`;
-        return open && close ? `${open}${wrapped}${close}` : wrapped;
-      });
+    // Skip existing markdown links, HTML anchor tags, and inline code spans before wrapping phone numbers
+    const segments = withoutTitle.split(/(<a\b[^>]*>[\s\S]*?<\/a>|\[[^\]]*\]\([^)]*\)|`[^`]*`)/gi);
+    const phoneRegex = /(\*\*|__)?((?:\+?1[-.\s]?)?(?:\(877\)|877)[-.\s]?549[-.\s]?0728)(\*\*|__)?/g;
+    return segments
+      .map((seg, i) => {
+        if (i % 2 === 1) return seg;
+        return seg.replace(phoneRegex, (_match, open, phone, close) => {
+          const wrapped = `[${phone}](tel:+1${BUSINESS_INFO.formattedPhone})`;
+          return open && close ? `${open}${wrapped}${close}` : `${open || ''}${wrapped}${close || ''}`;
+        });
+      })
+      .join('');
   }, [post]);
 
   const tableOfContents = useMemo(() => {
@@ -396,7 +398,7 @@ export const BlogDetailPage: React.FC = () => {
           </h1>
 
           <p className="article-summary text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-            {post.excerpt}
+            {linkifyPhone(post.excerpt)}
           </p>
 
           {/* E-E-A-T Author & Reviewer Credibility Bar */}
@@ -743,7 +745,7 @@ export const BlogDetailPage: React.FC = () => {
                     {faq.question}
                   </h3>
                   <p className="px-5 py-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
-                    {faq.answer}
+                    {linkifyPhone(faq.answer)}
                   </p>
                 </article>
               ))}

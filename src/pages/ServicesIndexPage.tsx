@@ -4,6 +4,7 @@ import { Wrench, ArrowRight, Phone, CheckCircle2, Clock, MapPin, BookOpen, FileT
 import { SERVICES_DATA } from '../data/servicesData';
 import { NEIGHBORHOODS_DATA } from '../data/neighborhoodsData';
 import { BUSINESS_INFO } from '../data/businessInfo';
+import { linkifyPhone } from '../utils/linkifyPhone';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
 import { getGroupedServices } from '../utils/internalLinking';
@@ -109,7 +110,7 @@ export const ServicesIndexPage: React.FC = () => {
 
                       <p className="text-slate-600 text-xs leading-relaxed">
                         <strong className="text-slate-800">How we fix it: </strong>
-                        {srv.shortDescription}
+                        {linkifyPhone(srv.shortDescription)}
                       </p>
 
                       <div className="pt-2 text-[11px] text-slate-500 space-y-1">

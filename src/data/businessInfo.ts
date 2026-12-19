@@ -24,10 +24,6 @@ export const BUSINESS_INFO: BusinessInfo = {
     regular: 'Monday - Sunday: 7:00 AM - 9:00 PM',
     emergency: '24 Hours / 7 Days a Week (365 Days)'
   },
-  rating: {
-    value: 4.9,
-    count: 582
-  },
   socials: {
     googleBusiness: 'https://maps.google.com/?cid=atlanta-plumbing-official',
     facebook: 'https://facebook.com/AtlantaPlumbingGA',

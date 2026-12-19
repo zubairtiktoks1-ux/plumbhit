@@ -6,6 +6,7 @@ import { SERVICES_DATA } from '../data/servicesData';
 import { MapPin, Phone, Clock, ShieldCheck, CheckCircle2, ArrowRight, BookOpen, FileText, AlertTriangle, Sparkles, Home, Activity, Wrench } from 'lucide-react';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { buildLocationSeo } from '../utils/routeSeo';
+import { linkifyPhone } from '../utils/linkifyPhone';
 import { FAQAccordion } from '../components/FAQAccordion';
 import { AEOQuickAnswerBox } from '../components/AEOQuickAnswerBox';
 import { NotFoundPage } from './NotFoundPage';
@@ -117,7 +118,7 @@ export const LocationDetailPage: React.FC = () => {
               </h1>
 
               <p className="location-intro text-slate-300 text-base sm:text-lg leading-relaxed font-normal">
-                {neighborhood.intro}
+                {linkifyPhone(neighborhood.intro, 'text-emerald-400 font-bold underline hover:text-emerald-300')}
               </p>
 
               <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 text-xs text-slate-300 space-y-1">
@@ -227,7 +228,7 @@ export const LocationDetailPage: React.FC = () => {
                 </div>
                 
                 <p className="text-slate-600 text-sm leading-relaxed">
-                  {challengesText}
+                  {linkifyPhone(challengesText)}
                 </p>
 
                 {neighborhood.housingTypes && (
@@ -236,7 +237,7 @@ export const LocationDetailPage: React.FC = () => {
                       <Home className="w-4 h-4 text-slate-700" />
                       <span>Dominant Architecture & Housing Stock:</span>
                     </p>
-                    <p className="text-slate-600 leading-relaxed">{neighborhood.housingTypes}</p>
+                    <p className="text-slate-600 leading-relaxed">{linkifyPhone(neighborhood.housingTypes)}</p>
                   </div>
                 )}
 

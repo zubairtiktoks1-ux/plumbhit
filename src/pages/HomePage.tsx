@@ -12,6 +12,7 @@ import { InteractiveDiagnosticTool } from '../components/InteractiveDiagnosticTo
 import { RelatedSolutionsBySymptom, GeorgiaCodeStandardsBox } from '../components/InternalLinkingWidgets';
 import { AEOCitationMatrix } from '../components/AEOCitationMatrix';
 import { getPublishedBlogSummaries, getCurrentDateString } from '../data/blogSummaries';
+import { linkifyPhone } from '../utils/linkifyPhone';
 import { HOME_FAQS } from '../data/homeFaqs';
 import { updateSEOMetadata } from '../utils/seoHelper';
 import { STATIC_ROUTE_SEO } from '../utils/routeSeo';
@@ -138,7 +139,7 @@ export const HomePage: React.FC = () => {
                       </Link>
 
                       <p className="text-xs text-slate-500 line-clamp-2 leading-relaxed">
-                        {post.excerpt}
+                        {linkifyPhone(post.excerpt)}
                       </p>
                     </div>
                   </div>

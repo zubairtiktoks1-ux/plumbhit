@@ -3,6 +3,7 @@ import { Link } from 'wouter';
 import { ArrowRight, Wrench, AlertTriangle, CheckCircle2, Phone, Clock, FileText } from 'lucide-react';
 import { SERVICES_DATA } from '../data/servicesData';
 import { BUSINESS_INFO } from '../data/businessInfo';
+import { linkifyPhone } from '../utils/linkifyPhone';
 
 export const ServicesGrid: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<'all' | 'emergency' | 'residential' | 'commercial'>('all');
@@ -122,7 +123,7 @@ export const ServicesGrid: React.FC = () => {
                   {/* Solution Summary */}
                   <p className="text-slate-600 text-xs leading-relaxed">
                     <strong className="text-slate-800">How we fix it: </strong>
-                    {service.shortDescription}
+                    {linkifyPhone(service.shortDescription)}
                   </p>
 
                   {/* Top Problems Fixed */}
