@@ -6,8 +6,10 @@
   RewriteCond %{HTTP:X-Forwarded-Proto} =http
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-  RewriteRule ^index\.html$ - [L]
+  RewriteRule ^emergency/?$ /service/emergency-plumbing [L,R=301]
+  RewriteRule ^(index|app)\.html$ - [L]
+  RewriteRule ^$ /index.html [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
+  RewriteRule . /app.html [L]
 </IfModule>

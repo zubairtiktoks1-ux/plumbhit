@@ -5,6 +5,6 @@
   ],
   "rewrites": [
     { "source": "/", "destination": "/index.html" },
-    { "source": "/((?!.*\\.(?:txt|xml|js|css|json|map|svg|png|jpg|jpeg|webp|ico|woff|woff2)$).+)", "destination": "/app.html" }
+    { "source": "/((?!.*\\.(?:txt|xml|js|css|json|map|svg|png|jpg|jpeg|webp|ico|woff|woff2|html)$).+)", "destination": "/app.html" }
   ]
 }
