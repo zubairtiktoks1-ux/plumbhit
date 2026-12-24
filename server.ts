@@ -23,7 +23,9 @@ interface RouteResolution {
   ssrData: SsrPayload;
 }
 
-function resolveRouteSeoAndData(pathname: string, queryObj: Record<string, unknown>): RouteResolution {
+export { renderAppToString };
+
+export function resolveRouteSeoAndData(pathname: string, queryObj: Record<string, unknown>): RouteResolution {
   const cleanPath = (pathname.length > 1 ? pathname.replace(/\/+$/, '') || '/' : pathname).toLowerCase();
   const currentDate = getCurrentDateString();
 
@@ -181,7 +183,7 @@ function safeJsonForHtml(value: unknown): string {
   return JSON.stringify(value).replace(/</g, '\\u003c');
 }
 
-function injectPageMetadata(html: string, seo: MetaTagProps, appHtml: string, ssrData: SsrPayload): string {
+export function injectPageMetadata(html: string, seo: MetaTagProps, appHtml: string, ssrData: SsrPayload): string {
   let result = html;
   const defaultImage = 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80';
   const ogImg = seo.ogImage || defaultImage;
@@ -746,7 +748,8 @@ ${blogsSection}
       }
 
       try {
-        const indexPath = path.join(distPath, 'index.html');
+        const appShellPath = path.join(distPath, 'app.html');
+        const indexPath = fs.existsSync(appShellPath) ? appShellPath : path.join(distPath, 'index.html');
         if (fs.existsSync(indexPath)) {
           const template = fs.readFileSync(indexPath, 'utf-8');
           const { seo, ssrData } = resolveRouteSeoAndData(req.path, req.query as Record<string, unknown>);
