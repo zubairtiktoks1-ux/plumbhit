@@ -341,8 +341,11 @@ function injectPageMetadata(html: string, seo: MetaTagProps, appHtml: string, ss
     result = result.replace('</head>', `${schemaScripts}\n  </head>`);
   }
 
-  // Inject SSR-rendered React HTML into #root
-  result = result.replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`);
+  // Inject SSR-rendered React HTML into #root (replaces empty #root or static fallback)
+  result = result.replace(
+    /<div id="root">\s*(?:<!--STATIC_HERO_FALLBACK_START-->[\s\S]*?<!--STATIC_HERO_FALLBACK_END-->)?\s*<\/div>/i,
+    `<div id="root" data-ssr="true">${appHtml}</div>`
+  );
 
   // Inject serialized initial hydration payload (e.g. full BlogPost or isSsr404 flag) when present
   if (ssrData.initialPost || ssrData.isSsr404) {

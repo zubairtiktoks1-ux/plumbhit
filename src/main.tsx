@@ -27,7 +27,7 @@ const tree = (
   </StrictMode>
 );
 
-if (rootEl.hasChildNodes()) {
+if (rootEl.getAttribute('data-ssr') === 'true' && rootEl.hasChildNodes()) {
   hydrateRoot(rootEl, tree);
 } else {
   createRoot(rootEl).render(tree);
