@@ -31,7 +31,7 @@ import { MetaTagProps } from './seoHelper';
 
 export const STATIC_ROUTE_SEO = {
   home: (): MetaTagProps => ({
-    title: '24/7 Emergency Plumber Atlanta GA | Same-Day Local Service',
+    title: 'Atlanta Plumber Near Me — Open Now 24/7 | Free Written Quote',
     description:
       '24/7 emergency plumber in Atlanta open now for burst pipes, drains, water heaters & gas leaks. 25–35 min dispatch & free written quote: (877) 549-0728.',
     canonicalUrl: BASE_URL,
@@ -49,7 +49,7 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   services: (): MetaTagProps => ({
-    title: 'Atlanta Plumbing Services | 19 Fixes & Free Written Quote',
+    title: 'Plumbing Services in Atlanta | 24/7 Plumber, Free Quote',
     description:
       'Browse 19 licensed Atlanta plumbing services: leaks, drains, water heaters, gas & sewer repair. 24/7 dispatch & free written quote: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/services`,
@@ -115,9 +115,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   plumberOpenNow: (): MetaTagProps => ({
-    title: 'Plumber in Atlanta Open Now | 24/7 Dispatch in 25–35 Min',
+    title: 'Plumber Atlanta Open Now | 24/7 Emergency, Free Quote',
     description:
-      'Need a plumber in Atlanta open right now? 24/7 local dispatch arrives in 25–35 min for urgent leaks, drains & water heaters. Free quote: (877) 549-0728.',
+      'Need a plumber in Atlanta open now? 24/7 dispatch arrives in 25–35 min for urgent leaks, drains & water heaters. Free written quote: (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/plumber-atlanta-open-now`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
@@ -135,9 +135,9 @@ export const STATIC_ROUTE_SEO = {
   }),
 
   quote: (): MetaTagProps => ({
-    title: 'Free Plumbing Estimate Atlanta | Plumbers With Free Quotes',
+    title: 'Free Plumbing Quote Near Me | Atlanta Free Written Estimate',
     description:
-      'Atlanta plumbers with free quotes: get a free plumbing estimate & itemized written quote online or call 24/7 dispatch (25–35 min): (877) 549-0728.',
+      'Atlanta plumbers with free quotes: request a free written quote online for 24/7 repairs, drains & water heaters, or call (877) 549-0728.',
     canonicalUrl: `${BASE_URL}/quote`,
     ogType: 'website',
     ogImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',

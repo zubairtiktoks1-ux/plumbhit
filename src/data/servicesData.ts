@@ -7,7 +7,7 @@ const RAW_SERVICES_DATA: ServiceItem[] = [
     slug: 'emergency-plumbing',
     title: 'Emergency Plumbing Service Atlanta GA',
     h1Header: 'Emergency Plumbing Services & Same-Day Crisis Dispatch in Atlanta, GA',
-    metaTitle: 'Emergency Plumbing Services Atlanta | Burst Pipes & Sewage',
+    metaTitle: 'Emergency Plumber in Atlanta | 24/7 Plumbing, Free Quote',
     metaDescription: 'Urgent 24/7 emergency plumbing services in Atlanta: 25–35 min dispatch for burst pipes, sewage backups & active leaks. Free written quote: (877) 549-0728.',
     shortDescription: 'Rapid 24/7 emergency plumbing dispatch across Metro Atlanta. On-site in 25–35 minutes for burst pipes, sewage backups, and major leaks.',
     category: 'emergency',
@@ -153,7 +153,7 @@ We don't do temporary patches. We diagnose root causes using advanced acoustic l
     slug: 'drain-cleaning',
     title: 'Professional Drain Cleaning Atlanta GA',
     h1Header: 'Drain Cleaning & Hydro-Jetting Services in Atlanta, GA',
-    metaTitle: 'Drain Cleaning & Hydro Jetting Atlanta GA | Same-Day Fix',
+    metaTitle: 'Drain Cleaning in Atlanta | Same-Day Service, Free Quote',
     metaDescription: 'Clogged drain or sewer backup in Atlanta? Same-day 24/7 hydro-jetting, snaking & HD camera scope with free written quote: (877) 549-0728.',
     shortDescription: 'High-pressure hydro-jetting and motorized auger drain clearing in Atlanta. We clear stubborn grease, hair, scale, and root blockages fast.',
     category: 'residential',
@@ -219,8 +219,8 @@ Atlanta Plumbing Services utilizes heavy-duty professional drain cleaning equipm
     slug: 'water-heater-repair',
     title: 'Water Heater Repair Atlanta GA',
     h1Header: 'Water Heater Repair & Troubleshooting in Atlanta, GA',
-    metaTitle: 'Water Heater Repair Atlanta GA | Same-Day Gas & Tankless',
-    metaDescription: 'No hot water or leaking tank in Atlanta? Same-day 24/7 gas, electric & tankless repair with free written on-site quote—call (877) 549-0728.',
+    metaTitle: 'Water Heater Repair in Atlanta | Same-Day, Free Quote',
+    metaDescription: 'No hot water or leaking tank in Atlanta? Same-day 24/7 gas, electric & tankless repair with a free written quote—call (877) 549-0728.',
     shortDescription: 'Expert repair for gas, electric, and tankless water heaters in Atlanta. Fast diagnostic and repair for heating elements, thermocouples, thermostats, and leaks.',
     category: 'residential',
     iconName: 'Flame',
@@ -1115,7 +1115,7 @@ Our commercial master plumbers understand complex municipal commercial plumbing 
     slug: 'gas-line-repair',
     title: 'Gas Leak & Gas Line Repair Atlanta GA',
     h1Header: 'Gas Leak Detection & Gas Line Repair in Atlanta, GA',
-    metaTitle: 'Gas Leak Repair Atlanta GA | 24/7 Licensed Gas Plumbers',
+    metaTitle: 'Gas Leak Repair in Atlanta | 24/7 Emergency Gas Plumber',
     metaDescription: '24/7 gas leak repair in Atlanta: licensed detection, IFGC pressure tests & meter turn-on coordination. Free written quote: (877) 549-0728.',
     shortDescription: '24/7 licensed gas line plumbers for natural gas leak repair, electronic leak detection, pressure testing, and gas pipe installation in Atlanta, GA.',
     category: 'residential',
@@ -1166,6 +1166,10 @@ Atlanta Plumbing Services provides 24/7 emergency gas leak repair, electronic ga
       {
         question: 'Can Atlanta Plumbing Services install a gas line for my outdoor grill?',
         answer: 'Yes! We run underground yellow PE gas pipe to install convenient natural gas quick-connect outlets for outdoor grills, fire pits, and pool heaters so you never need propane tanks again.'
+      },
+      {
+        question: 'What should I do if I smell gas?',
+        answer: 'Leave the area, avoid switches/flames, call 911 or your gas utility from outside, then call (877) 549-0728 for gas line repair.'
       }
     ],
     relatedServiceSlugs: ['water-heater-installation', 'emergency-plumbing', 'kitchen-plumbing'],

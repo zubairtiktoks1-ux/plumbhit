@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'wouter';
 import { HelpCircle } from 'lucide-react';
 import { linkifyPhone } from '../utils/linkifyPhone';
 
@@ -11,6 +12,26 @@ interface Props {
   faqs: FAQItem[];
   title?: string;
   subtitle?: string;
+}
+
+function renderFaqAnswer(answer: string): React.ReactNode {
+  const permitLabel = 'Georgia permit guide';
+  const idx = answer.indexOf(permitLabel);
+  if (idx === -1) return linkifyPhone(answer);
+  const before = answer.slice(0, idx);
+  const after = answer.slice(idx + permitLabel.length);
+  return (
+    <>
+      {linkifyPhone(before)}
+      <Link
+        href="/blog/georgia-plumbing-permits-when-required"
+        className="text-blue-700 hover:text-blue-800 underline underline-offset-2 font-semibold"
+      >
+        {permitLabel}
+      </Link>
+      {linkifyPhone(after)}
+    </>
+  );
 }
 
 export const FAQAccordion: React.FC<Props> = ({
@@ -44,7 +65,7 @@ export const FAQAccordion: React.FC<Props> = ({
                 {faq.question}
               </h3>
               <p className="px-5 py-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
-                {linkifyPhone(faq.answer)}
+                {renderFaqAnswer(faq.answer)}
               </p>
             </article>
           ))}

@@ -10,6 +10,18 @@ export interface HomeFAQItem {
  */
 export const HOME_FAQS: HomeFAQItem[] = [
   {
+    question: 'Is there a plumber in Atlanta open now?',
+    answer: 'Yes—Atlanta Plumbing takes 24/7 emergency calls across Metro Atlanta; call (877) 549-0728 or request a free written quote.'
+  },
+  {
+    question: 'How much does a plumber cost in Atlanta?',
+    answer: 'Cost depends on the repair, access and parts; you get a free written quote before work begins—no price is promised online.'
+  },
+  {
+    question: 'Do plumbing repairs need a permit in Georgia?',
+    answer: 'It depends on the work and city/county; water heater, sewer, gas, repipe and added-fixture work commonly needs a permit—see the Georgia permit guide.'
+  },
+  {
     question: 'What happens during an emergency plumbing dispatch in Atlanta?',
     answer: 'During a Metro Atlanta emergency dispatch, a state-licensed plumber isolates the active water or gas shutoff, performs acoustic, pressure, or camera diagnostics, and provides an itemized written estimate before starting work. All repairs—from burst pipes to drain clearings—follow 2024 International Plumbing Code (IPC) standards and Georgia Rule 120-3-3.'
   },

@@ -29,7 +29,19 @@ export const ServicesIndexPage: React.FC = () => {
             Book Same-Day Plumbing Solutions in Atlanta, GA
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Get fast, code-compliant help for burst pipes, backed-up drains, failing water heaters, and sewer line issues. Every job starts with a clear written estimate on-site from our Georgia-licensed team.
+            Get fast, code-compliant help for burst pipes, backed-up drains, failing water heaters, sewer line issues, and{' '}
+            <Link href="/service/gas-line-repair" className="text-emerald-300 hover:text-emerald-200 underline underline-offset-2 font-semibold">
+              gas line repair
+            </Link>
+            . Check our{' '}
+            <Link href="/plumber-atlanta-open-now" className="text-emerald-300 hover:text-emerald-200 underline underline-offset-2 font-semibold">
+              24/7 open-now Atlanta dispatch
+            </Link>{' '}
+            or request a{' '}
+            <Link href="/quote" className="text-emerald-300 hover:text-emerald-200 underline underline-offset-2 font-semibold">
+              free written quote
+            </Link>{' '}
+            before work begins.
           </p>
 
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">

@@ -95,7 +95,7 @@ export const PlumberAtlantaOpenNowPage: React.FC = () => {
               </div>
 
               <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
-                Plumber Atlanta Open Now — 24-Hour &amp; Same-Day Local Availability
+                Plumber Atlanta Open Now — 24/7 Emergency Dispatch
               </h1>
 
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed">

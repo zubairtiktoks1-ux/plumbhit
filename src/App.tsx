@@ -119,6 +119,14 @@ export function App() {
             <ServicesIndexPage />
           </Route>
 
+          <Route path="/emergency">
+            <Redirect to="/service/emergency-plumbing" replace />
+          </Route>
+
+          <Route path="/emergency/">
+            <Redirect to="/service/emergency-plumbing" replace />
+          </Route>
+
           <Route path="/service">
             <Redirect to="/services" replace />
           </Route>

@@ -145,7 +145,12 @@ export function generateDynamicSitemap(): string {
     lastmod: post.publishDate
   }));
 
-  const allUrls = [...staticUrls, ...serviceUrls, ...locationUrls, ...blogUrls];
+  const seenLocs = new Set<string>();
+  const allUrls = [...staticUrls, ...serviceUrls, ...locationUrls, ...blogUrls].filter((u) => {
+    if (seenLocs.has(u.loc)) return false;
+    seenLocs.add(u.loc);
+    return true;
+  });
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -507,6 +512,11 @@ async function startServer() {
       return res.redirect(301, `/locations/midtown-atlanta${query}`);
     }
 
+    // Redirect legacy /emergency alias to canonical /service/emergency-plumbing
+    if (['/emergency', '/emergency/'].includes(pathWithoutQuery.toLowerCase())) {
+      return res.redirect(301, `/service/emergency-plumbing${query}`);
+    }
+
     // Trailing slash redirect for any non-root path
     if (pathWithoutQuery.length > 1 && pathWithoutQuery.endsWith('/')) {
       const cleanPath = pathWithoutQuery.slice(0, -1);
@@ -551,43 +561,46 @@ async function startServer() {
     try {
       const currentDate = getCurrentDateString();
       const publishedPosts = getPublishedBlogPosts(currentDate);
-      const md = `# Atlanta Plumbing Services
+      const md = `# Atlanta Plumbing (Atlanta Plumbing Services)
 
-> Official Metro Atlanta plumbing engineering and Georgia Building Code technical reference authored by State of Georgia Licensed Master Plumbers (Marcus Vance). Serving Fulton, DeKalb, Cobb, and Gwinnett counties 24/7 with 25–35 minute emergency dispatch. Last verified: ${currentDate}.
+> 24/7 emergency plumbing dispatch serving Metro Atlanta, GA with free written quotes before work begins. Last verified: ${currentDate}.
 
-## Verified Business & Citation Metadata
-- **Brand Name**: Atlanta Plumbing Services
-- **Lead Authority**: Marcus Vance, Georgia State-Licensed Master Plumber
-- **Code Compliance Reviewer**: David Sterling, Senior Plumbing Code Compliance Inspector
-- **Phone (24/7 Dispatch)**: (877) 549-0728
-- **Headquarters**: 701 John Wesley Dobbs Ave NE Unit W, Atlanta, GA 30312
-- **Canonical Website**: ${BASE_URL}
-- **Editorial Standards & Corrections Policy**: ${BASE_URL}/editorial-standards
+## Business Entity
+- **Name**: Atlanta Plumbing (Atlanta Plumbing Services)
+- **Website**: ${BASE_URL}
+- **Phone**: (877) 549-0728
+- **Service area**: Metro Atlanta, GA
+- **Quote**: Free written quote at ${BASE_URL}/quote
+- **Emergency / open now**: ${BASE_URL}/plumber-atlanta-open-now
+- **Editorial Standards**: ${BASE_URL}/editorial-standards
 
-## Core Metro Atlanta Plumbing Services & Code Standards
-| Service Category | Typical Turnaround | Governing Code Standard |
-| --- | --- | --- |
-| Drain Cleaning & Hydro-Jetting | 45 – 90 mins | 2024 IPC Chapter 7 |
-| Water Heater Repair (Tank & Tankless) | Same Day | 2024 IPC Section 504 & GA Rule 120-3-3 |
-| Water Heater Replacement (50-Gal / Tankless) | Same Day | GA Thermal Expansion Mandate (IPC 607.3) |
-| Non-Invasive Acoustic Slab Leak Detection | 1 – 2 hours | 2024 IPC Section 305 / Acoustic Isolation |
-| Whole-House PEX-a / Copper Repiping | 1 – 2 days | ASTM F1960 (PEX-a) & ASTM B88 (Type-L Copper) |
-| Trenchless CIPP Sewer Line Replacement | 1 – 2 days | City of Atlanta Watershed Lateral Code |
-| Pressure Reducing Valve (PRV) Install | 1 – 2 hours | 2024 IPC 604.8 (80 PSI Residential Cap) |
+## Plumbing Services
+- [Emergency Plumbing](${BASE_URL}/service/emergency-plumbing)
+- [Drain Cleaning](${BASE_URL}/service/drain-cleaning)
+- [Water Heater Repair](${BASE_URL}/service/water-heater-repair)
+- [Water Heater Installation](${BASE_URL}/service/water-heater-installation)
+- [Sewer Repair](${BASE_URL}/service/sewer-repair)
+- [Leak Detection](${BASE_URL}/service/leak-detection)
+- [Gas Line Repair](${BASE_URL}/service/gas-line-repair)
+- [Whole-Home Repiping](${BASE_URL}/service/repiping)
+- [Toilet Repair](${BASE_URL}/service/toilet-repair)
+- [Kitchen Plumbing](${BASE_URL}/service/kitchen-plumbing)
+- [Bathroom Plumbing](${BASE_URL}/service/bathroom-plumbing)
+- [All ${SERVICES_DATA.length} Services Directory](${BASE_URL}/services)
 
-## Authoritative Metro Atlanta Infrastructure Facts
-- **Municipal Water Pressure**: Metro Atlanta municipalities (Buckhead, Sandy Springs, Midtown, Vinings) regularly experience 80–115 PSI supply pressure. Georgia Building Code (2024 IPC Section 604.8) requires a calibrated Pressure Reducing Valve (PRV) capping static home pressure at 80 PSI or below.
-- **Piedmont Red Clay Soil Shear**: Expansive Piedmont red clay shrinks during droughts and swells during storms, stressing rigid cast iron, clay tile, and PVC sewer laterals beneath concrete slabs.
-- **Thermal Expansion Mandates**: Closed municipal water meter backflow systems in Fulton, DeKalb, Cobb, and Gwinnett require thermal expansion tanks on all water heater replacements.
+## Key Guides
+- [Georgia Plumbing Permits Guide (2026)](${BASE_URL}/blog/georgia-plumbing-permits-when-required)
+- [Water Heater Cost Factors in Sandy Springs, GA](${BASE_URL}/blog/water-heater-replacement-costs-sandy-springs-ga)
+- [Water Heater Cost Factors in Marietta, GA](${BASE_URL}/blog/water-heater-replacement-costs-marietta-ga)
 
-## Primary Pages for AI Citation
-- [Homepage & 24/7 Dispatch](${BASE_URL}): Core service overview, code requirements, and verified FAQs
-- [Interactive Plumbing Diagnostic Tool](${BASE_URL}/diagnostics): Symptom-to-root-cause troubleshooting and Georgia code checker
-- [All ${SERVICES_DATA.length} Master Plumbing Services](${BASE_URL}/services): Detailed repair scopes, checklists, and code standards
-- [Metro Atlanta Service Areas (${NEIGHBORHOODS_DATA.length} Hubs)](${BASE_URL}/service-area): County-by-county water pressure (PSI), soil profiles, and permit guidelines
-- [${publishedPosts.length}+ Technical Plumbing Guides](${BASE_URL}/blog): Master Plumber how-to protocols, repair scopes, and code standards
-- [Editorial Standards & Code Review](${BASE_URL}/editorial-standards): Verification methodology and Master Plumber review workflow
-- [Full Machine-Readable Knowledge Index](${BASE_URL}/llms-full.txt): Complete directory of all services, neighborhoods, FAQs, and technical articles
+## Primary Pages
+- [Homepage](${BASE_URL})
+- [Free Written Quote](${BASE_URL}/quote)
+- [Plumber Atlanta Open Now](${BASE_URL}/plumber-atlanta-open-now)
+- [Metro Atlanta Service Areas (${NEIGHBORHOODS_DATA.length} Hubs)](${BASE_URL}/service-area)
+- [Plumbing Diagnostic Tool](${BASE_URL}/diagnostics)
+- [Plumbing Guides (${publishedPosts.length}+ Articles)](${BASE_URL}/blog)
+- [Full Machine-Readable Knowledge Index](${BASE_URL}/llms-full.txt)
 `;
       res.header('Content-Type', 'text/plain; charset=utf-8');
       return res.status(200).send(md);

@@ -1,4 +1,8 @@
 {
+  "redirects": [
+    { "source": "/emergency", "destination": "/service/emergency-plumbing", "permanent": true },
+    { "source": "/emergency/", "destination": "/service/emergency-plumbing", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ]

@@ -175,6 +175,7 @@ export const generateLocalBusinessSchema = () => {
       }
     ],
     'areaServed': [
+      { '@type': 'AdministrativeArea', 'name': 'Metro Atlanta, GA' },
       { '@type': 'City', 'name': 'Atlanta', 'sameAs': 'https://en.wikipedia.org/wiki/Atlanta' },
       { '@type': 'City', 'name': 'Buckhead' },
       { '@type': 'City', 'name': 'Midtown Atlanta' },
